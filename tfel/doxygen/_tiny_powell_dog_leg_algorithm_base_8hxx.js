@@ -1,4 +1,6 @@
 var _tiny_powell_dog_leg_algorithm_base_8hxx =
 [
-    [ "tfel::math::applyPowellDogLegAlgorithm", "namespacetfel_1_1math.html#a2af6a76863040300a210e557ebd47fd9", null ]
+    [ "tfel::math::applyPowellDogLegAlgorithm", "namespacetfel_1_1math.html#a104d586aee2bce4404ec40d51435e5d8", null ],
+    [ "tfel::math::future::applyPowellDogLegAlgorithm", "_tiny_powell_dog_leg_algorithm_base_8hxx.html#aa2100e33dc552c595dd1976a865ec65b", null ],
+    [ "tfel::math::future::updatePowellDogLegTrustRegionRadius", "_tiny_powell_dog_leg_algorithm_base_8hxx.html#ab9485a6666ec556b8373377b4c904a50", null ]
 ];

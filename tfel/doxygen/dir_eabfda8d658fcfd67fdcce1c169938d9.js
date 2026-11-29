@@ -11,7 +11,11 @@ var dir_eabfda8d658fcfd67fdcce1c169938d9 =
     [ "TinyNewtonRaphsonSolver.ixx", "_tiny_newton_raphson_solver_8ixx.html", null ],
     [ "TinyNonLinearSolverBase.hxx", "_tiny_non_linear_solver_base_8hxx.html", "_tiny_non_linear_solver_base_8hxx" ],
     [ "TinyNonLinearSolverBase.ixx", "_tiny_non_linear_solver_base_8ixx.html", null ],
+    [ "TinyPowellDogLegAlgorithmBase-5.2.0.hxx", "_tiny_powell_dog_leg_algorithm_base-5_82_80_8hxx.html", "_tiny_powell_dog_leg_algorithm_base-5_82_80_8hxx" ],
+    [ "TinyPowellDogLegAlgorithmBase-6.0.0.hxx", "_tiny_powell_dog_leg_algorithm_base-6_80_80_8hxx.html", "_tiny_powell_dog_leg_algorithm_base-6_80_80_8hxx" ],
     [ "TinyPowellDogLegAlgorithmBase.hxx", "_tiny_powell_dog_leg_algorithm_base_8hxx.html", "_tiny_powell_dog_leg_algorithm_base_8hxx" ],
-    [ "TinyPowellDogLegBroydenSolver.ixx", "_tiny_powell_dog_leg_broyden_solver_8ixx.html", null ],
-    [ "TinyPowellDogLegNewtonRaphsonSolver.ixx", "_tiny_powell_dog_leg_newton_raphson_solver_8ixx.html", null ]
+    [ "TinyPowellDogLegBroydenSolver-5.2.0.ixx", "_tiny_powell_dog_leg_broyden_solver-5_82_80_8ixx.html", null ],
+    [ "TinyPowellDogLegBroydenSolver-6.0.0.ixx", "_tiny_powell_dog_leg_broyden_solver-6_80_80_8ixx.html", null ],
+    [ "TinyPowellDogLegNewtonRaphsonSolver-5.2.0.ixx", "_tiny_powell_dog_leg_newton_raphson_solver-5_82_80_8ixx.html", null ],
+    [ "TinyPowellDogLegNewtonRaphsonSolver-6.0.0.ixx", "_tiny_powell_dog_leg_newton_raphson_solver-6_80_80_8ixx.html", null ]
 ];

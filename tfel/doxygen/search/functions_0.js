@@ -182,7 +182,7 @@ var searchData=
   ['applyconstraintoptions_179',['applyConstraintOptions',['../namespacemtest.html#af42b8c0582c36150288dd026dcbcef46',1,'mtest']]],
   ['applyinterpolation_180',['applyInterpolation',['../structtfel_1_1check_1_1_test.html#ad9baa94a37e5ad1fdc7b12753e047595',1,'tfel::check::Test']]],
   ['applynameschanges_181',['applyNamesChanges',['../namespacemfront.html#ac6e13723396e12032be0bb53e5b9fe57',1,'mfront']]],
-  ['applypowelldoglegalgorithm_182',['applyPowellDogLegAlgorithm',['../namespacetfel_1_1math.html#a2af6a76863040300a210e557ebd47fd9',1,'tfel::math']]],
+  ['applypowelldoglegalgorithm_182',['applyPowellDogLegAlgorithm',['../_tiny_powell_dog_leg_algorithm_base-5_82_80_8hxx.html#a104d586aee2bce4404ec40d51435e5d8',1,'tfel::math::v5_2_0::applyPowellDogLegAlgorithm()'],['../_tiny_powell_dog_leg_algorithm_base-6_80_80_8hxx.html#aa2100e33dc552c595dd1976a865ec65b',1,'tfel::math::v6_0_0::applyPowellDogLegAlgorithm()'],['../namespacetfel_1_1math.html#a104d586aee2bce4404ec40d51435e5d8',1,'tfel::math::applyPowellDogLegAlgorithm()'],['../_tiny_powell_dog_leg_algorithm_base_8hxx.html#aa2100e33dc552c595dd1976a865ec65b',1,'tfel::math::future::applyPowellDogLegAlgorithm()']]],
   ['applytensor_183',['applyTensor',['../namespacetfel_1_1math_1_1internals.html#a426a2eea3a02275be277669461f3e767',1,'tfel::math::internals']]],
   ['applytransposedtensor_184',['applyTransposedTensor',['../namespacetfel_1_1math_1_1internals.html#ae29ad842203c21e9fa2b249255fd1eaa',1,'tfel::math::internals']]],
   ['areacomparison_185',['AreaComparison',['../structtfel_1_1check_1_1_area_comparison.html#ac13e56805f91979bae81454122290634',1,'tfel::check::AreaComparison']]],

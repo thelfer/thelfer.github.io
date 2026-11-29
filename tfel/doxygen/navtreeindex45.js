@@ -1,5 +1,17 @@
 var NAVTREEINDEX45 =
 {
+"structmfront_1_1bbrick_1_1_power_isotropic_hardening_rule.html#acf51122490fcf3504e4db55ea87e1dca":[7,0,10,0,43,4],
+"structmfront_1_1bbrick_1_1_power_isotropic_hardening_rule.html#af3e72e2c616148ac21f4633da96ec50a":[7,0,10,0,43,0],
+"structmfront_1_1bbrick_1_1_power_isotropic_hardening_rule.html#afcfb2073cabf48e90aadf5ea840a8db5":[7,0,10,0,43,6],
+"structmfront_1_1bbrick_1_1_power_law_strain_based_porosity_nucleation_model.html":[7,0,10,0,44],
+"structmfront_1_1bbrick_1_1_power_law_strain_based_porosity_nucleation_model.html#a4ad762edf574745afaf3cdf4bd0ed12f":[7,0,10,0,44,2],
+"structmfront_1_1bbrick_1_1_power_law_strain_based_porosity_nucleation_model.html#a74c9a0383c5d0fbb810fa69d19aaf180":[7,0,10,0,44,0],
+"structmfront_1_1bbrick_1_1_power_law_strain_based_porosity_nucleation_model.html#a8a02ffdcd67d7e7d523e62b5e81bd375":[7,0,10,0,44,1],
+"structmfront_1_1bbrick_1_1_power_law_strain_based_porosity_nucleation_model.html#a9f25a31bd30ed8b06047d2c7218797c8":[7,0,10,0,44,3],
+"structmfront_1_1bbrick_1_1_power_law_stress_based_porosity_nucleation_model.html":[7,0,10,0,45],
+"structmfront_1_1bbrick_1_1_power_law_stress_based_porosity_nucleation_model.html#a1d03164397bde5da5d2d79841e2fc7e8":[7,0,10,0,45,1],
+"structmfront_1_1bbrick_1_1_power_law_stress_based_porosity_nucleation_model.html#a4bc712e5f313ae89e2dc3f3abb9bee20":[7,0,10,0,45,0],
+"structmfront_1_1bbrick_1_1_power_law_stress_based_porosity_nucleation_model.html#ad46ad8083ef326c27e44733cf51585cc":[7,0,10,0,45,2],
 "structmfront_1_1bbrick_1_1_prager_kinematic_hardening_rule.html":[7,0,10,0,46],
 "structmfront_1_1bbrick_1_1_prager_kinematic_hardening_rule.html#a22fed542da3aaa35f420a19021996be2":[7,0,10,0,46,1],
 "structmfront_1_1bbrick_1_1_prager_kinematic_hardening_rule.html#aed62f52365e4522497c03b158d090965":[7,0,10,0,46,0],
@@ -237,17 +249,5 @@ var NAVTREEINDEX45 =
 "structmfront_1_1generic__parallel_1_1_abstract_backend.html#a816af5aa263c018e5b5dfb84ca88dd41":[7,0,10,2,2,7],
 "structmfront_1_1generic__parallel_1_1_abstract_backend.html#ab15fbabc96cd8fa546fd094e7e101cb0":[5,0,7,0,0,6],
 "structmfront_1_1generic__parallel_1_1_abstract_backend.html#ab15fbabc96cd8fa546fd094e7e101cb0":[7,0,10,2,2,6],
-"structmfront_1_1generic__parallel_1_1_abstract_backend.html#adc60ddccab0a512d0233ea8a886d9ba7":[5,0,7,0,0,3],
-"structmfront_1_1generic__parallel_1_1_abstract_backend.html#adc60ddccab0a512d0233ea8a886d9ba7":[7,0,10,2,2,3],
-"structmfront_1_1generic__parallel_1_1_abstract_backend.html#af4ffbc79d28907c807c034eadc6dd718":[5,0,7,0,0,4],
-"structmfront_1_1generic__parallel_1_1_abstract_backend.html#af4ffbc79d28907c807c034eadc6dd718":[7,0,10,2,2,4],
-"structmfront_1_1generic__parallel_1_1_abstract_backend_execution_policy.html":[5,0,7,0,1],
-"structmfront_1_1generic__parallel_1_1_abstract_backend_execution_policy.html":[7,0,10,2,3],
-"structmfront_1_1generic__parallel_1_1_abstract_backend_execution_policy.html#a0f8c3000a6f92f7a5fedf6bec9e661b0":[5,0,7,0,1,4],
-"structmfront_1_1generic__parallel_1_1_abstract_backend_execution_policy.html#a0f8c3000a6f92f7a5fedf6bec9e661b0":[7,0,10,2,3,4],
-"structmfront_1_1generic__parallel_1_1_abstract_backend_execution_policy.html#a12b25778cf1029088f140f1c3d1b0bda":[5,0,7,0,1,0],
-"structmfront_1_1generic__parallel_1_1_abstract_backend_execution_policy.html#a12b25778cf1029088f140f1c3d1b0bda":[7,0,10,2,3,0],
-"structmfront_1_1generic__parallel_1_1_abstract_backend_execution_policy.html#a36f132cb047d1d6dd3566d6537f8218b":[5,0,7,0,1,5],
-"structmfront_1_1generic__parallel_1_1_abstract_backend_execution_policy.html#a36f132cb047d1d6dd3566d6537f8218b":[7,0,10,2,3,5],
-"structmfront_1_1generic__parallel_1_1_abstract_backend_execution_policy.html#a663f9cb0205117b8761fbbc57cb12746":[5,0,7,0,1,3]
+"structmfront_1_1generic__parallel_1_1_abstract_backend.html#adc60ddccab0a512d0233ea8a886d9ba7":[5,0,7,0,0,3]
 };

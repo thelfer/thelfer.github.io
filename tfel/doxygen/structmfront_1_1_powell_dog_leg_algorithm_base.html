@@ -135,6 +135,8 @@ Static Protected Member Functions</h2></td></tr>
 <tr class="memitem:abe0a171431ef9e85ce176962c07e358e" id="r_abe0a171431ef9e85ce176962c07e358e"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="include_2_cyrano_2_behaviour_8hxx.html#a1f775cf4fa3cbc5f015abdd0796e276c">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abe0a171431ef9e85ce176962c07e358e">writePowellDogLegStep</a> (std::ostream &amp;, const <a class="el" href="structmfront_1_1_behaviour_description.html">BehaviourDescription</a> &amp;, const <a class="el" href="structtfel_1_1material_1_1_modelling_hypothesis.html#a9a637e1af46e51842514a724c47da119">Hypothesis</a>, const std::string &amp;, const std::string &amp;, const std::string &amp;)</td></tr>
 <tr class="memitem:ab1a792e8d00dd4e4cf4127ae674c0401" id="r_ab1a792e8d00dd4e4cf4127ae674c0401"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="include_2_cyrano_2_behaviour_8hxx.html#a1f775cf4fa3cbc5f015abdd0796e276c">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab1a792e8d00dd4e4cf4127ae674c0401">initializeNumericalParameters</a> (std::ostream &amp;, const std::string &amp;)</td></tr>
 <tr class="memdesc:ab1a792e8d00dd4e4cf4127ae674c0401"><td class="mdescLeft">&#160;</td><td class="mdescRight">initialize numerical parameters for the behaviour parameters  <br /></td></tr>
+<tr class="memitem:acce92e3e40eab22b0eccd051c2cb743c" id="r_acce92e3e40eab22b0eccd051c2cb743c"><td class="memItemLeft" align="right" valign="top">static std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acce92e3e40eab22b0eccd051c2cb743c">buildExternalAlgorithmClassName</a> (const <a class="el" href="structmfront_1_1_behaviour_description.html">BehaviourDescription</a> &amp;, const <a class="el" href="structtfel_1_1material_1_1_modelling_hypothesis.html#a9a637e1af46e51842514a724c47da119">Hypothesis</a>, const std::string &amp;)</td></tr>
+<tr class="memdesc:acce92e3e40eab22b0eccd051c2cb743c"><td class="mdescLeft">&#160;</td><td class="mdescRight">build a suitable specialisation of the class implementing the algorithm, in the namespace of the compatibility mode of the behaviour.  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>base class providing some helper function to build non linear systeme solver based on the Powell dogleg algorithm </p>
@@ -185,6 +187,50 @@ Static Protected Member Functions</h2></td></tr>
 </div>
 </div>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
+<a id="acce92e3e40eab22b0eccd051c2cb743c" name="acce92e3e40eab22b0eccd051c2cb743c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acce92e3e40eab22b0eccd051c2cb743c">&#9670;&#160;</a></span>buildExternalAlgorithmClassName()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::string mfront::PowellDogLegAlgorithmBase::buildExternalAlgorithmClassName </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structmfront_1_1_behaviour_description.html">BehaviourDescription</a> &amp;</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structtfel_1_1material_1_1_modelling_hypothesis.html#a9a637e1af46e51842514a724c47da119">Hypothesis</a></td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em></em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>build a suitable specialisation of the class implementing the algorithm, in the namespace of the compatibility mode of the behaviour. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">bd</td><td>behaviour description </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">h</td><td>hypothesis </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">n</td><td>class name </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
 <a id="ab5ddde6f1d5e5620bde3558452c9b67c" name="ab5ddde6f1d5e5620bde3558452c9b67c"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ab5ddde6f1d5e5620bde3558452c9b67c">&#9670;&#160;</a></span>completeVariableDeclaration()</h2>
 

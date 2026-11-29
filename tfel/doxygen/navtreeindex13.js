@@ -1,5 +1,13 @@
 var NAVTREEINDEX13 =
 {
+"slvsec3_8hxx.html":[8,0,0,1,1],
+"slvsec3_8ixx.html":[8,0,0,1,2],
+"st2tost2_8hxx.html":[8,0,0,3,5,58],
+"st2tost2_8ixx.html":[8,0,0,3,5,16,6],
+"st2tost2_result_type_8hxx.html":[8,0,0,3,5,16,12],
+"st2tot2_8hxx.html":[8,0,0,3,5,59],
+"st2tot2_8ixx.html":[8,0,0,3,5,17,0],
+"st2tot2_result_type_8hxx.html":[8,0,0,3,5,17,5],
 "std__array_8hxx.html":[8,0,0,1,3],
 "stensor_8hxx.html":[8,0,0,3,5,60],
 "stensor_8ixx.html":[8,0,0,3,5,18,3],
@@ -241,13 +249,5 @@ var NAVTREEINDEX13 =
 "structansys_1_1_ansys_compute_thermal_expansion_coefficient_tensor_3_01ansys_1_1_s_t_a_n_d_a_r_d21d90418f5c66bf30ec441a1161aba8f.html":[5,0,1,21],
 "structansys_1_1_ansys_compute_thermal_expansion_coefficient_tensor_3_01ansys_1_1_s_t_a_n_d_a_r_d21d90418f5c66bf30ec441a1161aba8f.html":[7,0,1,21],
 "structansys_1_1_ansys_compute_thermal_expansion_coefficient_tensor_3_01ansys_1_1_s_t_a_n_d_a_r_d260c44f6aa6234de4e96f20b99a728d0.html":[5,0,1,17],
-"structansys_1_1_ansys_compute_thermal_expansion_coefficient_tensor_3_01ansys_1_1_s_t_a_n_d_a_r_d260c44f6aa6234de4e96f20b99a728d0.html":[7,0,1,17],
-"structansys_1_1_ansys_compute_thermal_expansion_coefficient_tensor_3_01ansys_1_1_s_t_a_n_d_a_r_d28be9f01c632763713c83c5e7f7f4ab9.html":[5,0,1,25],
-"structansys_1_1_ansys_compute_thermal_expansion_coefficient_tensor_3_01ansys_1_1_s_t_a_n_d_a_r_d28be9f01c632763713c83c5e7f7f4ab9.html":[7,0,1,25],
-"structansys_1_1_ansys_compute_thermal_expansion_coefficient_tensor_3_01ansys_1_1_s_t_a_n_d_a_r_d3c2cd668df39c72d1ea3690e29a42d3f.html":[5,0,1,28],
-"structansys_1_1_ansys_compute_thermal_expansion_coefficient_tensor_3_01ansys_1_1_s_t_a_n_d_a_r_d3c2cd668df39c72d1ea3690e29a42d3f.html":[7,0,1,28],
-"structansys_1_1_ansys_compute_thermal_expansion_coefficient_tensor_3_01ansys_1_1_s_t_a_n_d_a_r_d4364cfccf8c8141dbc5dfcf4fcdbff3e.html":[5,0,1,27],
-"structansys_1_1_ansys_compute_thermal_expansion_coefficient_tensor_3_01ansys_1_1_s_t_a_n_d_a_r_d4364cfccf8c8141dbc5dfcf4fcdbff3e.html":[7,0,1,27],
-"structansys_1_1_ansys_compute_thermal_expansion_coefficient_tensor_3_01ansys_1_1_s_t_a_n_d_a_r_d439916ca9aaf4e89d5bacdd9b576bc75.html":[5,0,1,24],
-"structansys_1_1_ansys_compute_thermal_expansion_coefficient_tensor_3_01ansys_1_1_s_t_a_n_d_a_r_d439916ca9aaf4e89d5bacdd9b576bc75.html":[7,0,1,24]
+"structansys_1_1_ansys_compute_thermal_expansion_coefficient_tensor_3_01ansys_1_1_s_t_a_n_d_a_r_d260c44f6aa6234de4e96f20b99a728d0.html":[7,0,1,17]
 };

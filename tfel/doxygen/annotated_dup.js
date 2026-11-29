@@ -1441,6 +1441,22 @@ var annotated_dup =
           [ "GeneralPowerFunction", "structtfel_1_1math_1_1parser_1_1_general_power_function.html", "structtfel_1_1math_1_1parser_1_1_general_power_function" ],
           [ "Variable", "structtfel_1_1math_1_1parser_1_1_variable.html", "structtfel_1_1math_1_1parser_1_1_variable" ]
         ] ],
+        [ "v5_2_0", null, [
+          [ "StackAllocatedTinyPowellDogLegBroydenSolverWorkspace", "structtfel_1_1math_1_1v5__2__0_1_1_stack_allocated_tiny_powell_dog_leg_broyden_solver_workspace.html", "structtfel_1_1math_1_1v5__2__0_1_1_stack_allocated_tiny_powell_dog_leg_broyden_solver_workspace" ],
+          [ "TinyPowellDogLegBroydenSolver", "structtfel_1_1math_1_1v5__2__0_1_1_tiny_powell_dog_leg_broyden_solver.html", "structtfel_1_1math_1_1v5__2__0_1_1_tiny_powell_dog_leg_broyden_solver" ],
+          [ "StackAllocatedTinyPowellDogLegNewtonRaphsonSolverWorkspace", "structtfel_1_1math_1_1v5__2__0_1_1_stack_allocated_tiny_powell_dog_leg_newton_raphson_solver_workspace.html", "structtfel_1_1math_1_1v5__2__0_1_1_stack_allocated_tiny_powell_dog_leg_newton_raphson_solver_workspace" ],
+          [ "TinyPowellDogLegNewtonRaphsonSolver", "structtfel_1_1math_1_1v5__2__0_1_1_tiny_powell_dog_leg_newton_raphson_solver.html", "structtfel_1_1math_1_1v5__2__0_1_1_tiny_powell_dog_leg_newton_raphson_solver" ]
+        ] ],
+        [ "v6_0_0", null, [
+          [ "StackAllocatedTinyPowellDogLegBroydenSolverWorkspace", "structtfel_1_1math_1_1v6__0__0_1_1_stack_allocated_tiny_powell_dog_leg_broyden_solver_workspace.html", "structtfel_1_1math_1_1v6__0__0_1_1_stack_allocated_tiny_powell_dog_leg_broyden_solver_workspace" ],
+          [ "TinyPowellDogLegBroydenSolver", "structtfel_1_1math_1_1v6__0__0_1_1_tiny_powell_dog_leg_broyden_solver.html", "structtfel_1_1math_1_1v6__0__0_1_1_tiny_powell_dog_leg_broyden_solver" ],
+          [ "StackAllocatedTinyPowellDogLegNewtonRaphsonSolverWorkspace", "structtfel_1_1math_1_1v6__0__0_1_1_stack_allocated_tiny_powell_dog_leg_newton_raphson_solver_workspace.html", "structtfel_1_1math_1_1v6__0__0_1_1_stack_allocated_tiny_powell_dog_leg_newton_raphson_solver_workspace" ],
+          [ "TinyPowellDogLegNewtonRaphsonSolver", "structtfel_1_1math_1_1v6__0__0_1_1_tiny_powell_dog_leg_newton_raphson_solver.html", "structtfel_1_1math_1_1v6__0__0_1_1_tiny_powell_dog_leg_newton_raphson_solver" ]
+        ] ],
+        [ "future", null, [
+          [ "TinyPowellDogLegBroydenSolver", "structtfel_1_1math_1_1future_1_1_tiny_powell_dog_leg_broyden_solver.html", "structtfel_1_1math_1_1future_1_1_tiny_powell_dog_leg_broyden_solver" ],
+          [ "TinyPowellDogLegNewtonRaphsonSolver", "structtfel_1_1math_1_1future_1_1_tiny_powell_dog_leg_newton_raphson_solver.html", "structtfel_1_1math_1_1future_1_1_tiny_powell_dog_leg_newton_raphson_solver" ]
+        ] ],
         [ "st2tost2_internals", null, [
           [ "BuildFromRotationMatrix", "structtfel_1_1math_1_1st2tost2__internals_1_1_build_from_rotation_matrix.html", null ],
           [ "BuildFromRotationMatrix&lt; 1u, T &gt;", "structtfel_1_1math_1_1st2tost2__internals_1_1_build_from_rotation_matrix_3_011u_00_01_t_01_4.html", null ],
@@ -2056,10 +2072,6 @@ var annotated_dup =
         [ "TinyMatrixSolve&lt; 3u, T, use_exceptions, perform_runtime_checks &gt;", "structtfel_1_1math_1_1_tiny_matrix_solve_3_013u_00_01_t_00_01use__exceptions_00_01perform__runtime__checks_01_4.html", null ],
         [ "StackAllocatedTinyNewtonRaphsonSolverWorkspace", "structtfel_1_1math_1_1_stack_allocated_tiny_newton_raphson_solver_workspace.html", "structtfel_1_1math_1_1_stack_allocated_tiny_newton_raphson_solver_workspace" ],
         [ "TinyNewtonRaphsonSolver", "structtfel_1_1math_1_1_tiny_newton_raphson_solver.html", "structtfel_1_1math_1_1_tiny_newton_raphson_solver" ],
-        [ "StackAllocatedTinyPowellDogLegBroydenSolverWorkspace", "structtfel_1_1math_1_1_stack_allocated_tiny_powell_dog_leg_broyden_solver_workspace.html", "structtfel_1_1math_1_1_stack_allocated_tiny_powell_dog_leg_broyden_solver_workspace" ],
-        [ "TinyPowellDogLegBroydenSolver", "structtfel_1_1math_1_1_tiny_powell_dog_leg_broyden_solver.html", "structtfel_1_1math_1_1_tiny_powell_dog_leg_broyden_solver" ],
-        [ "StackAllocatedTinyPowellDogLegNewtonRaphsonSolverWorkspace", "structtfel_1_1math_1_1_stack_allocated_tiny_powell_dog_leg_newton_raphson_solver_workspace.html", "structtfel_1_1math_1_1_stack_allocated_tiny_powell_dog_leg_newton_raphson_solver_workspace" ],
-        [ "TinyPowellDogLegNewtonRaphsonSolver", "structtfel_1_1math_1_1_tiny_powell_dog_leg_newton_raphson_solver.html", "structtfel_1_1math_1_1_tiny_powell_dog_leg_newton_raphson_solver" ],
         [ "DerivativeTypeDispatcher&lt; MatrixTag, ScalarTag, tmatrix&lt; N, M, TMatrixNumericType &gt;, ScalarType &gt;", "structtfel_1_1math_1_1_derivative_type_dispatcher_3_01_matrix_tag_00_01_scalar_tag_00_01tmatrix_9c0deb987762f79ef485bf0cb61816fc.html", "structtfel_1_1math_1_1_derivative_type_dispatcher_3_01_matrix_tag_00_01_scalar_tag_00_01tmatrix_9c0deb987762f79ef485bf0cb61816fc" ],
         [ "DerivativeTypeDispatcher&lt; ScalarTag, MatrixTag, ScalarType, tmatrix&lt; N, M, TMatrixNumericType &gt; &gt;", "structtfel_1_1math_1_1_derivative_type_dispatcher_3_01_scalar_tag_00_01_matrix_tag_00_01_scalar_55980c9d9faf234cad9c9d1d524ba52e.html", "structtfel_1_1math_1_1_derivative_type_dispatcher_3_01_scalar_tag_00_01_matrix_tag_00_01_scalar_55980c9d9faf234cad9c9d1d524ba52e" ],
         [ "DerivativeTypeDispatcher&lt; VectorTag, VectorTag, tvector&lt; N1, TVectorNumericTypeType1 &gt;, tvector&lt; N2, TVectorNumericTypeType2 &gt; &gt;", "structtfel_1_1math_1_1_derivative_type_dispatcher_3_01_vector_tag_00_01_vector_tag_00_01tvector_c6da30a2eb349e2b8f7044ab4352d283.html", "structtfel_1_1math_1_1_derivative_type_dispatcher_3_01_vector_tag_00_01_vector_tag_00_01tvector_c6da30a2eb349e2b8f7044ab4352d283" ],
@@ -2097,7 +2109,9 @@ var annotated_dup =
         [ "ResultType&lt; vector&lt; T &gt;, vector&lt; T2 &gt;, OpMult &gt;", "classtfel_1_1math_1_1_result_type_3_01vector_3_01_t_01_4_00_01vector_3_01_t2_01_4_00_01_op_mult_01_4.html", "classtfel_1_1math_1_1_result_type_3_01vector_3_01_t_01_4_00_01vector_3_01_t2_01_4_00_01_op_mult_01_4" ],
         [ "VectorVectorDotProduct", "structtfel_1_1math_1_1_vector_vector_dot_product.html", null ],
         [ "IndexingPolicyType", "classtfel_1_1math_1_1_indexing_policy_type.html", null ],
-        [ "MemoryIndexingPolicyType", "classtfel_1_1math_1_1_memory_indexing_policy_type.html", null ]
+        [ "MemoryIndexingPolicyType", "classtfel_1_1math_1_1_memory_indexing_policy_type.html", null ],
+        [ "TinyPowellDogLegBroydenSolver", "structtfel_1_1math_1_1_tiny_powell_dog_leg_broyden_solver.html", "structtfel_1_1math_1_1_tiny_powell_dog_leg_broyden_solver" ],
+        [ "TinyPowellDogLegNewtonRaphsonSolver", "structtfel_1_1math_1_1_tiny_powell_dog_leg_newton_raphson_solver.html", "structtfel_1_1math_1_1_tiny_powell_dog_leg_newton_raphson_solver" ]
       ] ],
       [ "typetraits", null, [
         [ "internals", null, [

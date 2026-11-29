@@ -1,5 +1,13 @@
 var NAVTREEINDEX17 =
 {
+"structlsdyna_1_1_l_s_d_y_n_a_orthotropic_elastic_properties_offset_3_012u_01_4.html":[7,0,8,47],
+"structlsdyna_1_1_l_s_d_y_n_a_orthotropic_elastic_properties_offset_3_013u_01_4.html":[7,0,8,48],
+"structlsdyna_1_1_l_s_d_y_n_a_rotation2_d.html":[7,0,8,49],
+"structlsdyna_1_1_l_s_d_y_n_a_rotation3_d.html":[7,0,8,50],
+"structlsdyna_1_1_l_s_d_y_n_a_tangent_operator.html":[7,0,8,52],
+"structlsdyna_1_1_l_s_d_y_n_a_tangent_operator_type.html":[7,0,8,51],
+"structlsdyna_1_1_l_s_d_y_n_a_traits.html":[7,0,8,55],
+"structlsdyna_1_1_l_s_d_y_n_a_un_supported_case_handler.html":[7,0,8,44],
 "structlsdyna_1_1_stress_free_expansion_handler_type.html":[7,0,8,0],
 "structlsdyna_1_1_stress_free_expansion_handler_type.html#a564cf69133e6ccc3155b982ffa8d66ba":[7,0,8,0,0],
 "structlsdyna_1_1_u_m_a_t_export_thermodynamic_forces.html":[7,0,8,33],
@@ -241,13 +249,5 @@ var NAVTREEINDEX17 =
 "structmfront_1_1_abaqus_symbols_generator.html#afbffacf8894d582881d2ef9aa9b8242e":[5,0,7,12,2],
 "structmfront_1_1_abaqus_symbols_generator.html#afbffacf8894d582881d2ef9aa9b8242e":[7,0,10,15,2],
 "structmfront_1_1_abstract_behaviour_brick.html":[5,0,7,13],
-"structmfront_1_1_abstract_behaviour_brick.html":[7,0,10,16],
-"structmfront_1_1_abstract_behaviour_brick.html#a0067528500e1d61b5e334c0d1ecca1d6":[5,0,7,13,13],
-"structmfront_1_1_abstract_behaviour_brick.html#a0067528500e1d61b5e334c0d1ecca1d6":[7,0,10,16,13],
-"structmfront_1_1_abstract_behaviour_brick.html#a059d1af2ce71163e51b95809b194b288":[5,0,7,13,2],
-"structmfront_1_1_abstract_behaviour_brick.html#a059d1af2ce71163e51b95809b194b288":[7,0,10,16,2],
-"structmfront_1_1_abstract_behaviour_brick.html#a2719d82e63c8f825a7d32e606f98f488":[5,0,7,13,5],
-"structmfront_1_1_abstract_behaviour_brick.html#a2719d82e63c8f825a7d32e606f98f488":[7,0,10,16,5],
-"structmfront_1_1_abstract_behaviour_brick.html#a2943bd5ecc5831a87446d53adbec9581":[5,0,7,13,14],
-"structmfront_1_1_abstract_behaviour_brick.html#a2943bd5ecc5831a87446d53adbec9581":[7,0,10,16,14]
+"structmfront_1_1_abstract_behaviour_brick.html":[7,0,10,16]
 };

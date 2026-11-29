@@ -3338,8 +3338,10 @@ var hierarchy =
       [ "tfel::math::StackAllocatedTinyBroydenSolverWorkspace< N, NumericType >", "structtfel_1_1math_1_1_stack_allocated_tiny_broyden_solver_workspace.html", null ],
       [ "tfel::math::StackAllocatedTinyLevenbergMarquardtSolverWorkspace< N, NumericType >", "structtfel_1_1math_1_1_stack_allocated_tiny_levenberg_marquardt_solver_workspace.html", null ],
       [ "tfel::math::StackAllocatedTinyNewtonRaphsonSolverWorkspace< N, NumericType >", "structtfel_1_1math_1_1_stack_allocated_tiny_newton_raphson_solver_workspace.html", null ],
-      [ "tfel::math::StackAllocatedTinyPowellDogLegBroydenSolverWorkspace< N, NumericType >", "structtfel_1_1math_1_1_stack_allocated_tiny_powell_dog_leg_broyden_solver_workspace.html", null ],
-      [ "tfel::math::StackAllocatedTinyPowellDogLegNewtonRaphsonSolverWorkspace< N, NumericType >", "structtfel_1_1math_1_1_stack_allocated_tiny_powell_dog_leg_newton_raphson_solver_workspace.html", null ]
+      [ "tfel::math::v5_2_0::StackAllocatedTinyPowellDogLegBroydenSolverWorkspace< N, NumericType >", "structtfel_1_1math_1_1v5__2__0_1_1_stack_allocated_tiny_powell_dog_leg_broyden_solver_workspace.html", null ],
+      [ "tfel::math::v5_2_0::StackAllocatedTinyPowellDogLegNewtonRaphsonSolverWorkspace< N, NumericType >", "structtfel_1_1math_1_1v5__2__0_1_1_stack_allocated_tiny_powell_dog_leg_newton_raphson_solver_workspace.html", null ],
+      [ "tfel::math::v6_0_0::StackAllocatedTinyPowellDogLegBroydenSolverWorkspace< N, NumericType >", "structtfel_1_1math_1_1v6__0__0_1_1_stack_allocated_tiny_powell_dog_leg_broyden_solver_workspace.html", null ],
+      [ "tfel::math::v6_0_0::StackAllocatedTinyPowellDogLegNewtonRaphsonSolverWorkspace< N, NumericType >", "structtfel_1_1math_1_1v6__0__0_1_1_stack_allocated_tiny_powell_dog_leg_newton_raphson_solver_workspace.html", null ]
     ] ],
     [ "mfront::generic_parallel::gpu::StackSizeCheck", "structmfront_1_1generic__parallel_1_1gpu_1_1_stack_size_check.html", null ],
     [ "tfel::math::StandardArrayPolicyAliases&lt; ValueType &gt;", "structtfel_1_1math_1_1_standard_array_policy_aliases.html", [
@@ -4008,8 +4010,10 @@ var hierarchy =
       [ "tfel::math::TinyBroydenSolver< N, NumericType, Child, ExternalWorkSpace >", "structtfel_1_1math_1_1_tiny_broyden_solver.html", null ],
       [ "tfel::math::TinyLevenbergMarquardtSolver< N, NumericType, Child, ExternalWorkSpace >", "structtfel_1_1math_1_1_tiny_levenberg_marquardt_solver.html", null ],
       [ "tfel::math::TinyNewtonRaphsonSolver< N, NumericType, Child, ExternalWorkSpace >", "structtfel_1_1math_1_1_tiny_newton_raphson_solver.html", null ],
-      [ "tfel::math::TinyPowellDogLegBroydenSolver< N, NumericType, Child, ExternalWorkSpace >", "structtfel_1_1math_1_1_tiny_powell_dog_leg_broyden_solver.html", null ],
-      [ "tfel::math::TinyPowellDogLegNewtonRaphsonSolver< N, NumericType, Child, ExternalWorkSpace >", "structtfel_1_1math_1_1_tiny_powell_dog_leg_newton_raphson_solver.html", null ]
+      [ "tfel::math::v5_2_0::TinyPowellDogLegBroydenSolver< N, NumericType, Child, ExternalWorkSpace >", "structtfel_1_1math_1_1v5__2__0_1_1_tiny_powell_dog_leg_broyden_solver.html", null ],
+      [ "tfel::math::v5_2_0::TinyPowellDogLegNewtonRaphsonSolver< N, NumericType, Child, ExternalWorkSpace >", "structtfel_1_1math_1_1v5__2__0_1_1_tiny_powell_dog_leg_newton_raphson_solver.html", null ],
+      [ "tfel::math::v6_0_0::TinyPowellDogLegBroydenSolver< N, NumericType, Child, ExternalWorkSpace >", "structtfel_1_1math_1_1v6__0__0_1_1_tiny_powell_dog_leg_broyden_solver.html", null ],
+      [ "tfel::math::v6_0_0::TinyPowellDogLegNewtonRaphsonSolver< N, NumericType, Child, ExternalWorkSpace >", "structtfel_1_1math_1_1v6__0__0_1_1_tiny_powell_dog_leg_newton_raphson_solver.html", null ]
     ] ],
     [ "tfel::math::TinyRungeKuttaSolverBase&lt; N, ScalarType &gt;", "structtfel_1_1math_1_1_tiny_runge_kutta_solver_base.html", null ],
     [ "tfel::math::TinyRungeKuttaSolverBase&lt; N, double &gt;", "structtfel_1_1math_1_1_tiny_runge_kutta_solver_base.html", [

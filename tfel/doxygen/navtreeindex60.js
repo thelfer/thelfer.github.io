@@ -1,5 +1,17 @@
 var NAVTREEINDEX60 =
 {
+"structtfel_1_1fsalgo_1_1copy_3_010u_01_4.html":[7,0,14,2,3],
+"structtfel_1_1fsalgo_1_1copy_3_0110u_01_4.html":[7,0,14,2,13],
+"structtfel_1_1fsalgo_1_1copy_3_011u_01_4.html":[7,0,14,2,4],
+"structtfel_1_1fsalgo_1_1copy_3_012u_01_4.html":[7,0,14,2,5],
+"structtfel_1_1fsalgo_1_1copy_3_013u_01_4.html":[7,0,14,2,6],
+"structtfel_1_1fsalgo_1_1copy_3_014u_01_4.html":[7,0,14,2,7],
+"structtfel_1_1fsalgo_1_1copy_3_015u_01_4.html":[7,0,14,2,8],
+"structtfel_1_1fsalgo_1_1copy_3_016u_01_4.html":[7,0,14,2,9],
+"structtfel_1_1fsalgo_1_1copy_3_017u_01_4.html":[7,0,14,2,10],
+"structtfel_1_1fsalgo_1_1copy_3_018u_01_4.html":[7,0,14,2,11],
+"structtfel_1_1fsalgo_1_1copy_3_019u_01_4.html":[7,0,14,2,12],
+"structtfel_1_1fsalgo_1_1equal.html":[7,0,14,2,14],
 "structtfel_1_1fsalgo_1_1fill.html":[7,0,14,2,15],
 "structtfel_1_1fsalgo_1_1for__each.html":[7,0,14,2,16],
 "structtfel_1_1fsalgo_1_1generate.html":[7,0,14,2,17],
@@ -237,17 +249,5 @@ var NAVTREEINDEX60 =
 "structtfel_1_1material_1_1_finite_strain_behaviour_tangent_operator_type_3_01_finite_strain_behaaa3df3dc91bf14662a3810f7df12fcd2.html#af896ff105df590be41da05f55d51a59b":[7,0,14,4,20,0],
 "structtfel_1_1material_1_1_finite_strain_behaviour_tangent_operator_type_3_01_finite_strain_behade6b72b22579ffd489a7f30b482afd01.html":[5,0,9,0,25],
 "structtfel_1_1material_1_1_finite_strain_behaviour_tangent_operator_type_3_01_finite_strain_behade6b72b22579ffd489a7f30b482afd01.html":[7,0,14,4,24],
-"structtfel_1_1material_1_1_finite_strain_behaviour_tangent_operator_type_3_01_finite_strain_behade6b72b22579ffd489a7f30b482afd01.html#a2cc3a4ef9fb8c7b22dc72d689ac8674a":[5,0,9,0,25,0],
-"structtfel_1_1material_1_1_finite_strain_behaviour_tangent_operator_type_3_01_finite_strain_behade6b72b22579ffd489a7f30b482afd01.html#a2cc3a4ef9fb8c7b22dc72d689ac8674a":[7,0,14,4,24,0],
-"structtfel_1_1material_1_1_finite_strain_behaviour_tangent_operator_type_3_01_finite_strain_behaea30a731155d3ce8383c2b3ae08913df.html":[5,0,9,0,19],
-"structtfel_1_1material_1_1_finite_strain_behaviour_tangent_operator_type_3_01_finite_strain_behaea30a731155d3ce8383c2b3ae08913df.html":[7,0,14,4,18],
-"structtfel_1_1material_1_1_finite_strain_behaviour_tangent_operator_type_3_01_finite_strain_behaea30a731155d3ce8383c2b3ae08913df.html#a329b3d8c0b0836fcfa30b8c03ff31569":[5,0,9,0,19,0],
-"structtfel_1_1material_1_1_finite_strain_behaviour_tangent_operator_type_3_01_finite_strain_behaea30a731155d3ce8383c2b3ae08913df.html#a329b3d8c0b0836fcfa30b8c03ff31569":[7,0,14,4,18,0],
-"structtfel_1_1material_1_1_get_default_stiffness_tensor_alteration_characteristic.html":[5,0,9,0,95],
-"structtfel_1_1material_1_1_get_default_stiffness_tensor_alteration_characteristic.html":[7,0,14,4,94],
-"structtfel_1_1material_1_1_get_default_stiffness_tensor_alteration_characteristic_3_01_modellingc93a157759639c2ff240bdee7dd34105.html":[5,0,9,0,96],
-"structtfel_1_1material_1_1_get_default_stiffness_tensor_alteration_characteristic_3_01_modellingc93a157759639c2ff240bdee7dd34105.html":[7,0,14,4,95],
-"structtfel_1_1material_1_1_get_default_stiffness_tensor_alteration_characteristic_3_01_modellingd276170b62645a82c325df209c188abb.html":[5,0,9,0,97],
-"structtfel_1_1material_1_1_get_default_stiffness_tensor_alteration_characteristic_3_01_modellingd276170b62645a82c325df209c188abb.html":[7,0,14,4,96],
-"structtfel_1_1material_1_1_gurson_tvergaard_needleman1982_stress_criterion_parameters.html":[5,0,9,0,32]
+"structtfel_1_1material_1_1_finite_strain_behaviour_tangent_operator_type_3_01_finite_strain_behade6b72b22579ffd489a7f30b482afd01.html#a2cc3a4ef9fb8c7b22dc72d689ac8674a":[5,0,9,0,25,0]
 };

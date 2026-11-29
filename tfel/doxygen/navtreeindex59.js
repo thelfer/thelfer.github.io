@@ -1,5 +1,17 @@
 var NAVTREEINDEX59 =
 {
+"structnumodis_1_1math_1_1_abs.html":[7,0,12,0,0],
+"structnumodis_1_1math_1_1_abs.html#a02ea3cc2cd1f498a84b0941b0baef836":[7,0,12,0,0,0],
+"structnumodis_1_1math_1_1_abs.html#a3758af95593f5f2418325de47fd98e12":[7,0,12,0,0,2],
+"structnumodis_1_1math_1_1_abs.html#a488c5056fac45077e40f81cfaa576c3f":[7,0,12,0,0,1],
+"structstd_1_1complex.html":[7,0,13,0],
+"structstd_1_1numeric__limits_3_01_quantity_type_01_4.html":[7,0,13,3],
+"structstd_1_1tuple__element_3_01_i_00_01tfel_1_1math_1_1fsarray_3_01_n_00_01_value_type_01_4_01_4.html":[7,0,13,2],
+"structstd_1_1tuple__element_3_01_i_00_01tfel_1_1math_1_1fsarray_3_01_n_00_01_value_type_01_4_01_4.html#ac30fdd8acc848087e6e7eb0374aae43c":[7,0,13,2,0],
+"structstd_1_1tuple__element_3_01_i_00_01tfel_1_1math_1_1tvector_3_01_n_00_01_value_type_01_4_01_4.html":[7,0,13,5],
+"structstd_1_1tuple__element_3_01_i_00_01tfel_1_1math_1_1tvector_3_01_n_00_01_value_type_01_4_01_4.html#ace076375fccf65d41fd9ac0bcb20a52c":[7,0,13,5,0],
+"structstd_1_1tuple__size_3_01tfel_1_1math_1_1fsarray_3_01_n_00_01_value_type_01_4_01_4.html":[7,0,13,1],
+"structstd_1_1tuple__size_3_01tfel_1_1math_1_1tvector_3_01_n_00_01_value_type_01_4_01_4.html":[7,0,13,4],
 "structtfel_01_1_1math_1_1_op_diadic_product.html":[7,0,15,0,6],
 "structtfel_01_1_1math_1_1_op_div.html":[7,0,15,0,3],
 "structtfel_01_1_1math_1_1_op_dot_product.html":[7,0,15,0,5],
@@ -237,17 +249,5 @@ var NAVTREEINDEX59 =
 "structtfel_1_1exception_1_1_t_f_e_l_exception.html#abc449f53ed99441e842b26e77a5605d0":[7,0,14,1,0,2],
 "structtfel_1_1exception_1_1_t_f_e_l_exception.html#adb9cb4fd63ab9ac4a6d969868acb6301":[7,0,14,1,0,0],
 "structtfel_1_1fsalgo_1_1accumulate.html":[7,0,14,2,1],
-"structtfel_1_1fsalgo_1_1copy.html":[7,0,14,2,2],
-"structtfel_1_1fsalgo_1_1copy_3_010u_01_4.html":[7,0,14,2,3],
-"structtfel_1_1fsalgo_1_1copy_3_0110u_01_4.html":[7,0,14,2,13],
-"structtfel_1_1fsalgo_1_1copy_3_011u_01_4.html":[7,0,14,2,4],
-"structtfel_1_1fsalgo_1_1copy_3_012u_01_4.html":[7,0,14,2,5],
-"structtfel_1_1fsalgo_1_1copy_3_013u_01_4.html":[7,0,14,2,6],
-"structtfel_1_1fsalgo_1_1copy_3_014u_01_4.html":[7,0,14,2,7],
-"structtfel_1_1fsalgo_1_1copy_3_015u_01_4.html":[7,0,14,2,8],
-"structtfel_1_1fsalgo_1_1copy_3_016u_01_4.html":[7,0,14,2,9],
-"structtfel_1_1fsalgo_1_1copy_3_017u_01_4.html":[7,0,14,2,10],
-"structtfel_1_1fsalgo_1_1copy_3_018u_01_4.html":[7,0,14,2,11],
-"structtfel_1_1fsalgo_1_1copy_3_019u_01_4.html":[7,0,14,2,12],
-"structtfel_1_1fsalgo_1_1equal.html":[7,0,14,2,14]
+"structtfel_1_1fsalgo_1_1copy.html":[7,0,14,2,2]
 };

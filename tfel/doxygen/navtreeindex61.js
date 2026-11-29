@@ -1,5 +1,17 @@
 var NAVTREEINDEX61 =
 {
+"structtfel_1_1material_1_1_finite_strain_behaviour_tangent_operator_type_3_01_finite_strain_behade6b72b22579ffd489a7f30b482afd01.html#a2cc3a4ef9fb8c7b22dc72d689ac8674a":[7,0,14,4,24,0],
+"structtfel_1_1material_1_1_finite_strain_behaviour_tangent_operator_type_3_01_finite_strain_behaea30a731155d3ce8383c2b3ae08913df.html":[5,0,9,0,19],
+"structtfel_1_1material_1_1_finite_strain_behaviour_tangent_operator_type_3_01_finite_strain_behaea30a731155d3ce8383c2b3ae08913df.html":[7,0,14,4,18],
+"structtfel_1_1material_1_1_finite_strain_behaviour_tangent_operator_type_3_01_finite_strain_behaea30a731155d3ce8383c2b3ae08913df.html#a329b3d8c0b0836fcfa30b8c03ff31569":[5,0,9,0,19,0],
+"structtfel_1_1material_1_1_finite_strain_behaviour_tangent_operator_type_3_01_finite_strain_behaea30a731155d3ce8383c2b3ae08913df.html#a329b3d8c0b0836fcfa30b8c03ff31569":[7,0,14,4,18,0],
+"structtfel_1_1material_1_1_get_default_stiffness_tensor_alteration_characteristic.html":[5,0,9,0,95],
+"structtfel_1_1material_1_1_get_default_stiffness_tensor_alteration_characteristic.html":[7,0,14,4,94],
+"structtfel_1_1material_1_1_get_default_stiffness_tensor_alteration_characteristic_3_01_modellingc93a157759639c2ff240bdee7dd34105.html":[5,0,9,0,96],
+"structtfel_1_1material_1_1_get_default_stiffness_tensor_alteration_characteristic_3_01_modellingc93a157759639c2ff240bdee7dd34105.html":[7,0,14,4,95],
+"structtfel_1_1material_1_1_get_default_stiffness_tensor_alteration_characteristic_3_01_modellingd276170b62645a82c325df209c188abb.html":[5,0,9,0,97],
+"structtfel_1_1material_1_1_get_default_stiffness_tensor_alteration_characteristic_3_01_modellingd276170b62645a82c325df209c188abb.html":[7,0,14,4,96],
+"structtfel_1_1material_1_1_gurson_tvergaard_needleman1982_stress_criterion_parameters.html":[5,0,9,0,32],
 "structtfel_1_1material_1_1_gurson_tvergaard_needleman1982_stress_criterion_parameters.html":[7,0,14,4,31],
 "structtfel_1_1material_1_1_gurson_tvergaard_needleman1982_stress_criterion_parameters.html#a169d1825466ec29de26a28371e8975f9":[5,0,9,0,32,5],
 "structtfel_1_1material_1_1_gurson_tvergaard_needleman1982_stress_criterion_parameters.html#a169d1825466ec29de26a28371e8975f9":[7,0,14,4,31,5],
@@ -237,17 +249,5 @@ var NAVTREEINDEX61 =
 "structtfel_1_1material_1_1_mechanical_behaviour_base_1_1_integration_result.html#a3d38fec3f7bfa8d84dd771fdfa513e27":[7,0,14,4,54,0,3],
 "structtfel_1_1material_1_1_mechanical_behaviour_base_1_1_integration_result.html#a4a8b02abf04b56f2d25009f1fd6ab126":[5,0,9,0,55,0,0],
 "structtfel_1_1material_1_1_mechanical_behaviour_base_1_1_integration_result.html#a4a8b02abf04b56f2d25009f1fd6ab126":[7,0,14,4,54,0,0],
-"structtfel_1_1material_1_1_mechanical_behaviour_base_1_1_integration_result.html#a62059874ded71a53cee61e2f1b672ed6":[5,0,9,0,55,0,5],
-"structtfel_1_1material_1_1_mechanical_behaviour_base_1_1_integration_result.html#a62059874ded71a53cee61e2f1b672ed6":[7,0,14,4,54,0,5],
-"structtfel_1_1material_1_1_mechanical_behaviour_base_1_1_integration_result.html#a810bd1f72778d1ea72d26d7783123252":[5,0,9,0,55,0,1],
-"structtfel_1_1material_1_1_mechanical_behaviour_base_1_1_integration_result.html#a810bd1f72778d1ea72d26d7783123252":[7,0,14,4,54,0,1],
-"structtfel_1_1material_1_1_mechanical_behaviour_base_1_1_integration_result.html#a8c9f2f4e586d005a0a75ecfe1254eb5d":[5,0,9,0,55,0,6],
-"structtfel_1_1material_1_1_mechanical_behaviour_base_1_1_integration_result.html#a8c9f2f4e586d005a0a75ecfe1254eb5d":[7,0,14,4,54,0,6],
-"structtfel_1_1material_1_1_mechanical_behaviour_base_1_1_integration_result.html#a95106e39e4b847473936edfad73f62a3":[5,0,9,0,55,0,8],
-"structtfel_1_1material_1_1_mechanical_behaviour_base_1_1_integration_result.html#a95106e39e4b847473936edfad73f62a3":[7,0,14,4,54,0,8],
-"structtfel_1_1material_1_1_mechanical_behaviour_traits.html":[5,0,9,0,59],
-"structtfel_1_1material_1_1_mechanical_behaviour_traits.html":[7,0,14,4,58],
-"structtfel_1_1material_1_1_metallic_c_f_c_generic_sliding_systems_interaction_matrix.html":[5,0,9,0,60],
-"structtfel_1_1material_1_1_metallic_c_f_c_generic_sliding_systems_interaction_matrix.html":[7,0,14,4,59],
-"structtfel_1_1material_1_1_metallic_c_f_c_generic_sliding_systems_interaction_matrix.html#aa7015f47a488c5753bcfb57dfc590b7b":[5,0,9,0,60,0]
+"structtfel_1_1material_1_1_mechanical_behaviour_base_1_1_integration_result.html#a62059874ded71a53cee61e2f1b672ed6":[5,0,9,0,55,0,5]
 };

@@ -41,6 +41,9 @@ var annotated_dup =
         [ "SharedBehaviour", "structmgis_1_1julia_1_1_shared_behaviour.html", "structmgis_1_1julia_1_1_shared_behaviour" ],
         [ "Wrapper", "structmgis_1_1julia_1_1_wrapper.html", "structmgis_1_1julia_1_1_wrapper" ]
       ] ],
+      [ "python", null, [
+        [ "BehaviourDataView", "structmgis_1_1python_1_1_behaviour_data_view.html", "structmgis_1_1python_1_1_behaviour_data_view" ]
+      ] ],
       [ "behaviour", null, [
         [ "debug", null, [
           [ "BehaviourIntegrationFailureAnalyser", "structmgis_1_1behaviour_1_1debug_1_1_behaviour_integration_failure_analyser.html", "structmgis_1_1behaviour_1_1debug_1_1_behaviour_integration_failure_analyser" ]

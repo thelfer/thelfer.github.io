@@ -20,8 +20,6 @@ var NAVTREEINDEX0 =
 "_behaviour_8hxx.html":[4,0,1,0,0,0],
 "_behaviour_data_8hxx.html":[4,0,1,0,0,1],
 "_behaviour_data_8ixx.html":[4,0,1,0,0,2],
-"_behaviour_data_view_8hxx.html":[4,0,1,0,0,3],
-"_behaviour_data_view_8hxx.html#a73aa02bf1c5e74fbb9f70336a75d0df5":[4,0,1,0,0,3,1],
 "_behaviour_description_8hxx.html":[4,0,1,0,0,4],
 "_behaviour_fct_ptr_8hxx.html":[4,0,1,0,0,5],
 "_behaviour_fct_ptr_8hxx.html#a0b5b1ff88cc52cf03fefcda856806aa6":[4,0,1,0,0,5,7],
@@ -118,7 +116,7 @@ var NAVTREEINDEX0 =
 "_model_8hxx.html":[4,0,1,0,3,0],
 "_non_linear_material_tangent_operator_function_8hxx.html":[4,0,0,0,0,0,0,1],
 "_non_linear_material_thermodynamic_forces_function_8hxx.html":[4,0,0,0,0,0,0,2],
-"_num_py_support_8hxx.html":[4,0,0,2,0,0,0,0],
+"_num_py_support_8hxx.html":[4,0,0,2,0,0,0,1],
 "_optional_reference_8hxx.html":[4,0,1,0,4,6],
 "_out_of_bounds_policy_8hxx.html":[4,0,1,0,2,3],
 "_out_of_bounds_policy_8hxx.html#a7851245da14242eed9c83d56a631e68f":[4,0,1,0,2,3,0],
@@ -189,6 +187,7 @@ var NAVTREEINDEX0 =
 "_uniform_evaluator_8ixx.html":[4,0,1,0,1,46],
 "_variable_8hxx.html":[4,0,1,0,0,22],
 "annotated.html":[3,0],
+"bindings_2python_2include_2_m_g_i_s_2_python_2_behaviour_data_view_8hxx.html":[4,0,0,2,0,0,0,0],
 "classes.html":[3,1],
 "classmgis_1_1julia_1_1_array_view.html":[3,0,1,1,2],
 "conceptmgis_1_1function_1_1_data_view_concept.html":[2,0,0,1],
@@ -249,5 +248,6 @@ var NAVTREEINDEX0 =
 "concepts.html":[2],
 "dir_00240dc4a1a4845ae58be68fbad02d02.html":[4,0,0],
 "dir_1d4e19cccea487c8f1326207c4399911.html":[4,0,0,1,0],
-"dir_1fa2aab309465ce169ef3e7b7120fdc2.html":[4,0,0,2,0]
+"dir_1fa2aab309465ce169ef3e7b7120fdc2.html":[4,0,0,2,0],
+"dir_218db59c9b0159d799ef0675985d612e.html":[4,0,1,0,1,1]
 };

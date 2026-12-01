@@ -18,6 +18,9 @@ var hierarchy =
     [ "mgis::function::BasicLinearQuadratureSpace&lt; N &gt;", "structmgis_1_1function_1_1_basic_linear_quadrature_space.html", null ],
     [ "mgis::function::BasicLinearSpace", "structmgis_1_1function_1_1_basic_linear_space.html", null ],
     [ "mgis::behaviour::BehaviourData", "structmgis_1_1behaviour_1_1_behaviour_data.html", null ],
+    [ "mgis::behaviour::BehaviourDataView", null, [
+      [ "mgis::python::BehaviourDataView", "structmgis_1_1python_1_1_behaviour_data_view.html", null ]
+    ] ],
     [ "mgis::behaviour::BehaviourDescription", "structmgis_1_1behaviour_1_1_behaviour_description.html", [
       [ "mgis::behaviour::Behaviour", "structmgis_1_1behaviour_1_1_behaviour.html", null ]
     ] ],

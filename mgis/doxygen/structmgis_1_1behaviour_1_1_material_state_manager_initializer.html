@@ -120,6 +120,20 @@ std::span&lt; <a class="el" href="namespacemgis.html#a9309928e047685ecb5bc7d4194
 <tr class="memdesc:a6f32622bc584137988b82c709002266f"><td class="mdescLeft">&#160;</td><td class="mdescRight">view to an externally allocated memory used to store the stored energies. If empty, the material state manager will initialize the required memory internally, if the behaviour computes the stored energy.  <br /></td></tr>
 <tr class="memitem:a99a5c8bec1499fd9d22f2dd9d65ec54c" id="r_a99a5c8bec1499fd9d22f2dd9d65ec54c"><td class="memItemLeft" align="right" valign="top">std::span&lt; <a class="el" href="namespacemgis.html#a9309928e047685ecb5bc7d4194219bfa">mgis::real</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a99a5c8bec1499fd9d22f2dd9d65ec54c">dissipated_energies</a></td></tr>
 <tr class="memdesc:a99a5c8bec1499fd9d22f2dd9d65ec54c"><td class="mdescLeft">&#160;</td><td class="mdescRight">view to an externally allocated memory used to store the dissipated energies. If empty, the material state manager will initialize the required memory internally, if the behaviour computes the dissipated energy.  <br /></td></tr>
+<tr class="memitem:ac078ccdabbacd06b8de2a5c03c88c715" id="r_ac078ccdabbacd06b8de2a5c03c88c715"><td class="memItemLeft" align="right" valign="top">std::shared_ptr&lt; void &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac078ccdabbacd06b8de2a5c03c88c715">gradients_owner</a> = {}</td></tr>
+<tr class="memdesc:ac078ccdabbacd06b8de2a5c03c88c715"><td class="mdescLeft">&#160;</td><td class="mdescRight">object owning the externally allocated memory used to store the gradients, if any.  <br /></td></tr>
+<tr class="memitem:ae1232438a6c295fb383be5e387228d7c" id="r_ae1232438a6c295fb383be5e387228d7c"><td class="memItemLeft" align="right" valign="top"><a id="ae1232438a6c295fb383be5e387228d7c" name="ae1232438a6c295fb383be5e387228d7c"></a>
+std::shared_ptr&lt; void &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>thermodynamic_forces_owner</b> = {}</td></tr>
+<tr class="memdesc:ae1232438a6c295fb383be5e387228d7c"><td class="mdescLeft">&#160;</td><td class="mdescRight">object owning the externally allocated memory used to store the thermodynamic forces, if any (see <span class="tt"><a class="el" href="#ac078ccdabbacd06b8de2a5c03c88c715" title="object owning the externally allocated memory used to store the gradients, if any.">gradients_owner</a></span>). <br /></td></tr>
+<tr class="memitem:a30c6dea85dd343bb89111f25dfd8609f" id="r_a30c6dea85dd343bb89111f25dfd8609f"><td class="memItemLeft" align="right" valign="top"><a id="a30c6dea85dd343bb89111f25dfd8609f" name="a30c6dea85dd343bb89111f25dfd8609f"></a>
+std::shared_ptr&lt; void &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>internal_state_variables_owner</b> = {}</td></tr>
+<tr class="memdesc:a30c6dea85dd343bb89111f25dfd8609f"><td class="mdescLeft">&#160;</td><td class="mdescRight">object owning the externally allocated memory used to store the internal state variables, if any (see <span class="tt"><a class="el" href="#ac078ccdabbacd06b8de2a5c03c88c715" title="object owning the externally allocated memory used to store the gradients, if any.">gradients_owner</a></span>). <br /></td></tr>
+<tr class="memitem:abf563a7fabc603fe51e6f5f570b49264" id="r_abf563a7fabc603fe51e6f5f570b49264"><td class="memItemLeft" align="right" valign="top"><a id="abf563a7fabc603fe51e6f5f570b49264" name="abf563a7fabc603fe51e6f5f570b49264"></a>
+std::shared_ptr&lt; void &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>stored_energies_owner</b> = {}</td></tr>
+<tr class="memdesc:abf563a7fabc603fe51e6f5f570b49264"><td class="mdescLeft">&#160;</td><td class="mdescRight">object owning the externally allocated memory used to store the stored energies, if any (see <span class="tt"><a class="el" href="#ac078ccdabbacd06b8de2a5c03c88c715" title="object owning the externally allocated memory used to store the gradients, if any.">gradients_owner</a></span>). <br /></td></tr>
+<tr class="memitem:a7514099015c9a099275450b22454cf6d" id="r_a7514099015c9a099275450b22454cf6d"><td class="memItemLeft" align="right" valign="top"><a id="a7514099015c9a099275450b22454cf6d" name="a7514099015c9a099275450b22454cf6d"></a>
+std::shared_ptr&lt; void &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>dissipated_energies_owner</b> = {}</td></tr>
+<tr class="memdesc:a7514099015c9a099275450b22454cf6d"><td class="mdescLeft">&#160;</td><td class="mdescRight">object owning the externally allocated memory used to store the dissipated energies, if any (see <span class="tt"><a class="el" href="#ac078ccdabbacd06b8de2a5c03c88c715" title="object owning the externally allocated memory used to store the gradients, if any.">gradients_owner</a></span>). <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>a structure in charge of holding information on how a material state manager shall be initialized. It may contain pointers to externally allocated data, that won't be handled by the final state manager. If a pointer is not initialized, the material state manager will allocate and handle memory internally. </p>
@@ -138,6 +152,23 @@ std::span&lt; <a class="el" href="namespacemgis.html#a9309928e047685ecb5bc7d4194
 
 <p>view to an externally allocated memory used to store the dissipated energies. If empty, the material state manager will initialize the required memory internally, if the behaviour computes the dissipated energy. </p>
 <dl class="section note"><dt>Note</dt><dd>the memory must not be provided if the behaviour does not compute the dissipated energy: the constructor of the material state manager reports an error. </dd></dl>
+
+</div>
+</div>
+<a id="ac078ccdabbacd06b8de2a5c03c88c715" name="ac078ccdabbacd06b8de2a5c03c88c715"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac078ccdabbacd06b8de2a5c03c88c715">&#9670;&#160;</a></span>gradients_owner</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::shared_ptr&lt;void&gt; mgis::behaviour::MaterialStateManagerInitializer::gradients_owner = {}</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>object owning the externally allocated memory used to store the gradients, if any. </p>
+<p>An owner is optional: without it, the caller must keep the memory alive. The material state manager built from this initializer shares the owners of the memory that it uses, so this memory lives as long as this manager, whatever happens to the initializer. Code replacing a view shall replace or reset its owner. </p>
 
 </div>
 </div>

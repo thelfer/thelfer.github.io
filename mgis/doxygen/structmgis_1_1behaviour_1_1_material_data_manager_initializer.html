@@ -119,10 +119,33 @@ std::span&lt; <a class="el" href="namespacemgis.html#a9309928e047685ecb5bc7d4194
 <tr class="memitem:abb2fd2a64f72beae4bd5ef5fb0b69b62" id="r_abb2fd2a64f72beae4bd5ef5fb0b69b62"><td class="memItemLeft" align="right" valign="top"><a id="abb2fd2a64f72beae4bd5ef5fb0b69b62" name="abb2fd2a64f72beae4bd5ef5fb0b69b62"></a>
 <a class="el" href="structmgis_1_1behaviour_1_1_material_state_manager_initializer.html">MaterialStateManagerInitializer</a>&#160;</td><td class="memItemRight" valign="bottom"><b>s1</b></td></tr>
 <tr class="memdesc:abb2fd2a64f72beae4bd5ef5fb0b69b62"><td class="mdescLeft">&#160;</td><td class="mdescRight">object used to initalize the state manager associated with the end of the time step. <br /></td></tr>
+<tr class="memitem:a0313a0f260dceb7b20b83d345a2c959d" id="r_a0313a0f260dceb7b20b83d345a2c959d"><td class="memItemLeft" align="right" valign="top">std::shared_ptr&lt; void &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0313a0f260dceb7b20b83d345a2c959d">K_owner</a> = {}</td></tr>
+<tr class="memdesc:a0313a0f260dceb7b20b83d345a2c959d"><td class="mdescLeft">&#160;</td><td class="mdescRight">object owning the externally allocated memory used to store the tangent operator, if any.  <br /></td></tr>
+<tr class="memitem:a6eceee143e0a13a0185b762969eb3475" id="r_a6eceee143e0a13a0185b762969eb3475"><td class="memItemLeft" align="right" valign="top"><a id="a6eceee143e0a13a0185b762969eb3475" name="a6eceee143e0a13a0185b762969eb3475"></a>
+std::shared_ptr&lt; void &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>speed_of_sound_owner</b> = {}</td></tr>
+<tr class="memdesc:a6eceee143e0a13a0185b762969eb3475"><td class="mdescLeft">&#160;</td><td class="mdescRight">object owning the externally allocated memory used to store the speed of sound, if any (see <span class="tt"><a class="el" href="#a0313a0f260dceb7b20b83d345a2c959d" title="object owning the externally allocated memory used to store the tangent operator, if any.">K_owner</a></span>). <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>a structure in charge of holding information on how a material data manager shall be initialized. It may contain pointers to externally allocated data, that won't be handled by the final data manager. If a pointer is not initialized, the material data manager will allocate and handle memory internally. </p>
-</div><hr/>The documentation for this struct was generated from the following file:<ul>
+</div><a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Member Data Documentation</h2>
+<a id="a0313a0f260dceb7b20b83d345a2c959d" name="a0313a0f260dceb7b20b83d345a2c959d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0313a0f260dceb7b20b83d345a2c959d">&#9670;&#160;</a></span>K_owner</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::shared_ptr&lt;void&gt; mgis::behaviour::MaterialDataManagerInitializer::K_owner = {}</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>object owning the externally allocated memory used to store the tangent operator, if any. </p>
+<p>An owner is optional: without it, the caller must keep the memory alive. The material data manager built from this initializer shares the owners of the memory that it uses, so this memory lives as long as this manager uses it, whatever happens to the initializer. Code replacing a view shall replace or reset its owner. </p>
+
+</div>
+</div>
+<hr/>The documentation for this struct was generated from the following file:<ul>
 <li><a class="el" href="_material_data_manager_8hxx.html">MaterialDataManager.hxx</a></li>
 </ul>
 </div><!-- contents -->

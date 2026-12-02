@@ -51,6 +51,8 @@ var searchData=
   ['extractlineartransformation_48',['extractLinearTransformation',['../_brick_utilities_8hxx.html#a81ca8c1d49ac48b375348c0aa54368d6',1,'mfront::bbrick']]],
   ['extractmaterialproperty_49',['extractMaterialProperty',['../structmfront_1_1_behaviour_d_s_l_common.html#a13572108ce7dec1e3e2293941f7a15d3',1,'mfront::BehaviourDSLCommon']]],
   ['extractnumbers_50',['extractNumbers',['../structtfel_1_1utilities_1_1_cxx_tokenizer.html#a32199766ef54935950926ab96b133837',1,'tfel::utilities::CxxTokenizer']]],
-  ['extracttype_51',['extractType',['../structmfront_1_1_supported_types.html#a3b7e8c9d5970f3be7a7c1fd13104020a',1,'mfront::SupportedTypes::extractType(const_iterator &amp;, const const_iterator &amp;, const TypeParsingOptions &amp;=TypeParsingOptions())'],['../structmfront_1_1_supported_types.html#a9bca2fa536b07c052359c7f4ba4dd5d9',1,'mfront::SupportedTypes::extractType(const std::string_view, const TypeParsingOptions &amp;=TypeParsingOptions())']]],
-  ['extractvariablenameandarrayposition_52',['extractVariableNameAndArrayPosition',['../namespacemfront.html#a96e2a1d51580f4603c76762ab25e753b',1,'mfront']]]
+  ['extractnumbertypesuffix_51',['extractNumberTypeSuffix',['../structtfel_1_1utilities_1_1_cxx_tokenizer.html#ac8d4c469f497a7c011bf6dbaf6ee589d',1,'tfel::utilities::CxxTokenizer']]],
+  ['extractnumberuserdefinedliteral_52',['extractNumberUserDefinedLiteral',['../structtfel_1_1utilities_1_1_cxx_tokenizer.html#abf8e1f9a35f7ac15517b2db766d19dc4',1,'tfel::utilities::CxxTokenizer']]],
+  ['extracttype_53',['extractType',['../structmfront_1_1_supported_types.html#a3b7e8c9d5970f3be7a7c1fd13104020a',1,'mfront::SupportedTypes::extractType(const_iterator &amp;, const const_iterator &amp;, const TypeParsingOptions &amp;=TypeParsingOptions())'],['../structmfront_1_1_supported_types.html#a9bca2fa536b07c052359c7f4ba4dd5d9',1,'mfront::SupportedTypes::extractType(const std::string_view, const TypeParsingOptions &amp;=TypeParsingOptions())']]],
+  ['extractvariablenameandarrayposition_54',['extractVariableNameAndArrayPosition',['../namespacemfront.html#a96e2a1d51580f4603c76762ab25e753b',1,'mfront']]]
 ];

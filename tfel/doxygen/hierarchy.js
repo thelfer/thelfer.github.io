@@ -2821,6 +2821,7 @@ var hierarchy =
       [ "tfel::math::Quantity< UnitType, ValueType, OwnershipPolicy >", "structtfel_1_1math_1_1_quantity.html", null ]
     ] ],
     [ "mtest::PipeTest::OxidationModel", "structmtest_1_1_pipe_test_1_1_oxidation_model.html", null ],
+    [ "tfel::utilities::CxxTokenizer::ParseNumberArgument", "structtfel_1_1utilities_1_1_cxx_tokenizer_1_1_parse_number_argument.html", null ],
     [ "mfront::PathSpecifier", "structmfront_1_1_path_specifier.html", null ],
     [ "tfel::check::PCILogDriver", "structtfel_1_1check_1_1_p_c_i_log_driver.html", [
       [ "tfel::check::PCJUnitDriver", "structtfel_1_1check_1_1_p_c_j_unit_driver.html", null ],

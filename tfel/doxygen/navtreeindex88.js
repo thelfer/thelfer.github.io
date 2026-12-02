@@ -1,5 +1,9 @@
 var NAVTREEINDEX88 =
 {
+"structtfel_1_1utilities_1_1_text_data.html#abc0f4d3e27952bd245589a8069d58cfb":[7,0,14,14,15,3],
+"structtfel_1_1utilities_1_1_text_data_1_1_line.html":[7,0,14,14,15,0],
+"structtfel_1_1utilities_1_1_text_data_1_1_line.html#a6069ed0852ef6125c6b9b8a455f5ff6c":[7,0,14,14,15,0,0],
+"structtfel_1_1utilities_1_1_token.html":[7,0,14,14,16],
 "structtfel_1_1utilities_1_1_token.html#a0846d56a16414bf29a7e65ae805e2216":[7,0,14,14,16,7],
 "structtfel_1_1utilities_1_1_token.html#a139125af21ec74643f000b279f48467b":[7,0,14,14,16,9],
 "structtfel_1_1utilities_1_1_token.html#a15ab64a503af9590bbeecb1e772a2691":[7,0,14,14,16,0],

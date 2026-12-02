@@ -137,6 +137,8 @@ Inheritance diagram for tfel::utilities::CxxTokenizer:</div>
 Classes</h2></td></tr>
 <tr class="memitem:IsValidIdentifierOptions" id="r_IsValidIdentifierOptions"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structtfel_1_1utilities_1_1_cxx_tokenizer_1_1_is_valid_identifier_options.html">IsValidIdentifierOptions</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">options used to parse an identifier  <a href="structtfel_1_1utilities_1_1_cxx_tokenizer_1_1_is_valid_identifier_options.html#details">More...</a><br /></td></tr>
+<tr class="memitem:ParseNumberArgument" id="r_ParseNumberArgument"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structtfel_1_1utilities_1_1_cxx_tokenizer_1_1_parse_number_argument.html">ParseNumberArgument</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">options used to read the value of a number token  <a href="structtfel_1_1utilities_1_1_cxx_tokenizer_1_1_parse_number_argument.html#details">More...</a><br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-types" class="groupheader"><a id="pub-types" name="pub-types"></a>
 Public Types</h2></td></tr>
@@ -217,6 +219,8 @@ virtual&#160;</td><td class="memItemRight" valign="bottom"><b>~CxxTokenizer</b> 
 Static Public Member Functions</h2></td></tr>
 <tr class="memitem:ac1770bbac00863e71f78e288c74473fc" id="r_ac1770bbac00863e71f78e288c74473fc"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac1770bbac00863e71f78e288c74473fc">isValidIdentifier</a> (std::string_view, const <a class="el" href="structtfel_1_1utilities_1_1_cxx_tokenizer_1_1_is_valid_identifier_options.html">IsValidIdentifierOptions</a> &amp;)</td></tr>
 <tr class="memitem:a2ee141bf9f3f1d323cb7af65a4f61c25" id="r_a2ee141bf9f3f1d323cb7af65a4f61c25"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2ee141bf9f3f1d323cb7af65a4f61c25">isValidIdentifier</a> (std::string_view, const bool=true)</td></tr>
+<tr class="memitem:ac8d4c469f497a7c011bf6dbaf6ee589d" id="r_ac8d4c469f497a7c011bf6dbaf6ee589d"><td class="memItemLeft" align="right" valign="top">static std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac8d4c469f497a7c011bf6dbaf6ee589d">extractNumberTypeSuffix</a> (const <a class="el" href="structtfel_1_1utilities_1_1_token.html">Token</a> &amp;)</td></tr>
+<tr class="memitem:abf8e1f9a35f7ac15517b2db766d19dc4" id="r_abf8e1f9a35f7ac15517b2db766d19dc4"><td class="memItemLeft" align="right" valign="top">static std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abf8e1f9a35f7ac15517b2db766d19dc4">extractNumberUserDefinedLiteral</a> (const <a class="el" href="structtfel_1_1utilities_1_1_token.html">Token</a> &amp;)</td></tr>
 <tr class="memitem:a6569d31fec56b4daf420d1ce724aa760" id="r_a6569d31fec56b4daf420d1ce724aa760"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="include_2_cyrano_2_behaviour_8hxx.html#a1f775cf4fa3cbc5f015abdd0796e276c">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6569d31fec56b4daf420d1ce724aa760">checkNotEndOfLine</a> (const std::string &amp;, <a class="el" href="#a7ca60bfe4f249af5a37344bd54854c00">const_iterator</a> &amp;, const <a class="el" href="#a7ca60bfe4f249af5a37344bd54854c00">const_iterator</a>)</td></tr>
 <tr class="memdesc:a6569d31fec56b4daf420d1ce724aa760"><td class="mdescLeft">&#160;</td><td class="mdescRight">an helper method throwing an exception if the given iterator is egal to the third argument (which shall point after the last token of the line)  <br /></td></tr>
 <tr class="memitem:a97efefc97a312a4c08bcd4ba692cfbce" id="r_a97efefc97a312a4c08bcd4ba692cfbce"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="include_2_cyrano_2_behaviour_8hxx.html#a1f775cf4fa3cbc5f015abdd0796e276c">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a97efefc97a312a4c08bcd4ba692cfbce">checkNotEndOfLine</a> (const std::string &amp;, const std::string &amp;, <a class="el" href="#a7ca60bfe4f249af5a37344bd54854c00">const_iterator</a> &amp;, const <a class="el" href="#a7ca60bfe4f249af5a37344bd54854c00">const_iterator</a>)</td></tr>
@@ -225,6 +229,12 @@ Static Public Member Functions</h2></td></tr>
 <tr class="memdesc:a66734e60f40c098c6ed9419da5976a5a"><td class="mdescLeft">&#160;</td><td class="mdescRight">an helper method throwing an exception if the given iterator is egal to the fourth argument (which shall point after the last token of the line) or if the given token is not equal to the expected value  <br /></td></tr>
 <tr class="memitem:a9152f185cb2dc68ed5c4445cd6310503" id="r_a9152f185cb2dc68ed5c4445cd6310503"><td class="memItemLeft" align="right" valign="top">static unsigned int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9152f185cb2dc68ed5c4445cd6310503">readUnsignedInt</a> (<a class="el" href="#a7ca60bfe4f249af5a37344bd54854c00">const_iterator</a> &amp;, const <a class="el" href="#a7ca60bfe4f249af5a37344bd54854c00">const_iterator</a>)</td></tr>
 <tr class="memdesc:a9152f185cb2dc68ed5c4445cd6310503"><td class="mdescLeft">&#160;</td><td class="mdescRight">an helper method to extract an unsigned int from the given token  <br /></td></tr>
+<tr class="memitem:a7a29f34b0b847b832d11314558b06eb2" id="r_a7a29f34b0b847b832d11314558b06eb2"><td class="memItemLeft" align="right" valign="top">static int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7a29f34b0b847b832d11314558b06eb2">readInt</a> (const <a class="el" href="structtfel_1_1utilities_1_1_token.html">Token</a> &amp;, const <a class="el" href="structtfel_1_1utilities_1_1_cxx_tokenizer_1_1_parse_number_argument.html">ParseNumberArgument</a> &amp;=<a class="el" href="structtfel_1_1utilities_1_1_cxx_tokenizer_1_1_parse_number_argument.html">ParseNumberArgument</a>{})</td></tr>
+<tr class="memdesc:a7a29f34b0b847b832d11314558b06eb2"><td class="mdescLeft">&#160;</td><td class="mdescRight">read the value of a number token as an integer  <br /></td></tr>
+<tr class="memitem:af41a17b21030672309ed74615e2a6175" id="r_af41a17b21030672309ed74615e2a6175"><td class="memItemLeft" align="right" valign="top">static unsigned int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af41a17b21030672309ed74615e2a6175">readUnsignedInt</a> (const <a class="el" href="structtfel_1_1utilities_1_1_token.html">Token</a> &amp;, const <a class="el" href="structtfel_1_1utilities_1_1_cxx_tokenizer_1_1_parse_number_argument.html">ParseNumberArgument</a> &amp;=<a class="el" href="structtfel_1_1utilities_1_1_cxx_tokenizer_1_1_parse_number_argument.html">ParseNumberArgument</a>{})</td></tr>
+<tr class="memdesc:af41a17b21030672309ed74615e2a6175"><td class="mdescLeft">&#160;</td><td class="mdescRight">read the value of a number token as an unsigned integer  <br /></td></tr>
+<tr class="memitem:a8f923faf69b0d6f743f1f13f855563d8" id="r_a8f923faf69b0d6f743f1f13f855563d8"><td class="memItemLeft" align="right" valign="top">static double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8f923faf69b0d6f743f1f13f855563d8">readDouble</a> (const <a class="el" href="structtfel_1_1utilities_1_1_token.html">Token</a> &amp;, const <a class="el" href="structtfel_1_1utilities_1_1_cxx_tokenizer_1_1_parse_number_argument.html">ParseNumberArgument</a> &amp;=<a class="el" href="structtfel_1_1utilities_1_1_cxx_tokenizer_1_1_parse_number_argument.html">ParseNumberArgument</a>{})</td></tr>
+<tr class="memdesc:a8f923faf69b0d6f743f1f13f855563d8"><td class="mdescLeft">&#160;</td><td class="mdescRight">read the value of a number token as a floating point number  <br /></td></tr>
 <tr class="memitem:a74a7531274e996ae90faf031d4213189" id="r_a74a7531274e996ae90faf031d4213189"><td class="memItemLeft" align="right" valign="top">static std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a74a7531274e996ae90faf031d4213189">readString</a> (<a class="el" href="#a7ca60bfe4f249af5a37344bd54854c00">const_iterator</a> &amp;, const <a class="el" href="#a7ca60bfe4f249af5a37344bd54854c00">const_iterator</a>)</td></tr>
 <tr class="memdesc:a74a7531274e996ae90faf031d4213189"><td class="mdescLeft">&#160;</td><td class="mdescRight">an helper method to extract a string from the given token  <br /></td></tr>
 <tr class="memitem:a2468e22afd2e9adfdd8916f78524d59c" id="r_a2468e22afd2e9adfdd8916f78524d59c"><td class="memItemLeft" align="right" valign="top">static std::vector&lt; std::string &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2468e22afd2e9adfdd8916f78524d59c">readArray</a> (const std::string &amp;, <a class="el" href="#a7ca60bfe4f249af5a37344bd54854c00">const_iterator</a> &amp;, const <a class="el" href="#a7ca60bfe4f249af5a37344bd54854c00">const_iterator</a>)</td></tr>
@@ -359,7 +369,16 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>addCurlyBraces</b> = 
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>class in charge of reading a C++-style file and converting it in tokens. </p>
-<p>The value of a number token does not hold the digit separators of the <span class="tt">C++14</span> integer literals: <span class="tt">@IterMax 1'000;</span> gives the number token <span class="tt">1000</span>, whose value is therefore not the substring of the line taken at the offset of this token. The offsets of the tokens remain those of the file, whatever the numbers which precede them, so that a source code can be rewritten from the offsets of its tokens, as the <span class="tt">MFront</span> interfaces for <span class="tt">Abaqus</span>, <span class="tt">Aster</span> and <span class="tt">CalculiX</span> do. </p>
+<p>The numeric literals which are read by the tokenizer are those of the <span class="tt">C++11</span> and <span class="tt">C++14</span> standards: decimal, binary (<span class="tt">0b1010</span>) and hexadecimal (<span class="tt">0x1F</span>) integer literals, with the <span class="tt">u</span>, <span class="tt">U</span>, <span class="tt">l</span>, <span class="tt">L</span>, <span class="tt">ll</span>, <span class="tt">LL</span>, <span class="tt">ul</span>, <span class="tt">uL</span>, <span class="tt">llu</span>, ... suffixes, decimal floating point literals (<span class="tt">1.5</span>, <span class="tt">1.</span>, <span class="tt">.5</span>, <span class="tt">1e5</span>, <span class="tt">1.5e-3</span>, ...), with the <span class="tt">f</span>, <span class="tt">F</span>, <span class="tt">l</span> and <span class="tt">L</span> suffixes, hexadecimal floating point literals (<span class="tt">0x1.8p3</span>), whose exponent, which is introduced by <span class="tt">p</span> or <span class="tt">P</span>, is required, and the suffixes of the user defined literals, which shall begin with an underscore (<span class="tt">1_km</span>).</p>
+<p>The digit separators of the <span class="tt">C++14</span> literals are supported: the value of a number token does not hold them: <span class="tt">@IterMax 1'000;</span> gives the number token <span class="tt">1000</span>, whose value is therefore not the substring of the line taken at the offset of this token. The offsets of the tokens remain those of the file, whatever the numbers which precede them, so that a source code can be rewritten from the offsets of its tokens, as the <span class="tt">MFront</span> interfaces for <span class="tt">Abaqus</span>, <span class="tt">Aster</span> and <span class="tt">CalculiX</span> do.</p>
+<p>The value of a number token holds the suffixes of the literal whose spelling it is: the token <span class="tt">1'000'000u_km</span> holds both the <span class="tt">u</span> suffix, which tells the type of the value of the literal, and the <span class="tt">_km</span> suffix of the user defined literal. The <span class="tt"><a class="el" href="#a7a29f34b0b847b832d11314558b06eb2" title="read the value of a number token as an integer">readInt</a></span>, <span class="tt"><a class="el" href="#a9152f185cb2dc68ed5c4445cd6310503" title="an helper method to extract an unsigned int from the given token">readUnsignedInt</a></span> and <span class="tt"><a class="el" href="#a8f923faf69b0d6f743f1f13f855563d8" title="read the value of a number token as a floating point number">readDouble</a></span> methods read the value of a literal discarding those suffixes, which <span class="tt"><a class="el" href="#ac8d4c469f497a7c011bf6dbaf6ee589d">extractNumberTypeSuffix</a></span> and <span class="tt"><a class="el" href="#abf8e1f9a35f7ac15517b2db766d19dc4">extractNumberUserDefinedLiteral</a></span> return.</p>
+<p>Four deviations of <span class="tt">C++</span> are maintained, see issue #1460:</p>
+<ul>
+<li>the sign of a literal is a part of the token which holds it, so that an unsigned literal can not be signed: <span class="tt">-2U</span> is rejected whereas <span class="tt">C++</span> reads it as the negation of the <span class="tt">unsigned</span> literal <span class="tt">2U</span>,</li>
+<li>a number with a leading zero is read as a decimal integer: the octal literals are not supported, as they are a notorious source of errors and as the metadata of the <span class="tt">MFront</span> files use decimal numbers with leading zeros, as in <span class="tt">@Date 06/07/2015;</span>,</li>
+<li>an identifier which follows a numeric literal is not a part of this literal, unless it begins with one of the characters which may introduce a suffix, as the <span class="tt">f</span> of <span class="tt">2f</span>, which is rejected. The maximal munch rule of the preprocessing tokens, which states that a token is the longest sequence of characters which can build one, is hence not applied as strictly as <span class="tt">C++</span> does it: the tokenizer is also used to read free form texts, as the <span class="tt">@Description</span> blocks of the <span class="tt">MFront</span> files, in which a number is often followed by an identifier, as <span class="tt">5Cr</span> or <span class="tt">21st</span>,</li>
+<li>the suffixes of the floating point types of <span class="tt">C++23</span>, as <span class="tt">f32</span> or <span class="tt">df32</span>, and those of the decimal floating point types of the <span class="tt">C</span> extensions, as <span class="tt">dd</span>, are not supported. </li>
+</ul>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="afe10003e38976451bd369c4d672a6c20" name="afe10003e38976451bd369c4d672a6c20"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#afe10003e38976451bd369c4d672a6c20">&#9670;&#160;</a></span>CxxTokenizer() <span class="overload">[1/3]</span></h2>
@@ -741,6 +760,84 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>addCurlyBraces</b> = 
   </table>
   </dd>
 </dl>
+
+</div>
+</div>
+<a id="ac8d4c469f497a7c011bf6dbaf6ee589d" name="ac8d4c469f497a7c011bf6dbaf6ee589d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac8d4c469f497a7c011bf6dbaf6ee589d">&#9670;&#160;</a></span>extractNumberTypeSuffix()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::string tfel::utilities::CxxTokenizer::extractNumberTypeSuffix </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structtfel_1_1utilities_1_1_token.html">Token</a> &amp;</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<dl class="section return"><dt>Returns</dt><dd>the type suffix of the literal which the given number token holds, that is that of an integer literal, as <span class="tt">u</span>, <span class="tt">l</span> or <span class="tt">ull</span>, or that of a floating point literal, as <span class="tt">f</span> or <span class="tt">L</span> </dd></dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">t</td><td>token </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::runtime_error</td><td>if the given token is not a number</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>The tokens <span class="tt">3u</span>, <span class="tt">1l</span> and <span class="tt">0x10UL</span> give <span class="tt">u</span>, <span class="tt">l</span> and <span class="tt">UL</span>, those of <span class="tt">1.5f</span> and <span class="tt">1e5L</span> give <span class="tt">f</span> and <span class="tt">L</span> and those of <span class="tt">3</span>, <span class="tt">1.5</span> or <span class="tt">1'000'000_km</span> give an empty string: the suffix of a user defined literal is not a type suffix, see <span class="tt"><a class="el" href="#abf8e1f9a35f7ac15517b2db766d19dc4">extractNumberUserDefinedLiteral</a></span>. </p>
+
+</div>
+</div>
+<a id="abf8e1f9a35f7ac15517b2db766d19dc4" name="abf8e1f9a35f7ac15517b2db766d19dc4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abf8e1f9a35f7ac15517b2db766d19dc4">&#9670;&#160;</a></span>extractNumberUserDefinedLiteral()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::string tfel::utilities::CxxTokenizer::extractNumberUserDefinedLiteral </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structtfel_1_1utilities_1_1_token.html">Token</a> &amp;</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<dl class="section return"><dt>Returns</dt><dd>the suffix of the given number token if it holds a user defined literal, that is a suffix which starts with an underscore </dd></dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">t</td><td>token </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::runtime_error</td><td>if the given token is not a number</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>The token <span class="tt">1_km</span> gives <span class="tt">_km</span>, that of <span class="tt">1'000'000u_km</span> gives <span class="tt">_km</span> and those of <span class="tt">1</span>, <span class="tt">3u</span> or <span class="tt">1.5e-3f</span> give an empty string: the suffix of a user defined literal is any sequence of characters which is neither a digit, a digit separator nor a suffix of an integer or floating point literal, which is the way the tokenizer reads such a literal, see issue #1460. </p>
 
 </div>
 </div>
@@ -1353,8 +1450,54 @@ template&lt;typename InputIterator&gt; </div>
 
 </div>
 </div>
+<a id="a8f923faf69b0d6f743f1f13f855563d8" name="a8f923faf69b0d6f743f1f13f855563d8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8f923faf69b0d6f743f1f13f855563d8">&#9670;&#160;</a></span>readDouble() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">double tfel::utilities::CxxTokenizer::readDouble </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structtfel_1_1utilities_1_1_token.html">Token</a> &amp;</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structtfel_1_1utilities_1_1_cxx_tokenizer_1_1_parse_number_argument.html">ParseNumberArgument</a> &amp;</td>          <td class="paramname"><span class="paramname"><em></em></span><span class="paramdefsep"> = </span><span class="paramdefval"><a class="el" href="structtfel_1_1utilities_1_1_cxx_tokenizer_1_1_parse_number_argument.html">ParseNumberArgument</a>{}</span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>read the value of a number token as a floating point number </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">t</td><td>token </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">args</td><td>how the spelling of the literal is interpreted </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>the extracted value </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::runtime_error</td><td>if the given token is not a number, if it holds a literal with a type suffix and <span class="tt">discard_type_suffix</span> is false, if it holds a user defined literal and <span class="tt">discard_user_defined_literal</span> is false or if the value of the literal can not be read</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>The value of a decimal or hexadecimal floating point literal is read, as <span class="tt">1.5f</span>, <span class="tt">1e5L</span> or <span class="tt">0x1.8p3</span>, and that of an integer literal, with the radix which its base prefix introduces, as <span class="tt">3</span>, <span class="tt">3u</span>, <span class="tt">0b101</span> or <span class="tt">0x10</span>. The digit separators of the literal are ignored, see the description of the <span class="tt"><a class="el" href="structtfel_1_1utilities_1_1_cxx_tokenizer.html" title="class in charge of reading a C++-style file and converting it in tokens.">CxxTokenizer</a></span> class. </p>
+
+</div>
+</div>
 <a id="a232cf8ab0b2a190350557bb111a79643" name="a232cf8ab0b2a190350557bb111a79643"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a232cf8ab0b2a190350557bb111a79643">&#9670;&#160;</a></span>readDouble()</h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a232cf8ab0b2a190350557bb111a79643">&#9670;&#160;</a></span>readDouble() <span class="overload">[2/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -1391,15 +1534,63 @@ template&lt;typename InputIterator&gt; </div>
 <dl class="section return"><dt>Returns</dt><dd>the extracted value </dd></dl>
 <dl class="exception"><dt>Exceptions</dt><dd>
   <table class="exception">
-    <tr><td class="paramname">std::runtime_error</td><td>if the given iterator is egal to the second argument </td></tr>
+    <tr><td class="paramname">std::runtime_error</td><td>if the given iterator is egal to the second argument or if the token does not hold the value of a number which can be read as a floating point number</td></tr>
   </table>
   </dd>
 </dl>
+<p>The value of a decimal or hexadecimal floating point literal is read, whatever the suffixes of its spelling, as <span class="tt">1.5</span>, <span class="tt">1e5L</span> or <span class="tt">0x1p3f</span>, and that of an integer literal, with the radix which its base prefix introduces, as <span class="tt">3</span>, <span class="tt">1l</span> or <span class="tt">0b101</span>. The digit separators and the suffixes of the literal are not a part of its value, as if the default options of <span class="tt"><a class="el" href="structtfel_1_1utilities_1_1_cxx_tokenizer_1_1_parse_number_argument.html" title="options used to read the value of a number token">ParseNumberArgument</a></span> were used.</p>
+<dl class="section see"><dt>See also</dt><dd><span class="tt"><a class="el" href="#a8f923faf69b0d6f743f1f13f855563d8" title="read the value of a number token as a floating point number">readDouble</a>(const <a class="el" href="structtfel_1_1utilities_1_1_token.html" title="class representing a token in a C++-like file">Token</a> &amp;, const <a class="el" href="structtfel_1_1utilities_1_1_cxx_tokenizer_1_1_parse_number_argument.html" title="options used to read the value of a number token">ParseNumberArgument</a> &amp;)</span> </dd></dl>
+
+</div>
+</div>
+<a id="a7a29f34b0b847b832d11314558b06eb2" name="a7a29f34b0b847b832d11314558b06eb2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7a29f34b0b847b832d11314558b06eb2">&#9670;&#160;</a></span>readInt() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int tfel::utilities::CxxTokenizer::readInt </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structtfel_1_1utilities_1_1_token.html">Token</a> &amp;</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structtfel_1_1utilities_1_1_cxx_tokenizer_1_1_parse_number_argument.html">ParseNumberArgument</a> &amp;</td>          <td class="paramname"><span class="paramname"><em></em></span><span class="paramdefsep"> = </span><span class="paramdefval"><a class="el" href="structtfel_1_1utilities_1_1_cxx_tokenizer_1_1_parse_number_argument.html">ParseNumberArgument</a>{}</span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>read the value of a number token as an integer </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">t</td><td>token </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">args</td><td>how the spelling of the literal is interpreted </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>the extracted value </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::runtime_error</td><td>if the given token is not a number, if it holds a literal with a type suffix and <span class="tt">discard_type_suffix</span> is false, if it holds a user defined literal and <span class="tt">discard_user_defined_literal</span> is false or if the value of the literal can not be read</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>The value of a decimal, binary or hexadecimal integer literal is read, as <span class="tt">3u</span>, <span class="tt">0b1'000</span> or <span class="tt">0x10ul</span>. A fractional part or an exponent is rejected, even if it does not change the value of the literal, as in <span class="tt">3.0</span>. The octal literals are not supported, see the description of the <span class="tt"><a class="el" href="structtfel_1_1utilities_1_1_cxx_tokenizer.html" title="class in charge of reading a C++-style file and converting it in tokens.">CxxTokenizer</a></span> class. </p>
 
 </div>
 </div>
 <a id="a8110564f98f3a6a02c5a7e612266b8e2" name="a8110564f98f3a6a02c5a7e612266b8e2"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a8110564f98f3a6a02c5a7e612266b8e2">&#9670;&#160;</a></span>readInt()</h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a8110564f98f3a6a02c5a7e612266b8e2">&#9670;&#160;</a></span>readInt() <span class="overload">[2/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -1436,10 +1627,12 @@ template&lt;typename InputIterator&gt; </div>
 <dl class="section return"><dt>Returns</dt><dd>the extracted value </dd></dl>
 <dl class="exception"><dt>Exceptions</dt><dd>
   <table class="exception">
-    <tr><td class="paramname">std::runtime_error</td><td>if the given iterator is egal to the second argument </td></tr>
+    <tr><td class="paramname">std::runtime_error</td><td>if the given iterator is egal to the second argument or if the token does not hold the value of an integer literal in the range of the type</td></tr>
   </table>
   </dd>
 </dl>
+<p>The value of a decimal, binary or hexadecimal integer literal is read, whatever the suffixes of its spelling: those which tell the type of the literal, as the <span class="tt">ul</span> of <span class="tt">0x10ul</span>, and that of a user defined literal, as the <span class="tt">_km</span> of <span class="tt">1'000'000u_km</span>, are not a part of its value. A fractional part or an exponent is rejected, even if it does not change the value of the literal, as in <span class="tt">3.0</span>. The octal literals are not supported, see the description of the <span class="tt"><a class="el" href="structtfel_1_1utilities_1_1_cxx_tokenizer.html" title="class in charge of reading a C++-style file and converting it in tokens.">CxxTokenizer</a></span> class.</p>
+<dl class="section see"><dt>See also</dt><dd><span class="tt"><a class="el" href="#a7a29f34b0b847b832d11314558b06eb2" title="read the value of a number token as an integer">readInt</a>(const <a class="el" href="structtfel_1_1utilities_1_1_token.html" title="class representing a token in a C++-like file">Token</a> &amp;, const <a class="el" href="structtfel_1_1utilities_1_1_cxx_tokenizer_1_1_parse_number_argument.html" title="options used to read the value of a number token">ParseNumberArgument</a> &amp;)</span> </dd></dl>
 
 </div>
 </div>
@@ -1707,8 +1900,54 @@ template&lt;typename InputIterator&gt; </div>
 
 </div>
 </div>
+<a id="af41a17b21030672309ed74615e2a6175" name="af41a17b21030672309ed74615e2a6175"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af41a17b21030672309ed74615e2a6175">&#9670;&#160;</a></span>readUnsignedInt() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">unsigned int tfel::utilities::CxxTokenizer::readUnsignedInt </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structtfel_1_1utilities_1_1_token.html">Token</a> &amp;</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structtfel_1_1utilities_1_1_cxx_tokenizer_1_1_parse_number_argument.html">ParseNumberArgument</a> &amp;</td>          <td class="paramname"><span class="paramname"><em></em></span><span class="paramdefsep"> = </span><span class="paramdefval"><a class="el" href="structtfel_1_1utilities_1_1_cxx_tokenizer_1_1_parse_number_argument.html">ParseNumberArgument</a>{}</span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>read the value of a number token as an unsigned integer </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">t</td><td>token </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">args</td><td>how the spelling of the literal is interpreted </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>the extracted value </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::runtime_error</td><td>if the given token is not a number, if it holds a literal with a type suffix and <span class="tt">discard_type_suffix</span> is false, if it holds a user defined literal and <span class="tt">discard_user_defined_literal</span> is false or if the value of the literal can not be read</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>The value of a decimal, binary or hexadecimal integer literal is read, as <span class="tt">3u</span>, <span class="tt">0b1'000</span> or <span class="tt">0x10ul</span>. A fractional part or an exponent is rejected, even if it does not change the value of the literal, as in <span class="tt">3.0</span>. The octal literals are not supported, see the description of the <span class="tt"><a class="el" href="structtfel_1_1utilities_1_1_cxx_tokenizer.html" title="class in charge of reading a C++-style file and converting it in tokens.">CxxTokenizer</a></span> class. </p>
+
+</div>
+</div>
 <a id="a9152f185cb2dc68ed5c4445cd6310503" name="a9152f185cb2dc68ed5c4445cd6310503"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a9152f185cb2dc68ed5c4445cd6310503">&#9670;&#160;</a></span>readUnsignedInt()</h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a9152f185cb2dc68ed5c4445cd6310503">&#9670;&#160;</a></span>readUnsignedInt() <span class="overload">[2/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -1745,10 +1984,12 @@ template&lt;typename InputIterator&gt; </div>
 <dl class="section return"><dt>Returns</dt><dd>the extracted value </dd></dl>
 <dl class="exception"><dt>Exceptions</dt><dd>
   <table class="exception">
-    <tr><td class="paramname">std::runtime_error</td><td>if the given iterator is egal to the second argument </td></tr>
+    <tr><td class="paramname">std::runtime_error</td><td>if the given iterator is egal to the second argument or if the token does not hold the value of an integer literal in the range of the type</td></tr>
   </table>
   </dd>
 </dl>
+<p>The value of a decimal, binary or hexadecimal integer literal is read, whatever the suffixes of its spelling: those which tell the type of the literal, as the <span class="tt">ul</span> of <span class="tt">0x10ul</span>, and that of a user defined literal, as the <span class="tt">_km</span> of <span class="tt">1'000'000u_km</span>, are not a part of its value. A fractional part or an exponent is rejected, even if it does not change the value of the literal, as in <span class="tt">3.0</span>. The octal literals are not supported, see the description of the <span class="tt"><a class="el" href="structtfel_1_1utilities_1_1_cxx_tokenizer.html" title="class in charge of reading a C++-style file and converting it in tokens.">CxxTokenizer</a></span> class.</p>
+<dl class="section see"><dt>See also</dt><dd><span class="tt"><a class="el" href="#a9152f185cb2dc68ed5c4445cd6310503" title="an helper method to extract an unsigned int from the given token">readUnsignedInt</a>(const <a class="el" href="structtfel_1_1utilities_1_1_token.html" title="class representing a token in a C++-like file">Token</a> &amp;, const <a class="el" href="structtfel_1_1utilities_1_1_cxx_tokenizer_1_1_parse_number_argument.html" title="options used to read the value of a number token">ParseNumberArgument</a> &amp;)</span> </dd></dl>
 
 </div>
 </div>

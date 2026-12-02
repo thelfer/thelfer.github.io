@@ -1,6 +1,7 @@
 var structtfel_1_1utilities_1_1_cxx_tokenizer =
 [
     [ "IsValidIdentifierOptions", "structtfel_1_1utilities_1_1_cxx_tokenizer_1_1_is_valid_identifier_options.html", "structtfel_1_1utilities_1_1_cxx_tokenizer_1_1_is_valid_identifier_options" ],
+    [ "ParseNumberArgument", "structtfel_1_1utilities_1_1_cxx_tokenizer_1_1_parse_number_argument.html", "structtfel_1_1utilities_1_1_cxx_tokenizer_1_1_parse_number_argument" ],
     [ "const_iterator", "structtfel_1_1utilities_1_1_cxx_tokenizer.html#a7ca60bfe4f249af5a37344bd54854c00", null ],
     [ "size_type", "structtfel_1_1utilities_1_1_cxx_tokenizer.html#a4205c19510f23eb6f5595b508b6fcc68", null ],
     [ "TokensContainer", "structtfel_1_1utilities_1_1_cxx_tokenizer.html#a157cd97bc77ad93d8e1861e7f12129e9", null ],

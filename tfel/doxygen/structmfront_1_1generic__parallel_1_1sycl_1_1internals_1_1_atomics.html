@@ -118,6 +118,8 @@ static <a class="el" href="include_2_cyrano_2_behaviour_8hxx.html#a1f775cf4fa3cb
 <tr class="memitem:a9f9bd0ebfaef420d1ad66f1482dc42e6" id="r_a9f9bd0ebfaef420d1ad66f1482dc42e6"><td class="memItemLeft" align="right" valign="top"><a id="a9f9bd0ebfaef420d1ad66f1482dc42e6" name="a9f9bd0ebfaef420d1ad66f1482dc42e6"></a>
 static <a class="el" href="include_2_cyrano_2_behaviour_8hxx.html#a1f775cf4fa3cbc5f015abdd0796e276c">void</a>&#160;</td><td class="memItemRight" valign="bottom"><b>min</b> (<a class="el" href="namespacemfront_1_1generic__parallel.html#a75c74d21d79657f436cb2e443f47c3dd">atomic_size_type</a> *const p, const <a class="el" href="namespacemfront_1_1generic__parallel.html#a75c74d21d79657f436cb2e443f47c3dd">atomic_size_type</a> v)</td></tr>
 <tr class="memdesc:a9f9bd0ebfaef420d1ad66f1482dc42e6"><td class="mdescLeft">&#160;</td><td class="mdescRight">replace a counter by the minimum of its value and a value <br /></td></tr>
+<tr class="memitem:a40a822b5df11a21ad134f1f84c6de1ce" id="r_a40a822b5df11a21ad134f1f84c6de1ce"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a40a822b5df11a21ad134f1f84c6de1ce">testAndSet</a> (<a class="el" href="namespacemfront_1_1generic__parallel.html#a75c74d21d79657f436cb2e443f47c3dd">atomic_size_type</a> *const p)</td></tr>
+<tr class="memdesc:a40a822b5df11a21ad134f1f84c6de1ce"><td class="mdescLeft">&#160;</td><td class="mdescRight">set a flag (see <span class="tt"><a class="el" href="namespacemfront_1_1generic__parallel.html#af54d43bdc859648e2e18a2ca3f04e61a" title="signal to the host that the statistics of a block were updated (see StatisticsBlock).">signalEvents</a></span>), by an addition: contrary to the exchanges, the additions of the threads of a warp of an NVIDIA device are merged in a single atomic operation by its compiler  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>atomic operations of the statistics </p>
@@ -141,6 +143,35 @@ static <a class="el" href="include_2_cyrano_2_behaviour_8hxx.html#a1f775cf4fa3cb
 <div class="ttc" id="anamespacemfront_1_1generic__parallel_html_a75c74d21d79657f436cb2e443f47c3dd"><div class="ttname"><a href="namespacemfront_1_1generic__parallel.html#a75c74d21d79657f436cb2e443f47c3dd">mfront::generic_parallel::atomic_size_type</a></div><div class="ttdeci">::mfront_gp_atomic_size_type atomic_size_type</div><div class="ttdoc">a simple alias</div><div class="ttdef"><b>Definition</b> StatisticsKeys.hxx:24</div></div>
 </div><!-- fragment -->
 <p>a simple alias </p>
+
+</div>
+</div>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
+<a id="a40a822b5df11a21ad134f1f84c6de1ce" name="a40a822b5df11a21ad134f1f84c6de1ce"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a40a822b5df11a21ad134f1f84c6de1ce">&#9670;&#160;</a></span>testAndSet()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool mfront::generic_parallel::sycl::internals::Atomics::testAndSet </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="namespacemfront_1_1generic__parallel.html#a75c74d21d79657f436cb2e443f47c3dd">atomic_size_type</a> *const</td>          <td class="paramname"><span class="paramname"><em>p</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>set a flag (see <span class="tt"><a class="el" href="namespacemfront_1_1generic__parallel.html#af54d43bdc859648e2e18a2ca3f04e61a" title="signal to the host that the statistics of a block were updated (see StatisticsBlock).">signalEvents</a></span>), by an addition: contrary to the exchanges, the additions of the threads of a warp of an NVIDIA device are merged in a single atomic operation by its compiler </p>
+<dl class="section return"><dt>Returns</dt><dd>true if the flag was already set </dd></dl>
 
 </div>
 </div>

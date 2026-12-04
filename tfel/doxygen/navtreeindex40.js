@@ -1,5 +1,8 @@
 var NAVTREEINDEX40 =
 {
+"structmfront_1_1_runge_kutta_generic_behaviour_d_s_l.html#a8041497a32dab7f29f41e6155f008117":[7,0,10,181,2],
+"structmfront_1_1_runge_kutta_generic_behaviour_d_s_l.html#aa599c422cc5de05e4a258f2f94296cec":[5,0,7,178,1],
+"structmfront_1_1_runge_kutta_generic_behaviour_d_s_l.html#aa599c422cc5de05e4a258f2f94296cec":[7,0,10,181,1],
 "structmfront_1_1_runge_kutta_model_d_s_l.html":[5,0,7,179],
 "structmfront_1_1_runge_kutta_model_d_s_l.html":[7,0,10,182],
 "structmfront_1_1_runge_kutta_model_d_s_l.html#a38e5434beea4a005b9ac45a3a6b7a360":[5,0,7,179,0],
@@ -246,8 +249,5 @@ var NAVTREEINDEX40 =
 "structmfront_1_1_symbols_generator.html#a4f04c1b7468731b161d5eaa424100cc3":[7,0,10,191,20],
 "structmfront_1_1_symbols_generator.html#a5304772387f99c021447909090c05e87":[5,0,7,188,36],
 "structmfront_1_1_symbols_generator.html#a5304772387f99c021447909090c05e87":[7,0,10,191,36],
-"structmfront_1_1_symbols_generator.html#a5674e6beaf1d8d98a7373cda0cc26430":[5,0,7,188,6],
-"structmfront_1_1_symbols_generator.html#a5674e6beaf1d8d98a7373cda0cc26430":[7,0,10,191,6],
-"structmfront_1_1_symbols_generator.html#a66c4354cd0dff5e26e1d1898a348074e":[5,0,7,188,35],
-"structmfront_1_1_symbols_generator.html#a66c4354cd0dff5e26e1d1898a348074e":[7,0,10,191,35]
+"structmfront_1_1_symbols_generator.html#a5674e6beaf1d8d98a7373cda0cc26430":[5,0,7,188,6]
 };

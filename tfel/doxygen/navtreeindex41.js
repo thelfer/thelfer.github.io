@@ -1,5 +1,8 @@
 var NAVTREEINDEX41 =
 {
+"structmfront_1_1_symbols_generator.html#a5674e6beaf1d8d98a7373cda0cc26430":[7,0,10,191,6],
+"structmfront_1_1_symbols_generator.html#a66c4354cd0dff5e26e1d1898a348074e":[5,0,7,188,35],
+"structmfront_1_1_symbols_generator.html#a66c4354cd0dff5e26e1d1898a348074e":[7,0,10,191,35],
 "structmfront_1_1_symbols_generator.html#a692f6f0ca9b7da962be80948a637a7b6":[5,0,7,188,28],
 "structmfront_1_1_symbols_generator.html#a692f6f0ca9b7da962be80948a637a7b6":[7,0,10,191,28],
 "structmfront_1_1_symbols_generator.html#a6d420ca22aebf6b9482f8a2b1eb4602c":[5,0,7,188,43],
@@ -246,8 +249,5 @@ var NAVTREEINDEX41 =
 "structmfront_1_1_user_defined_non_linear_system_solver.html#a15e98083fca8a989d4023e6f84a087c5":[7,0,10,198,0],
 "structmfront_1_1_user_defined_non_linear_system_solver.html#a351f482f5666baa606232bbeb0d22c7a":[5,0,7,195,13],
 "structmfront_1_1_user_defined_non_linear_system_solver.html#a351f482f5666baa606232bbeb0d22c7a":[7,0,10,198,13],
-"structmfront_1_1_user_defined_non_linear_system_solver.html#a55ca645599408b3a646dd15702c1345e":[5,0,7,195,2],
-"structmfront_1_1_user_defined_non_linear_system_solver.html#a55ca645599408b3a646dd15702c1345e":[7,0,10,198,2],
-"structmfront_1_1_user_defined_non_linear_system_solver.html#a5c671e384bb3689034f6873a04eb3690":[5,0,7,195,4],
-"structmfront_1_1_user_defined_non_linear_system_solver.html#a5c671e384bb3689034f6873a04eb3690":[7,0,10,198,4]
+"structmfront_1_1_user_defined_non_linear_system_solver.html#a55ca645599408b3a646dd15702c1345e":[5,0,7,195,2]
 };

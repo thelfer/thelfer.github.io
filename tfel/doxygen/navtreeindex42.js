@@ -1,5 +1,8 @@
 var NAVTREEINDEX42 =
 {
+"structmfront_1_1_user_defined_non_linear_system_solver.html#a55ca645599408b3a646dd15702c1345e":[7,0,10,198,2],
+"structmfront_1_1_user_defined_non_linear_system_solver.html#a5c671e384bb3689034f6873a04eb3690":[5,0,7,195,4],
+"structmfront_1_1_user_defined_non_linear_system_solver.html#a5c671e384bb3689034f6873a04eb3690":[7,0,10,198,4],
 "structmfront_1_1_user_defined_non_linear_system_solver.html#a9bb797441dba4f428e886134885b46e0":[5,0,7,195,11],
 "structmfront_1_1_user_defined_non_linear_system_solver.html#a9bb797441dba4f428e886134885b46e0":[7,0,10,198,11],
 "structmfront_1_1_user_defined_non_linear_system_solver.html#aa04626359bff2468974e3f6d466425a8":[5,0,7,195,9],
@@ -246,8 +249,5 @@ var NAVTREEINDEX42 =
 "structmfront_1_1bbrick_1_1_armstrong_frederick_kinematic_hardening_rule.html#ac329a155523c797b8a17ab4a663aca9b":[7,0,10,0,0,4],
 "structmfront_1_1bbrick_1_1_armstrong_frederick_kinematic_hardening_rule.html#adbb820d3f94b9eb180c717bcd7a026f3":[7,0,10,0,0,0],
 "structmfront_1_1bbrick_1_1_barlat2004_stress_criterion.html":[7,0,10,0,1],
-"structmfront_1_1bbrick_1_1_barlat2004_stress_criterion.html#a0d748318514ddf9935e2352d0af43231":[7,0,10,0,1,1],
-"structmfront_1_1bbrick_1_1_barlat2004_stress_criterion.html#a418a1638d273a1c94bc1285b95f84aa7":[7,0,10,0,1,8],
-"structmfront_1_1bbrick_1_1_barlat2004_stress_criterion.html#a58ecf2a57cd3d56f387e190ce47cedf3":[7,0,10,0,1,7],
-"structmfront_1_1bbrick_1_1_barlat2004_stress_criterion.html#a5c30e71ca7bec5a082f9b0263cefc783":[7,0,10,0,1,4]
+"structmfront_1_1bbrick_1_1_barlat2004_stress_criterion.html#a0d748318514ddf9935e2352d0af43231":[7,0,10,0,1,1]
 };

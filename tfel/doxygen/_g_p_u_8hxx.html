@@ -102,7 +102,8 @@ $(function(){initNavTree('_g_p_u_8hxx.html','',''); });
 
 <p>This file declares the primitive of the <span class="tt">cuda</span> and <span class="tt">hip</span> backends of the <span class="tt">generic-parallel</span> interfaces. This file must be compiled by a CUDA or a HIP compiler. The HIP runtime is used if the <span class="tt">hip/hip_runtime.h</span> header has been included before this file or if the HIP language is enabled, the CUDA runtime otherwise. Including the HIP runtime header first is required to use HIP on NVIDIA GPUs, since <span class="tt">hipcc</span> then calls <span class="tt">nvcc</span>.  
 <a href="#details">More...</a></p>
-<div class="textblock"><code>#include &lt;limits&gt;</code><br />
+<div class="textblock"><code>#include &lt;new&gt;</code><br />
+<code>#include &lt;limits&gt;</code><br />
 <code>#include &lt;string&gt;</code><br />
 <code>#include &lt;cstdint&gt;</code><br />
 <code>#include &quot;<a class="el" href="_g_p_u_stack_size_8hxx.html">MFront/GenericParallel/GPUStackSize.hxx</a>&quot;</code><br />
@@ -143,9 +144,11 @@ template&lt;typename T&gt; </td></tr>
 <tr class="memitem:a84147066faef0a95c527066f6f44062b" id="r_a84147066faef0a95c527066f6f44062b"><td class="memItemLeft" align="right" valign="top"><a id="a84147066faef0a95c527066f6f44062b" name="a84147066faef0a95c527066f6f44062b"></a>
 __device__ <a class="el" href="namespacemfront_1_1generic__parallel.html#a75c74d21d79657f436cb2e443f47c3dd">atomic_size_type</a>&#160;</td><td class="memItemRight" valign="bottom"><b>mfront::generic_parallel::gpu::internals::warpMin</b> (<a class="el" href="namespacemfront_1_1generic__parallel.html#a75c74d21d79657f436cb2e443f47c3dd">atomic_size_type</a> v)</td></tr>
 <tr class="memdesc:a84147066faef0a95c527066f6f44062b"><td class="mdescLeft">&#160;</td><td class="mdescRight">minimum of the values of a warp, in the first thread of the warp <br /></td></tr>
-<tr class="memitem:a74b6f7a2a344283c3b96f3cb595603de" id="r_a74b6f7a2a344283c3b96f3cb595603de"><td class="memTemplParams" colspan="2">template&lt;typename Statistics, typename PointFunction&gt; </td></tr>
-<tr class="memitem:a74b6f7a2a344283c3b96f3cb595603de template"><td class="memItemLeft" align="right" valign="top">__global__ <a class="el" href="include_2_cyrano_2_behaviour_8hxx.html#a1f775cf4fa3cbc5f015abdd0796e276c">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a74b6f7a2a344283c3b96f3cb595603de">mfront::generic_parallel::gpu::internals::apply</a> (const <a class="el" href="#af1ef03f2cacc8ed2470ecc3030c2df02">MFRONT_GENERIC_PARALLEL_GPU_GRID_CONSTANT</a> PointFunction f, const <a class="el" href="namespacemfront_1_1generic__parallel.html#a4880f0e9585d1b27a0572997fb9d2718">size_type</a> n, Statistics *const s, const <a class="el" href="namespacemfront_1_1generic__parallel.html#a75c74d21d79657f436cb2e443f47c3dd">atomic_size_type</a> rdt0)</td></tr>
-<tr class="memdesc:a74b6f7a2a344283c3b96f3cb595603de"><td class="mdescLeft">&#160;</td><td class="mdescRight">apply a function at the points of a batch, one thread per point, and update the statistics of the batch. The number of threads per block must be a multiple of the warp size.  <br /></td></tr>
+<tr class="memitem:a5006d33cb7cbae28d702a00552cd03cb" id="r_a5006d33cb7cbae28d702a00552cd03cb"><td class="memTemplParams" colspan="2">template&lt;typename Statistics, typename PointFunction&gt; </td></tr>
+<tr class="memitem:a5006d33cb7cbae28d702a00552cd03cb template"><td class="memItemLeft" align="right" valign="top">__global__ <a class="el" href="include_2_cyrano_2_behaviour_8hxx.html#a1f775cf4fa3cbc5f015abdd0796e276c">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5006d33cb7cbae28d702a00552cd03cb">mfront::generic_parallel::gpu::internals::apply</a> (const <a class="el" href="#af1ef03f2cacc8ed2470ecc3030c2df02">MFRONT_GENERIC_PARALLEL_GPU_GRID_CONSTANT</a> PointFunction f, const <a class="el" href="namespacemfront_1_1generic__parallel.html#a4880f0e9585d1b27a0572997fb9d2718">size_type</a> n, Statistics *const s, <a class="el" href="namespacemfront_1_1generic__parallel.html#a75c74d21d79657f436cb2e443f47c3dd">atomic_size_type</a> *const signalled, int *const events, const <a class="el" href="namespacemfront_1_1generic__parallel.html#a75c74d21d79657f436cb2e443f47c3dd">atomic_size_type</a> rdt0)</td></tr>
+<tr class="memdesc:a5006d33cb7cbae28d702a00552cd03cb"><td class="mdescLeft">&#160;</td><td class="mdescRight">apply a function at the points of a batch, one thread per point, and update the statistics of the batch. The number of threads per block must be a multiple of the warp size.  <br /></td></tr>
+<tr class="memitem:a98742789ce2457b831a6d049460ff34c" id="r_a98742789ce2457b831a6d049460ff34c"><td class="memTemplParams" colspan="2">template&lt;typename Statistics&gt; </td></tr>
+<tr class="memitem:a98742789ce2457b831a6d049460ff34c template"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structmfront_1_1generic__parallel_1_1_statistics_block.html">StatisticsBlock</a>&lt; Statistics &gt; *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a98742789ce2457b831a6d049460ff34c">mfront::generic_parallel::gpu::internals::allocateStatisticsBlock</a> () noexcept</td></tr>
 <tr class="memitem:aafd7f4575c9840b6ce70745dad8a4598" id="r_aafd7f4575c9840b6ce70745dad8a4598"><td class="memTemplParams" colspan="2">template&lt;typename Statistics, typename PointFunction&gt; </td></tr>
 <tr class="memitem:aafd7f4575c9840b6ce70745dad8a4598 template"><td class="memItemLeft" align="right" valign="top">auto &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aafd7f4575c9840b6ce70745dad8a4598">mfront::generic_parallel::gpu::internals::getStatisticsBlocks</a> () noexcept</td></tr>
 <tr class="memitem:acd9385cfdbc77a308f1b004921dddf3d" id="r_acd9385cfdbc77a308f1b004921dddf3d"><td class="memTemplParams" colspan="2">template&lt;typename StatisticsHandler, typename PointFunction&gt; </td></tr>
@@ -182,6 +185,40 @@ constexpr auto&#160;</td><td class="memItemRight" valign="bottom"><b>mfront::gen
 </div>
 </div>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Function Documentation</h2>
+<a id="a98742789ce2457b831a6d049460ff34c" name="a98742789ce2457b831a6d049460ff34c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a98742789ce2457b831a6d049460ff34c">&#9670;&#160;</a></span>allocateStatisticsBlock()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename Statistics&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">StatisticsBlock&lt; Statistics &gt; * mfront::generic_parallel::gpu::internals::allocateStatisticsBlock </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<dl class="section return"><dt>Returns</dt><dd>a block of statistics (see <span class="tt">StatisticsBlock</span>), allocated in pinned host memory, the statistics being allocated in the memory of the current device, or a null pointer if an allocation failed </dd></dl>
+<dl class="tparams"><dt>Template Parameters</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">Statistics</td><td>statistics updated by the devices </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
 <a id="acd9385cfdbc77a308f1b004921dddf3d" name="acd9385cfdbc77a308f1b004921dddf3d"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#acd9385cfdbc77a308f1b004921dddf3d">&#9670;&#160;</a></span>apply() <span class="overload">[1/2]</span></h2>
 
@@ -225,7 +262,7 @@ template&lt;typename StatisticsHandler, typename PointFunction&gt; </div>
 
 <p>apply a function at the points of a batch, one thread per point, and report the statistics of the batch. </p>
 <p>The kernel is launched on the stream given by the execution policy. If the computations are asynchronous, this function returns once the kernel is launched. Otherwise, it waits for its completion.</p>
-<p>Without statistics given by the calling code, the statistics are held by a block of device memory of a pool of blocks (see <span class="tt">StatusBlockPool</span>): no memory is allocated per call. Local statistics are initialized on the host, copied to the block just before the launch and copied back once the computations are completed: the host never accesses the block, which the device may not share with the host while kernels run (devices without concurrent access to managed memory). The device only accesses the block if an event occurs at a point.</p>
+<p>Without statistics given by the calling code, the statistics are held by a block of a pool (see <span class="tt">StatisticsBlock</span> and <span class="tt">StatusBlockPool</span>): no memory is allocated per call. The device only accesses the statistics, in device memory, if an event occurs at a point, and then signals it to the host: a call without event performs no copy and a single synchronization. The statistics are only copied back after an event, and reset by the next call using the block.</p>
 <p>If the function never reports an event (see the <span class="tt">hasEvents</span> method of the handler), the statistics are neither combined nor reported, and no block of the pool is used.</p>
 <dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
@@ -249,8 +286,8 @@ template&lt;typename StatisticsHandler, typename PointFunction&gt; </div>
 
 </div>
 </div>
-<a id="a74b6f7a2a344283c3b96f3cb595603de" name="a74b6f7a2a344283c3b96f3cb595603de"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a74b6f7a2a344283c3b96f3cb595603de">&#9670;&#160;</a></span>apply() <span class="overload">[2/2]</span></h2>
+<a id="a5006d33cb7cbae28d702a00552cd03cb" name="a5006d33cb7cbae28d702a00552cd03cb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5006d33cb7cbae28d702a00552cd03cb">&#9670;&#160;</a></span>apply() <span class="overload">[2/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -275,6 +312,16 @@ template&lt;typename Statistics, typename PointFunction&gt; </div>
         <tr>
           <td class="paramkey"></td>
           <td></td>
+          <td class="paramtype"><a class="el" href="namespacemfront_1_1generic__parallel.html#a75c74d21d79657f436cb2e443f47c3dd">atomic_size_type</a> *const</td>          <td class="paramname"><span class="paramname"><em>signalled</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int *const</td>          <td class="paramname"><span class="paramname"><em>events</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
           <td class="paramtype">const <a class="el" href="namespacemfront_1_1generic__parallel.html#a75c74d21d79657f436cb2e443f47c3dd">atomic_size_type</a></td>          <td class="paramname"><span class="paramname"><em>rdt0</em></span>&#160;)</td>
         </tr>
       </table>
@@ -286,6 +333,8 @@ template&lt;typename Statistics, typename PointFunction&gt; </div>
     <tr><td class="paramdir">[in]</td><td class="paramname">f</td><td>function </td></tr>
     <tr><td class="paramdir">[in]</td><td class="paramname">n</td><td>number of points </td></tr>
     <tr><td class="paramdir">[out]</td><td class="paramname">s</td><td>statistics, or null if the function never reports an event (see the <span class="tt">hasEvents</span> method of the handlers of the statistics) </td></tr>
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">signalled</td><td>flag set by the threads which signal an event, if the statistics are the ones of a block (see <span class="tt">StatisticsBlock</span>) </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">events</td><td>flag set by the first thread which signals an event, or null if the statistics are not the ones of a block </td></tr>
     <tr><td class="paramdir">[in]</td><td class="paramname">rdt0</td><td>ordered key of the initial time step scaling factor </td></tr>
   </table>
   </dd>
@@ -397,7 +446,7 @@ template&lt;typename Statistics, typename PointFunction&gt; </div>
   </tr>
 </table>
 </div><div class="memdoc">
-<dl class="section return"><dt>Returns</dt><dd>the pool of blocks of device memory holding the statistics of the synchronous computations of a function of the generated library </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>the pool of blocks holding the statistics of the synchronous computations of a function of the generated library (see <span class="tt">StatisticsBlock</span>) </dd></dl>
 <dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
     <tr><td class="paramname">Statistics</td><td>statistics updated by the devices </td></tr>

@@ -102,8 +102,10 @@ $(function(){initNavTree('_generic_parallel_2_s_y_c_l_8hxx.html','',''); });
 
 <p>This file declares the primitive of the <span class="tt">sycl</span> backend of the <span class="tt">generic-parallel</span> interfaces.  
 <a href="#details">More...</a></p>
-<div class="textblock"><code>#include &lt;cstddef&gt;</code><br />
+<div class="textblock"><code>#include &lt;new&gt;</code><br />
+<code>#include &lt;cstddef&gt;</code><br />
 <code>#include &lt;utility&gt;</code><br />
+<code>#include &lt;cstdlib&gt;</code><br />
 <code>#include &lt;sycl/sycl.hpp&gt;</code><br />
 <code>#include &quot;<a class="el" href="mfront_2include_2_m_front_2_generic_parallel_2_batch_8hxx.html">MFront/GenericParallel/Batch.hxx</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="_device_stack_size_8hxx.html">MFront/GenericParallel/DeviceStackSize.hxx</a>&quot;</code><br />
@@ -125,6 +127,8 @@ Namespaces</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
+<tr class="memitem:aac03c432b66a517b864dc2c6939d2fb5" id="r_aac03c432b66a517b864dc2c6939d2fb5"><td class="memTemplParams" colspan="2">template&lt;typename Statistics&gt; </td></tr>
+<tr class="memitem:aac03c432b66a517b864dc2c6939d2fb5 template"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structmfront_1_1generic__parallel_1_1_statistics_block.html">StatisticsBlock</a>&lt; Statistics &gt; *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aac03c432b66a517b864dc2c6939d2fb5">mfront::generic_parallel::sycl::internals::allocateStatisticsBlock</a> (const ::sycl::queue &amp;q, const bool shared) noexcept</td></tr>
 <tr class="memitem:a2e87ff85ee59b9bb9f73f2ae154bc030" id="r_a2e87ff85ee59b9bb9f73f2ae154bc030"><td class="memTemplParams" colspan="2">template&lt;typename Statistics, typename PointFunction&gt; </td></tr>
 <tr class="memitem:a2e87ff85ee59b9bb9f73f2ae154bc030 template"><td class="memItemLeft" align="right" valign="top">auto &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2e87ff85ee59b9bb9f73f2ae154bc030">mfront::generic_parallel::sycl::internals::getStatisticsBlocks</a> () noexcept</td></tr>
 <tr class="memitem:a97475d9112421249e6e8ebc707a37fd6" id="r_a97475d9112421249e6e8ebc707a37fd6"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structmfront_1_1generic__parallel_1_1_checked_backend_execution_policy.html">CheckedBackendExecutionPolicy</a>&lt; <a class="el" href="structmfront_1_1generic__parallel_1_1_sycl_backend_execution_policy.html">SyclBackendExecutionPolicy</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a97475d9112421249e6e8ebc707a37fd6">mfront::generic_parallel::sycl::checkExecutionPolicy</a> (const mfront_gp_AbstractBackendExecutionPolicy *const p, const bool has_statistics) noexcept</td></tr>
@@ -140,6 +144,51 @@ Functions</h2></td></tr>
 <dl class="section date"><dt>Date</dt><dd>05/10/2026 </dd></dl>
 <dl class="section copyright"><dt>Copyright</dt><dd>Copyright (C) 2006-2025 CEA/DEN, EDF R&amp;D. All rights reserved. This project is publicly released under either the GNU GPL Licence with linking exception or the CECILL-A licence. A copy of thoses licences are delivered with the sources of TFEL. CEA or EDF may also distribute this project under specific licensing conditions. </dd></dl>
 </div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Function Documentation</h2>
+<a id="aac03c432b66a517b864dc2c6939d2fb5" name="aac03c432b66a517b864dc2c6939d2fb5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aac03c432b66a517b864dc2c6939d2fb5">&#9670;&#160;</a></span>allocateStatisticsBlock()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename Statistics&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">StatisticsBlock&lt; Statistics &gt; * mfront::generic_parallel::sycl::internals::allocateStatisticsBlock </td>
+          <td>(</td>
+          <td class="paramtype">const ::sycl::queue &amp;</td>          <td class="paramname"><span class="paramname"><em>q</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const bool</td>          <td class="paramname"><span class="paramname"><em>shared</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<dl class="section return"><dt>Returns</dt><dd>a block of statistics (see <span class="tt">StatisticsBlock</span>), the statistics being allocated in the memory of the device of the queue, or a null pointer if an allocation failed </dd></dl>
+<dl class="tparams"><dt>Template Parameters</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">Statistics</td><td>statistics updated by the devices </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">q</td><td>queue </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">shared</td><td>if true, the block is allocated in host memory accessible by the device (host allocation in the sense of USM) </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
 <a id="aea6b6f3cbfd8d2697a7670088f5e8117" name="aea6b6f3cbfd8d2697a7670088f5e8117"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aea6b6f3cbfd8d2697a7670088f5e8117">&#9670;&#160;</a></span>apply()</h2>
 
@@ -178,7 +227,7 @@ template&lt;std::size_t device_stack_size, typename StatisticsHandler, typename 
 
 <p>apply a function at the points of a batch and report the statistics of the batch. </p>
 <p>If the computations are asynchronous, this function returns once they are submitted to the queue. Otherwise, it waits for their completion.</p>
-<p>Without statistics given by the calling code, the statistics are held by a block of device memory of a pool of blocks (see <span class="tt">StatusBlockPool</span>): no memory is allocated per call. Local statistics are initialized on the host, copied to the block before the computations and copied back once they are completed: the host never accesses the block.</p>
+<p>Without statistics given by the calling code, the statistics are held by a block of a pool (see <span class="tt">StatisticsBlock</span> and <span class="tt">StatusBlockPool</span>): no memory is allocated per call. The device only accesses the statistics, in device memory, if an event occurs at a point, and then signals it to the host: a call without event submits a single command, the kernel. The statistics are only copied back after an event, and reset by the next call using the block. A device which can't access the memory of the host (no host allocation in the sense of USM) can't signal events: the statistics are then reset and copied back at each call.</p>
 <p>If the function never reports an event (see the <span class="tt">hasEvents</span> method of the handler), the statistics are neither combined nor reported, and no block of the pool is used.</p>
 <dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
@@ -296,7 +345,7 @@ template&lt;typename Statistics, typename PointFunction&gt; </div>
   </tr>
 </table>
 </div><div class="memdoc">
-<dl class="section return"><dt>Returns</dt><dd>the pool of blocks of device memory holding the statistics of the synchronous computations of a function of the generated library. The blocks are identified by the device and the context of the queue. </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>the pool of blocks holding the statistics of the synchronous computations of a function of the generated library (see <span class="tt">StatisticsBlock</span>). The blocks are identified by the device and the context of the queue. </dd></dl>
 <dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
     <tr><td class="paramname">Statistics</td><td>statistics updated by the devices </td></tr>

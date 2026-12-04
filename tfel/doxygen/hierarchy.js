@@ -1394,6 +1394,7 @@ var hierarchy =
     [ "tfel::math::internals::DerivativeViewFromTinyMatrixImplementation&lt; true, false, FunctionType, VariableType &gt;", "structtfel_1_1math_1_1internals_1_1_derivative_view_from_tiny_matrix_implementation_3_01true_00_8df22c3011e033d5eb88f7d909969e18.html", null ],
     [ "tfel::math::internals::DerivativeViewFromTinyMatrixImplementation&lt; true, true, FunctionType, VariableType &gt;", "structtfel_1_1math_1_1internals_1_1_derivative_view_from_tiny_matrix_implementation_3_01true_00_51dc67be2e2fde4070449892af08346d.html", null ],
     [ "mfront::generic_parallel::sycl::DeviceCopies", "structmfront_1_1generic__parallel_1_1sycl_1_1_device_copies.html", null ],
+    [ "mfront::generic_parallel::DeviceStatistics&lt; Statistics &gt;", "structmfront_1_1generic__parallel_1_1_device_statistics.html", null ],
     [ "tfel::math::DiadicProductOperation&lt; T1, T2 &gt;", "structtfel_1_1math_1_1_diadic_product_operation.html", [
       [ "tfel::math::Expr< ResultType, DiadicProductOperation< T1, T2 > >", "structtfel_1_1math_1_1_expr_3_01_result_type_00_01_diadic_product_operation_3_01_t1_00_01_t2_01_4_01_4.html", null ]
     ] ],
@@ -3434,6 +3435,7 @@ var hierarchy =
     ] ],
     [ "tfel::system::StandardBinaryReader&lt; T &gt;", "structtfel_1_1system_1_1_standard_binary_reader.html", null ],
     [ "tfel::system::StandardBinaryWriter&lt; T &gt;", "structtfel_1_1system_1_1_standard_binary_writer.html", null ],
+    [ "mfront::generic_parallel::StatisticsBlock&lt; Statistics &gt;", "structmfront_1_1generic__parallel_1_1_statistics_block.html", null ],
     [ "mfront::gpmp::StatisticsHandler", "structmfront_1_1gpmp_1_1_statistics_handler.html", null ],
     [ "mfront::generic_parallel::StatusBlockPool&lt; T, Device &gt;", "classmfront_1_1generic__parallel_1_1_status_block_pool.html", null ],
     [ "tfel::utilities::internals::StdVariantFromTypeList&lt; List, Types &gt;", "structtfel_1_1utilities_1_1internals_1_1_std_variant_from_type_list.html", null ],

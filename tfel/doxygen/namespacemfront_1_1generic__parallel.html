@@ -118,6 +118,10 @@ Classes</h2></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">statistics of the computations at one point or at a group of points of a batch, combined by parallel reductions. The keys are built by <span class="tt"><a class="el" href="#a69680b0c6d46e1aeef3ffc37a0192529">makeKey</a></span>.  <a href="structmfront_1_1generic__parallel_1_1_batch_statistics.html#details">More...</a><br /></td></tr>
 <tr class="memitem:CombineStatistics" id="r_CombineStatistics"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structmfront_1_1generic__parallel_1_1_combine_statistics.html">CombineStatistics</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">function object combining two statistics  <a href="structmfront_1_1generic__parallel_1_1_combine_statistics.html#details">More...</a><br /></td></tr>
+<tr class="memitem:DeviceStatistics" id="r_DeviceStatistics"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structmfront_1_1generic__parallel_1_1_device_statistics.html">DeviceStatistics</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">statistics of a block, in device memory (see <span class="tt"><a class="el" href="structmfront_1_1generic__parallel_1_1_statistics_block.html" title="block of statistics of the synchronous computations on a device, reused from one call to another (see...">StatisticsBlock</a></span>)  <a href="structmfront_1_1generic__parallel_1_1_device_statistics.html#details">More...</a><br /></td></tr>
+<tr class="memitem:StatisticsBlock" id="r_StatisticsBlock"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structmfront_1_1generic__parallel_1_1_statistics_block.html">StatisticsBlock</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">block of statistics of the synchronous computations on a device, reused from one call to another (see <span class="tt"><a class="el" href="classmfront_1_1generic__parallel_1_1_status_block_pool.html" title="pool of blocks of memory holding the statuses or the statistics of synchronous computations performed...">StatusBlockPool</a></span>).  <a href="structmfront_1_1generic__parallel_1_1_statistics_block.html#details">More...</a><br /></td></tr>
 <tr class="memitem:BatchExecution" id="r_BatchExecution"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structmfront_1_1generic__parallel_1_1_batch_execution.html">BatchExecution</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">execution of the computations on a batch, as given by the calling code: the policy, checked by the backend against its own policy (see <span class="tt"><a class="el" href="#a728d69b82fa5cd4cc14dfa6f7688c610">mfront::generic_parallel::checkBackendExecutionPolicy</a></span>), and the statistics  <a href="structmfront_1_1generic__parallel_1_1_batch_execution.html#details">More...</a><br /></td></tr>
 <tr class="memitem:CountingIterator" id="r_CountingIterator"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structmfront_1_1generic__parallel_1_1_counting_iterator.html">CountingIterator</a></td></tr>
@@ -172,9 +176,16 @@ Functions</h2></td></tr>
 <tr class="memdesc:aa75ad0719f190a36656f2e6fd6dde5f4"><td class="mdescLeft">&#160;</td><td class="mdescRight">declare the <span class="tt">data_transfer_policy</span> option of the SYCL backends  <br /></td></tr>
 <tr class="memitem:a147d4cbc19298d86d2e2a342153160cf" id="r_a147d4cbc19298d86d2e2a342153160cf"><td class="memItemLeft" align="right" valign="top">MFRONT_VISIBILITY_EXPORT bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a147d4cbc19298d86d2e2a342153160cf">areDataTransfersAutomatic</a> (const <a class="el" href="_data_8hxx.html#aa817a90461405618aa115781455791eb">tfel::utilities::DataMap</a> &amp;)</td></tr>
 <tr class="memitem:a66a2eb1d08c2b023625234afcbc79a9f" id="r_a66a2eb1d08c2b023625234afcbc79a9f"><td class="memItemLeft" align="right" valign="top">TFEL_HOST_DEVICE constexpr <a class="el" href="#a75c74d21d79657f436cb2e443f47c3dd">atomic_size_type</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a66a2eb1d08c2b023625234afcbc79a9f">toOrderedKey</a> (const double v) noexcept</td></tr>
-<tr class="memitem:a69d5efc01abe544fa7ec6fc95f0d171e" id="r_a69d5efc01abe544fa7ec6fc95f0d171e"><td class="memTemplParams" colspan="2">template&lt;typename Atomics, typename Statistics, typename real&gt; </td></tr>
-<tr class="memitem:a69d5efc01abe544fa7ec6fc95f0d171e template"><td class="memItemLeft" align="right" valign="top">TFEL_HOST_DEVICE <a class="el" href="include_2_cyrano_2_behaviour_8hxx.html#a1f775cf4fa3cbc5f015abdd0796e276c">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a69d5efc01abe544fa7ec6fc95f0d171e">updateStatistics</a> (Statistics &amp;s, const <a class="el" href="structmfront_1_1generic__parallel_1_1_batch_statistics.html">BatchStatistics</a>&lt; real &gt; &amp;r, const <a class="el" href="#a75c74d21d79657f436cb2e443f47c3dd">atomic_size_type</a> rdt0)</td></tr>
-<tr class="memdesc:a69d5efc01abe544fa7ec6fc95f0d171e"><td class="mdescLeft">&#160;</td><td class="mdescRight">update the statistics shared by the threads with the statistics of a point or of a group of points, by atomic operations. The shared statistics are only accessed if an event occurred: a failure, an unreliable result, or a time step scaling factor lower than the initial one.  <br /></td></tr>
+<tr class="memitem:af54d43bdc859648e2e18a2ca3f04e61a" id="r_af54d43bdc859648e2e18a2ca3f04e61a"><td class="memTemplParams" colspan="2">template&lt;typename Atomics&gt; </td></tr>
+<tr class="memitem:af54d43bdc859648e2e18a2ca3f04e61a template"><td class="memItemLeft" align="right" valign="top">TFEL_HOST_DEVICE <a class="el" href="include_2_cyrano_2_behaviour_8hxx.html#a1f775cf4fa3cbc5f015abdd0796e276c">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af54d43bdc859648e2e18a2ca3f04e61a">signalEvents</a> (<a class="el" href="#a75c74d21d79657f436cb2e443f47c3dd">atomic_size_type</a> *const signalled, int *const events)</td></tr>
+<tr class="memdesc:af54d43bdc859648e2e18a2ca3f04e61a"><td class="mdescLeft">&#160;</td><td class="mdescRight">signal to the host that the statistics of a block were updated (see <span class="tt"><a class="el" href="structmfront_1_1generic__parallel_1_1_statistics_block.html" title="block of statistics of the synchronous computations on a device, reused from one call to another (see...">StatisticsBlock</a></span>).  <br /></td></tr>
+<tr class="memitem:aa7ba4f7a0ab648e597957533f4c4a059" id="r_aa7ba4f7a0ab648e597957533f4c4a059"><td class="memTemplParams" colspan="2">template&lt;typename Atomics, typename Statistics, typename real&gt; </td></tr>
+<tr class="memitem:aa7ba4f7a0ab648e597957533f4c4a059 template"><td class="memItemLeft" align="right" valign="top">TFEL_HOST_DEVICE <a class="el" href="include_2_cyrano_2_behaviour_8hxx.html#a1f775cf4fa3cbc5f015abdd0796e276c">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa7ba4f7a0ab648e597957533f4c4a059">updateStatistics</a> (Statistics &amp;s, const <a class="el" href="structmfront_1_1generic__parallel_1_1_batch_statistics.html">BatchStatistics</a>&lt; real &gt; &amp;r, const <a class="el" href="#a75c74d21d79657f436cb2e443f47c3dd">atomic_size_type</a> rdt0, <a class="el" href="#a75c74d21d79657f436cb2e443f47c3dd">atomic_size_type</a> *const signalled, int *const events)</td></tr>
+<tr class="memdesc:aa7ba4f7a0ab648e597957533f4c4a059"><td class="mdescLeft">&#160;</td><td class="mdescRight">update the statistics shared by the threads with the statistics of a point or of a group of points, by atomic operations. The shared statistics are only accessed if an event occurred: a failure, an unreliable result, or a time step scaling factor lower than the initial one. The event is first signalled to the host if the shared statistics are the ones of a block (see <span class="tt"><a class="el" href="#af54d43bdc859648e2e18a2ca3f04e61a" title="signal to the host that the statistics of a block were updated (see StatisticsBlock).">signalEvents</a></span>).  <br /></td></tr>
+<tr class="memitem:afe1cb4d27742793689f16bf5b1902909" id="r_afe1cb4d27742793689f16bf5b1902909"><td class="memTemplParams" colspan="2">template&lt;typename Statistics&gt; </td></tr>
+<tr class="memitem:afe1cb4d27742793689f16bf5b1902909 template"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structmfront_1_1generic__parallel_1_1_device_statistics.html">DeviceStatistics</a>&lt; Statistics &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afe1cb4d27742793689f16bf5b1902909">getNeutralStatistics</a> (Statistics s) noexcept</td></tr>
+<tr class="memitem:abc16ebbf7101f0be3102b1b30b560429" id="r_abc16ebbf7101f0be3102b1b30b560429"><td class="memTemplParams" colspan="2">template&lt;typename Statistics&gt; </td></tr>
+<tr class="memitem:abc16ebbf7101f0be3102b1b30b560429 template"><td class="memItemLeft" align="right" valign="top">Statistics&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abc16ebbf7101f0be3102b1b30b560429">mergeBlockStatistics</a> (const Statistics &amp;initial, Statistics s) noexcept</td></tr>
 <tr class="memitem:a87ba935567c26486d5debdeb664a6d33" id="r_a87ba935567c26486d5debdeb664a6d33"><td class="memTemplParams" colspan="2">template&lt;typename OutputStatus&gt; </td></tr>
 <tr class="memitem:a87ba935567c26486d5debdeb664a6d33 template"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a87ba935567c26486d5debdeb664a6d33">report</a> (OutputStatus &amp;s, const int status, const std::string_view msg) noexcept</td></tr>
 <tr class="memdesc:a87ba935567c26486d5debdeb664a6d33"><td class="mdescLeft">&#160;</td><td class="mdescRight">set the status and the error message of an output status  <br /></td></tr>
@@ -484,6 +495,40 @@ template&lt;typename Policy&gt; </div>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[in]</td><td class="paramname">opts</td><td>options of a backend </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="afe1cb4d27742793689f16bf5b1902909" name="afe1cb4d27742793689f16bf5b1902909"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afe1cb4d27742793689f16bf5b1902909">&#9670;&#160;</a></span>getNeutralStatistics()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename Statistics&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structmfront_1_1generic__parallel_1_1_device_statistics.html">DeviceStatistics</a>&lt; Statistics &gt; mfront::generic_parallel::getNeutralStatistics </td>
+          <td>(</td>
+          <td class="paramtype">Statistics</td>          <td class="paramname"><span class="paramname"><em>s</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<dl class="section return"><dt>Returns</dt><dd>the neutral value of the statistics of a block: the initial statistics of a call, without event, except the time step scaling factor, which is set to the largest key. The devices only write a time step scaling factor lower than the initial one of the call (see <span class="tt"><a class="el" href="#aa7ba4f7a0ab648e597957533f4c4a059" title="update the statistics shared by the threads with the statistics of a point or of a group of points,...">updateStatistics</a></span>), which is restored by <span class="tt"><a class="el" href="#abc16ebbf7101f0be3102b1b30b560429">mergeBlockStatistics</a></span>. </dd></dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">s</td><td>initial statistics of a call </td></tr>
   </table>
   </dd>
 </dl>
@@ -811,6 +856,45 @@ template&lt;typename OutputStatus, typename Initialize, typename Function&gt; </
 
 </div>
 </div>
+<a id="abc16ebbf7101f0be3102b1b30b560429" name="abc16ebbf7101f0be3102b1b30b560429"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abc16ebbf7101f0be3102b1b30b560429">&#9670;&#160;</a></span>mergeBlockStatistics()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename Statistics&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">Statistics mfront::generic_parallel::mergeBlockStatistics </td>
+          <td>(</td>
+          <td class="paramtype">const Statistics &amp;</td>          <td class="paramname"><span class="paramname"><em>initial</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">Statistics</td>          <td class="paramname"><span class="paramname"><em>s</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<dl class="section return"><dt>Returns</dt><dd>the statistics of a call, given its initial statistics and the statistics of the block, read once the computations are completed </dd></dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">initial</td><td>initial statistics of the call </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">s</td><td>statistics of the block </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
 <a id="a87ba935567c26486d5debdeb664a6d33" name="a87ba935567c26486d5debdeb664a6d33"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a87ba935567c26486d5debdeb664a6d33">&#9670;&#160;</a></span>report()</h2>
 
@@ -899,6 +983,45 @@ template&lt;typename OutputStatus&gt; </div>
 
 </div>
 </div>
+<a id="af54d43bdc859648e2e18a2ca3f04e61a" name="af54d43bdc859648e2e18a2ca3f04e61a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af54d43bdc859648e2e18a2ca3f04e61a">&#9670;&#160;</a></span>signalEvents()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename Atomics&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">TFEL_HOST_DEVICE <a class="el" href="include_2_cyrano_2_behaviour_8hxx.html#a1f775cf4fa3cbc5f015abdd0796e276c">void</a> mfront::generic_parallel::signalEvents </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#a75c74d21d79657f436cb2e443f47c3dd">atomic_size_type</a> *const</td>          <td class="paramname"><span class="paramname"><em>signalled</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int *const</td>          <td class="paramname"><span class="paramname"><em>events</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>signal to the host that the statistics of a block were updated (see <span class="tt"><a class="el" href="structmfront_1_1generic__parallel_1_1_statistics_block.html" title="block of statistics of the synchronous computations on a device, reused from one call to another (see...">StatisticsBlock</a></span>). </p>
+<p>The first thread which sets the flag of the device sets the flag read by the host: one store to the memory of the host per call, whatever the number of events. The flag of the device is read first, so that the threads perform no atomic operation once an event is signalled. This read is not an atomic operation, which the devices do not all provide and which would bypass their caches: a thread which reads an outdated value only performs a useless atomic operation.</p>
+<dl class="tparams"><dt>Template Parameters</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">Atomics</td><td>atomic operations of the backend, whose static function <span class="tt">testAndSet</span> sets a flag and returns true if it was already set </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">signalled</td><td>flag of the block, in device memory </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">events</td><td>flag of the block, in the memory of the host, or null if the statistics are not the ones of a block </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
 <a id="a66a2eb1d08c2b023625234afcbc79a9f" name="a66a2eb1d08c2b023625234afcbc79a9f"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a66a2eb1d08c2b023625234afcbc79a9f">&#9670;&#160;</a></span>toOrderedKey()</h2>
 
@@ -925,8 +1048,8 @@ template&lt;typename OutputStatus&gt; </div>
 
 </div>
 </div>
-<a id="a69d5efc01abe544fa7ec6fc95f0d171e" name="a69d5efc01abe544fa7ec6fc95f0d171e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a69d5efc01abe544fa7ec6fc95f0d171e">&#9670;&#160;</a></span>updateStatistics()</h2>
+<a id="aa7ba4f7a0ab648e597957533f4c4a059" name="aa7ba4f7a0ab648e597957533f4c4a059"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa7ba4f7a0ab648e597957533f4c4a059">&#9670;&#160;</a></span>updateStatistics()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -946,15 +1069,25 @@ template&lt;typename Atomics, typename Statistics, typename real&gt; </div>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const <a class="el" href="#a75c74d21d79657f436cb2e443f47c3dd">atomic_size_type</a></td>          <td class="paramname"><span class="paramname"><em>rdt0</em></span>&#160;)</td>
+          <td class="paramtype">const <a class="el" href="#a75c74d21d79657f436cb2e443f47c3dd">atomic_size_type</a></td>          <td class="paramname"><span class="paramname"><em>rdt0</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="#a75c74d21d79657f436cb2e443f47c3dd">atomic_size_type</a> *const</td>          <td class="paramname"><span class="paramname"><em>signalled</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int *const</td>          <td class="paramname"><span class="paramname"><em>events</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p>update the statistics shared by the threads with the statistics of a point or of a group of points, by atomic operations. The shared statistics are only accessed if an event occurred: a failure, an unreliable result, or a time step scaling factor lower than the initial one. </p>
+<p>update the statistics shared by the threads with the statistics of a point or of a group of points, by atomic operations. The shared statistics are only accessed if an event occurred: a failure, an unreliable result, or a time step scaling factor lower than the initial one. The event is first signalled to the host if the shared statistics are the ones of a block (see <span class="tt"><a class="el" href="#af54d43bdc859648e2e18a2ca3f04e61a" title="signal to the host that the statistics of a block were updated (see StatisticsBlock).">signalEvents</a></span>). </p>
 <dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
-    <tr><td class="paramname">Atomics</td><td>atomic operations of the backend, given by the static functions <span class="tt">add</span> and <span class="tt">min</span> on values of type <span class="tt"><a class="el" href="#a75c74d21d79657f436cb2e443f47c3dd" title="a simple alias">atomic_size_type</a></span> </td></tr>
+    <tr><td class="paramname">Atomics</td><td>atomic operations of the backend, given by the static functions <span class="tt">add</span>, <span class="tt">min</span> and <span class="tt">testAndSet</span> on values of type <span class="tt"><a class="el" href="#a75c74d21d79657f436cb2e443f47c3dd" title="a simple alias">atomic_size_type</a></span> </td></tr>
   </table>
   </dd>
 </dl>
@@ -963,6 +1096,8 @@ template&lt;typename Atomics, typename Statistics, typename real&gt; </div>
     <tr><td class="paramdir">[in,out]</td><td class="paramname">s</td><td>shared statistics </td></tr>
     <tr><td class="paramdir">[in]</td><td class="paramname">r</td><td>statistics of a point or of a group of points </td></tr>
     <tr><td class="paramdir">[in]</td><td class="paramname">rdt0</td><td>ordered key of the initial time step scaling factor (see <span class="tt"><a class="el" href="#a66a2eb1d08c2b023625234afcbc79a9f">toOrderedKey</a></span>) </td></tr>
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">signalled</td><td>flag of the block holding the shared statistics, in device memory, if any </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">events</td><td>flag of the block holding the shared statistics, or null </td></tr>
   </table>
   </dd>
 </dl>

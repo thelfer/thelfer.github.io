@@ -538,6 +538,8 @@ var annotated_dup =
         [ "BackendFactory", "structmfront_1_1generic__parallel_1_1_backend_factory.html", "structmfront_1_1generic__parallel_1_1_backend_factory" ],
         [ "BatchStatistics", "structmfront_1_1generic__parallel_1_1_batch_statistics.html", "structmfront_1_1generic__parallel_1_1_batch_statistics" ],
         [ "CombineStatistics", "structmfront_1_1generic__parallel_1_1_combine_statistics.html", "structmfront_1_1generic__parallel_1_1_combine_statistics" ],
+        [ "DeviceStatistics", "structmfront_1_1generic__parallel_1_1_device_statistics.html", "structmfront_1_1generic__parallel_1_1_device_statistics" ],
+        [ "StatisticsBlock", "structmfront_1_1generic__parallel_1_1_statistics_block.html", "structmfront_1_1generic__parallel_1_1_statistics_block" ],
         [ "BatchExecution", "structmfront_1_1generic__parallel_1_1_batch_execution.html", "structmfront_1_1generic__parallel_1_1_batch_execution" ],
         [ "CountingIterator", "structmfront_1_1generic__parallel_1_1_counting_iterator.html", "structmfront_1_1generic__parallel_1_1_counting_iterator" ],
         [ "CUDABackendExecutionOptions", "structmfront_1_1generic__parallel_1_1_c_u_d_a_backend_execution_options.html", "structmfront_1_1generic__parallel_1_1_c_u_d_a_backend_execution_options" ],

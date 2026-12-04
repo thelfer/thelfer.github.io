@@ -1,5 +1,8 @@
 var NAVTREEINDEX34 =
 {
+"structmfront_1_1_l_s_d_y_n_a_interface.html#adf15cfba243f769dedc9baa42a45d3de":[7,0,10,135,13],
+"structmfront_1_1_l_s_d_y_n_a_interface.html#ae34b42ac45f00419ec08f1cc712f7edb":[5,0,7,132,1],
+"structmfront_1_1_l_s_d_y_n_a_interface.html#ae34b42ac45f00419ec08f1cc712f7edb":[7,0,10,135,1],
 "structmfront_1_1_l_s_d_y_n_a_symbols_generator.html":[5,0,7,133],
 "structmfront_1_1_l_s_d_y_n_a_symbols_generator.html":[7,0,10,136],
 "structmfront_1_1_l_s_d_y_n_a_symbols_generator.html#a065044c96e2096f25b8597c9fb1954a9":[5,0,7,133,5],
@@ -246,8 +249,5 @@ var NAVTREEINDEX34 =
 "structmfront_1_1_m_front_base.html#ac143db7b6c3bd5e4adac7242119de0c8":[7,0,10,145,30],
 "structmfront_1_1_m_front_base.html#acfbf3a19b10af013377ac88684a4f5c7":[5,0,7,142,11],
 "structmfront_1_1_m_front_base.html#acfbf3a19b10af013377ac88684a4f5c7":[7,0,10,145,11],
-"structmfront_1_1_m_front_base.html#ad4566429a8306302c667d1b3c8fe4e06":[5,0,7,142,21],
-"structmfront_1_1_m_front_base.html#ad4566429a8306302c667d1b3c8fe4e06":[7,0,10,145,21],
-"structmfront_1_1_m_front_base.html#ad55fc81846317f3e53194637a3c3235b":[5,0,7,142,16],
-"structmfront_1_1_m_front_base.html#ad55fc81846317f3e53194637a3c3235b":[7,0,10,145,16]
+"structmfront_1_1_m_front_base.html#ad4566429a8306302c667d1b3c8fe4e06":[5,0,7,142,21]
 };

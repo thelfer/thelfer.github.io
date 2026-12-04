@@ -134,7 +134,7 @@ Functions</h2></td></tr>
 <tr class="memdesc:a8fcc95ab9133342d432b21014557c0b2"><td class="mdescLeft">&#160;</td><td class="mdescRight">partial specialisation for double  <br /></td></tr>
 <tr class="memitem:a460118e76f6bc5a909fa9cfb1e3ae354" id="r_a460118e76f6bc5a909fa9cfb1e3ae354"><td class="memItemLeft" align="right" valign="top">template&lt;&gt; </td></tr>
 <tr class="memitem:a460118e76f6bc5a909fa9cfb1e3ae354 template"><td class="memItemLeft" align="right" valign="top">TFELUTILITIES_VISIBILITY_EXPORT long double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a460118e76f6bc5a909fa9cfb1e3ae354">tfel::utilities::convert</a> (const std::string &amp;)</td></tr>
-<tr class="memdesc:a460118e76f6bc5a909fa9cfb1e3ae354"><td class="mdescLeft">&#160;</td><td class="mdescRight">partial specialisation for double  <br /></td></tr>
+<tr class="memdesc:a460118e76f6bc5a909fa9cfb1e3ae354"><td class="mdescLeft">&#160;</td><td class="mdescRight">partial specialisation for long double  <br /></td></tr>
 <tr class="memitem:a22b23e4dcda3d941270d1737ab2167ec" id="r_a22b23e4dcda3d941270d1737ab2167ec"><td class="memItemLeft" align="right" valign="top">TFELUTILITIES_VISIBILITY_EXPORT std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a22b23e4dcda3d941270d1737ab2167ec">tfel::utilities::convert</a> (const float &amp;)</td></tr>
 <tr class="memdesc:a22b23e4dcda3d941270d1737ab2167ec"><td class="mdescLeft">&#160;</td><td class="mdescRight">convert a float to string using scientific notation and a 14 digit precision.  <br /></td></tr>
 <tr class="memitem:acbd931a6166c8d630f25aa0f4e650126" id="r_acbd931a6166c8d630f25aa0f4e650126"><td class="memItemLeft" align="right" valign="top">TFELUTILITIES_VISIBILITY_EXPORT std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acbd931a6166c8d630f25aa0f4e650126">tfel::utilities::convert</a> (const double &amp;)</td></tr>
@@ -239,13 +239,21 @@ template&lt;&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>partial specialisation for double </p>
+<p>partial specialisation for long double </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramdir">[in]</td><td class="paramname">s</td><td>string to be converted </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">s</td><td>string holding the spelling of a number </td></tr>
   </table>
   </dd>
 </dl>
+<dl class="section return"><dt>Returns</dt><dd>the value of that number </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::invalid_argument</td><td>if the given string is not the spelling of a number or if it is that of a number whose magnitude is out of the range of the type</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>The rules of <span class="tt">convert&lt;double&gt;</span> apply, <span class="tt">strtold</span> being used instead of <span class="tt">strtod</span>. The magnitude of the number is read in the <span class="tt">C</span> locale too, except on the platforms which provide no conversion of a string to a <span class="tt">long double</span> in a given locale, which is that of <span class="tt">MinGW</span> only, see the documentation of <span class="tt">TFEL_UTILITIES_HAS_LOCALE_INVARIANT_LONG_DOUBLE_CONVERSIONS</span>. The hexadecimal numbers are read from a spelling which holds no decimal point on those platforms too, which the conversion of the <span class="tt">mingw</span> runtime reads for the numbers of the other bases only: a hexadecimal literal is thus rejected for a <span class="tt">long double</span> on <span class="tt">MinGW</span>, as the conversion of a <span class="tt">double</span> is not used to read a number of another type. </p>
 
 </div>
 </div>
@@ -269,10 +277,21 @@ template&lt;&gt; </div>
 <p>partial specialisation for double </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramdir">[in]</td><td class="paramname">s</td><td>string to be converted </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">s</td><td>string holding the spelling of a number </td></tr>
   </table>
   </dd>
 </dl>
+<dl class="section return"><dt>Returns</dt><dd>the value of that number </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::invalid_argument</td><td>if the given string is not the spelling of a number or if it is that of a number whose magnitude is out of the range of the type</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>The spelling of the number is that of <span class="tt">C++</span>: the decimal point is <span class="tt">.</span>, the exponent is introduced by <span class="tt">e</span> or <span class="tt">E</span> and the hexadecimal numbers are those of <span class="tt">C99</span>, as <span class="tt">0x1.8p3</span>. The thousands separators are never a part of a number: <span class="tt">1'000</span> and <span class="tt">1.000,5</span> are rejected.</p>
+<p>A hexadecimal number is read from the spelling of a number of the same value whose mantissa holds no decimal point, as <span class="tt">0x18p-1</span> for <span class="tt">0x1.8p3</span>: that spelling holds no character which a locale may give another meaning than in the <span class="tt">C</span> locale, so that the conversion which takes the locale to use as an argument reads it as the <span class="tt">C</span> locale does, and that which takes no locale can be used if the former reads no hexadecimal numbers at all, as that of <span class="tt">msvcrt</span>, the <span class="tt">C</span> runtime which <span class="tt">wine</span> uses.</p>
+<p>The conversion does not depend on the locale of the process, although <span class="tt">strtod</span>, which is that of the <span class="tt">C</span> standard library used to read the number, does: the current locale may require a comma as the decimal point, as in the French locale, where <span class="tt">1,5</span> is the spelling of <span class="tt">1.5</span>. <span class="tt">1.5</span> is hence always accepted and <span class="tt">1,5</span> always rejected, see the documentation of <span class="tt">TFEL_UTILITIES_HAS_LOCALE_INVARIANT_CONVERSIONS</span> for the platforms where the locale of the process is nonetheless used.</p>
+<p>An underflow is not an error: the subnormal numbers are read as such and that of a number whose magnitude is smaller than that of the smallest subnormal number is zero. Only an overflow is rejected. </p>
 
 </div>
 </div>

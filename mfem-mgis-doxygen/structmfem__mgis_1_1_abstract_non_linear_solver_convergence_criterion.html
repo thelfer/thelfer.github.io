@@ -137,6 +137,10 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a8cfd2da1f9f6bc6b062828d0d4a10f00"><td class="mdescLeft">&#160;</td><td class="mdescRight">unset the global reference residual norm  <br /></td></tr>
 <tr class="memitem:a0bcfee811616f00c0d5657eebc1dd1a2" id="r_a0bcfee811616f00c0d5657eebc1dd1a2"><td class="memItemLeft" align="right" valign="top">virtual std::optional&lt; <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0bcfee811616f00c0d5657eebc1dd1a2">getGlobalResidualReferenceNorm</a> () const noexcept</td></tr>
 <tr class="memdesc:a0bcfee811616f00c0d5657eebc1dd1a2"><td class="mdescLeft">&#160;</td><td class="mdescRight">return the global reference value for the norm of the residual  <br /></td></tr>
+<tr class="memitem:a79823c42d681869ad6ac4c6824598146" id="r_a79823c42d681869ad6ac4c6824598146"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a79823c42d681869ad6ac4c6824598146">setRelativeTolerance</a> (Context &amp;ctx, const <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a> v) noexcept</td></tr>
+<tr class="memdesc:a79823c42d681869ad6ac4c6824598146"><td class="mdescLeft">&#160;</td><td class="mdescRight">set the relative tolerance used by the criterion  <br /></td></tr>
+<tr class="memitem:aec5197af7d95c152997b4d058922330e" id="r_aec5197af7d95c152997b4d058922330e"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aec5197af7d95c152997b4d058922330e">setAbsoluteTolerance</a> (Context &amp;ctx, const <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a> v) noexcept</td></tr>
+<tr class="memdesc:aec5197af7d95c152997b4d058922330e"><td class="mdescLeft">&#160;</td><td class="mdescRight">set the absolute tolerance used by the criterion  <br /></td></tr>
 <tr class="memitem:a55f930d9ba801fd80ae9f4d1f5857676" id="r_a55f930d9ba801fd80ae9f4d1f5857676"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a55f930d9ba801fd80ae9f4d1f5857676">prepareStep</a> (Context &amp;ctx) noexcept</td></tr>
 <tr class="memdesc:a55f930d9ba801fd80ae9f4d1f5857676"><td class="mdescLeft">&#160;</td><td class="mdescRight">prepare a time step  <br /></td></tr>
 <tr class="memitem:aa24ad21d97c80dc8346ff38eeefe457d" id="r_aa24ad21d97c80dc8346ff38eeefe457d"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa24ad21d97c80dc8346ff38eeefe457d">afterPrediction</a> (Context &amp;ctx) noexcept</td></tr>
@@ -298,6 +302,48 @@ in parallel, the returned value must be the same on all processes, since the non
 
 </div>
 </div>
+<a id="aec5197af7d95c152997b4d058922330e" name="aec5197af7d95c152997b4d058922330e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aec5197af7d95c152997b4d058922330e">&#9670;&#160;</a></span>setAbsoluteTolerance()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool mfem_mgis::AbstractNonLinearSolverConvergenceCriterion::setAbsoluteTolerance </td>
+          <td>(</td>
+          <td class="paramtype">Context &amp;</td>          <td class="paramname"><span class="paramname"><em>ctx</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a></td>          <td class="paramname"><span class="paramname"><em>v</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel virtual">virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>set the absolute tolerance used by the criterion </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">ctx</td><td>execution context </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">v</td><td>absolute tolerance </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>true on success</dd></dl>
+<dl class="section note"><dt>Note</dt><dd>this method is called by the non linear solvers to forward the <span class="tt">AbsoluteTolerance</span> parameter of <span class="tt"><a class="el" href="namespacemfem__mgis.html#ab30a3d9e169fd01d3ff20d8ff1006ed8" title="set the parameters of an iterative solver">setSolverParameters</a></span> to the criteria that support it, without generating a new criterion. The default implementation registers an error message and returns false, since not all criteria rely on tolerances. </dd></dl>
+
+<p>Reimplemented in <a class="el" href="structmfem__mgis_1_1_elementary_residual_convergence_criterion.html#a482503983e314c776b03e2256b67c38a">mfem_mgis::ElementaryResidualConvergenceCriterion</a>, and <a class="el" href="structmfem__mgis_1_1_l2_convergence_criterion.html#ad5a24dacaf6363a0f6a0772ec175272e">mfem_mgis::L2ConvergenceCriterion</a>.</p>
+
+</div>
+</div>
 <a id="a3661d846755e34e1dc941d0f9e911e30" name="a3661d846755e34e1dc941d0f9e911e30"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a3661d846755e34e1dc941d0f9e911e30">&#9670;&#160;</a></span>setGlobalResidualReferenceNorm()</h2>
 
@@ -338,6 +384,48 @@ in parallel, the returned value must be the same on all processes, since the non
 <dl class="section note"><dt>Note</dt><dd>some criteria do not rely on such a global value and ignore it. The default implementation does nothing and returns true. </dd></dl>
 
 <p>Reimplemented in <a class="el" href="structmfem__mgis_1_1_elementary_residual_convergence_criterion.html#a5cd6800179b9c4f91dbb7fcf8d158d6e">mfem_mgis::ElementaryResidualConvergenceCriterion</a>, and <a class="el" href="structmfem__mgis_1_1_l2_convergence_criterion.html#a381c31a90d32144cfb8820e39b0189e1">mfem_mgis::L2ConvergenceCriterion</a>.</p>
+
+</div>
+</div>
+<a id="a79823c42d681869ad6ac4c6824598146" name="a79823c42d681869ad6ac4c6824598146"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a79823c42d681869ad6ac4c6824598146">&#9670;&#160;</a></span>setRelativeTolerance()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool mfem_mgis::AbstractNonLinearSolverConvergenceCriterion::setRelativeTolerance </td>
+          <td>(</td>
+          <td class="paramtype">Context &amp;</td>          <td class="paramname"><span class="paramname"><em>ctx</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a></td>          <td class="paramname"><span class="paramname"><em>v</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel virtual">virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>set the relative tolerance used by the criterion </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">ctx</td><td>execution context </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">v</td><td>relative tolerance </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>true on success</dd></dl>
+<dl class="section note"><dt>Note</dt><dd>this method is called by the non linear solvers to forward the <span class="tt">RelativeTolerance</span> parameter of <span class="tt"><a class="el" href="namespacemfem__mgis.html#ab30a3d9e169fd01d3ff20d8ff1006ed8" title="set the parameters of an iterative solver">setSolverParameters</a></span> to the criteria that support it, without generating a new criterion. The default implementation registers an error message and returns false, since not all criteria rely on tolerances. </dd></dl>
+
+<p>Reimplemented in <a class="el" href="structmfem__mgis_1_1_elementary_residual_convergence_criterion.html#ab1ee8fc4062506da28d17d0e94e13fff">mfem_mgis::ElementaryResidualConvergenceCriterion</a>, and <a class="el" href="structmfem__mgis_1_1_l2_convergence_criterion.html#add07e950f92a821fd0fb18074b848f0b">mfem_mgis::L2ConvergenceCriterion</a>.</p>
 
 </div>
 </div>

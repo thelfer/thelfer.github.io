@@ -1,5 +1,13 @@
 var NAVTREEINDEX7 =
 {
+"structmfem__mgis_1_1_f_bar_orthotropic_plane_strain_behaviour_integrator.html#a99bbdc9305b558f0bb5013ad1fef033a":[3,0,0,55,11],
+"structmfem__mgis_1_1_f_bar_orthotropic_plane_strain_behaviour_integrator.html#abaf63d8d55b51bcf764562009d4c74a8":[1,0,0,53,1],
+"structmfem__mgis_1_1_f_bar_orthotropic_plane_strain_behaviour_integrator.html#abaf63d8d55b51bcf764562009d4c74a8":[3,0,0,55,1],
+"structmfem__mgis_1_1_f_bar_orthotropic_plane_strain_behaviour_integrator.html#af24a3cf5ecf52f4e4aa47c97d72242c5":[1,0,0,53,2],
+"structmfem__mgis_1_1_f_bar_orthotropic_plane_strain_behaviour_integrator.html#af24a3cf5ecf52f4e4aa47c97d72242c5":[3,0,0,55,2],
+"structmfem__mgis_1_1_f_bar_orthotropic_plane_strain_behaviour_integrator.html#af66918d27c5a3eb679ab124fbc03b5be":[1,0,0,53,4],
+"structmfem__mgis_1_1_f_bar_orthotropic_plane_strain_behaviour_integrator.html#af66918d27c5a3eb679ab124fbc03b5be":[3,0,0,55,4],
+"structmfem__mgis_1_1_f_bar_orthotropic_plane_strain_behaviour_integrator.html#af8500b67af9b2e142c928cad8cc6f88b":[1,0,0,53,14],
 "structmfem__mgis_1_1_f_bar_orthotropic_plane_strain_behaviour_integrator.html#af8500b67af9b2e142c928cad8cc6f88b":[3,0,0,55,14],
 "structmfem__mgis_1_1_f_bar_orthotropic_tridimensional_behaviour_integrator.html":[1,0,0,55],
 "structmfem__mgis_1_1_f_bar_orthotropic_tridimensional_behaviour_integrator.html":[3,0,0,57],
@@ -241,13 +249,5 @@ var NAVTREEINDEX7 =
 "structmfem__mgis_1_1_immutable_partial_quadrature_function_view.html#a945f204f5ef9b28a88743d9922b620d8":[3,0,0,142,13],
 "structmfem__mgis_1_1_immutable_partial_quadrature_function_view.html#ac416d5fe3e5b058653264c46a7984064":[1,0,0,140,14],
 "structmfem__mgis_1_1_immutable_partial_quadrature_function_view.html#ac416d5fe3e5b058653264c46a7984064":[3,0,0,142,14],
-"structmfem__mgis_1_1_immutable_partial_quadrature_function_view.html#ac43243029fa92f7f65d9da4867b5885c":[1,0,0,140,20],
-"structmfem__mgis_1_1_immutable_partial_quadrature_function_view.html#ac43243029fa92f7f65d9da4867b5885c":[3,0,0,142,20],
-"structmfem__mgis_1_1_immutable_partial_quadrature_function_view.html#ad13f18429924a612ab8dc0fcb08c4e5c":[1,0,0,140,2],
-"structmfem__mgis_1_1_immutable_partial_quadrature_function_view.html#ad13f18429924a612ab8dc0fcb08c4e5c":[3,0,0,142,2],
-"structmfem__mgis_1_1_immutable_partial_quadrature_function_view.html#ae5d6c7359fabde40183357937f53ac63":[1,0,0,140,12],
-"structmfem__mgis_1_1_immutable_partial_quadrature_function_view.html#ae5d6c7359fabde40183357937f53ac63":[3,0,0,142,12],
-"structmfem__mgis_1_1_immutable_partial_quadrature_function_view.html#ae81f3b0e92d2b592215bc4cb8b065f8e":[1,0,0,140,11],
-"structmfem__mgis_1_1_immutable_partial_quadrature_function_view.html#ae81f3b0e92d2b592215bc4cb8b065f8e":[3,0,0,142,11],
-"structmfem__mgis_1_1_immutable_partial_quadrature_function_view.html#aef3d3cd227977d5fbbebbbe41f1e06d8":[1,0,0,140,10]
+"structmfem__mgis_1_1_immutable_partial_quadrature_function_view.html#ac43243029fa92f7f65d9da4867b5885c":[1,0,0,140,20]
 };

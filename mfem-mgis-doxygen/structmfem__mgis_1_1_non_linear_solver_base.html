@@ -860,8 +860,8 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>discardLinearSolverFa
 <dl class="section return"><dt>Returns</dt><dd>true on success </dd></dl>
 <dl class="section note"><dt>Note</dt><dd>the following parameters are supported:<ul>
 <li><span class="tt">VerbosityLevel</span>: the verbosity level,</li>
-<li><span class="tt">RelativeTolerance</span>: the relative tolerance on the norm of the residual,</li>
-<li><span class="tt">AbsoluteTolerance</span>: the absolute tolerance on the norm of the residual,</li>
+<li><span class="tt">RelativeTolerance</span>: the relative tolerance on the norm of the residual. This parameter is mutually exclusive with <span class="tt">ConvergenceCriterion</span> and <span class="tt">ConvergenceCriteria</span>,</li>
+<li><span class="tt">AbsoluteTolerance</span>: the absolute tolerance on the norm of the residual. This parameter is mutually exclusive with <span class="tt">ConvergenceCriterion</span> and <span class="tt">ConvergenceCriteria</span>,</li>
 <li><span class="tt">MaximumNumberOfIterations</span>: the maximum number of iterations,</li>
 <li><span class="tt">DiscardLinearSolverFailure</span>: if true, the failure of the linear solver is discarded,</li>
 <li><span class="tt">ConvergenceCriterion</span>: the convergence criterion driving the convergence of the iterations. It must be a dictionary with a unique entry made of the name of the criterion and of the parameters passed to the constructor of the criterion, e.g. <span class="tt">{ ConvergenceCriterion = { L2 = { RelativeTolerance = 1e-5 } } }</span>. See <span class="tt"><a class="el" href="structmfem__mgis_1_1_non_linear_solver_convergence_criterion_factory.html" title="abstract factory for nonlinear solver convergence criteria">NonLinearSolverConvergenceCriterionFactory</a></span> for the list of the registered criteria. This parameter is mutually exclusive with <span class="tt">ConvergenceCriteria</span></li>
@@ -870,7 +870,7 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>discardLinearSolverFa
 </ul>
 </dd>
 <dd>
-when neither <span class="tt">ConvergenceCriterion</span> nor <span class="tt">ConvergenceCriteria</span> is passed and no criterion has been configured by the user yet, a default <span class="tt">L2</span> criterion is built from the <span class="tt">RelativeTolerance</span> and <span class="tt">AbsoluteTolerance</span> parameters of the solver </dd></dl>
+when neither <span class="tt">ConvergenceCriterion</span> nor <span class="tt">ConvergenceCriteria</span> is passed and no criterion has been configured by the user yet, a default <span class="tt">L2</span> criterion is built from the <span class="tt">RelativeTolerance</span> and <span class="tt">AbsoluteTolerance</span> parameters of the solver. These parameters are forwarded to the criterion by the subsequent calls, which shall not configure a criterion, as the criteria carry their own tolerances </dd></dl>
 
 <p>Implements <a class="el" href="structmfem__mgis_1_1_abstract_non_linear_solver.html#aaf336d77152622b98eb05b80bb5afdd1">mfem_mgis::AbstractNonLinearSolver</a>.</p>
 
@@ -1006,7 +1006,7 @@ when neither <span class="tt">ConvergenceCriterion</span> nor <span class="tt">C
 </div><div class="memdoc">
 
 <p>boolean stating if the convergence criteria have been configured by the user through the <span class="tt">ConvergenceCriterion</span> or <span class="tt">ConvergenceCriteria</span> parameter </p>
-<dl class="section note"><dt>Note</dt><dd>when this flag is false, the default L2 criterion built from the tolerances of the solver is refreshed at each call to <span class="tt"><a class="el" href="#a9b7ccc944d4fafa55683b8c307069b74" title="set the solver parameters">setSolverParameters</a></span>, so that a criterion configured by the user is never replaced by a subsequent call passing only solver parameters. </dd></dl>
+<dl class="section note"><dt>Note</dt><dd>when this flag is true, the <span class="tt">RelativeTolerance</span> and <span class="tt">AbsoluteTolerance</span> parameters are not allowed anymore, as the criteria carry their own tolerances. </dd></dl>
 
 </div>
 </div>

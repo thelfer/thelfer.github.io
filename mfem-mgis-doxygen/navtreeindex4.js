@@ -1,6 +1,10 @@
 var NAVTREEINDEX4 =
 {
+"structmfem__mgis_1_1_abstract_non_linear_solver_convergence_criterion.html#a8cfd2da1f9f6bc6b062828d0d4a10f00":[3,0,0,103,9],
+"structmfem__mgis_1_1_abstract_non_linear_solver_convergence_criterion.html#aa24ad21d97c80dc8346ff38eeefe457d":[1,0,0,101,2],
 "structmfem__mgis_1_1_abstract_non_linear_solver_convergence_criterion.html#aa24ad21d97c80dc8346ff38eeefe457d":[3,0,0,103,2],
+"structmfem__mgis_1_1_abstract_non_linear_solver_convergence_criterion.html#aec5197af7d95c152997b4d058922330e":[1,0,0,101,6],
+"structmfem__mgis_1_1_abstract_non_linear_solver_convergence_criterion.html#aec5197af7d95c152997b4d058922330e":[3,0,0,103,6],
 "structmfem__mgis_1_1_abstract_non_linear_solver_convergence_criterion_1_1_check_arguments.html":[1,0,0,101,0],
 "structmfem__mgis_1_1_abstract_non_linear_solver_convergence_criterion_1_1_check_arguments.html":[3,0,0,103,0],
 "structmfem__mgis_1_1_abstract_non_linear_solver_convergence_criterion_1_1_check_arguments.html#a4040b5147f669ee0acb80646059b9fe3":[1,0,0,101,0,2],
@@ -245,9 +249,5 @@ var NAVTREEINDEX4 =
 "structmfem__mgis_1_1_behaviour_integrator_traits_3_01_isotropic_tridimensional_standard_finite_s1234bc842a2a389342bd14f07fe4ec78.html":[3,0,0,75],
 "structmfem__mgis_1_1_behaviour_integrator_traits_3_01_isotropic_tridimensional_standard_small_stb525bfbc70970b6cc9f76ee6026e5cb2.html":[1,0,0,75],
 "structmfem__mgis_1_1_behaviour_integrator_traits_3_01_isotropic_tridimensional_standard_small_stb525bfbc70970b6cc9f76ee6026e5cb2.html":[3,0,0,77],
-"structmfem__mgis_1_1_behaviour_integrator_traits_3_01_isotropic_tridimensional_stationary_non_lie14e5cb5dd488b8c265cfe42f20567ec.html":[1,0,0,77],
-"structmfem__mgis_1_1_behaviour_integrator_traits_3_01_isotropic_tridimensional_stationary_non_lie14e5cb5dd488b8c265cfe42f20567ec.html":[3,0,0,79],
-"structmfem__mgis_1_1_behaviour_integrator_traits_3_01_orthotropic_plane_strain_standard_finite_sd7dacb62a0757798a293664924599d11.html":[1,0,0,113],
-"structmfem__mgis_1_1_behaviour_integrator_traits_3_01_orthotropic_plane_strain_standard_finite_sd7dacb62a0757798a293664924599d11.html":[3,0,0,115],
-"structmfem__mgis_1_1_behaviour_integrator_traits_3_01_orthotropic_plane_strain_standard_small_st0f4aa67dc89ad340d5cde8c05f2ac658.html":[1,0,0,115]
+"structmfem__mgis_1_1_behaviour_integrator_traits_3_01_isotropic_tridimensional_stationary_non_lie14e5cb5dd488b8c265cfe42f20567ec.html":[1,0,0,77]
 };

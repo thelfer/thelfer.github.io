@@ -1,5 +1,13 @@
 var NAVTREEINDEX8 =
 {
+"structmfem__mgis_1_1_immutable_partial_quadrature_function_view.html#ac43243029fa92f7f65d9da4867b5885c":[3,0,0,142,20],
+"structmfem__mgis_1_1_immutable_partial_quadrature_function_view.html#ad13f18429924a612ab8dc0fcb08c4e5c":[1,0,0,140,2],
+"structmfem__mgis_1_1_immutable_partial_quadrature_function_view.html#ad13f18429924a612ab8dc0fcb08c4e5c":[3,0,0,142,2],
+"structmfem__mgis_1_1_immutable_partial_quadrature_function_view.html#ae5d6c7359fabde40183357937f53ac63":[1,0,0,140,12],
+"structmfem__mgis_1_1_immutable_partial_quadrature_function_view.html#ae5d6c7359fabde40183357937f53ac63":[3,0,0,142,12],
+"structmfem__mgis_1_1_immutable_partial_quadrature_function_view.html#ae81f3b0e92d2b592215bc4cb8b065f8e":[1,0,0,140,11],
+"structmfem__mgis_1_1_immutable_partial_quadrature_function_view.html#ae81f3b0e92d2b592215bc4cb8b065f8e":[3,0,0,142,11],
+"structmfem__mgis_1_1_immutable_partial_quadrature_function_view.html#aef3d3cd227977d5fbbebbbe41f1e06d8":[1,0,0,140,10],
 "structmfem__mgis_1_1_immutable_partial_quadrature_function_view.html#aef3d3cd227977d5fbbebbbe41f1e06d8":[3,0,0,142,10],
 "structmfem__mgis_1_1_imposed_dirichlet_boundary_condition_at_closest_node.html":[1,0,0,60],
 "structmfem__mgis_1_1_imposed_dirichlet_boundary_condition_at_closest_node.html":[3,0,0,62],
@@ -241,13 +249,5 @@ var NAVTREEINDEX8 =
 "structmfem__mgis_1_1_isotropic_plane_stress_stationary_non_linear_heat_transfer_behaviour_integrator_1_1_rotation_matrix.html":[3,0,0,74,0],
 "structmfem__mgis_1_1_isotropic_tridimensional_standard_finite_strain_mechanics_behaviour_integrator.html":[1,0,0,74],
 "structmfem__mgis_1_1_isotropic_tridimensional_standard_finite_strain_mechanics_behaviour_integrator.html":[3,0,0,76],
-"structmfem__mgis_1_1_isotropic_tridimensional_standard_finite_strain_mechanics_behaviour_integrator.html#a1e37eba69e328f332f3b7956c90b88a8":[1,0,0,74,6],
-"structmfem__mgis_1_1_isotropic_tridimensional_standard_finite_strain_mechanics_behaviour_integrator.html#a1e37eba69e328f332f3b7956c90b88a8":[3,0,0,76,6],
-"structmfem__mgis_1_1_isotropic_tridimensional_standard_finite_strain_mechanics_behaviour_integrator.html#a2493e675a94d22d5373e94501a6c3d47":[1,0,0,74,5],
-"structmfem__mgis_1_1_isotropic_tridimensional_standard_finite_strain_mechanics_behaviour_integrator.html#a2493e675a94d22d5373e94501a6c3d47":[3,0,0,76,5],
-"structmfem__mgis_1_1_isotropic_tridimensional_standard_finite_strain_mechanics_behaviour_integrator.html#a2c79eb07cfb15cbcf048624a163eb6d9":[1,0,0,74,1],
-"structmfem__mgis_1_1_isotropic_tridimensional_standard_finite_strain_mechanics_behaviour_integrator.html#a2c79eb07cfb15cbcf048624a163eb6d9":[3,0,0,76,1],
-"structmfem__mgis_1_1_isotropic_tridimensional_standard_finite_strain_mechanics_behaviour_integrator.html#a3bd19157daff2fb036eed2286c6594d9":[1,0,0,74,12],
-"structmfem__mgis_1_1_isotropic_tridimensional_standard_finite_strain_mechanics_behaviour_integrator.html#a3bd19157daff2fb036eed2286c6594d9":[3,0,0,76,12],
-"structmfem__mgis_1_1_isotropic_tridimensional_standard_finite_strain_mechanics_behaviour_integrator.html#a42b2fd706ea432bf1c53c7e080f31d1a":[1,0,0,74,11]
+"structmfem__mgis_1_1_isotropic_tridimensional_standard_finite_strain_mechanics_behaviour_integrator.html#a1e37eba69e328f332f3b7956c90b88a8":[1,0,0,74,6]
 };

@@ -1,5 +1,12 @@
 var NAVTREEINDEX20 =
 {
+"structmfront_1_1_behaviour_brick_base.html#ae157b35f4bcf26d69ed8a4f1c3d3f367":[7,0,10,30,4],
+"structmfront_1_1_behaviour_brick_base.html#ae21d1785fe956534f85f456f9dde3de3":[5,0,7,27,1],
+"structmfront_1_1_behaviour_brick_base.html#ae21d1785fe956534f85f456f9dde3de3":[7,0,10,30,1],
+"structmfront_1_1_behaviour_brick_base.html#af3baa93a7a9ae533f17302cc865bb6e2":[5,0,7,27,3],
+"structmfront_1_1_behaviour_brick_base.html#af3baa93a7a9ae533f17302cc865bb6e2":[7,0,10,30,3],
+"structmfront_1_1_behaviour_brick_description.html":[5,0,7,28],
+"structmfront_1_1_behaviour_brick_description.html":[7,0,10,31],
 "structmfront_1_1_behaviour_brick_description.html#a048e6e3b0dae9216706822573fb1735b":[5,0,7,28,13],
 "structmfront_1_1_behaviour_brick_description.html#a048e6e3b0dae9216706822573fb1735b":[7,0,10,31,13],
 "structmfront_1_1_behaviour_brick_description.html#a0d29edc3f4ecc96baf05e319ef2f33a9":[5,0,7,28,5],
@@ -242,12 +249,5 @@ var NAVTREEINDEX20 =
 "structmfront_1_1_behaviour_d_s_l_common.html#a305c8bf85199b0384525e7a0b5a43293":[7,0,10,38,51],
 "structmfront_1_1_behaviour_d_s_l_common.html#a3522b3e0dfe89e36d32ee13b881bbe29":[5,0,7,35,136],
 "structmfront_1_1_behaviour_d_s_l_common.html#a3522b3e0dfe89e36d32ee13b881bbe29":[7,0,10,38,136],
-"structmfront_1_1_behaviour_d_s_l_common.html#a35666a8a6803dddfadcf55b2dffdaee3":[5,0,7,35,96],
-"structmfront_1_1_behaviour_d_s_l_common.html#a35666a8a6803dddfadcf55b2dffdaee3":[7,0,10,38,96],
-"structmfront_1_1_behaviour_d_s_l_common.html#a37829b3c4cc6cc0b4c5e98638b0fd819":[5,0,7,35,123],
-"structmfront_1_1_behaviour_d_s_l_common.html#a37829b3c4cc6cc0b4c5e98638b0fd819":[7,0,10,38,123],
-"structmfront_1_1_behaviour_d_s_l_common.html#a37998534303a9dc6054d06f6cab5c40a":[5,0,7,35,17],
-"structmfront_1_1_behaviour_d_s_l_common.html#a37998534303a9dc6054d06f6cab5c40a":[7,0,10,38,17],
-"structmfront_1_1_behaviour_d_s_l_common.html#a37a701681c1a5d4cebfd063cc21a4f67":[5,0,7,35,52],
-"structmfront_1_1_behaviour_d_s_l_common.html#a37a701681c1a5d4cebfd063cc21a4f67":[7,0,10,38,52]
+"structmfront_1_1_behaviour_d_s_l_common.html#a35666a8a6803dddfadcf55b2dffdaee3":[5,0,7,35,96]
 };

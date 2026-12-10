@@ -1,5 +1,12 @@
 var NAVTREEINDEX14 =
 {
+"structansys_1_1_ansys_compute_stiffness_tensor_3_01ansys_1_1_s_t_a_n_d_a_r_d_s_t_r_a_i_n_b_a_s_ef2f137990a551015beba8d3cf8d7fd96.html":[7,0,1,13],
+"structansys_1_1_ansys_compute_stiffness_tensor_3_01ansys_1_1_s_t_a_n_d_a_r_d_s_t_r_a_i_n_b_a_s_eff1d9c8330105f9c6a4a9bb624081709.html":[5,0,1,5],
+"structansys_1_1_ansys_compute_stiffness_tensor_3_01ansys_1_1_s_t_a_n_d_a_r_d_s_t_r_a_i_n_b_a_s_eff1d9c8330105f9c6a4a9bb624081709.html":[7,0,1,5],
+"structansys_1_1_ansys_compute_thermal_expansion_coefficient_tensor.html":[5,0,1,15],
+"structansys_1_1_ansys_compute_thermal_expansion_coefficient_tensor.html":[7,0,1,15],
+"structansys_1_1_ansys_compute_thermal_expansion_coefficient_tensor_3_01ansys_1_1_s_t_a_n_d_a_r_d06d74b7336f5c9cb4af49a7b887005f0.html":[5,0,1,19],
+"structansys_1_1_ansys_compute_thermal_expansion_coefficient_tensor_3_01ansys_1_1_s_t_a_n_d_a_r_d06d74b7336f5c9cb4af49a7b887005f0.html":[7,0,1,19],
 "structansys_1_1_ansys_compute_thermal_expansion_coefficient_tensor_3_01ansys_1_1_s_t_a_n_d_a_r_d0ab77c01a2a9b97f799e4c7f97c3d691.html":[5,0,1,18],
 "structansys_1_1_ansys_compute_thermal_expansion_coefficient_tensor_3_01ansys_1_1_s_t_a_n_d_a_r_d0ab77c01a2a9b97f799e4c7f97c3d691.html":[7,0,1,18],
 "structansys_1_1_ansys_compute_thermal_expansion_coefficient_tensor_3_01ansys_1_1_s_t_a_n_d_a_r_d0c92e444a24e61a968e1dd0506169ef8.html":[5,0,1,16],
@@ -242,12 +249,5 @@ var NAVTREEINDEX14 =
 "structaster_1_1_aster_invalid_dimension.html":[7,0,2,33],
 "structaster_1_1_aster_invalid_modelling_hypothesis.html":[5,0,2,32],
 "structaster_1_1_aster_invalid_modelling_hypothesis.html":[7,0,2,32],
-"structaster_1_1_aster_invalid_n_t_e_n_s_value.html":[5,0,2,31],
-"structaster_1_1_aster_invalid_n_t_e_n_s_value.html":[7,0,2,31],
-"structaster_1_1_aster_isotropic_behaviour_handler.html":[5,0,2,36],
-"structaster_1_1_aster_isotropic_behaviour_handler.html":[7,0,2,36],
-"structaster_1_1_aster_orthotropic_behaviour_handler.html":[5,0,2,37],
-"structaster_1_1_aster_orthotropic_behaviour_handler.html":[7,0,2,37],
-"structaster_1_1_aster_orthotropic_elastic_properties_offset.html":[5,0,2,44],
-"structaster_1_1_aster_orthotropic_elastic_properties_offset.html":[7,0,2,44]
+"structaster_1_1_aster_invalid_n_t_e_n_s_value.html":[5,0,2,31]
 };

@@ -529,6 +529,12 @@ var annotated_dup =
         [ "gpu", null, [
           [ "StackSizeCheck", "structmfront_1_1generic__parallel_1_1gpu_1_1_stack_size_check.html", "structmfront_1_1generic__parallel_1_1gpu_1_1_stack_size_check" ]
         ] ],
+        [ "kokkos", null, [
+          [ "internals", null, [
+            [ "Atomics", "structmfront_1_1generic__parallel_1_1kokkos_1_1internals_1_1_atomics.html", null ],
+            [ "Kernel", "structmfront_1_1generic__parallel_1_1kokkos_1_1internals_1_1_kernel.html", "structmfront_1_1generic__parallel_1_1kokkos_1_1internals_1_1_kernel" ]
+          ] ]
+        ] ],
         [ "sycl", null, [
           [ "internals", null, [
             [ "Atomics", "structmfront_1_1generic__parallel_1_1sycl_1_1internals_1_1_atomics.html", "structmfront_1_1generic__parallel_1_1sycl_1_1internals_1_1_atomics" ],
@@ -558,6 +564,9 @@ var annotated_dup =
         [ "HIPBackend", "structmfront_1_1generic__parallel_1_1_h_i_p_backend.html", "structmfront_1_1generic__parallel_1_1_h_i_p_backend" ],
         [ "HIPBackendExecutionOptions", "structmfront_1_1generic__parallel_1_1_h_i_p_backend_execution_options.html", "structmfront_1_1generic__parallel_1_1_h_i_p_backend_execution_options" ],
         [ "HIPBackendExecutionPolicy", "structmfront_1_1generic__parallel_1_1_h_i_p_backend_execution_policy.html", "structmfront_1_1generic__parallel_1_1_h_i_p_backend_execution_policy" ],
+        [ "KokkosBackend", "structmfront_1_1generic__parallel_1_1_kokkos_backend.html", "structmfront_1_1generic__parallel_1_1_kokkos_backend" ],
+        [ "KokkosBackendExecutionOptions", "structmfront_1_1generic__parallel_1_1_kokkos_backend_execution_options.html", "structmfront_1_1generic__parallel_1_1_kokkos_backend_execution_options" ],
+        [ "KokkosBackendExecutionPolicy", "structmfront_1_1generic__parallel_1_1_kokkos_backend_execution_policy.html", "structmfront_1_1generic__parallel_1_1_kokkos_backend_execution_policy" ],
         [ "ParallelSTLBackend", "structmfront_1_1generic__parallel_1_1_parallel_s_t_l_backend.html", "structmfront_1_1generic__parallel_1_1_parallel_s_t_l_backend" ],
         [ "ParallelSTLBackendExecutionPolicy", "structmfront_1_1generic__parallel_1_1_parallel_s_t_l_backend_execution_policy.html", "structmfront_1_1generic__parallel_1_1_parallel_s_t_l_backend_execution_policy" ],
         [ "StatusBlockPool", "classmfront_1_1generic__parallel_1_1_status_block_pool.html", "classmfront_1_1generic__parallel_1_1_status_block_pool" ],

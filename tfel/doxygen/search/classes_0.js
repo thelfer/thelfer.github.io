@@ -253,6 +253,6 @@ var searchData=
   ['astertangentoperator_250',['AsterTangentOperator',['../structaster_1_1_aster_tangent_operator.html',1,'aster']]],
   ['astertraits_251',['AsterTraits',['../structaster_1_1_aster_traits.html',1,'aster']]],
   ['asterunsupportedcasehandler_252',['AsterUnSupportedCaseHandler',['../structaster_1_1_aster_un_supported_case_handler.html',1,'aster']]],
-  ['atomics_253',['Atomics',['../structmfront_1_1generic__parallel_1_1arcane_1_1internals_1_1_atomics.html',1,'mfront::generic_parallel::arcane::internals::Atomics'],['../structmfront_1_1generic__parallel_1_1sycl_1_1internals_1_1_atomics.html',1,'mfront::generic_parallel::sycl::internals::Atomics']]],
+  ['atomics_253',['Atomics',['../structmfront_1_1generic__parallel_1_1arcane_1_1internals_1_1_atomics.html',1,'mfront::generic_parallel::arcane::internals::Atomics'],['../structmfront_1_1generic__parallel_1_1kokkos_1_1internals_1_1_atomics.html',1,'mfront::generic_parallel::kokkos::internals::Atomics'],['../structmfront_1_1generic__parallel_1_1sycl_1_1internals_1_1_atomics.html',1,'mfront::generic_parallel::sycl::internals::Atomics']]],
   ['axialgrowth_254',['AxialGrowth',['../structmfront_1_1_behaviour_data_1_1_axial_growth.html',1,'mfront::BehaviourData']]]
 ];

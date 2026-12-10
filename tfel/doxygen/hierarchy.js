@@ -54,6 +54,7 @@ var hierarchy =
         [ "mfront::generic_parallel::CUDABackend", "structmfront_1_1generic__parallel_1_1_c_u_d_a_backend.html", null ],
         [ "mfront::generic_parallel::HIPBackend", "structmfront_1_1generic__parallel_1_1_h_i_p_backend.html", null ]
       ] ],
+      [ "mfront::generic_parallel::KokkosBackend", "structmfront_1_1generic__parallel_1_1_kokkos_backend.html", null ],
       [ "mfront::generic_parallel::ParallelSTLBackend", "structmfront_1_1generic__parallel_1_1_parallel_s_t_l_backend.html", null ],
       [ "mfront::generic_parallel::SYCLBackend", "structmfront_1_1generic__parallel_1_1_s_y_c_l_backend.html", null ]
     ] ],
@@ -63,6 +64,7 @@ var hierarchy =
         [ "mfront::generic_parallel::ArcaneBackendExecutionPolicy", "structmfront_1_1generic__parallel_1_1_arcane_backend_execution_policy.html", null ],
         [ "mfront::generic_parallel::CUDABackendExecutionPolicy", "structmfront_1_1generic__parallel_1_1_c_u_d_a_backend_execution_policy.html", null ],
         [ "mfront::generic_parallel::HIPBackendExecutionPolicy", "structmfront_1_1generic__parallel_1_1_h_i_p_backend_execution_policy.html", null ],
+        [ "mfront::generic_parallel::KokkosBackendExecutionPolicy< ExecutionSpace >", "structmfront_1_1generic__parallel_1_1_kokkos_backend_execution_policy.html", null ],
         [ "mfront::generic_parallel::ParallelSTLBackendExecutionPolicy", "structmfront_1_1generic__parallel_1_1_parallel_s_t_l_backend_execution_policy.html", null ],
         [ "mfront::generic_parallel::SyclBackendExecutionPolicy", "structmfront_1_1generic__parallel_1_1_sycl_backend_execution_policy.html", null ]
       ] ]
@@ -408,6 +410,7 @@ var hierarchy =
     [ "aster::AsterTraits&lt; Behaviour &gt;", "structaster_1_1_aster_traits.html", null ],
     [ "aster::AsterUnSupportedCaseHandler", "structaster_1_1_aster_un_supported_case_handler.html", null ],
     [ "mfront::generic_parallel::arcane::internals::Atomics", "structmfront_1_1generic__parallel_1_1arcane_1_1internals_1_1_atomics.html", null ],
+    [ "mfront::generic_parallel::kokkos::internals::Atomics", "structmfront_1_1generic__parallel_1_1kokkos_1_1internals_1_1_atomics.html", null ],
     [ "mfront::generic_parallel::sycl::internals::Atomics", "structmfront_1_1generic__parallel_1_1sycl_1_1internals_1_1_atomics.html", null ],
     [ "mfront::BehaviourData::AxialGrowth", "structmfront_1_1_behaviour_data_1_1_axial_growth.html", null ],
     [ "mfront::generic_parallel::BackendExecutionCommonPolicy", "structmfront_1_1generic__parallel_1_1_backend_execution_common_policy.html", [
@@ -2287,6 +2290,7 @@ var hierarchy =
     [ "tfel::config::internals::JacobianType&lt; 1u, T, use_qt &gt;", "structtfel_1_1config_1_1internals_1_1_jacobian_type_3_011u_00_01_t_00_01use__qt_01_4.html", null ],
     [ "tfel::config::internals::JacobianType&lt; N, T, false &gt;", "structtfel_1_1config_1_1internals_1_1_jacobian_type_3_01_n_00_01_t_00_01false_01_4.html", null ],
     [ "mfront::generic_parallel::arcane::internals::Kernel&lt; Statistics, PointFunction &gt;", "structmfront_1_1generic__parallel_1_1arcane_1_1internals_1_1_kernel.html", null ],
+    [ "mfront::generic_parallel::kokkos::internals::Kernel&lt; Statistics, PointFunction &gt;", "structmfront_1_1generic__parallel_1_1kokkos_1_1internals_1_1_kernel.html", null ],
     [ "mfront::generic_parallel::sycl::internals::Kernel&lt; Statistics, PointFunction &gt;", "structmfront_1_1generic__parallel_1_1sycl_1_1internals_1_1_kernel.html", null ],
     [ "mfront::bbrick::KinematicHardeningRule", "structmfront_1_1bbrick_1_1_kinematic_hardening_rule.html", [
       [ "mfront::bbrick::KinematicHardeningRuleBase", "structmfront_1_1bbrick_1_1_kinematic_hardening_rule_base.html", [
@@ -2298,6 +2302,7 @@ var hierarchy =
       ] ]
     ] ],
     [ "mfront::bbrick::KinematicHardeningRuleFactory", "structmfront_1_1bbrick_1_1_kinematic_hardening_rule_factory.html", null ],
+    [ "mfront::generic_parallel::KokkosBackendExecutionOptions&lt; ExecutionSpace &gt;", "structmfront_1_1generic__parallel_1_1_kokkos_backend_execution_options.html", null ],
     [ "tfel::math::parser::KrigedFunctionBase", "structtfel_1_1math_1_1parser_1_1_kriged_function_base.html", null ],
     [ "tfel::math::KrigingDefaultModel&lt; N, T, NM &gt;", "structtfel_1_1math_1_1_kriging_default_model.html", [
       [ "tfel::math::Kriging< 1u, double >", "structtfel_1_1math_1_1_kriging.html", [

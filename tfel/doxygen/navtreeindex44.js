@@ -1,5 +1,12 @@
 var NAVTREEINDEX44 =
 {
+"structmfront_1_1bbrick_1_1_hosford1972_stress_criterion.html#a6f8d51986d4eeb22ca58a2957cd106b5":[7,0,10,0,21,4],
+"structmfront_1_1bbrick_1_1_hosford1972_stress_criterion.html#a8dd874386589572af7c2669d0b557107":[7,0,10,0,21,3],
+"structmfront_1_1bbrick_1_1_hosford1972_stress_criterion.html#a9ae6982fe1d958c8c38297edce72d52a":[7,0,10,0,21,11],
+"structmfront_1_1bbrick_1_1_hosford1972_stress_criterion.html#aa125f8edec73145d28782757886156d1":[7,0,10,0,21,0],
+"structmfront_1_1bbrick_1_1_hosford1972_stress_criterion.html#ab2b5c525a24f3248968cb2ed9d185854":[7,0,10,0,21,7],
+"structmfront_1_1bbrick_1_1_hosford1972_stress_criterion.html#ab42b72e3413033f28fa8e618dffc19dd":[7,0,10,0,21,2],
+"structmfront_1_1bbrick_1_1_hosford1972_stress_criterion.html#ae403a6b9b8f95c598181e0ee234461c8":[7,0,10,0,21,5],
 "structmfront_1_1bbrick_1_1_hyperbolic_sine_viscoplastic_flow.html":[7,0,10,0,22],
 "structmfront_1_1bbrick_1_1_hyperbolic_sine_viscoplastic_flow.html#a196ddb3684a3e238aeba83ad0a54dfa3":[7,0,10,0,22,5],
 "structmfront_1_1bbrick_1_1_hyperbolic_sine_viscoplastic_flow.html#a24f355d8c043c75171bf25dff1684066":[7,0,10,0,22,7],
@@ -242,12 +249,5 @@ var NAVTREEINDEX44 =
 "structmfront_1_1bbrick_1_1_porosity_nucleation_model_factory.html#adfcdb4dd5145b7ab1fa3608416e256e1":[7,0,10,0,41,0],
 "structmfront_1_1bbrick_1_1_porous_stress_criterion_equivalent_stress.html":[7,0,10,0,42],
 "structmfront_1_1bbrick_1_1_porous_stress_criterion_equivalent_stress.html#a049eb294ae2fbb65fb4b96a9e8a94ecf":[7,0,10,0,42,0],
-"structmfront_1_1bbrick_1_1_porous_stress_criterion_equivalent_stress.html#a26641b4ae489399b6396430fa2d8ef43":[7,0,10,0,42,6],
-"structmfront_1_1bbrick_1_1_porous_stress_criterion_equivalent_stress.html#a3ce4cd52147cbedf7d3080f81c3875e9":[7,0,10,0,42,1],
-"structmfront_1_1bbrick_1_1_porous_stress_criterion_equivalent_stress.html#a4efb01a55f97756945b49785ba5444a8":[7,0,10,0,42,8],
-"structmfront_1_1bbrick_1_1_porous_stress_criterion_equivalent_stress.html#a593f1a0d6a886a550115c38e70d9f140":[7,0,10,0,42,4],
-"structmfront_1_1bbrick_1_1_porous_stress_criterion_equivalent_stress.html#a62489443998bb6d6678d869e972818b1":[7,0,10,0,42,5],
-"structmfront_1_1bbrick_1_1_porous_stress_criterion_equivalent_stress.html#aa20c60986ebe1339162a321fb15cfb4a":[7,0,10,0,42,7],
-"structmfront_1_1bbrick_1_1_porous_stress_criterion_equivalent_stress.html#ab7ca60b7c130e9b083aa506a2d5590d4":[7,0,10,0,42,2],
-"structmfront_1_1bbrick_1_1_porous_stress_criterion_equivalent_stress.html#af33467a964094eb256bbcf9f9610a2ec":[7,0,10,0,42,3]
+"structmfront_1_1bbrick_1_1_porous_stress_criterion_equivalent_stress.html#a26641b4ae489399b6396430fa2d8ef43":[7,0,10,0,42,6]
 };

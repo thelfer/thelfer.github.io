@@ -187,7 +187,11 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a913db3a70f58086255c3d013dccc2821"><td class="mdescLeft">&#160;</td><td class="mdescRight">set the prediction policy  <br /></td></tr>
 <tr class="memitem:a5ba0ac7aaf0d3c55cb5e0c78c258cf72" id="r_a5ba0ac7aaf0d3c55cb5e0c78c258cf72"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5ba0ac7aaf0d3c55cb5e0c78c258cf72">setSolverParameters</a> (Context &amp;ctx, const <a class="el" href="structmfem__mgis_1_1_parameters.html">Parameters</a> &amp;params) noexcept override</td></tr>
 <tr class="memdesc:a5ba0ac7aaf0d3c55cb5e0c78c258cf72"><td class="mdescLeft">&#160;</td><td class="mdescRight">set the solver parameters  <br /></td></tr>
+<tr class="memitem:a68e522d34820c34fb7f2cc98c6fe7324" id="r_a68e522d34820c34fb7f2cc98c6fe7324"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a68e522d34820c34fb7f2cc98c6fe7324">addAdditionalConvergenceCriterion</a> (Context &amp;ctx, std::shared_ptr&lt; <a class="el" href="structmfem__mgis_1_1_abstract_non_linear_solver_convergence_criterion.html">AbstractNonLinearSolverConvergenceCriterion</a> &gt; criterion) noexcept override</td></tr>
+<tr class="memdesc:a68e522d34820c34fb7f2cc98c6fe7324"><td class="mdescLeft">&#160;</td><td class="mdescRight">register an additional convergence criterion  <br /></td></tr>
 <tr class="memitem:ab886cda4771edad3d3ed4f80d126e91f" id="r_ab886cda4771edad3d3ed4f80d126e91f"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structmfem__mgis_1_1_prediction_policy.html">PredictionPolicy</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab886cda4771edad3d3ed4f80d126e91f">getPredictionPolicy</a> () const noexcept override</td></tr>
+<tr class="memitem:a884028e19beb1021e02e460f2413c399" id="r_a884028e19beb1021e02e460f2413c399"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structmfem__mgis_1_1_abstract_non_linear_solver.html">AbstractNonLinearSolver</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a884028e19beb1021e02e460f2413c399">getSolver</a> () noexcept</td></tr>
+<tr class="memdesc:a884028e19beb1021e02e460f2413c399"><td class="mdescLeft">&#160;</td><td class="mdescRight">get the non linear solver  <br /></td></tr>
 <tr class="memitem:a361913a51082cfb83a3987fbea7c9236" id="r_a361913a51082cfb83a3987fbea7c9236"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structmfem__mgis_1_1_non_linear_resolution_output.html">NonLinearResolutionOutput</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a361913a51082cfb83a3987fbea7c9236">solve</a> (Context &amp;ctx, const <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a> t, const <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a> dt) noexcept override</td></tr>
 <tr class="memdesc:a361913a51082cfb83a3987fbea7c9236"><td class="mdescLeft">&#160;</td><td class="mdescRight">solve the non linear problem over the given time step  <br /></td></tr>
 <tr class="memitem:a421eedd0d5105f4d11cafef137839f19" id="r_a421eedd0d5105f4d11cafef137839f19"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a421eedd0d5105f4d11cafef137839f19">revert</a> (Context &amp;ctx) noexcept override</td></tr>
@@ -346,6 +350,48 @@ const <a class="el" href="#a3340e66635c2af62480ac09453bf6ebc">Hypothesis</a>&#16
 </div>
 </div>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
+<a id="a68e522d34820c34fb7f2cc98c6fe7324" name="a68e522d34820c34fb7f2cc98c6fe7324"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a68e522d34820c34fb7f2cc98c6fe7324">&#9670;&#160;</a></span>addAdditionalConvergenceCriterion()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool mfem_mgis::NonLinearEvolutionProblemImplementationBase::addAdditionalConvergenceCriterion </td>
+          <td>(</td>
+          <td class="paramtype">Context &amp;</td>          <td class="paramname"><span class="paramname"><em>ctx</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::shared_ptr&lt; <a class="el" href="structmfem__mgis_1_1_abstract_non_linear_solver_convergence_criterion.html">AbstractNonLinearSolverConvergenceCriterion</a> &gt;</td>          <td class="paramname"><span class="paramname"><em>criterion</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>register an additional convergence criterion </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">ctx</td><td>execution context </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">criterion</td><td>additional convergence criterion </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>true on success </dd></dl>
+<dl class="section note"><dt>Note</dt><dd>this method fails when PETSc is used, since the additional convergence criteria are not supported by <span class="tt">mfem::PetscNonlinearSolver</span> </dd></dl>
+
+<p>Implements <a class="el" href="structmfem__mgis_1_1_abstract_non_linear_evolution_problem.html#a2f279c2985aa8714de38848897dd5ff0">mfem_mgis::AbstractNonLinearEvolutionProblem</a>.</p>
+
+</div>
+</div>
 <a id="a0fd9f80c54bfc5199f118e3e8787a632" name="a0fd9f80c54bfc5199f118e3e8787a632"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a0fd9f80c54bfc5199f118e3e8787a632">&#9670;&#160;</a></span>addBehaviourIntegrator() <span class="overload">[1/2]</span></h2>
 
@@ -1189,6 +1235,34 @@ const <a class="el" href="#a3340e66635c2af62480ac09453bf6ebc">Hypothesis</a>&#16
 <dl class="section return"><dt>Returns</dt><dd>the prediction policy </dd></dl>
 
 <p>Implements <a class="el" href="structmfem__mgis_1_1_abstract_non_linear_evolution_problem.html#a1ce706fe02408d74f4c76b9719d9af5e">mfem_mgis::AbstractNonLinearEvolutionProblem</a>.</p>
+
+</div>
+</div>
+<a id="a884028e19beb1021e02e460f2413c399" name="a884028e19beb1021e02e460f2413c399"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a884028e19beb1021e02e460f2413c399">&#9670;&#160;</a></span>getSolver()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structmfem__mgis_1_1_abstract_non_linear_solver.html">AbstractNonLinearSolver</a> &amp; mfem_mgis::NonLinearEvolutionProblemImplementationBase::getSolver </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>get the non linear solver </p>
+<dl class="section warning"><dt>Warning</dt><dd>this method shall not be called when PETSc is used: the non-linear solver is then not available, since <span class="tt">mfem::PetscNonlinearSolver</span> does not derive from <span class="tt"><a class="el" href="structmfem__mgis_1_1_abstract_non_linear_solver.html" title="base class for nonlinear solvers">AbstractNonLinearSolver</a></span> </dd></dl>
 
 </div>
 </div>

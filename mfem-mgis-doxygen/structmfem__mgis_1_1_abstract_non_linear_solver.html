@@ -138,6 +138,14 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a906036fc173529563163db7f3b57b041"><td class="mdescLeft">&#160;</td><td class="mdescRight">set the linear solver for inverting the Jacobian.  <br /></td></tr>
 <tr class="memitem:a4769ddda9325334534868a44e6dcc1fc" id="r_a4769ddda9325334534868a44e6dcc1fc"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4769ddda9325334534868a44e6dcc1fc">addNewUnknownsEstimateActions</a> (std::function&lt; bool(const mfem::Vector &amp;)&gt; a) noexcept=0</td></tr>
 <tr class="memdesc:a4769ddda9325334534868a44e6dcc1fc"><td class="mdescLeft">&#160;</td><td class="mdescRight">add a new action called when a new estimate of the unknowns is available.  <br /></td></tr>
+<tr class="memitem:ad169e80c5082883a1a1eb81ae09036cb" id="r_ad169e80c5082883a1a1eb81ae09036cb"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad169e80c5082883a1a1eb81ae09036cb">addAdditionalConvergenceCriterion</a> (std::shared_ptr&lt; <a class="el" href="structmfem__mgis_1_1_abstract_non_linear_solver_convergence_criterion.html">AbstractNonLinearSolverConvergenceCriterion</a> &gt; criterion) noexcept=0</td></tr>
+<tr class="memdesc:ad169e80c5082883a1a1eb81ae09036cb"><td class="mdescLeft">&#160;</td><td class="mdescRight">register an additional convergence criterion  <br /></td></tr>
+<tr class="memitem:a2d8eee4286ca9aa2d407bff75b2bc315" id="r_a2d8eee4286ca9aa2d407bff75b2bc315"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2d8eee4286ca9aa2d407bff75b2bc315">processAdditionalConvergenceCriterionIsSatisfied</a> (Context &amp;ctx, const bool base_converged, const <a class="el" href="structmfem__mgis_1_1_abstract_non_linear_solver_convergence_criterion_1_1_check_arguments.html">AbstractNonLinearSolverConvergenceCriterion::CheckArguments</a> &amp;s) const noexcept=0</td></tr>
+<tr class="memdesc:a2d8eee4286ca9aa2d407bff75b2bc315"><td class="mdescLeft">&#160;</td><td class="mdescRight">check the registered additional convergence criteria  <br /></td></tr>
+<tr class="memitem:a00829f46441797a45836aa4c9970c3de" id="r_a00829f46441797a45836aa4c9970c3de"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a00829f46441797a45836aa4c9970c3de">processAdditionalConvergenceCriterionAfterPrediction</a> (Context &amp;ctx) noexcept=0</td></tr>
+<tr class="memdesc:a00829f46441797a45836aa4c9970c3de"><td class="mdescLeft">&#160;</td><td class="mdescRight">call the <span class="tt">afterPrediction</span> method of the registered criteria  <br /></td></tr>
+<tr class="memitem:a669147f7b0d0051f64d20dd9a0f8956f" id="r_a669147f7b0d0051f64d20dd9a0f8956f"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a669147f7b0d0051f64d20dd9a0f8956f">processAdditionalConvergenceCriterionPrepareStep</a> (Context &amp;ctx) noexcept=0</td></tr>
+<tr class="memdesc:a669147f7b0d0051f64d20dd9a0f8956f"><td class="mdescLeft">&#160;</td><td class="mdescRight">call the <span class="tt">prepareStep</span> method of the registered criteria  <br /></td></tr>
 <tr class="memitem:a4dee79739f558f1d1f9d2975f7dfc7f5" id="r_a4dee79739f558f1d1f9d2975f7dfc7f5"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4dee79739f558f1d1f9d2975f7dfc7f5">setGlobalResidualReferenceNorm</a> (Context &amp;ctx, const <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a> v) noexcept=0</td></tr>
 <tr class="memdesc:a4dee79739f558f1d1f9d2975f7dfc7f5"><td class="mdescLeft">&#160;</td><td class="mdescRight">set the global reference value for the norm of the residual.  <br /></td></tr>
 <tr class="memitem:ac347eb84e730f692f4a1a8d108123ded" id="r_ac347eb84e730f692f4a1a8d108123ded"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac347eb84e730f692f4a1a8d108123ded">unsetGlobalResidualReferenceNorm</a> () noexcept=0</td></tr>
@@ -182,6 +190,42 @@ virtual&#160;</td><td class="memItemRight" valign="bottom"><b>~AbstractNonLinear
 </div>
 </div>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
+<a id="ad169e80c5082883a1a1eb81ae09036cb" name="ad169e80c5082883a1a1eb81ae09036cb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad169e80c5082883a1a1eb81ae09036cb">&#9670;&#160;</a></span>addAdditionalConvergenceCriterion()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void mfem_mgis::AbstractNonLinearSolver::addAdditionalConvergenceCriterion </td>
+          <td>(</td>
+          <td class="paramtype">std::shared_ptr&lt; <a class="el" href="structmfem__mgis_1_1_abstract_non_linear_solver_convergence_criterion.html">AbstractNonLinearSolverConvergenceCriterion</a> &gt;</td>          <td class="paramname"><span class="paramname"><em>criterion</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel pure-virtual">pure virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>register an additional convergence criterion </p>
+<p>The registered criteria are checked at each iteration of the non linear solver, in addition to the criterion configured through the <span class="tt">ConvergenceCriterion</span> parameter, and can prevent its convergence, see <span class="tt"><a class="el" href="structmfem__mgis_1_1_abstract_non_linear_solver_convergence_criterion.html" title="base class for the convergence criteria of the nonlinear solvers">AbstractNonLinearSolverConvergenceCriterion</a></span>.</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">criterion</td><td>additional convergence criterion </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p>Implemented in <a class="el" href="structmfem__mgis_1_1_non_linear_solver_base.html#a20f9e8b6dffd4a53429eaa1cd8430593">mfem_mgis::NonLinearSolverBase</a>.</p>
+
+</div>
+</div>
 <a id="a4769ddda9325334534868a44e6dcc1fc" name="a4769ddda9325334534868a44e6dcc1fc"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a4769ddda9325334534868a44e6dcc1fc">&#9670;&#160;</a></span>addNewUnknownsEstimateActions()</h2>
 
@@ -298,6 +342,126 @@ virtual&#160;</td><td class="memItemRight" valign="bottom"><b>~AbstractNonLinear
 <dl class="section return"><dt>Returns</dt><dd>if the failure of the linear solver is discarded </dd></dl>
 
 <p>Implemented in <a class="el" href="structmfem__mgis_1_1_non_linear_solver_base.html#a412b5ee6b410eb70d9c666352e280a66">mfem_mgis::NonLinearSolverBase</a>.</p>
+
+</div>
+</div>
+<a id="a00829f46441797a45836aa4c9970c3de" name="a00829f46441797a45836aa4c9970c3de"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a00829f46441797a45836aa4c9970c3de">&#9670;&#160;</a></span>processAdditionalConvergenceCriterionAfterPrediction()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void mfem_mgis::AbstractNonLinearSolver::processAdditionalConvergenceCriterionAfterPrediction </td>
+          <td>(</td>
+          <td class="paramtype">Context &amp;</td>          <td class="paramname"><span class="paramname"><em>ctx</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel pure-virtual">pure virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>call the <span class="tt">afterPrediction</span> method of the registered criteria </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">ctx</td><td>execution context</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section note"><dt>Note</dt><dd>called once the non-linear solver has computed a prediction, see <span class="tt"><a class="el" href="structmfem__mgis_1_1_non_linear_evolution_problem_implementation_base.html#a361913a51082cfb83a3987fbea7c9236" title="solve the non linear problem over the given time step">NonLinearEvolutionProblemImplementationBase::solve</a></span> </dd></dl>
+
+<p>Implemented in <a class="el" href="structmfem__mgis_1_1_non_linear_solver_base.html#a915b59de69e803a5a29f26c6ac6cbf99">mfem_mgis::NonLinearSolverBase</a>.</p>
+
+</div>
+</div>
+<a id="a2d8eee4286ca9aa2d407bff75b2bc315" name="a2d8eee4286ca9aa2d407bff75b2bc315"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2d8eee4286ca9aa2d407bff75b2bc315">&#9670;&#160;</a></span>processAdditionalConvergenceCriterionIsSatisfied()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool mfem_mgis::AbstractNonLinearSolver::processAdditionalConvergenceCriterionIsSatisfied </td>
+          <td>(</td>
+          <td class="paramtype">Context &amp;</td>          <td class="paramname"><span class="paramname"><em>ctx</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const bool</td>          <td class="paramname"><span class="paramname"><em>base_converged</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structmfem__mgis_1_1_abstract_non_linear_solver_convergence_criterion_1_1_check_arguments.html">AbstractNonLinearSolverConvergenceCriterion::CheckArguments</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>s</em></span>&#160;) const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel pure-virtual">pure virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>check the registered additional convergence criteria </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">ctx</td><td>execution context </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">base_converged</td><td>convergence state provided by the criterion configured through the <span class="tt">ConvergenceCriterion</span> parameter, or by the default convergence check </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">s</td><td>parameters passed to the <span class="tt"><a class="el" href="structmfem__mgis_1_1_abstract_non_linear_solver_convergence_criterion.html#a34a90f1e2cb61fc5c936f126e47e3ba0" title="return if the criterion is satisfied">AbstractNonLinearSolverConvergenceCriterion::isSatisfied</a></span> method </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>the conjunction of <span class="tt">base_converged</span> and the results of all the registered additional convergence criteria</dd></dl>
+<dl class="section note"><dt>Note</dt><dd>in parallel, the combination of the results is synchronized over the communicator of the finite element space of the problem, so that the same convergence state is returned on all processes, since the solver decides from it whether to iterate again. </dd></dl>
+
+<p>Implemented in <a class="el" href="structmfem__mgis_1_1_non_linear_solver_base.html#ab5a4e52f770747353591c8ad0458783b">mfem_mgis::NonLinearSolverBase</a>.</p>
+
+</div>
+</div>
+<a id="a669147f7b0d0051f64d20dd9a0f8956f" name="a669147f7b0d0051f64d20dd9a0f8956f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a669147f7b0d0051f64d20dd9a0f8956f">&#9670;&#160;</a></span>processAdditionalConvergenceCriterionPrepareStep()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void mfem_mgis::AbstractNonLinearSolver::processAdditionalConvergenceCriterionPrepareStep </td>
+          <td>(</td>
+          <td class="paramtype">Context &amp;</td>          <td class="paramname"><span class="paramname"><em>ctx</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel pure-virtual">pure virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>call the <span class="tt">prepareStep</span> method of the registered criteria </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">ctx</td><td>execution context</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section note"><dt>Note</dt><dd>called when the non-linear solver is setting up, see <span class="tt"><a class="el" href="structmfem__mgis_1_1_non_linear_evolution_problem_implementation_base.html#a03940100de4bbe3e72e9add5491c126c" title="method called before each resolution">NonLinearEvolutionProblemImplementationBase::setup</a></span> </dd></dl>
+
+<p>Implemented in <a class="el" href="structmfem__mgis_1_1_non_linear_solver_base.html#a68739b8a7386867009e0264ca6a14b03">mfem_mgis::NonLinearSolverBase</a>.</p>
 
 </div>
 </div>

@@ -140,6 +140,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a8d90dd20dcd1d6c3e3f184f065ff96fd"><td class="mdescLeft">&#160;</td><td class="mdescRight">return the unknowns at the given time step stage  <br /></td></tr>
 <tr class="memitem:a005bf7b8afdce664e72039276cde9106" id="r_a005bf7b8afdce664e72039276cde9106"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a005bf7b8afdce664e72039276cde9106">setSolverParameters</a> (Context &amp;ctx, const <a class="el" href="structmfem__mgis_1_1_parameters.html">Parameters</a> &amp;params) noexcept=0</td></tr>
 <tr class="memdesc:a005bf7b8afdce664e72039276cde9106"><td class="mdescLeft">&#160;</td><td class="mdescRight">set the solver parameters  <br /></td></tr>
+<tr class="memitem:a2f279c2985aa8714de38848897dd5ff0" id="r_a2f279c2985aa8714de38848897dd5ff0"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2f279c2985aa8714de38848897dd5ff0">addAdditionalConvergenceCriterion</a> (Context &amp;ctx, std::shared_ptr&lt; <a class="el" href="structmfem__mgis_1_1_abstract_non_linear_solver_convergence_criterion.html">AbstractNonLinearSolverConvergenceCriterion</a> &gt; criterion) noexcept=0</td></tr>
+<tr class="memdesc:a2f279c2985aa8714de38848897dd5ff0"><td class="mdescLeft">&#160;</td><td class="mdescRight">register an additional convergence criterion  <br /></td></tr>
 <tr class="memitem:a3ad3d2c3c733f0619d5b6df3301c0e35" id="r_a3ad3d2c3c733f0619d5b6df3301c0e35"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3ad3d2c3c733f0619d5b6df3301c0e35">setLinearSolver</a> (Context &amp;ctx, <a class="el" href="structmfem__mgis_1_1_linear_solver_handler.html">LinearSolverHandler</a> s) noexcept=0</td></tr>
 <tr class="memdesc:a3ad3d2c3c733f0619d5b6df3301c0e35"><td class="mdescLeft">&#160;</td><td class="mdescRight">set the linear solver  <br /></td></tr>
 <tr class="memitem:a642cfb25a63622162bb9e34e8848c0f9" id="r_a642cfb25a63622162bb9e34e8848c0f9"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a642cfb25a63622162bb9e34e8848c0f9">setLinearSolver</a> (Context &amp;ctx, std::string_view n, const <a class="el" href="structmfem__mgis_1_1_parameters.html">Parameters</a> &amp;params) noexcept=0</td></tr>
@@ -218,6 +220,49 @@ static const char *const&#160;</td><td class="memItemRight" valign="bottom"><b>S
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>class for solving non linear evolution problems </p>
 </div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
+<a id="a2f279c2985aa8714de38848897dd5ff0" name="a2f279c2985aa8714de38848897dd5ff0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2f279c2985aa8714de38848897dd5ff0">&#9670;&#160;</a></span>addAdditionalConvergenceCriterion()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool mfem_mgis::AbstractNonLinearEvolutionProblem::addAdditionalConvergenceCriterion </td>
+          <td>(</td>
+          <td class="paramtype">Context &amp;</td>          <td class="paramname"><span class="paramname"><em>ctx</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::shared_ptr&lt; <a class="el" href="structmfem__mgis_1_1_abstract_non_linear_solver_convergence_criterion.html">AbstractNonLinearSolverConvergenceCriterion</a> &gt;</td>          <td class="paramname"><span class="paramname"><em>criterion</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel pure-virtual">pure virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>register an additional convergence criterion </p>
+<p>The registered criteria are checked at each iteration of the non linear solver, in addition to the criterion configured through the <span class="tt">ConvergenceCriterion</span> parameter, and can prevent its convergence, see <span class="tt"><a class="el" href="structmfem__mgis_1_1_abstract_non_linear_solver_convergence_criterion.html" title="base class for the convergence criteria of the nonlinear solvers">AbstractNonLinearSolverConvergenceCriterion</a></span>.</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">ctx</td><td>execution context </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">criterion</td><td>additional convergence criterion </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>true on success</dd></dl>
+<dl class="section warning"><dt>Warning</dt><dd>this method fails when PETSc is used, since <span class="tt">mfem::PetscNonlinearSolver</span> does not derive from <span class="tt"><a class="el" href="structmfem__mgis_1_1_abstract_non_linear_solver.html" title="base class for nonlinear solvers">AbstractNonLinearSolver</a></span> and the additional convergence criteria are not supported </dd></dl>
+
+<p>Implemented in <a class="el" href="structmfem__mgis_1_1_non_linear_evolution_problem.html#a1a0709dd45761df88041e39fe8068d6a">mfem_mgis::NonLinearEvolutionProblem</a>, and <a class="el" href="structmfem__mgis_1_1_non_linear_evolution_problem_implementation_base.html#a68e522d34820c34fb7f2cc98c6fe7324">mfem_mgis::NonLinearEvolutionProblemImplementationBase</a>.</p>
+
+</div>
+</div>
 <a id="a4702ca2fe5cdd13204e1a2d4ce56fc79" name="a4702ca2fe5cdd13204e1a2d4ce56fc79"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a4702ca2fe5cdd13204e1a2d4ce56fc79">&#9670;&#160;</a></span>addBehaviourIntegrator() <span class="overload">[1/2]</span></h2>
 

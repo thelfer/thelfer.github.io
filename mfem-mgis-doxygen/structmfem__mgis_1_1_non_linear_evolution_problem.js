@@ -9,6 +9,7 @@ var structmfem__mgis_1_1_non_linear_evolution_problem =
     [ "NonLinearEvolutionProblem", "structmfem__mgis_1_1_non_linear_evolution_problem.html#aa4cc29d04d69be4c5f5fa9bf7f51e131", null ],
     [ "NonLinearEvolutionProblem", "structmfem__mgis_1_1_non_linear_evolution_problem.html#ae35797613998c326a23e850802c1310a", null ],
     [ "~NonLinearEvolutionProblem", "structmfem__mgis_1_1_non_linear_evolution_problem.html#a46db3bcf8cb558db4fa09cc587dd568a", null ],
+    [ "addAdditionalConvergenceCriterion", "structmfem__mgis_1_1_non_linear_evolution_problem.html#a1a0709dd45761df88041e39fe8068d6a", null ],
     [ "addBehaviourIntegrator", "structmfem__mgis_1_1_non_linear_evolution_problem.html#aff981953f1569dc33b153052becd9fed", null ],
     [ "addBehaviourIntegrator", "structmfem__mgis_1_1_non_linear_evolution_problem.html#ac165b8d8b662f6c47485aa7771eb4099", null ],
     [ "addBoundaryCondition", "structmfem__mgis_1_1_non_linear_evolution_problem.html#a06d7481bb238750e5ed5e5179fe6d9e9", null ],

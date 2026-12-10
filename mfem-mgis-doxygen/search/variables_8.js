@@ -15,6 +15,7 @@ var searchData=
   ['isv_5fname_12',['isv_name',['../structmfem__mgis_1_1unit__tests_1_1_test_parameters.html#a8da510d5bbb832dec7a1971feb4169c8',1,'mfem_mgis::unit_tests::TestParameters']]],
   ['isvalid_13',['isValid',['../structmfem__mgis_1_1_abstract_time_step_validator_1_1_result.html#a9848db57cb3cef2ea7388521ad8f36dd',1,'mfem_mgis::AbstractTimeStepValidator::Result']]],
   ['items_14',['items',['../structmfem__mgis_1_1_coupling_scheme_base.html#ab540797f2c6444a773fe9e86c88381e9',1,'mfem_mgis::CouplingSchemeBase']]],
-  ['iterations_15',['iterations',['../structmfem__mgis_1_1_non_linear_resolution_output.html#a661e46181c19bd0138549219f037c6d0',1,'mfem_mgis::NonLinearResolutionOutput']]],
-  ['iterations_5finformation_16',['iterations_information',['../structmfem__mgis_1_1_non_linear_resolution_output.html#a8faf0a56f13095454648b12839fe2587',1,'mfem_mgis::NonLinearResolutionOutput::iterations_information'],['../structmfem__mgis_1_1_non_linear_solver_base.html#ac1a8f17254378f06a8df893765299190',1,'mfem_mgis::NonLinearSolverBase::iterations_information']]]
+  ['iter_15',['iter',['../structmfem__mgis_1_1_abstract_non_linear_solver_convergence_criterion_1_1_check_arguments.html#ad7272f36c8ebc57b0174741e37a89a7e',1,'mfem_mgis::AbstractNonLinearSolverConvergenceCriterion::CheckArguments']]],
+  ['iterations_16',['iterations',['../structmfem__mgis_1_1_non_linear_resolution_output.html#a661e46181c19bd0138549219f037c6d0',1,'mfem_mgis::NonLinearResolutionOutput']]],
+  ['iterations_5finformation_17',['iterations_information',['../structmfem__mgis_1_1_non_linear_resolution_output.html#a8faf0a56f13095454648b12839fe2587',1,'mfem_mgis::NonLinearResolutionOutput::iterations_information'],['../structmfem__mgis_1_1_non_linear_solver_base.html#ac1a8f17254378f06a8df893765299190',1,'mfem_mgis::NonLinearSolverBase::iterations_information']]]
 ];

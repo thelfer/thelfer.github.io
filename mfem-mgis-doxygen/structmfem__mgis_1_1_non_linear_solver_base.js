@@ -24,7 +24,7 @@ var structmfem__mgis_1_1_non_linear_solver_base =
     [ "unsetGlobalResidualReferenceNorm", "structmfem__mgis_1_1_non_linear_solver_base.html#aa6a2327e12d2d6b6bc9fdae5f329f261", null ],
     [ "additional_convergence_criteria", "structmfem__mgis_1_1_non_linear_solver_base.html#a564520a0fb758d517a2c9282a8982d54", null ],
     [ "comm", "structmfem__mgis_1_1_non_linear_solver_base.html#a2bd54f444d779a1c113724bfdd7e74ac", null ],
-    [ "convergence_criterion", "structmfem__mgis_1_1_non_linear_solver_base.html#aa92238b505273355314b649192adc823", null ],
+    [ "convergence_criteria", "structmfem__mgis_1_1_non_linear_solver_base.html#aa79b16c84fa4a7d513fb57d84241410b", null ],
     [ "convergence_criterion_generator", "structmfem__mgis_1_1_non_linear_solver_base.html#ad9d2c8f33d92f67937b32cb566704428", null ],
     [ "ctx_ptr", "structmfem__mgis_1_1_non_linear_solver_base.html#ad36737bb1c622e6e64e6452124a19bf0", null ],
     [ "discardLinearSolverFailure", "structmfem__mgis_1_1_non_linear_solver_base.html#a03b9b0ff0bbdb2596b4b64527037cb53", null ],

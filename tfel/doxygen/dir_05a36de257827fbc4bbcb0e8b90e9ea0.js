@@ -2,6 +2,10 @@ var dir_05a36de257827fbc4bbcb0e8b90e9ea0 =
 [
     [ "AbstractBackend.hxx", "_abstract_backend_8hxx.html", "_abstract_backend_8hxx" ],
     [ "AbstractBackendExecutionPolicy.hxx", "_abstract_backend_execution_policy_8hxx.html", "_abstract_backend_execution_policy_8hxx" ],
+    [ "Arcane.hxx", "_arcane_8hxx.html", "_arcane_8hxx" ],
+    [ "ArcaneBackend.hxx", "_arcane_backend_8hxx.html", "_arcane_backend_8hxx" ],
+    [ "ArcaneBackendExecutionPolicy.hxx", "_arcane_backend_execution_policy_8hxx.html", "_arcane_backend_execution_policy_8hxx" ],
+    [ "ArcaneUtilities.hxx", "_arcane_utilities_8hxx.html", "_arcane_utilities_8hxx" ],
     [ "BackendExecutionPolicyBase.hxx", "_backend_execution_policy_base_8hxx.html", "_backend_execution_policy_base_8hxx" ],
     [ "BackendFactory.hxx", "_backend_factory_8hxx.html", "_backend_factory_8hxx" ],
     [ "BackendOptions.hxx", "_backend_options_8hxx.html", "_backend_options_8hxx" ],

@@ -49,6 +49,7 @@ var hierarchy =
     [ "AbsoluteComparison", "class_absolute_comparison.html", null ],
     [ "tfel::math::AbsSum&lt; T &gt;", "structtfel_1_1math_1_1_abs_sum.html", null ],
     [ "mfront::generic_parallel::AbstractBackend", "structmfront_1_1generic__parallel_1_1_abstract_backend.html", [
+      [ "mfront::generic_parallel::ArcaneBackend", "structmfront_1_1generic__parallel_1_1_arcane_backend.html", null ],
       [ "mfront::generic_parallel::GPUBackend", "structmfront_1_1generic__parallel_1_1_g_p_u_backend.html", [
         [ "mfront::generic_parallel::CUDABackend", "structmfront_1_1generic__parallel_1_1_c_u_d_a_backend.html", null ],
         [ "mfront::generic_parallel::HIPBackend", "structmfront_1_1generic__parallel_1_1_h_i_p_backend.html", null ]
@@ -59,6 +60,7 @@ var hierarchy =
     [ "mfront::generic_parallel::AbstractBackendExecutionPolicy", "structmfront_1_1generic__parallel_1_1_abstract_backend_execution_policy.html", [
       [ "OtherBackendExecutionPolicy", "struct_other_backend_execution_policy.html", null ],
       [ "mfront::generic_parallel::BackendExecutionPolicyBase", "structmfront_1_1generic__parallel_1_1_backend_execution_policy_base.html", [
+        [ "mfront::generic_parallel::ArcaneBackendExecutionPolicy", "structmfront_1_1generic__parallel_1_1_arcane_backend_execution_policy.html", null ],
         [ "mfront::generic_parallel::CUDABackendExecutionPolicy", "structmfront_1_1generic__parallel_1_1_c_u_d_a_backend_execution_policy.html", null ],
         [ "mfront::generic_parallel::HIPBackendExecutionPolicy", "structmfront_1_1generic__parallel_1_1_h_i_p_backend_execution_policy.html", null ],
         [ "mfront::generic_parallel::ParallelSTLBackendExecutionPolicy", "structmfront_1_1generic__parallel_1_1_parallel_s_t_l_backend_execution_policy.html", null ],
@@ -405,6 +407,7 @@ var hierarchy =
     [ "aster::AsterTangentOperator", "structaster_1_1_aster_tangent_operator.html", null ],
     [ "aster::AsterTraits&lt; Behaviour &gt;", "structaster_1_1_aster_traits.html", null ],
     [ "aster::AsterUnSupportedCaseHandler", "structaster_1_1_aster_un_supported_case_handler.html", null ],
+    [ "mfront::generic_parallel::arcane::internals::Atomics", "structmfront_1_1generic__parallel_1_1arcane_1_1internals_1_1_atomics.html", null ],
     [ "mfront::generic_parallel::sycl::internals::Atomics", "structmfront_1_1generic__parallel_1_1sycl_1_1internals_1_1_atomics.html", null ],
     [ "mfront::BehaviourData::AxialGrowth", "structmfront_1_1_behaviour_data_1_1_axial_growth.html", null ],
     [ "mfront::generic_parallel::BackendExecutionCommonPolicy", "structmfront_1_1generic__parallel_1_1_backend_execution_common_policy.html", [
@@ -1309,6 +1312,7 @@ var hierarchy =
     [ "tfel::math::CubicSplineCollocationPoint&lt; AbscissaType, ValueType &gt;", "structtfel_1_1math_1_1_cubic_spline_collocation_point.html", null ],
     [ "tfel::math::internals::CubicSplineCollocationPointComparator", "structtfel_1_1math_1_1internals_1_1_cubic_spline_collocation_point_comparator.html", null ],
     [ "mfront::generic_parallel::CUDABackendExecutionOptions", "structmfront_1_1generic__parallel_1_1_c_u_d_a_backend_execution_options.html", null ],
+    [ "mfront::generic_parallel::arcane::CurrentDeviceGuard", "structmfront_1_1generic__parallel_1_1arcane_1_1_current_device_guard.html", null ],
     [ "mtest::CurrentState", "structmtest_1_1_current_state.html", null ],
     [ "tfel::check::Curve", "structtfel_1_1check_1_1_curve.html", null ],
     [ "tfel::utilities::CxxTokenizerOptions", "structtfel_1_1utilities_1_1_cxx_tokenizer_options.html", [
@@ -2282,6 +2286,7 @@ var hierarchy =
     [ "tfel::config::internals::JacobianType&lt; 1u, T, false &gt;", "structtfel_1_1config_1_1internals_1_1_jacobian_type_3_011u_00_01_t_00_01false_01_4.html", null ],
     [ "tfel::config::internals::JacobianType&lt; 1u, T, use_qt &gt;", "structtfel_1_1config_1_1internals_1_1_jacobian_type_3_011u_00_01_t_00_01use__qt_01_4.html", null ],
     [ "tfel::config::internals::JacobianType&lt; N, T, false &gt;", "structtfel_1_1config_1_1internals_1_1_jacobian_type_3_01_n_00_01_t_00_01false_01_4.html", null ],
+    [ "mfront::generic_parallel::arcane::internals::Kernel&lt; Statistics, PointFunction &gt;", "structmfront_1_1generic__parallel_1_1arcane_1_1internals_1_1_kernel.html", null ],
     [ "mfront::generic_parallel::sycl::internals::Kernel&lt; Statistics, PointFunction &gt;", "structmfront_1_1generic__parallel_1_1sycl_1_1internals_1_1_kernel.html", null ],
     [ "mfront::bbrick::KinematicHardeningRule", "structmfront_1_1bbrick_1_1_kinematic_hardening_rule.html", [
       [ "mfront::bbrick::KinematicHardeningRuleBase", "structmfront_1_1bbrick_1_1_kinematic_hardening_rule_base.html", [

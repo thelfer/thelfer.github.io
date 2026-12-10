@@ -1,6 +1,6 @@
 var searchData=
 [
-  ['kernel_0',['Kernel',['../structmfront_1_1generic__parallel_1_1sycl_1_1internals_1_1_kernel.html',1,'mfront::generic_parallel::sycl::internals']]],
+  ['kernel_0',['Kernel',['../structmfront_1_1generic__parallel_1_1arcane_1_1internals_1_1_kernel.html',1,'mfront::generic_parallel::arcane::internals::Kernel&lt; Statistics, PointFunction &gt;'],['../structmfront_1_1generic__parallel_1_1sycl_1_1internals_1_1_kernel.html',1,'mfront::generic_parallel::sycl::internals::Kernel&lt; Statistics, PointFunction &gt;']]],
   ['kgmoduli_1',['KGModuli',['../structtfel_1_1material_1_1_k_g_moduli.html',1,'tfel::material']]],
   ['kinematichardeningrule_2',['KinematicHardeningRule',['../structmfront_1_1bbrick_1_1_kinematic_hardening_rule.html',1,'mfront::bbrick']]],
   ['kinematichardeningrulebase_3',['KinematicHardeningRuleBase',['../structmfront_1_1bbrick_1_1_kinematic_hardening_rule_base.html',1,'mfront::bbrick']]],

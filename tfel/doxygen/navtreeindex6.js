@@ -1,5 +1,9 @@
 var NAVTREEINDEX6 =
 {
+"classtfel_1_1math_1_1_result_type_3_01fsarray_3_01_n_00_01_t_01_4_00_01fsarray_3_01_n_00_01_t2_01_4_00_01_op_minus_01_4.html":[5,0,9,1,160],
+"classtfel_1_1math_1_1_result_type_3_01fsarray_3_01_n_00_01_t_01_4_00_01fsarray_3_01_n_00_01_t2_01_4_00_01_op_minus_01_4.html":[7,0,14,5,166],
+"classtfel_1_1math_1_1_result_type_3_01fsarray_3_01_n_00_01_t_01_4_00_01fsarray_3_01_n_00_01_t2_01_4_00_01_op_plus_01_4.html":[5,0,9,1,159],
+"classtfel_1_1math_1_1_result_type_3_01fsarray_3_01_n_00_01_t_01_4_00_01fsarray_3_01_n_00_01_t2_01_4_00_01_op_plus_01_4.html":[7,0,14,5,165],
 "classtfel_1_1math_1_1_result_type_3_01runtime__array_3_01_t_01_4_00_01runtime__array_3_01_t2_01_4_00_01_op_minus_01_4.html":[5,0,9,1,331],
 "classtfel_1_1math_1_1_result_type_3_01runtime__array_3_01_t_01_4_00_01runtime__array_3_01_t2_01_4_00_01_op_minus_01_4.html":[7,0,14,5,337],
 "classtfel_1_1math_1_1_result_type_3_01runtime__array_3_01_t_01_4_00_01runtime__array_3_01_t2_01_4_00_01_op_plus_01_4.html":[5,0,9,1,330],
@@ -245,9 +249,5 @@ var NAVTREEINDEX6 =
 "concepttfel_1_1math_1_1_stress_stensor_concept.html":[6,0,1,28],
 "concepttfel_1_1math_1_1_stress_t2to_s_t2_concept.html":[5,0,9,1,681],
 "concepttfel_1_1math_1_1_stress_t2to_s_t2_concept.html":[6,0,1,31],
-"concepttfel_1_1math_1_1_stress_t2to_t2_concept.html":[5,0,9,1,684],
-"concepttfel_1_1math_1_1_stress_t2to_t2_concept.html":[6,0,1,34],
-"concepttfel_1_1math_1_1_stress_tensor_concept.html":[5,0,9,1,687],
-"concepttfel_1_1math_1_1_stress_tensor_concept.html":[6,0,1,37],
-"concepttfel_1_1math_1_1_t2to_s_t2_concept.html":[5,0,9,1,679]
+"concepttfel_1_1math_1_1_stress_t2to_t2_concept.html":[5,0,9,1,684]
 };

@@ -2,6 +2,8 @@ var namespacemfront_1_1generic__parallel =
 [
     [ "AbstractBackend", "structmfront_1_1generic__parallel_1_1_abstract_backend.html", "structmfront_1_1generic__parallel_1_1_abstract_backend" ],
     [ "AbstractBackendExecutionPolicy", "structmfront_1_1generic__parallel_1_1_abstract_backend_execution_policy.html", "structmfront_1_1generic__parallel_1_1_abstract_backend_execution_policy" ],
+    [ "ArcaneBackend", "structmfront_1_1generic__parallel_1_1_arcane_backend.html", "structmfront_1_1generic__parallel_1_1_arcane_backend" ],
+    [ "ArcaneBackendExecutionPolicy", "structmfront_1_1generic__parallel_1_1_arcane_backend_execution_policy.html", "structmfront_1_1generic__parallel_1_1_arcane_backend_execution_policy" ],
     [ "BackendExecutionCommonPolicy", "structmfront_1_1generic__parallel_1_1_backend_execution_common_policy.html", "structmfront_1_1generic__parallel_1_1_backend_execution_common_policy" ],
     [ "BackendExecutionPolicyBase", "structmfront_1_1generic__parallel_1_1_backend_execution_policy_base.html", "structmfront_1_1generic__parallel_1_1_backend_execution_policy_base" ],
     [ "CheckedBackendExecutionPolicy", "structmfront_1_1generic__parallel_1_1_checked_backend_execution_policy.html", "structmfront_1_1generic__parallel_1_1_checked_backend_execution_policy" ],
@@ -41,6 +43,7 @@ var namespacemfront_1_1generic__parallel =
     [ "getPointIndex", "namespacemfront_1_1generic__parallel.html#a1cce6d7ae67f5bbd46609114cb9378eb", null ],
     [ "getStackSizeMutex", "namespacemfront_1_1generic__parallel.html#aedb0adfce63bf157bfdc45418efb8c31", null ],
     [ "handleExceptions", "namespacemfront_1_1generic__parallel.html#a93d5766300183e253c257b7c50fb59e5", null ],
+    [ "makeArcaneBackendExecutionPolicy", "namespacemfront_1_1generic__parallel.html#a5c2ebf5747e95af44cb845afad678667", null ],
     [ "makeCUDABackendExecutionPolicy", "namespacemfront_1_1generic__parallel.html#a53cebd9a129748bc6369b4b5b3013e9a", null ],
     [ "makeHIPBackendExecutionPolicy", "namespacemfront_1_1generic__parallel.html#a80f7d738df9fd19cb01b56c18d86c048", null ],
     [ "makeKey", "namespacemfront_1_1generic__parallel.html#a69680b0c6d46e1aeef3ffc37a0192529", null ],

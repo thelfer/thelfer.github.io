@@ -1,5 +1,10 @@
 var NAVTREEINDEX42 =
 {
+"structmfront_1_1_user_defined_non_linear_system_solver.html#a15e98083fca8a989d4023e6f84a087c5":[5,0,7,195,0],
+"structmfront_1_1_user_defined_non_linear_system_solver.html#a15e98083fca8a989d4023e6f84a087c5":[7,0,10,198,0],
+"structmfront_1_1_user_defined_non_linear_system_solver.html#a351f482f5666baa606232bbeb0d22c7a":[5,0,7,195,13],
+"structmfront_1_1_user_defined_non_linear_system_solver.html#a351f482f5666baa606232bbeb0d22c7a":[7,0,10,198,13],
+"structmfront_1_1_user_defined_non_linear_system_solver.html#a55ca645599408b3a646dd15702c1345e":[5,0,7,195,2],
 "structmfront_1_1_user_defined_non_linear_system_solver.html#a55ca645599408b3a646dd15702c1345e":[7,0,10,198,2],
 "structmfront_1_1_user_defined_non_linear_system_solver.html#a5c671e384bb3689034f6873a04eb3690":[5,0,7,195,4],
 "structmfront_1_1_user_defined_non_linear_system_solver.html#a5c671e384bb3689034f6873a04eb3690":[7,0,10,198,4],
@@ -244,10 +249,5 @@ var NAVTREEINDEX42 =
 "structmfront_1_1bbrick_1_1_armstrong_frederick_kinematic_hardening_rule.html":[7,0,10,0,0],
 "structmfront_1_1bbrick_1_1_armstrong_frederick_kinematic_hardening_rule.html#a503212c6b100cfca6a49fa2261cdf99a":[7,0,10,0,0,1],
 "structmfront_1_1bbrick_1_1_armstrong_frederick_kinematic_hardening_rule.html#a520beeb0362120417596795f43c44e9a":[7,0,10,0,0,3],
-"structmfront_1_1bbrick_1_1_armstrong_frederick_kinematic_hardening_rule.html#aa129719a1ba98b74eeab0dbcbe56d525":[7,0,10,0,0,2],
-"structmfront_1_1bbrick_1_1_armstrong_frederick_kinematic_hardening_rule.html#ab3ecad4e657ba5360d998153614445fc":[7,0,10,0,0,5],
-"structmfront_1_1bbrick_1_1_armstrong_frederick_kinematic_hardening_rule.html#ac329a155523c797b8a17ab4a663aca9b":[7,0,10,0,0,4],
-"structmfront_1_1bbrick_1_1_armstrong_frederick_kinematic_hardening_rule.html#adbb820d3f94b9eb180c717bcd7a026f3":[7,0,10,0,0,0],
-"structmfront_1_1bbrick_1_1_barlat2004_stress_criterion.html":[7,0,10,0,1],
-"structmfront_1_1bbrick_1_1_barlat2004_stress_criterion.html#a0d748318514ddf9935e2352d0af43231":[7,0,10,0,1,1]
+"structmfront_1_1bbrick_1_1_armstrong_frederick_kinematic_hardening_rule.html#aa129719a1ba98b74eeab0dbcbe56d525":[7,0,10,0,0,2]
 };

@@ -85,5 +85,5 @@ var searchData=
   ['queryhandlerbase_82',['QueryHandlerBase',['../structmfront_1_1_query_handler_base.html',1,'mfront::QueryHandlerBase'],['../structmfront_1_1_query_handler_base.html#a680500f342c1a3329b9cd2356be66feb',1,'mfront::QueryHandlerBase::QueryHandlerBase()']]],
   ['queryhandlerbase_2ehxx_83',['QueryHandlerBase.hxx',['../_query_handler_base_8hxx.html',1,'']]],
   ['queryutilities_2ehxx_84',['QueryUtilities.hxx',['../_query_utilities_8hxx.html',1,'']]],
-  ['queue_85',['queue',['../structmfront_1_1generic__parallel_1_1_sycl_backend_execution_policy.html#af7a7ec4400186461939a7893196165a8',1,'mfront::generic_parallel::SyclBackendExecutionPolicy']]]
+  ['queue_85',['queue',['../structmfront_1_1generic__parallel_1_1_arcane_backend_execution_policy.html#a937ea309f2a304e29c4c75c180c98cba',1,'mfront::generic_parallel::ArcaneBackendExecutionPolicy::queue'],['../structmfront_1_1generic__parallel_1_1_sycl_backend_execution_policy.html#af7a7ec4400186461939a7893196165a8',1,'mfront::generic_parallel::SyclBackendExecutionPolicy::queue']]]
 ];

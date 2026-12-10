@@ -1,5 +1,10 @@
 var NAVTREEINDEX43 =
 {
+"structmfront_1_1bbrick_1_1_armstrong_frederick_kinematic_hardening_rule.html#ab3ecad4e657ba5360d998153614445fc":[7,0,10,0,0,5],
+"structmfront_1_1bbrick_1_1_armstrong_frederick_kinematic_hardening_rule.html#ac329a155523c797b8a17ab4a663aca9b":[7,0,10,0,0,4],
+"structmfront_1_1bbrick_1_1_armstrong_frederick_kinematic_hardening_rule.html#adbb820d3f94b9eb180c717bcd7a026f3":[7,0,10,0,0,0],
+"structmfront_1_1bbrick_1_1_barlat2004_stress_criterion.html":[7,0,10,0,1],
+"structmfront_1_1bbrick_1_1_barlat2004_stress_criterion.html#a0d748318514ddf9935e2352d0af43231":[7,0,10,0,1,1],
 "structmfront_1_1bbrick_1_1_barlat2004_stress_criterion.html#a418a1638d273a1c94bc1285b95f84aa7":[7,0,10,0,1,8],
 "structmfront_1_1bbrick_1_1_barlat2004_stress_criterion.html#a58ecf2a57cd3d56f387e190ce47cedf3":[7,0,10,0,1,7],
 "structmfront_1_1bbrick_1_1_barlat2004_stress_criterion.html#a5c30e71ca7bec5a082f9b0263cefc783":[7,0,10,0,1,4],
@@ -244,10 +249,5 @@ var NAVTREEINDEX43 =
 "structmfront_1_1bbrick_1_1_hosford1972_stress_criterion.html#aa125f8edec73145d28782757886156d1":[7,0,10,0,21,0],
 "structmfront_1_1bbrick_1_1_hosford1972_stress_criterion.html#ab2b5c525a24f3248968cb2ed9d185854":[7,0,10,0,21,7],
 "structmfront_1_1bbrick_1_1_hosford1972_stress_criterion.html#ab42b72e3413033f28fa8e618dffc19dd":[7,0,10,0,21,2],
-"structmfront_1_1bbrick_1_1_hosford1972_stress_criterion.html#ae403a6b9b8f95c598181e0ee234461c8":[7,0,10,0,21,5],
-"structmfront_1_1bbrick_1_1_hyperbolic_sine_viscoplastic_flow.html":[7,0,10,0,22],
-"structmfront_1_1bbrick_1_1_hyperbolic_sine_viscoplastic_flow.html#a196ddb3684a3e238aeba83ad0a54dfa3":[7,0,10,0,22,5],
-"structmfront_1_1bbrick_1_1_hyperbolic_sine_viscoplastic_flow.html#a24f355d8c043c75171bf25dff1684066":[7,0,10,0,22,7],
-"structmfront_1_1bbrick_1_1_hyperbolic_sine_viscoplastic_flow.html#a37a356a01bd05faf7a481134ff12cdaa":[7,0,10,0,22,0],
-"structmfront_1_1bbrick_1_1_hyperbolic_sine_viscoplastic_flow.html#a3f4102e7c1158d5f8eb60601dd6070fd":[7,0,10,0,22,6]
+"structmfront_1_1bbrick_1_1_hosford1972_stress_criterion.html#ae403a6b9b8f95c598181e0ee234461c8":[7,0,10,0,21,5]
 };

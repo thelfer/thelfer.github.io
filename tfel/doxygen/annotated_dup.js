@@ -519,6 +519,13 @@ var annotated_dup =
         [ "DoNothingEnergyComputer", "structmfront_1_1gb_1_1_do_nothing_energy_computer.html", null ]
       ] ],
       [ "generic_parallel", "namespacemfront_1_1generic__parallel.html", [
+        [ "arcane", null, [
+          [ "internals", null, [
+            [ "Atomics", "structmfront_1_1generic__parallel_1_1arcane_1_1internals_1_1_atomics.html", null ],
+            [ "Kernel", "structmfront_1_1generic__parallel_1_1arcane_1_1internals_1_1_kernel.html", "structmfront_1_1generic__parallel_1_1arcane_1_1internals_1_1_kernel" ]
+          ] ],
+          [ "CurrentDeviceGuard", "structmfront_1_1generic__parallel_1_1arcane_1_1_current_device_guard.html", "structmfront_1_1generic__parallel_1_1arcane_1_1_current_device_guard" ]
+        ] ],
         [ "gpu", null, [
           [ "StackSizeCheck", "structmfront_1_1generic__parallel_1_1gpu_1_1_stack_size_check.html", "structmfront_1_1generic__parallel_1_1gpu_1_1_stack_size_check" ]
         ] ],
@@ -532,6 +539,8 @@ var annotated_dup =
         ] ],
         [ "AbstractBackend", "structmfront_1_1generic__parallel_1_1_abstract_backend.html", "structmfront_1_1generic__parallel_1_1_abstract_backend" ],
         [ "AbstractBackendExecutionPolicy", "structmfront_1_1generic__parallel_1_1_abstract_backend_execution_policy.html", "structmfront_1_1generic__parallel_1_1_abstract_backend_execution_policy" ],
+        [ "ArcaneBackend", "structmfront_1_1generic__parallel_1_1_arcane_backend.html", "structmfront_1_1generic__parallel_1_1_arcane_backend" ],
+        [ "ArcaneBackendExecutionPolicy", "structmfront_1_1generic__parallel_1_1_arcane_backend_execution_policy.html", "structmfront_1_1generic__parallel_1_1_arcane_backend_execution_policy" ],
         [ "BackendExecutionCommonPolicy", "structmfront_1_1generic__parallel_1_1_backend_execution_common_policy.html", "structmfront_1_1generic__parallel_1_1_backend_execution_common_policy" ],
         [ "BackendExecutionPolicyBase", "structmfront_1_1generic__parallel_1_1_backend_execution_policy_base.html", "structmfront_1_1generic__parallel_1_1_backend_execution_policy_base" ],
         [ "CheckedBackendExecutionPolicy", "structmfront_1_1generic__parallel_1_1_checked_backend_execution_policy.html", "structmfront_1_1generic__parallel_1_1_checked_backend_execution_policy" ],

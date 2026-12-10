@@ -106,6 +106,10 @@ Classes</h2></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">base class of the backends of the <span class="tt">generic-parallel</span> interfaces.  <a href="structmfront_1_1generic__parallel_1_1_abstract_backend.html#details">More...</a><br /></td></tr>
 <tr class="memitem:AbstractBackendExecutionPolicy" id="r_AbstractBackendExecutionPolicy"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structmfront_1_1generic__parallel_1_1_abstract_backend_execution_policy.html">AbstractBackendExecutionPolicy</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">base class of the execution policies of the backends of the <span class="tt">generic-parallel</span> interfaces.  <a href="structmfront_1_1generic__parallel_1_1_abstract_backend_execution_policy.html#details">More...</a><br /></td></tr>
+<tr class="memitem:ArcaneBackend" id="r_ArcaneBackend"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structmfront_1_1generic__parallel_1_1_arcane_backend.html">ArcaneBackend</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">backend based on the accelerator API of Arccore, the core component of the Arcane framework.  <a href="structmfront_1_1generic__parallel_1_1_arcane_backend.html#details">More...</a><br /></td></tr>
+<tr class="memitem:ArcaneBackendExecutionPolicy" id="r_ArcaneBackendExecutionPolicy"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structmfront_1_1generic__parallel_1_1_arcane_backend_execution_policy.html">ArcaneBackendExecutionPolicy</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">execution policy of the <span class="tt">arcane</span> backend. The <span class="tt">arcane</span> backend has no default policy: the queue gives the execution policy of Arccore (<span class="tt">CUDA</span>, <span class="tt">HIP</span>, <span class="tt">SYCL</span>, <span class="tt">Thread</span> or <span class="tt">Sequential</span>), which is only known at runtime, so the queue is required.  <a href="structmfront_1_1generic__parallel_1_1_arcane_backend_execution_policy.html#details">More...</a><br /></td></tr>
 <tr class="memitem:BackendExecutionCommonPolicy" id="r_BackendExecutionCommonPolicy"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structmfront_1_1generic__parallel_1_1_backend_execution_common_policy.html">BackendExecutionCommonPolicy</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">options common to the execution policies of most backends  <a href="structmfront_1_1generic__parallel_1_1_backend_execution_common_policy.html#details">More...</a><br /></td></tr>
 <tr class="memitem:BackendExecutionPolicyBase" id="r_BackendExecutionPolicyBase"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structmfront_1_1generic__parallel_1_1_backend_execution_policy_base.html">BackendExecutionPolicyBase</a></td></tr>
@@ -162,6 +166,7 @@ using&#160;</td><td class="memItemRight" valign="bottom"><b>atomic_size_type</b>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
+<tr class="memitem:a5c2ebf5747e95af44cb845afad678667" id="r_a5c2ebf5747e95af44cb845afad678667"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structmfront_1_1generic__parallel_1_1_arcane_backend_execution_policy.html">ArcaneBackendExecutionPolicy</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5c2ebf5747e95af44cb845afad678667">makeArcaneBackendExecutionPolicy</a> (const ::Arcane::Accelerator::RunQueue &amp;q, const <a class="el" href="structmfront_1_1generic__parallel_1_1_backend_execution_common_policy.html">BackendExecutionCommonPolicy</a> &amp;opts={})</td></tr>
 <tr class="memitem:a7bbefbfac6cf15faac9accf76edbc8f6" id="r_a7bbefbfac6cf15faac9accf76edbc8f6"><td class="memTemplParams" colspan="2">template&lt;typename Policy&gt; </td></tr>
 <tr class="memitem:a7bbefbfac6cf15faac9accf76edbc8f6 template"><td class="memItemLeft" align="right" valign="top">const Policy *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7bbefbfac6cf15faac9accf76edbc8f6">getBackendExecutionPolicy</a> (const <a class="el" href="structmfront_1_1generic__parallel_1_1_abstract_backend_execution_policy.html">AbstractBackendExecutionPolicy</a> &amp;p) noexcept</td></tr>
 <tr class="memitem:a728d69b82fa5cd4cc14dfa6f7688c610" id="r_a728d69b82fa5cd4cc14dfa6f7688c610"><td class="memTemplParams" colspan="2">template&lt;typename Policy&gt; </td></tr>
@@ -217,7 +222,7 @@ constexpr const char *&#160;</td><td class="memItemRight" valign="bottom"><b>hos
 <tr class="memdesc:ae661d6ba66e20165a4c7cb922b96c779"><td class="mdescLeft">&#160;</td><td class="mdescRight">the computations are performed on the host: the fields must be accessible by the host (ordinary or shared memory) <br /></td></tr>
 <tr class="memitem:a9b9223da2914796261135364baa707ab" id="r_a9b9223da2914796261135364baa707ab"><td class="memItemLeft" align="right" valign="top"><a id="a9b9223da2914796261135364baa707ab" name="a9b9223da2914796261135364baa707ab"></a>
 constexpr const char *&#160;</td><td class="memItemRight" valign="bottom"><b>device_memory_space</b> = &quot;device&quot;</td></tr>
-<tr class="memdesc:a9b9223da2914796261135364baa707ab"><td class="mdescLeft">&#160;</td><td class="mdescRight">the computations are performed on a device, which may not access the ordinary memory of the host: the fields must be accessible by the device (memory of the device or shared memory). The library can't assume that the device accesses the ordinary memory of the host, even if the device is a CPU (<span class="tt">sycl</span> backend without data transfers). <br /></td></tr>
+<tr class="memdesc:a9b9223da2914796261135364baa707ab"><td class="mdescLeft">&#160;</td><td class="mdescRight">the computations are performed on a device, which may not access the ordinary memory of the host: the fields must be accessible by the device (memory of the device or shared memory). The library can't assume that the device accesses the ordinary memory of the host, even if the device is a CPU (<span class="tt">sycl</span> backend without data transfers, <span class="tt">arcane</span> backend with a queue of the host). <br /></td></tr>
 <tr class="memitem:ae8740b402e09fbf5f06ea48ad7c63807" id="r_ae8740b402e09fbf5f06ea48ad7c63807"><td class="memItemLeft" align="right" valign="top"><a id="ae8740b402e09fbf5f06ea48ad7c63807" name="ae8740b402e09fbf5f06ea48ad7c63807"></a>
 constexpr const char *&#160;</td><td class="memItemRight" valign="bottom"><b>any_memory_space</b> = &quot;any&quot;</td></tr>
 <tr class="memdesc:ae8740b402e09fbf5f06ea48ad7c63807"><td class="mdescLeft">&#160;</td><td class="mdescRight">the fields may be located anywhere (for instance, the fields which are not accessible by the device are copied) <br /></td></tr>
@@ -680,6 +685,43 @@ template&lt;typename OutputStatus, typename Initialize, typename Function&gt; </
     <tr><td class="paramdir">[out]</td><td class="paramname">s</td><td>output status </td></tr>
     <tr><td class="paramdir">[in]</td><td class="paramname">initialize</td><td>function initializing the output status </td></tr>
     <tr><td class="paramdir">[in]</td><td class="paramname">f</td><td>body of the function, returning the status </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a5c2ebf5747e95af44cb845afad678667" name="a5c2ebf5747e95af44cb845afad678667"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5c2ebf5747e95af44cb845afad678667">&#9670;&#160;</a></span>makeArcaneBackendExecutionPolicy()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structmfront_1_1generic__parallel_1_1_arcane_backend_execution_policy.html">ArcaneBackendExecutionPolicy</a> mfront::generic_parallel::makeArcaneBackendExecutionPolicy </td>
+          <td>(</td>
+          <td class="paramtype">const ::Arcane::Accelerator::RunQueue &amp;</td>          <td class="paramname"><span class="paramname"><em>q</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structmfront_1_1generic__parallel_1_1_backend_execution_common_policy.html">BackendExecutionCommonPolicy</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>opts</em></span><span class="paramdefsep"> = </span><span class="paramdefval">{}</span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<dl class="section return"><dt>Returns</dt><dd>an execution policy of the <span class="tt">arcane</span> backend </dd></dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">q</td><td>queue on which the commands are launched (required) </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">opts</td><td>common options </td></tr>
   </table>
   </dd>
 </dl>

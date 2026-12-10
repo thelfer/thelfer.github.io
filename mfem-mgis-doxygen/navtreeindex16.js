@@ -1,5 +1,7 @@
 var NAVTREEINDEX16 =
 {
+"structmfem__mgis_1_1_partial_quadrature_space.html#a392151713eaa160ac3e531068d3ff662":[3,0,0,147,19],
+"structmfem__mgis_1_1_partial_quadrature_space.html#a45b3fbcd4a03befca6926baf8e6747f9":[1,0,0,145,2],
 "structmfem__mgis_1_1_partial_quadrature_space.html#a45b3fbcd4a03befca6926baf8e6747f9":[3,0,0,147,2],
 "structmfem__mgis_1_1_partial_quadrature_space.html#a4f08e6709463ec82360800ee702f41e9":[1,0,0,145,10],
 "structmfem__mgis_1_1_partial_quadrature_space.html#a4f08e6709463ec82360800ee702f41e9":[3,0,0,147,10],
@@ -247,7 +249,5 @@ var NAVTREEINDEX16 =
 "structmfem__mgis_1_1_prediction_policy.html#a2dbcad0fb36fa03a21827a7b7407c1ec":[3,0,0,10,3],
 "structmfem__mgis_1_1_prediction_policy.html#adf31dd21819229946c556c2425acc9cc":[1,0,0,8,2],
 "structmfem__mgis_1_1_prediction_policy.html#adf31dd21819229946c556c2425acc9cc":[3,0,0,10,2],
-"structmfem__mgis_1_1_prediction_policy.html#aecb6b7968d6da8e871b0c126cd9788d9":[1,0,0,8,1],
-"structmfem__mgis_1_1_prediction_policy.html#aecb6b7968d6da8e871b0c126cd9788d9":[3,0,0,10,1],
-"structmfem__mgis_1_1_prediction_policy.html#afbb90aea4eb8b950021e54834586d0e7":[1,0,0,8,0]
+"structmfem__mgis_1_1_prediction_policy.html#aecb6b7968d6da8e871b0c126cd9788d9":[1,0,0,8,1]
 };

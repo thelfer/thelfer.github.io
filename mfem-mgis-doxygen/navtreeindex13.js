@@ -1,8 +1,10 @@
 var NAVTREEINDEX13 =
 {
+"structmfem__mgis_1_1_non_linear_solver_base.html#ad36737bb1c622e6e64e6452124a19bf0":[3,0,0,107,27],
+"structmfem__mgis_1_1_non_linear_solver_base.html#ad5dc6c72526708937ee694e580450cb2":[1,0,0,105,13],
 "structmfem__mgis_1_1_non_linear_solver_base.html#ad5dc6c72526708937ee694e580450cb2":[3,0,0,107,13],
-"structmfem__mgis_1_1_non_linear_solver_base.html#ad9d2c8f33d92f67937b32cb566704428":[1,0,0,105,25],
-"structmfem__mgis_1_1_non_linear_solver_base.html#ad9d2c8f33d92f67937b32cb566704428":[3,0,0,107,25],
+"structmfem__mgis_1_1_non_linear_solver_base.html#ad9d2c8f33d92f67937b32cb566704428":[1,0,0,105,26],
+"structmfem__mgis_1_1_non_linear_solver_base.html#ad9d2c8f33d92f67937b32cb566704428":[3,0,0,107,26],
 "structmfem__mgis_1_1_non_linear_solver_base.html#aeb5a1492e25a63c9c6ff51fbf623c635":[1,0,0,105,16],
 "structmfem__mgis_1_1_non_linear_solver_base.html#aeb5a1492e25a63c9c6ff51fbf623c635":[3,0,0,107,16],
 "structmfem__mgis_1_1_non_linear_solver_convergence_criterion_factory.html":[1,0,0,108],
@@ -247,7 +249,5 @@ var NAVTREEINDEX13 =
 "structmfem__mgis_1_1_orthotropic_plane_stress_stationary_non_linear_heat_transfer_behaviour_integrator.html#a409a84773bfc2df8067675ba4d51790c":[3,0,0,126,2],
 "structmfem__mgis_1_1_orthotropic_plane_stress_stationary_non_linear_heat_transfer_behaviour_integrator.html#a468cf1fc97edf806d6ae66f8f92e77a8":[1,0,0,124,12],
 "structmfem__mgis_1_1_orthotropic_plane_stress_stationary_non_linear_heat_transfer_behaviour_integrator.html#a468cf1fc97edf806d6ae66f8f92e77a8":[3,0,0,126,12],
-"structmfem__mgis_1_1_orthotropic_plane_stress_stationary_non_linear_heat_transfer_behaviour_integrator.html#a4b87f776511a51e7ec88a00817f94aba":[1,0,0,124,9],
-"structmfem__mgis_1_1_orthotropic_plane_stress_stationary_non_linear_heat_transfer_behaviour_integrator.html#a4b87f776511a51e7ec88a00817f94aba":[3,0,0,126,9],
-"structmfem__mgis_1_1_orthotropic_plane_stress_stationary_non_linear_heat_transfer_behaviour_integrator.html#a515e5961d6fdbf4c88309ad2ca5e4062":[1,0,0,124,17]
+"structmfem__mgis_1_1_orthotropic_plane_stress_stationary_non_linear_heat_transfer_behaviour_integrator.html#a4b87f776511a51e7ec88a00817f94aba":[1,0,0,124,9]
 };

@@ -198,6 +198,8 @@ std::vector&lt; <a class="el" href="structmfem__mgis_1_1_parameter.html">Paramet
 <tr class="memdesc:a59a8630a701aaac2bdb55ea14f664529"><td class="mdescLeft">&#160;</td><td class="mdescRight">data containing the global reference value for the norm of the residual.  <br /></td></tr>
 <tr class="memitem:aa79b16c84fa4a7d513fb57d84241410b" id="r_aa79b16c84fa4a7d513fb57d84241410b"><td class="memItemLeft" align="right" valign="top">std::vector&lt; std::unique_ptr&lt; <a class="el" href="structmfem__mgis_1_1_abstract_non_linear_solver_convergence_criterion.html">AbstractNonLinearSolverConvergenceCriterion</a> &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa79b16c84fa4a7d513fb57d84241410b">convergence_criteria</a></td></tr>
 <tr class="memdesc:aa79b16c84fa4a7d513fb57d84241410b"><td class="mdescLeft">&#160;</td><td class="mdescRight">convergence criteria driving the convergence of the iterations  <br /></td></tr>
+<tr class="memitem:a01bb0629bd4f0205192fad1adeaf8787" id="r_a01bb0629bd4f0205192fad1adeaf8787"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a01bb0629bd4f0205192fad1adeaf8787">convergence_criteria_are_user_defined</a> = false</td></tr>
+<tr class="memdesc:a01bb0629bd4f0205192fad1adeaf8787"><td class="mdescLeft">&#160;</td><td class="mdescRight">boolean stating if the convergence criteria have been configured by the user through the <span class="tt">ConvergenceCriterion</span> or <span class="tt">ConvergenceCriteria</span> parameter  <br /></td></tr>
 <tr class="memitem:ad9d2c8f33d92f67937b32cb566704428" id="r_ad9d2c8f33d92f67937b32cb566704428"><td class="memItemLeft" align="right" valign="top">std::function&lt; std::unique_ptr&lt; <a class="el" href="structmfem__mgis_1_1_abstract_non_linear_solver_convergence_criterion.html">AbstractNonLinearSolverConvergenceCriterion</a> &gt;(Context &amp;, std::string_view, const <a class="el" href="structmfem__mgis_1_1_parameters.html">Parameters</a> &amp;)&gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad9d2c8f33d92f67937b32cb566704428">convergence_criterion_generator</a></td></tr>
 <tr class="memdesc:ad9d2c8f33d92f67937b32cb566704428"><td class="mdescLeft">&#160;</td><td class="mdescRight">function generating a convergence criterion through the <span class="tt"><a class="el" href="structmfem__mgis_1_1_non_linear_solver_convergence_criterion_factory.html" title="abstract factory for nonlinear solver convergence criteria">NonLinearSolverConvergenceCriterionFactory</a></span> factory  <br /></td></tr>
 <tr class="memitem:ad36737bb1c622e6e64e6452124a19bf0" id="r_ad36737bb1c622e6e64e6452124a19bf0"><td class="memItemLeft" align="right" valign="top"><a id="ad36737bb1c622e6e64e6452124a19bf0" name="ad36737bb1c622e6e64e6452124a19bf0"></a>
@@ -864,9 +866,11 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>discardLinearSolverFa
 <li><span class="tt">DiscardLinearSolverFailure</span>: if true, the failure of the linear solver is discarded,</li>
 <li><span class="tt">ConvergenceCriterion</span>: the convergence criterion driving the convergence of the iterations. It must be a dictionary with a unique entry made of the name of the criterion and of the parameters passed to the constructor of the criterion, e.g. <span class="tt">{ ConvergenceCriterion = { L2 = { RelativeTolerance = 1e-5 } } }</span>. See <span class="tt"><a class="el" href="structmfem__mgis_1_1_non_linear_solver_convergence_criterion_factory.html" title="abstract factory for nonlinear solver convergence criteria">NonLinearSolverConvergenceCriterionFactory</a></span> for the list of the registered criteria. This parameter is mutually exclusive with <span class="tt">ConvergenceCriteria</span></li>
 <li><span class="tt">ConvergenceCriteria</span>: the convergence criteria driving the convergence of the iterations. It must be a list of dictionaries with a unique entry, each entry being made of the name of a criterion and of the parameters passed to the constructor of the criterion, e.g. <span class="tt">{ ConvergenceCriteria = [ { L2 = { RelativeTolerance = 1e-5 } },
-                             { ElementaryResidual = {} } ] }</span>. The non linear solver converges when all the criteria are satisfied. This parameter is mutually exclusive with <span class="tt">ConvergenceCriterion</span> </li>
+                             { ElementaryResidual = {} } ] }</span>. The non linear solver converges when all the criteria are satisfied. This parameter is mutually exclusive with <span class="tt">ConvergenceCriterion</span></li>
 </ul>
-</dd></dl>
+</dd>
+<dd>
+when neither <span class="tt">ConvergenceCriterion</span> nor <span class="tt">ConvergenceCriteria</span> is passed and no criterion has been configured by the user yet, a default <span class="tt">L2</span> criterion is built from the <span class="tt">RelativeTolerance</span> and <span class="tt">AbsoluteTolerance</span> parameters of the solver </dd></dl>
 
 <p>Implements <a class="el" href="structmfem__mgis_1_1_abstract_non_linear_solver.html#aaf336d77152622b98eb05b80bb5afdd1">mfem_mgis::AbstractNonLinearSolver</a>.</p>
 
@@ -978,6 +982,31 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>discardLinearSolverFa
 
 <p>convergence criteria driving the convergence of the iterations </p>
 <dl class="section note"><dt>Note</dt><dd>when these criteria are set, the convergence of the iterations is checked through their <span class="tt">isSatisfied</span> methods, which must all be satisfied. Otherwise, the default convergence check, based on the L2 norm of the residual and on the relative and absolute tolerances, is used. See the <span class="tt">ConvergenceCriterion</span> and <span class="tt">ConvergenceCriteria</span> parameters of <span class="tt"><a class="el" href="#a9b7ccc944d4fafa55683b8c307069b74" title="set the solver parameters">setSolverParameters</a></span>. </dd></dl>
+
+</div>
+</div>
+<a id="a01bb0629bd4f0205192fad1adeaf8787" name="a01bb0629bd4f0205192fad1adeaf8787"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a01bb0629bd4f0205192fad1adeaf8787">&#9670;&#160;</a></span>convergence_criteria_are_user_defined</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool mfem_mgis::NonLinearSolverBase::convergence_criteria_are_user_defined = false</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>boolean stating if the convergence criteria have been configured by the user through the <span class="tt">ConvergenceCriterion</span> or <span class="tt">ConvergenceCriteria</span> parameter </p>
+<dl class="section note"><dt>Note</dt><dd>when this flag is false, the default L2 criterion built from the tolerances of the solver is refreshed at each call to <span class="tt"><a class="el" href="#a9b7ccc944d4fafa55683b8c307069b74" title="set the solver parameters">setSolverParameters</a></span>, so that a criterion configured by the user is never replaced by a subsequent call passing only solver parameters. </dd></dl>
 
 </div>
 </div>

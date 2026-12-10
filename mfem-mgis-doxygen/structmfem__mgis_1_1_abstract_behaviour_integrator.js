@@ -1,8 +1,10 @@
 var structmfem__mgis_1_1_abstract_behaviour_integrator =
 [
     [ "~AbstractBehaviourIntegrator", "structmfem__mgis_1_1_abstract_behaviour_integrator.html#a274b054f3497d8bc2cf5c703958964ec", null ],
+    [ "canComputeReferenceElementaryResidualNorm", "structmfem__mgis_1_1_abstract_behaviour_integrator.html#ac8cade769267df6790314ad13a26be2e", null ],
     [ "cleanup", "structmfem__mgis_1_1_abstract_behaviour_integrator.html#af994e72875c3ac157fd1bd5420ab5be6", null ],
     [ "computeInnerForces", "structmfem__mgis_1_1_abstract_behaviour_integrator.html#a1e85f13ed181357d95f63e75beee17d9", null ],
+    [ "computeReferenceElementaryResidualNorm", "structmfem__mgis_1_1_abstract_behaviour_integrator.html#a9b6b70d98de612796f617357a0dfc562", null ],
     [ "getIntegrationPointWeight", "structmfem__mgis_1_1_abstract_behaviour_integrator.html#aeb2eb5e42612540f4cb71af7c1f76c0c", null ],
     [ "getIntegrationRule", "structmfem__mgis_1_1_abstract_behaviour_integrator.html#ae15e446176dbb5abbcd68a47788515bd", null ],
     [ "getMaterial", "structmfem__mgis_1_1_abstract_behaviour_integrator.html#a40fe878f05fd792866d92a89948918ee", null ],

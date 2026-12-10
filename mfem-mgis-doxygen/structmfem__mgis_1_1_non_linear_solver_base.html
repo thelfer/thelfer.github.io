@@ -137,10 +137,10 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a412b5ee6b410eb70d9c666352e280a66" id="r_a412b5ee6b410eb70d9c666352e280a66"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a412b5ee6b410eb70d9c666352e280a66">isLinearSolverFailureDiscarded</a> () const noexcept override</td></tr>
 <tr class="memitem:aeb5a1492e25a63c9c6ff51fbf623c635" id="r_aeb5a1492e25a63c9c6ff51fbf623c635"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aeb5a1492e25a63c9c6ff51fbf623c635">setLinearSolver</a> (<a class="el" href="namespacemfem__mgis.html#a6dc64528af56390e8622cf46eee4cffc">LinearSolver</a> &amp;s) noexcept override</td></tr>
 <tr class="memdesc:aeb5a1492e25a63c9c6ff51fbf623c635"><td class="mdescLeft">&#160;</td><td class="mdescRight">set the linear solver for inverting the Jacobian.  <br /></td></tr>
-<tr class="memitem:ae6cf06634b96247371dc96ec3c3b9ee7" id="r_ae6cf06634b96247371dc96ec3c3b9ee7"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae6cf06634b96247371dc96ec3c3b9ee7">setReferenceResidualNorm</a> (Context &amp;ctx, const <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a> v) noexcept override</td></tr>
-<tr class="memdesc:ae6cf06634b96247371dc96ec3c3b9ee7"><td class="mdescLeft">&#160;</td><td class="mdescRight">set the reference value for the norm of the residual.  <br /></td></tr>
-<tr class="memitem:a0bd57e837edb636a94083701c839be6f" id="r_a0bd57e837edb636a94083701c839be6f"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0bd57e837edb636a94083701c839be6f">unsetReferenceResidualNorm</a> () noexcept override</td></tr>
-<tr class="memdesc:a0bd57e837edb636a94083701c839be6f"><td class="mdescLeft">&#160;</td><td class="mdescRight">unset the reference residual norm  <br /></td></tr>
+<tr class="memitem:a5a968cc6271f9236f8539fbc2023c16d" id="r_a5a968cc6271f9236f8539fbc2023c16d"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5a968cc6271f9236f8539fbc2023c16d">setGlobalResidualReferenceNorm</a> (Context &amp;ctx, const <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a> v) noexcept override</td></tr>
+<tr class="memdesc:a5a968cc6271f9236f8539fbc2023c16d"><td class="mdescLeft">&#160;</td><td class="mdescRight">set the global reference value for the norm of the residual.  <br /></td></tr>
+<tr class="memitem:aa6a2327e12d2d6b6bc9fdae5f329f261" id="r_aa6a2327e12d2d6b6bc9fdae5f329f261"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa6a2327e12d2d6b6bc9fdae5f329f261">unsetGlobalResidualReferenceNorm</a> () noexcept override</td></tr>
+<tr class="memdesc:aa6a2327e12d2d6b6bc9fdae5f329f261"><td class="mdescLeft">&#160;</td><td class="mdescRight">unset the global reference residual norm  <br /></td></tr>
 <tr class="memitem:a26653f8db29ca694738f0f871ad24081" id="r_a26653f8db29ca694738f0f871ad24081"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a26653f8db29ca694738f0f871ad24081">GetInitialNorm</a> () const noexcept override</td></tr>
 <tr class="memitem:abaa27d7508ed964edc73e8bcfe50dc17" id="r_abaa27d7508ed964edc73e8bcfe50dc17"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abaa27d7508ed964edc73e8bcfe50dc17">setContext</a> (Context &amp;ctx) noexcept override</td></tr>
 <tr class="memdesc:abaa27d7508ed964edc73e8bcfe50dc17"><td class="mdescLeft">&#160;</td><td class="mdescRight">set the current execution context  <br /></td></tr>
@@ -181,8 +181,12 @@ std::vector&lt; std::function&lt; bool(const mfem::Vector &amp;)&gt; &gt;&#160;<
 <tr class="memitem:ac1a8f17254378f06a8df893765299190" id="r_ac1a8f17254378f06a8df893765299190"><td class="memItemLeft" align="right" valign="top"><a id="ac1a8f17254378f06a8df893765299190" name="ac1a8f17254378f06a8df893765299190"></a>
 std::vector&lt; <a class="el" href="structmfem__mgis_1_1_parameter.html">Parameter</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>iterations_information</b></td></tr>
 <tr class="memdesc:ac1a8f17254378f06a8df893765299190"><td class="mdescLeft">&#160;</td><td class="mdescRight">information collected during the iterations This vector is meant to be cleared at the beginning of the Mult method <br /></td></tr>
-<tr class="memitem:ac412d3f7ea31d7806ba90f9c478ce5df" id="r_ac412d3f7ea31d7806ba90f9c478ce5df"><td class="memItemLeft" align="right" valign="top">std::optional&lt; <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac412d3f7ea31d7806ba90f9c478ce5df">reference_residual_norm</a></td></tr>
-<tr class="memdesc:ac412d3f7ea31d7806ba90f9c478ce5df"><td class="mdescLeft">&#160;</td><td class="mdescRight">data containing the reference value for the norm of the residual.  <br /></td></tr>
+<tr class="memitem:a59a8630a701aaac2bdb55ea14f664529" id="r_a59a8630a701aaac2bdb55ea14f664529"><td class="memItemLeft" align="right" valign="top">std::optional&lt; <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a59a8630a701aaac2bdb55ea14f664529">global_residual_reference_norm</a></td></tr>
+<tr class="memdesc:a59a8630a701aaac2bdb55ea14f664529"><td class="mdescLeft">&#160;</td><td class="mdescRight">data containing the global reference value for the norm of the residual.  <br /></td></tr>
+<tr class="memitem:aa92238b505273355314b649192adc823" id="r_aa92238b505273355314b649192adc823"><td class="memItemLeft" align="right" valign="top">std::unique_ptr&lt; <a class="el" href="structmfem__mgis_1_1_abstract_non_linear_solver_convergence_criterion.html">AbstractNonLinearSolverConvergenceCriterion</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa92238b505273355314b649192adc823">convergence_criterion</a></td></tr>
+<tr class="memdesc:aa92238b505273355314b649192adc823"><td class="mdescLeft">&#160;</td><td class="mdescRight">convergence criterion driving the convergence of the iterations  <br /></td></tr>
+<tr class="memitem:ad9d2c8f33d92f67937b32cb566704428" id="r_ad9d2c8f33d92f67937b32cb566704428"><td class="memItemLeft" align="right" valign="top">std::function&lt; std::unique_ptr&lt; <a class="el" href="structmfem__mgis_1_1_abstract_non_linear_solver_convergence_criterion.html">AbstractNonLinearSolverConvergenceCriterion</a> &gt;(Context &amp;, std::string_view, const <a class="el" href="structmfem__mgis_1_1_parameters.html">Parameters</a> &amp;)&gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad9d2c8f33d92f67937b32cb566704428">convergence_criterion_generator</a></td></tr>
+<tr class="memdesc:ad9d2c8f33d92f67937b32cb566704428"><td class="mdescLeft">&#160;</td><td class="mdescRight">function generating a convergence criterion through the <span class="tt"><a class="el" href="structmfem__mgis_1_1_non_linear_solver_convergence_criterion_factory.html" title="abstract factory for nonlinear solver convergence criteria">NonLinearSolverConvergenceCriterionFactory</a></span> factory  <br /></td></tr>
 <tr class="memitem:ad36737bb1c622e6e64e6452124a19bf0" id="r_ad36737bb1c622e6e64e6452124a19bf0"><td class="memItemLeft" align="right" valign="top"><a id="ad36737bb1c622e6e64e6452124a19bf0" name="ad36737bb1c622e6e64e6452124a19bf0"></a>
 Context *&#160;</td><td class="memItemRight" valign="bottom"><b>ctx_ptr</b> = nullptr</td></tr>
 <tr class="memdesc:ad36737bb1c622e6e64e6452124a19bf0"><td class="mdescLeft">&#160;</td><td class="mdescRight">pointer to an execution context <br /></td></tr>
@@ -505,6 +509,47 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>discardLinearSolverFa
 
 </div>
 </div>
+<a id="a5a968cc6271f9236f8539fbc2023c16d" name="a5a968cc6271f9236f8539fbc2023c16d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5a968cc6271f9236f8539fbc2023c16d">&#9670;&#160;</a></span>setGlobalResidualReferenceNorm()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool mfem_mgis::NonLinearSolverBase::setGlobalResidualReferenceNorm </td>
+          <td>(</td>
+          <td class="paramtype">Context &amp;</td>          <td class="paramname"><span class="paramname"><em>ctx</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a></td>          <td class="paramname"><span class="paramname"><em>v</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>set the global reference value for the norm of the residual. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">ctx</td><td>execution context </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">v</td><td>value of the reference residual, must be positive </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>true on success </dd></dl>
+
+<p>Implements <a class="el" href="structmfem__mgis_1_1_abstract_non_linear_solver.html#a4dee79739f558f1d1f9d2975f7dfc7f5">mfem_mgis::AbstractNonLinearSolver</a>.</p>
+
+</div>
+</div>
 <a id="aeb5a1492e25a63c9c6ff51fbf623c635" name="aeb5a1492e25a63c9c6ff51fbf623c635"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aeb5a1492e25a63c9c6ff51fbf623c635">&#9670;&#160;</a></span>setLinearSolver()</h2>
 
@@ -606,47 +651,6 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>discardLinearSolverFa
 
 </div>
 </div>
-<a id="ae6cf06634b96247371dc96ec3c3b9ee7" name="ae6cf06634b96247371dc96ec3c3b9ee7"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ae6cf06634b96247371dc96ec3c3b9ee7">&#9670;&#160;</a></span>setReferenceResidualNorm()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">bool mfem_mgis::NonLinearSolverBase::setReferenceResidualNorm </td>
-          <td>(</td>
-          <td class="paramtype">Context &amp;</td>          <td class="paramname"><span class="paramname"><em>ctx</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">const <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a></td>          <td class="paramname"><span class="paramname"><em>v</em></span>&#160;)</td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p>set the reference value for the norm of the residual. </p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramdir">[in,out]</td><td class="paramname">ctx</td><td>execution context </td></tr>
-    <tr><td class="paramdir">[in]</td><td class="paramname">v</td><td>value of the reference residual, must be positive </td></tr>
-  </table>
-  </dd>
-</dl>
-<dl class="section return"><dt>Returns</dt><dd>true on success </dd></dl>
-
-<p>Implements <a class="el" href="structmfem__mgis_1_1_abstract_non_linear_solver.html#a1313deeefe5fca924f897105e7a023e0">mfem_mgis::AbstractNonLinearSolver</a>.</p>
-
-</div>
-</div>
 <a id="a9b7ccc944d4fafa55683b8c307069b74" name="a9b7ccc944d4fafa55683b8c307069b74"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a9b7ccc944d4fafa55683b8c307069b74">&#9670;&#160;</a></span>setSolverParameters()</h2>
 
@@ -683,6 +687,15 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>discardLinearSolverFa
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>true on success </dd></dl>
+<dl class="section note"><dt>Note</dt><dd>the following parameters are supported:<ul>
+<li><span class="tt">VerbosityLevel</span>: the verbosity level,</li>
+<li><span class="tt">RelativeTolerance</span>: the relative tolerance on the norm of the residual,</li>
+<li><span class="tt">AbsoluteTolerance</span>: the absolute tolerance on the norm of the residual,</li>
+<li><span class="tt">MaximumNumberOfIterations</span>: the maximum number of iterations,</li>
+<li><span class="tt">DiscardLinearSolverFailure</span>: if true, the failure of the linear solver is discarded,</li>
+<li><span class="tt">ConvergenceCriterion</span>: the convergence criterion driving the convergence of the iterations. It must be a dictionary with a unique entry made of the name of the criterion and of the parameters passed to the constructor of the criterion, e.g. <span class="tt">{ ConvergenceCriterion = { L2 = { RelativeTolerance = 1e-5 } } }</span>. See <span class="tt"><a class="el" href="structmfem__mgis_1_1_non_linear_solver_convergence_criterion_factory.html" title="abstract factory for nonlinear solver convergence criteria">NonLinearSolverConvergenceCriterionFactory</a></span> for the list of the registered criteria </li>
+</ul>
+</dd></dl>
 
 <p>Implements <a class="el" href="structmfem__mgis_1_1_abstract_non_linear_solver.html#aaf336d77152622b98eb05b80bb5afdd1">mfem_mgis::AbstractNonLinearSolver</a>.</p>
 
@@ -717,8 +730,8 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>discardLinearSolverFa
 
 </div>
 </div>
-<a id="a0bd57e837edb636a94083701c839be6f" name="a0bd57e837edb636a94083701c839be6f"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a0bd57e837edb636a94083701c839be6f">&#9670;&#160;</a></span>unsetReferenceResidualNorm()</h2>
+<a id="aa6a2327e12d2d6b6bc9fdae5f329f261" name="aa6a2327e12d2d6b6bc9fdae5f329f261"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa6a2327e12d2d6b6bc9fdae5f329f261">&#9670;&#160;</a></span>unsetGlobalResidualReferenceNorm()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -727,7 +740,7 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>discardLinearSolverFa
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">void mfem_mgis::NonLinearSolverBase::unsetReferenceResidualNorm </td>
+          <td class="memname">void mfem_mgis::NonLinearSolverBase::unsetGlobalResidualReferenceNorm </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
@@ -740,15 +753,15 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>discardLinearSolverFa
 </table>
 </div><div class="memdoc">
 
-<p>unset the reference residual norm </p>
+<p>unset the global reference residual norm </p>
 
-<p>Implements <a class="el" href="structmfem__mgis_1_1_abstract_non_linear_solver.html#a65d72375612781d45964c539eb6c1e0f">mfem_mgis::AbstractNonLinearSolver</a>.</p>
+<p>Implements <a class="el" href="structmfem__mgis_1_1_abstract_non_linear_solver.html#ac347eb84e730f692f4a1a8d108123ded">mfem_mgis::AbstractNonLinearSolver</a>.</p>
 
 </div>
 </div>
 <a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Member Data Documentation</h2>
-<a id="ac412d3f7ea31d7806ba90f9c478ce5df" name="ac412d3f7ea31d7806ba90f9c478ce5df"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ac412d3f7ea31d7806ba90f9c478ce5df">&#9670;&#160;</a></span>reference_residual_norm</h2>
+<a id="aa92238b505273355314b649192adc823" name="aa92238b505273355314b649192adc823"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa92238b505273355314b649192adc823">&#9670;&#160;</a></span>convergence_criterion</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -757,7 +770,57 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>discardLinearSolverFa
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">std::optional&lt;<a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a>&gt; mfem_mgis::NonLinearSolverBase::reference_residual_norm</td>
+          <td class="memname">std::unique_ptr&lt;<a class="el" href="structmfem__mgis_1_1_abstract_non_linear_solver_convergence_criterion.html">AbstractNonLinearSolverConvergenceCriterion</a>&gt; mfem_mgis::NonLinearSolverBase::convergence_criterion</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>convergence criterion driving the convergence of the iterations </p>
+<dl class="section note"><dt>Note</dt><dd>when this criterion is set, the convergence of the iterations is checked through its <span class="tt">isSatisfied</span> method. Otherwise, the default convergence check, based on the L2 norm of the residual and on the relative and absolute tolerances, is used. See the <span class="tt">ConvergenceCriterion</span> parameter of <span class="tt"><a class="el" href="#a9b7ccc944d4fafa55683b8c307069b74" title="set the solver parameters">setSolverParameters</a></span>. </dd></dl>
+
+</div>
+</div>
+<a id="ad9d2c8f33d92f67937b32cb566704428" name="ad9d2c8f33d92f67937b32cb566704428"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad9d2c8f33d92f67937b32cb566704428">&#9670;&#160;</a></span>convergence_criterion_generator</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::function&lt;std::unique_ptr&lt;<a class="el" href="structmfem__mgis_1_1_abstract_non_linear_solver_convergence_criterion.html">AbstractNonLinearSolverConvergenceCriterion</a>&gt;( Context &amp;, std::string_view, const <a class="el" href="structmfem__mgis_1_1_parameters.html">Parameters</a> &amp;)&gt; mfem_mgis::NonLinearSolverBase::convergence_criterion_generator</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>function generating a convergence criterion through the <span class="tt"><a class="el" href="structmfem__mgis_1_1_non_linear_solver_convergence_criterion_factory.html" title="abstract factory for nonlinear solver convergence criteria">NonLinearSolverConvergenceCriterionFactory</a></span> factory </p>
+<dl class="section note"><dt>Note</dt><dd>this function is set in the constructors, where the non linear evolution problem is known with its parallel or sequential nature </dd></dl>
+
+</div>
+</div>
+<a id="a59a8630a701aaac2bdb55ea14f664529" name="a59a8630a701aaac2bdb55ea14f664529"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a59a8630a701aaac2bdb55ea14f664529">&#9670;&#160;</a></span>global_residual_reference_norm</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::optional&lt;<a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a>&gt; mfem_mgis::NonLinearSolverBase::global_residual_reference_norm</td>
         </tr>
       </table>
   </td>
@@ -767,7 +830,7 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>discardLinearSolverFa
 </table>
 </div><div class="memdoc">
 
-<p>data containing the reference value for the norm of the residual. </p>
+<p>data containing the global reference value for the norm of the residual. </p>
 <dl class="section note"><dt>Note</dt><dd>This value can be set before calling <span class="tt">Mult</span> when a prediction of the solution is made. If this value is not set, it is set to the value of the residual at the first iteration. </dd></dl>
 
 </div>

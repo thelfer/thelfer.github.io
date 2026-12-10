@@ -11,16 +11,18 @@ var structmfem__mgis_1_1_non_linear_solver_base =
     [ "isLinearSolverFailureDiscarded", "structmfem__mgis_1_1_non_linear_solver_base.html#a412b5ee6b410eb70d9c666352e280a66", null ],
     [ "processNewUnknownsEstimate", "structmfem__mgis_1_1_non_linear_solver_base.html#ad5dc6c72526708937ee694e580450cb2", null ],
     [ "setContext", "structmfem__mgis_1_1_non_linear_solver_base.html#abaa27d7508ed964edc73e8bcfe50dc17", null ],
+    [ "setGlobalResidualReferenceNorm", "structmfem__mgis_1_1_non_linear_solver_base.html#a5a968cc6271f9236f8539fbc2023c16d", null ],
     [ "setLinearSolver", "structmfem__mgis_1_1_non_linear_solver_base.html#aeb5a1492e25a63c9c6ff51fbf623c635", null ],
     [ "SetOperator", "structmfem__mgis_1_1_non_linear_solver_base.html#a2d4bdeda186efb93da9eef0e23db9e74", null ],
     [ "SetPreconditioner", "structmfem__mgis_1_1_non_linear_solver_base.html#aaa6a4652044dafd88ef87651c138765e", null ],
-    [ "setReferenceResidualNorm", "structmfem__mgis_1_1_non_linear_solver_base.html#ae6cf06634b96247371dc96ec3c3b9ee7", null ],
     [ "setSolverParameters", "structmfem__mgis_1_1_non_linear_solver_base.html#a9b7ccc944d4fafa55683b8c307069b74", null ],
     [ "unsetContext", "structmfem__mgis_1_1_non_linear_solver_base.html#abe50da4b21a518c870cf792321685e80", null ],
-    [ "unsetReferenceResidualNorm", "structmfem__mgis_1_1_non_linear_solver_base.html#a0bd57e837edb636a94083701c839be6f", null ],
+    [ "unsetGlobalResidualReferenceNorm", "structmfem__mgis_1_1_non_linear_solver_base.html#aa6a2327e12d2d6b6bc9fdae5f329f261", null ],
+    [ "convergence_criterion", "structmfem__mgis_1_1_non_linear_solver_base.html#aa92238b505273355314b649192adc823", null ],
+    [ "convergence_criterion_generator", "structmfem__mgis_1_1_non_linear_solver_base.html#ad9d2c8f33d92f67937b32cb566704428", null ],
     [ "ctx_ptr", "structmfem__mgis_1_1_non_linear_solver_base.html#ad36737bb1c622e6e64e6452124a19bf0", null ],
     [ "discardLinearSolverFailure", "structmfem__mgis_1_1_non_linear_solver_base.html#a03b9b0ff0bbdb2596b4b64527037cb53", null ],
+    [ "global_residual_reference_norm", "structmfem__mgis_1_1_non_linear_solver_base.html#a59a8630a701aaac2bdb55ea14f664529", null ],
     [ "iterations_information", "structmfem__mgis_1_1_non_linear_solver_base.html#ac1a8f17254378f06a8df893765299190", null ],
-    [ "nue_actions", "structmfem__mgis_1_1_non_linear_solver_base.html#a83240f5bb0049d02fb3f757caf577287", null ],
-    [ "reference_residual_norm", "structmfem__mgis_1_1_non_linear_solver_base.html#ac412d3f7ea31d7806ba90f9c478ce5df", null ]
+    [ "nue_actions", "structmfem__mgis_1_1_non_linear_solver_base.html#a83240f5bb0049d02fb3f757caf577287", null ]
 ];

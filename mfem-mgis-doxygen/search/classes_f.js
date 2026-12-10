@@ -24,8 +24,9 @@ var searchData=
   ['standardbehaviourintegratorcrtpbase_3c_20orthotropictridimensionalstandardsmallstrainmechanicsbehaviourintegrator_20_3e_21',['StandardBehaviourIntegratorCRTPBase&lt; OrthotropicTridimensionalStandardSmallStrainMechanicsBehaviourIntegrator &gt;',['../structmfem__mgis_1_1_standard_behaviour_integrator_c_r_t_p_base.html',1,'mfem_mgis']]],
   ['standardbehaviourintegratorcrtpbase_3c_20orthotropictridimensionalstationarynonlinearheattransferbehaviourintegrator_20_3e_22',['StandardBehaviourIntegratorCRTPBase&lt; OrthotropicTridimensionalStationaryNonLinearHeatTransferBehaviourIntegrator &gt;',['../structmfem__mgis_1_1_standard_behaviour_integrator_c_r_t_p_base.html',1,'mfem_mgis']]],
   ['standardbehaviourintegratorcrtpbase_3c_20transientheattransferbehaviourintegrator_20_3e_23',['StandardBehaviourIntegratorCRTPBase&lt; TransientHeatTransferBehaviourIntegrator &gt;',['../structmfem__mgis_1_1_standard_behaviour_integrator_c_r_t_p_base.html',1,'mfem_mgis']]],
-  ['standardnonlinearsolvergenerator_24',['StandardNonLinearSolverGenerator',['../structmfem__mgis_1_1_standard_non_linear_solver_generator.html',1,'mfem_mgis']]],
-  ['standardqpevaluator_25',['StandardQPEvaluator',['../structmfem__mgis_1_1_standard_q_p_evaluator.html',1,'mfem_mgis']]],
-  ['statemanager_26',['StateManager',['../structmfem__mgis_1_1_state_manager.html',1,'mfem_mgis']]],
-  ['storedenergypostprocessing_27',['StoredEnergyPostProcessing',['../structmfem__mgis_1_1_stored_energy_post_processing.html',1,'mfem_mgis']]]
+  ['standardnonlinearsolverconvergencecriteriongenerator_24',['StandardNonLinearSolverConvergenceCriterionGenerator',['../structmfem__mgis_1_1_standard_non_linear_solver_convergence_criterion_generator.html',1,'mfem_mgis']]],
+  ['standardnonlinearsolvergenerator_25',['StandardNonLinearSolverGenerator',['../structmfem__mgis_1_1_standard_non_linear_solver_generator.html',1,'mfem_mgis']]],
+  ['standardqpevaluator_26',['StandardQPEvaluator',['../structmfem__mgis_1_1_standard_q_p_evaluator.html',1,'mfem_mgis']]],
+  ['statemanager_27',['StateManager',['../structmfem__mgis_1_1_state_manager.html',1,'mfem_mgis']]],
+  ['storedenergypostprocessing_28',['StoredEnergyPostProcessing',['../structmfem__mgis_1_1_stored_energy_post_processing.html',1,'mfem_mgis']]]
 ];

@@ -184,6 +184,10 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:af42a39bae724d807117f9ab149f610a4"><td class="mdescLeft">&#160;</td><td class="mdescRight">set the value of a material property  <br /></td></tr>
 <tr class="memitem:ac88bc743b6d9b52643ab0d14eebe02bf" id="r_ac88bc743b6d9b52643ab0d14eebe02bf"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac88bc743b6d9b52643ab0d14eebe02bf">setExternalStateVariable</a> (Context &amp;ctx, std::string_view name, std::shared_ptr&lt; const <a class="el" href="structmfem__mgis_1_1_abstract_q_p_evaluator.html">AbstractQPEvaluator</a> &gt; e, const TimeStepStage ts) noexcept override</td></tr>
 <tr class="memdesc:ac88bc743b6d9b52643ab0d14eebe02bf"><td class="mdescLeft">&#160;</td><td class="mdescRight">set the value of an external state variable  <br /></td></tr>
+<tr class="memitem:a818228af15820413f6bb3bfdccd751c2" id="r_a818228af15820413f6bb3bfdccd751c2"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a818228af15820413f6bb3bfdccd751c2">canComputeReferenceElementaryResidualNorm</a> () const noexcept override</td></tr>
+<tr class="memdesc:a818228af15820413f6bb3bfdccd751c2"><td class="mdescLeft">&#160;</td><td class="mdescRight">return whether the behaviour integrator is able to compute the reference elementary residual norm  <br /></td></tr>
+<tr class="memitem:a91d4bfdda66c0cfbf2101ed45e6a945e" id="r_a91d4bfdda66c0cfbf2101ed45e6a945e"><td class="memItemLeft" align="right" valign="top">std::optional&lt; <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a91d4bfdda66c0cfbf2101ed45e6a945e">computeReferenceElementaryResidualNorm</a> (Context &amp;ctx, const mfem::FiniteElement &amp;e, mfem::ElementTransformation &amp;tr) noexcept override</td></tr>
+<tr class="memdesc:a91d4bfdda66c0cfbf2101ed45e6a945e"><td class="mdescLeft">&#160;</td><td class="mdescRight">compute the contribution of the behaviour integrator to the reference elementary residual norm associated with the given element  <br /></td></tr>
 <tr class="memitem:ae224f5fe739d2c9ed1a703d6f4ba0a29" id="r_ae224f5fe739d2c9ed1a703d6f4ba0a29"><td class="memItemLeft" align="right" valign="top"><a id="ae224f5fe739d2c9ed1a703d6f4ba0a29" name="ae224f5fe739d2c9ed1a703d6f4ba0a29"></a>
 &#160;</td><td class="memItemRight" valign="bottom"><b>~BehaviourIntegratorBase</b> () override</td></tr>
 <tr class="memdesc:ae224f5fe739d2c9ed1a703d6f4ba0a29"><td class="mdescLeft">&#160;</td><td class="mdescRight">destructor <br /></td></tr>
@@ -307,6 +311,11 @@ std::vector&lt; <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a6
 std::array&lt; <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a>, 9u &gt;(*&#160;</td><td class="memItemRight" valign="bottom"><b>get_rotation_fct_ptr</b> )(const <a class="el" href="namespacemfem__mgis.html#acfea354bd1f9bc22dcb6ecf2c3cc25f5">RotationMatrix2D</a> &amp;, const <a class="el" href="namespacemfem__mgis.html#a384dd23781bf1e54c1e869936b27f32a">RotationMatrix3D</a> &amp;, const <a class="el" href="namespacemfem__mgis.html#affd82860eb5258cfcec20de1083b1495">size_type</a>)</td></tr>
 <tr class="memdesc:a47b4269c24c3dd7b512d87c72a10f8f6 inherit pro_attribs_structmfem__mgis_1_1_material"><td class="mdescLeft">&#160;</td><td class="mdescRight">pointer to a function returning the rotation matrix <br /></td></tr>
 </table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-friends" class="groupheader"><a id="friends" name="friends"></a>
+Friends</h2></td></tr>
+<tr class="memitem:a08d0f22f270102538019e8e10631d765" id="r_a08d0f22f270102538019e8e10631d765"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a08d0f22f270102538019e8e10631d765">setReferenceThermodynamicForceAmplitudes</a> (Context &amp;ctx, const std::optional&lt; std::map&lt; std::string, <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a> &gt; &gt; &amp;amplitudes, const std::unique_ptr&lt; <a class="el" href="structmfem__mgis_1_1_abstract_behaviour_integrator.html">AbstractBehaviourIntegrator</a> &gt; &amp;bi) noexcept</td></tr>
+<tr class="memdesc:a08d0f22f270102538019e8e10631d765"><td class="mdescLeft">&#160;</td><td class="mdescRight">set the reference thermodynamic force amplitudes of the given behaviour integrator if they are set  <br /></td></tr>
+</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-inherited" class="groupheader"><a id="inherited" name="inherited"></a>
 Additional Inherited Members</h2></td></tr>
 <tr class="inherit_header pub_types_structmfem__mgis_1_1_material"><td colspan="2" onclick="javascript:dynsection.toggleInherit('pub_types_structmfem__mgis_1_1_material')"><span class="dynarrow"><span class="arrowhead closed"></span></span>Public Types inherited from <a class="el" href="structmfem__mgis_1_1_material.html">mfem_mgis::Material</a></td></tr>
@@ -361,6 +370,37 @@ using&#160;</td><td class="memItemRight" valign="bottom"><b>StateSelection</b> =
 </div>
 </div>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
+<a id="a818228af15820413f6bb3bfdccd751c2" name="a818228af15820413f6bb3bfdccd751c2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a818228af15820413f6bb3bfdccd751c2">&#9670;&#160;</a></span>canComputeReferenceElementaryResidualNorm()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool mfem_mgis::BehaviourIntegratorBase::canComputeReferenceElementaryResidualNorm </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>return whether the behaviour integrator is able to compute the reference elementary residual norm </p>
+<p>The reference elementary residual norm associated with an element is used by the <span class="tt"><a class="el" href="structmfem__mgis_1_1_elementary_residual_convergence_criterion.html" title="convergence criterion based on the element-wise norm of the residual">ElementaryResidualConvergenceCriterion</a></span> to check that the residual is small enough in every element of the mesh. A behaviour integrator is able to compute it if the <span class="tt">ReferenceThermodynamicForceAmplitude</span> parameter has been set.</p>
+<dl class="section return"><dt>Returns</dt><dd>true if the computation is supported </dd></dl>
+
+<p>Implements <a class="el" href="structmfem__mgis_1_1_abstract_behaviour_integrator.html#ac8cade769267df6790314ad13a26be2e">mfem_mgis::AbstractBehaviourIntegrator</a>.</p>
+
+</div>
+</div>
 <a id="aba0b1465d46621887395b3ad83b52380" name="aba0b1465d46621887395b3ad83b52380"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aba0b1465d46621887395b3ad83b52380">&#9670;&#160;</a></span>checkBehaviourSymmetry()</h2>
 
@@ -542,6 +582,55 @@ using&#160;</td><td class="memItemRight" valign="bottom"><b>StateSelection</b> =
 <dl class="section note"><dt>Note</dt><dd>this method is the counterpart of the <span class="tt"><a class="el" href="#ad3203e337cec510ccf427c1c8da724f0" title="method called at the beginning of each resolution">setup</a></span> method and is meant to release any memory allocated by this method. </dd></dl>
 
 <p>Implements <a class="el" href="structmfem__mgis_1_1_abstract_behaviour_integrator.html#af994e72875c3ac157fd1bd5420ab5be6">mfem_mgis::AbstractBehaviourIntegrator</a>.</p>
+
+</div>
+</div>
+<a id="a91d4bfdda66c0cfbf2101ed45e6a945e" name="a91d4bfdda66c0cfbf2101ed45e6a945e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a91d4bfdda66c0cfbf2101ed45e6a945e">&#9670;&#160;</a></span>computeReferenceElementaryResidualNorm()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::optional&lt; <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a> &gt; mfem_mgis::BehaviourIntegratorBase::computeReferenceElementaryResidualNorm </td>
+          <td>(</td>
+          <td class="paramtype">Context &amp;</td>          <td class="paramname"><span class="paramname"><em>ctx</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const mfem::FiniteElement &amp;</td>          <td class="paramname"><span class="paramname"><em>e</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">mfem::ElementTransformation &amp;</td>          <td class="paramname"><span class="paramname"><em>tr</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>compute the contribution of the behaviour integrator to the reference elementary residual norm associated with the given element </p>
+<p>For each component of the thermodynamic forces, a reference load family is defined, where the component is equal to the reference thermodynamic force amplitude and the others are set to zero at the integration points of the element. The norm of the inner forces generated by each family member is computed and the norms are summed.</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">ctx</td><td>execution context </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">e</td><td>finite element </td></tr>
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">tr</td><td>finite element transformation </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>the contribution to the reference elementary residual norm if the computation is supported, an empty optional otherwise</dd></dl>
+<dl class="section note"><dt>Note</dt><dd>this method is meant to be called only if <span class="tt"><a class="el" href="#a818228af15820413f6bb3bfdccd751c2" title="return whether the behaviour integrator is able to compute the reference elementary residual norm">canComputeReferenceElementaryResidualNorm</a></span> returns true. </dd></dl>
+
+<p>Implements <a class="el" href="structmfem__mgis_1_1_abstract_behaviour_integrator.html#a9b6b70d98de612796f617357a0dfc562">mfem_mgis::AbstractBehaviourIntegrator</a>.</p>
 
 </div>
 </div>
@@ -1198,6 +1287,53 @@ using&#160;</td><td class="memItemRight" valign="bottom"><b>StateSelection</b> =
 <p>The values of the internal state variables at the end of the time step are copied on the values of the internal state variables at beginning of the time step. </p>
 
 <p>Implements <a class="el" href="structmfem__mgis_1_1_abstract_behaviour_integrator.html#a85dec44e1d17fb35f4ba9401ea3cd71b">mfem_mgis::AbstractBehaviourIntegrator</a>.</p>
+
+</div>
+</div>
+<a name="doc-related-members" id="doc-related-members"></a><h2 id="header-doc-related-members" class="groupheader">Friends And Related Symbol Documentation</h2>
+<a id="a08d0f22f270102538019e8e10631d765" name="a08d0f22f270102538019e8e10631d765"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a08d0f22f270102538019e8e10631d765">&#9670;&#160;</a></span>setReferenceThermodynamicForceAmplitudes</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool setReferenceThermodynamicForceAmplitudes </td>
+          <td>(</td>
+          <td class="paramtype">Context &amp;</td>          <td class="paramname"><span class="paramname"><em>ctx</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::optional&lt; std::map&lt; std::string, <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a> &gt; &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>amplitudes</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::unique_ptr&lt; <a class="el" href="structmfem__mgis_1_1_abstract_behaviour_integrator.html">AbstractBehaviourIntegrator</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>bi</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel friend">friend</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>set the reference thermodynamic force amplitudes of the given behaviour integrator if they are set </p>
+<p>This function is a friend of <span class="tt"><a class="el" href="structmfem__mgis_1_1_behaviour_integrator_base.html" title="base class for behaviour integrators based on MFront">BehaviourIntegratorBase</a></span> because it is the only client of <span class="tt">setReferenceThermodynamicForceAmplitudes</span>, which is not part of the public interface defined by <span class="tt"><a class="el" href="structmfem__mgis_1_1_abstract_behaviour_integrator.html" title="abstract class for all behaviour integrators">AbstractBehaviourIntegrator</a></span>.</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">ctx</td><td>execution context </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">amplitudes</td><td>reference thermodynamic force amplitudes </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">bi</td><td>behaviour integrator </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>true on success </dd></dl>
 
 </div>
 </div>

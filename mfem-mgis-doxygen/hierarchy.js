@@ -138,6 +138,13 @@ var hierarchy =
         [ "mfem_mgis::ComputeResultantForceOnBoundary< true >", "structmfem__mgis_1_1_compute_resultant_force_on_boundary_3_01true_01_4.html", null ]
       ] ]
     ] ],
+    [ "mfem_mgis::AbstractNonLinearSolverConvergenceCriterion", "structmfem__mgis_1_1_abstract_non_linear_solver_convergence_criterion.html", [
+      [ "mfem_mgis::ElementaryResidualConvergenceCriterion", "structmfem__mgis_1_1_elementary_residual_convergence_criterion.html", null ],
+      [ "mfem_mgis::L2ConvergenceCriterion", "structmfem__mgis_1_1_l2_convergence_criterion.html", null ]
+    ] ],
+    [ "mfem_mgis::AbstractNonLinearSolverConvergenceCriterionGenerator", "structmfem__mgis_1_1_abstract_non_linear_solver_convergence_criterion_generator.html", [
+      [ "mfem_mgis::StandardNonLinearSolverConvergenceCriterionGenerator< CriterionType >", "structmfem__mgis_1_1_standard_non_linear_solver_convergence_criterion_generator.html", null ]
+    ] ],
     [ "mfem_mgis::AbstractNonLinearSolverGenerator", "structmfem__mgis_1_1_abstract_non_linear_solver_generator.html", [
       [ "mfem_mgis::StandardNonLinearSolverGenerator< SolverType >", "structmfem__mgis_1_1_standard_non_linear_solver_generator.html", null ]
     ] ],
@@ -276,6 +283,7 @@ var hierarchy =
       [ "mfem_mgis::MultiMaterialNonLinearIntegrator", "structmfem__mgis_1_1_multi_material_non_linear_integrator.html", null ]
     ] ],
     [ "mfem_mgis::NonLinearResolutionOutput", "structmfem__mgis_1_1_non_linear_resolution_output.html", null ],
+    [ "mfem_mgis::NonLinearSolverConvergenceCriterionFactory", "structmfem__mgis_1_1_non_linear_solver_convergence_criterion_factory.html", null ],
     [ "mfem_mgis::NonLinearSolverFactory", "structmfem__mgis_1_1_non_linear_solver_factory.html", null ],
     [ "mfem_mgis::ParametersValidator", "structmfem__mgis_1_1_parameters_validator.html", null ],
     [ "ParameterVariant", null, [

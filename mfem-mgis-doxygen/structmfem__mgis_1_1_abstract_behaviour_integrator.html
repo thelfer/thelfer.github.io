@@ -190,6 +190,10 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a472117e169290c7c948f8979bc23d90f"><td class="mdescLeft">&#160;</td><td class="mdescRight">set the value of a material property  <br /></td></tr>
 <tr class="memitem:a0b26c116276ac63096113c73cd25938e" id="r_a0b26c116276ac63096113c73cd25938e"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0b26c116276ac63096113c73cd25938e">setExternalStateVariable</a> (Context &amp;ctx, std::string_view name, std::shared_ptr&lt; const <a class="el" href="structmfem__mgis_1_1_abstract_q_p_evaluator.html">AbstractQPEvaluator</a> &gt; e, const TimeStepStage ts) noexcept=0</td></tr>
 <tr class="memdesc:a0b26c116276ac63096113c73cd25938e"><td class="mdescLeft">&#160;</td><td class="mdescRight">set the value of an external state variable  <br /></td></tr>
+<tr class="memitem:ac8cade769267df6790314ad13a26be2e" id="r_ac8cade769267df6790314ad13a26be2e"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac8cade769267df6790314ad13a26be2e">canComputeReferenceElementaryResidualNorm</a> () const noexcept=0</td></tr>
+<tr class="memdesc:ac8cade769267df6790314ad13a26be2e"><td class="mdescLeft">&#160;</td><td class="mdescRight">return whether the behaviour integrator is able to compute the reference elementary residual norm  <br /></td></tr>
+<tr class="memitem:a9b6b70d98de612796f617357a0dfc562" id="r_a9b6b70d98de612796f617357a0dfc562"><td class="memItemLeft" align="right" valign="top">virtual std::optional&lt; <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9b6b70d98de612796f617357a0dfc562">computeReferenceElementaryResidualNorm</a> (Context &amp;ctx, const mfem::FiniteElement &amp;e, mfem::ElementTransformation &amp;tr) noexcept=0</td></tr>
+<tr class="memdesc:a9b6b70d98de612796f617357a0dfc562"><td class="mdescLeft">&#160;</td><td class="mdescRight">compute the contribution of the behaviour integrator to the reference elementary residual norm associated with the given element  <br /></td></tr>
 <tr class="memitem:a274b054f3497d8bc2cf5c703958964ec" id="r_a274b054f3497d8bc2cf5c703958964ec"><td class="memItemLeft" align="right" valign="top"><a id="a274b054f3497d8bc2cf5c703958964ec" name="a274b054f3497d8bc2cf5c703958964ec"></a>
 virtual&#160;</td><td class="memItemRight" valign="bottom"><b>~AbstractBehaviourIntegrator</b> ()</td></tr>
 <tr class="memdesc:a274b054f3497d8bc2cf5c703958964ec"><td class="mdescLeft">&#160;</td><td class="mdescRight">destructor <br /></td></tr>
@@ -203,6 +207,37 @@ virtual&#160;</td><td class="memItemRight" valign="bottom"><b>~AbstractBehaviour
 <li>compute the stiffness matrix (see the <span class="tt"><a class="el" href="#af29025b409a35f1864639a136472d76f" title="compute the contribution of the given element to the jacobian">updateJacobian</a></span> method). </li>
 </ul>
 </div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
+<a id="ac8cade769267df6790314ad13a26be2e" name="ac8cade769267df6790314ad13a26be2e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac8cade769267df6790314ad13a26be2e">&#9670;&#160;</a></span>canComputeReferenceElementaryResidualNorm()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool mfem_mgis::AbstractBehaviourIntegrator::canComputeReferenceElementaryResidualNorm </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel pure-virtual">pure virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>return whether the behaviour integrator is able to compute the reference elementary residual norm </p>
+<p>The reference elementary residual norm associated with an element is used by the <span class="tt"><a class="el" href="structmfem__mgis_1_1_elementary_residual_convergence_criterion.html" title="convergence criterion based on the element-wise norm of the residual">ElementaryResidualConvergenceCriterion</a></span> to check that the residual is small enough in every element of the mesh. A behaviour integrator is able to compute it if the <span class="tt">ReferenceThermodynamicForceAmplitude</span> parameter has been set.</p>
+<dl class="section return"><dt>Returns</dt><dd>true if the computation is supported </dd></dl>
+
+<p>Implemented in <a class="el" href="structmfem__mgis_1_1_behaviour_integrator_base.html#a818228af15820413f6bb3bfdccd751c2">mfem_mgis::BehaviourIntegratorBase</a>.</p>
+
+</div>
+</div>
 <a id="af994e72875c3ac157fd1bd5420ab5be6" name="af994e72875c3ac157fd1bd5420ab5be6"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#af994e72875c3ac157fd1bd5420ab5be6">&#9670;&#160;</a></span>cleanup()</h2>
 
@@ -283,6 +318,55 @@ virtual&#160;</td><td class="memItemRight" valign="bottom"><b>~AbstractBehaviour
 </dl>
 
 <p>Implemented in <a class="el" href="structmfem__mgis_1_1_bidimensional_micromorphic_damage_behaviour_integrator.html#ac294d1b751563a2802a8d93613bbaf66">mfem_mgis::BidimensionalMicromorphicDamageBehaviourIntegrator</a>, <a class="el" href="structmfem__mgis_1_1_f_bar_isotropic_plane_strain_behaviour_integrator.html#aeccb43bae292ea2e35d662eaf034f99f">mfem_mgis::FBarIsotropicPlaneStrainBehaviourIntegrator</a>, <a class="el" href="structmfem__mgis_1_1_f_bar_isotropic_tridimensional_behaviour_integrator.html#a7543fab1b46e12bc28040e628afd6e25">mfem_mgis::FBarIsotropicTridimensionalBehaviourIntegrator</a>, <a class="el" href="structmfem__mgis_1_1_f_bar_orthotropic_plane_strain_behaviour_integrator.html#a453439b4cb9ccfdbf90d30c8bff54b72">mfem_mgis::FBarOrthotropicPlaneStrainBehaviourIntegrator</a>, <a class="el" href="structmfem__mgis_1_1_f_bar_orthotropic_tridimensional_behaviour_integrator.html#a3c6ff14e154cc2b5c54f9694665ec103">mfem_mgis::FBarOrthotropicTridimensionalBehaviourIntegrator</a>, <a class="el" href="structmfem__mgis_1_1_isotropic_plane_strain_standard_finite_strain_mechanics_behaviour_integrator.html#a7e3f2b5faffb183e375cd609935f6f08">mfem_mgis::IsotropicPlaneStrainStandardFiniteStrainMechanicsBehaviourIntegrator</a>, <a class="el" href="structmfem__mgis_1_1_isotropic_plane_strain_standard_small_strain_mechanics_behaviour_integrator.html#a2ae445b889e513668b5a8b2d2224506b">mfem_mgis::IsotropicPlaneStrainStandardSmallStrainMechanicsBehaviourIntegrator</a>, <a class="el" href="structmfem__mgis_1_1_isotropic_plane_strain_stationary_non_linear_heat_transfer_behaviour_integrator.html#a590a86b5fb896ef5c48dd431931dae34">mfem_mgis::IsotropicPlaneStrainStationaryNonLinearHeatTransferBehaviourIntegrator</a>, <a class="el" href="structmfem__mgis_1_1_isotropic_plane_stress_standard_finite_strain_mechanics_behaviour_integrator.html#a55c54fad76d414126a63508fb5414864">mfem_mgis::IsotropicPlaneStressStandardFiniteStrainMechanicsBehaviourIntegrator</a>, <a class="el" href="structmfem__mgis_1_1_isotropic_plane_stress_standard_small_strain_mechanics_behaviour_integrator.html#a2a0ff37f153b52e9557385470fea762d">mfem_mgis::IsotropicPlaneStressStandardSmallStrainMechanicsBehaviourIntegrator</a>, <a class="el" href="structmfem__mgis_1_1_isotropic_plane_stress_stationary_non_linear_heat_transfer_behaviour_integrator.html#a5914e32a2d5e0bcc6e3b38bc8e302115">mfem_mgis::IsotropicPlaneStressStationaryNonLinearHeatTransferBehaviourIntegrator</a>, <a class="el" href="structmfem__mgis_1_1_isotropic_tridimensional_standard_finite_strain_mechanics_behaviour_integrator.html#a86383ca340187f26bfccc3644532f76e">mfem_mgis::IsotropicTridimensionalStandardFiniteStrainMechanicsBehaviourIntegrator</a>, <a class="el" href="structmfem__mgis_1_1_isotropic_tridimensional_standard_small_strain_mechanics_behaviour_integrator.html#aeb1585bc774e81d21bb55b0e868a701c">mfem_mgis::IsotropicTridimensionalStandardSmallStrainMechanicsBehaviourIntegrator</a>, <a class="el" href="structmfem__mgis_1_1_isotropic_tridimensional_stationary_non_linear_heat_transfer_behaviour_integrator.html#a122b60c074ef1bd3d716b5905d743593">mfem_mgis::IsotropicTridimensionalStationaryNonLinearHeatTransferBehaviourIntegrator</a>, <a class="el" href="structmfem__mgis_1_1_orthotropic_bidimensional_micromorphic_damage_behaviour_integrator.html#a4177baea824ce42da254e67fbdfee5e2">mfem_mgis::OrthotropicBidimensionalMicromorphicDamageBehaviourIntegrator</a>, <a class="el" href="structmfem__mgis_1_1_orthotropic_plane_strain_standard_finite_strain_mechanics_behaviour_integrator.html#a80d6d815f1f80acc939d5132fddbf0c9">mfem_mgis::OrthotropicPlaneStrainStandardFiniteStrainMechanicsBehaviourIntegrator</a>, <a class="el" href="structmfem__mgis_1_1_orthotropic_plane_strain_standard_small_strain_mechanics_behaviour_integrator.html#af5ffd469b08ec631d1c02997c50fb14c">mfem_mgis::OrthotropicPlaneStrainStandardSmallStrainMechanicsBehaviourIntegrator</a>, <a class="el" href="structmfem__mgis_1_1_orthotropic_plane_strain_stationary_non_linear_heat_transfer_behaviour_integrator.html#a113e2d582e27241c5f2ebb05ee6c3439">mfem_mgis::OrthotropicPlaneStrainStationaryNonLinearHeatTransferBehaviourIntegrator</a>, <a class="el" href="structmfem__mgis_1_1_orthotropic_plane_stress_standard_finite_strain_mechanics_behaviour_integrator.html#adee7d111b8ab0245e27e05ce97b067c5">mfem_mgis::OrthotropicPlaneStressStandardFiniteStrainMechanicsBehaviourIntegrator</a>, <a class="el" href="structmfem__mgis_1_1_orthotropic_plane_stress_standard_small_strain_mechanics_behaviour_integrator.html#a6e0f5889e013e0a99cd40dc74ebbcbd3">mfem_mgis::OrthotropicPlaneStressStandardSmallStrainMechanicsBehaviourIntegrator</a>, <a class="el" href="structmfem__mgis_1_1_orthotropic_plane_stress_stationary_non_linear_heat_transfer_behaviour_integrator.html#a971e25419ef2773c01f9102d646d3136">mfem_mgis::OrthotropicPlaneStressStationaryNonLinearHeatTransferBehaviourIntegrator</a>, <a class="el" href="structmfem__mgis_1_1_orthotropic_tridimensional_standard_finite_strain_mechanics_behaviour_integrator.html#a46e8c81e928aff892161b5739ccb8b36">mfem_mgis::OrthotropicTridimensionalStandardFiniteStrainMechanicsBehaviourIntegrator</a>, <a class="el" href="structmfem__mgis_1_1_orthotropic_tridimensional_standard_small_strain_mechanics_behaviour_integrator.html#afacb38ce7b42b8ca97c4fbddfa061a90">mfem_mgis::OrthotropicTridimensionalStandardSmallStrainMechanicsBehaviourIntegrator</a>, <a class="el" href="structmfem__mgis_1_1_orthotropic_tridimensional_stationary_non_linear_heat_transfer_behaviour_integrator.html#ab14186ee10ab5d53613b583a6501c21b">mfem_mgis::OrthotropicTridimensionalStationaryNonLinearHeatTransferBehaviourIntegrator</a>, <a class="el" href="structmfem__mgis_1_1_transient_heat_transfer_behaviour_integrator.html#a770f38500fd7a5db06514274a2c75011">mfem_mgis::TransientHeatTransferBehaviourIntegrator</a>, and <a class="el" href="structmfem__mgis_1_1_tridimensional_micromorphic_damage_behaviour_integrator.html#a32d339992ab865e469c944d9912b2024">mfem_mgis::TridimensionalMicromorphicDamageBehaviourIntegrator</a>.</p>
+
+</div>
+</div>
+<a id="a9b6b70d98de612796f617357a0dfc562" name="a9b6b70d98de612796f617357a0dfc562"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9b6b70d98de612796f617357a0dfc562">&#9670;&#160;</a></span>computeReferenceElementaryResidualNorm()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual std::optional&lt; <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a> &gt; mfem_mgis::AbstractBehaviourIntegrator::computeReferenceElementaryResidualNorm </td>
+          <td>(</td>
+          <td class="paramtype">Context &amp;</td>          <td class="paramname"><span class="paramname"><em>ctx</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const mfem::FiniteElement &amp;</td>          <td class="paramname"><span class="paramname"><em>e</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">mfem::ElementTransformation &amp;</td>          <td class="paramname"><span class="paramname"><em>tr</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel pure-virtual">pure virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>compute the contribution of the behaviour integrator to the reference elementary residual norm associated with the given element </p>
+<p>For each component of the thermodynamic forces, a reference load family is defined, where the component is equal to the reference thermodynamic force amplitude and the others are set to zero at the integration points of the element. The norm of the inner forces generated by each family member is computed and the norms are summed.</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">ctx</td><td>execution context </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">e</td><td>finite element </td></tr>
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">tr</td><td>finite element transformation </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>the contribution to the reference elementary residual norm if the computation is supported, an empty optional otherwise</dd></dl>
+<dl class="section note"><dt>Note</dt><dd>this method is meant to be called only if <span class="tt"><a class="el" href="#ac8cade769267df6790314ad13a26be2e" title="return whether the behaviour integrator is able to compute the reference elementary residual norm">canComputeReferenceElementaryResidualNorm</a></span> returns true. </dd></dl>
+
+<p>Implemented in <a class="el" href="structmfem__mgis_1_1_behaviour_integrator_base.html#a91d4bfdda66c0cfbf2101ed45e6a945e">mfem_mgis::BehaviourIntegratorBase</a>.</p>
 
 </div>
 </div>

@@ -129,6 +129,7 @@ Public Types</h2></td></tr>
 <tr class="memdesc:aee16a1b77a0b15c6ffcd0a97742fe964"><td class="mdescLeft">&#160;</td><td class="mdescRight">list of supported languages (including extensions) for which options may be defined <br /></td></tr>
 <tr class="memitem:a25603c90b948fcb4d728029d2f3fe0c8" id="r_a25603c90b948fcb4d728029d2f3fe0c8"><td class="memItemLeft" align="right" valign="top"><a id="a25603c90b948fcb4d728029d2f3fe0c8" name="a25603c90b948fcb4d728029d2f3fe0c8"></a>enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a25603c90b948fcb4d728029d2f3fe0c8">LanguageOptionCategory</a> { <b>PREPROCESSOR_FLAGS</b>
 , <b>COMPILATION_FLAGS</b>
+, <b>OPTIMISATION_FLAGS</b>
  }</td></tr>
 <tr class="memdesc:a25603c90b948fcb4d728029d2f3fe0c8"><td class="mdescLeft">&#160;</td><td class="mdescRight">list of option categories for the supported languages <br /></td></tr>
 <tr class="memitem:ae7ed210246a28b61e92e67d33a63f8f9" id="r_ae7ed210246a28b61e92e67d33a63f8f9"><td class="memItemLeft" align="right" valign="top"><a id="ae7ed210246a28b61e92e67d33a63f8f9" name="ae7ed210246a28b61e92e67d33a63f8f9"></a>enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae7ed210246a28b61e92e67d33a63f8f9">LinkerOptionCategory</a> { <b>LINKER_FLAGS</b>
@@ -850,11 +851,11 @@ the interface must be declared in the <span class="tt"><a class="el" href="struc
 <p>set the compiler for the given language </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramdir">[in]</td><td class="paramname">c</td><td>compiler </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">c</td><td>compiler. The blanks around it are ignored, and an empty compiler is rejected. </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section note"><dt>Note</dt><dd>an exception is thrown if the compiler is already set for the given language </dd></dl>
+<dl class="section note"><dt>Note</dt><dd>an exception is thrown if another compiler is already set for the given language </dd></dl>
 
 </div>
 </div>

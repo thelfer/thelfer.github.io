@@ -470,8 +470,17 @@ href="#scripts-to-define-environment-variables-for-tfel-to-work-properly"
 id="toc-scripts-to-define-environment-variables-for-tfel-to-work-properly"><span
 class="toc-section-number">7</span> Scripts to define environment
 variables for <code>TFEL</code> to work properly</a></li>
+<li><a href="#installing-using-pip" id="toc-installing-using-pip"><span
+class="toc-section-number">8</span> Installing using
+<code>pip</code></a>
+<ul>
+<li><a href="#using-the-headers-and-the-libraries-in-a-c-project"
+id="toc-using-the-headers-and-the-libraries-in-a-c-project"><span
+class="toc-section-number">8.1</span> Using the headers and the
+libraries in a <code>C++</code> project</a></li>
+</ul></li>
 <li><a href="#sec:QuickUbuntu" id="toc-sec:QuickUbuntu"><span
-class="toc-section-number">8</span> A Quick installation procedure on
+class="toc-section-number">9</span> A Quick installation procedure on
 <code>Ubuntu</code></a></li>
 </ul>
 </div>
@@ -537,7 +546,7 @@ for <code>TFEL</code> 3.x: the <code>MinGW</code> compiler packaged with
 <p>The creation of binary packages is detailed <a
 href="packages.html">here</a>.</p>
 <p>A quick way of installing <code>TFEL</code> on <code>Ubuntu</code>
-systems is given in Section 8.</p>
+systems is given in Section 9.</p>
 <p><code>TFEL</code> is known to work on standard architectures
 implemented by the Intel and AMD processors, either 32 or 64 bits. As no
 specific instructions relative to the underlying architecture are used
@@ -626,11 +635,17 @@ sources, and the compilers listed in the release notes:</p>
 <td style="text-align: center;"><code>gcc</code> 11 (<a
 href="https://github.com/thelfer/tfel/issues/918"><code>std::bit_cast</code></a>)</td>
 <td style="text-align: left;"><code>gcc</code> 11.4 to 15.1,
-<code>clang</code> 14 to 21, Intel 2024.2, <code>Visual Studio</code>
-2022 (17.4), <code>MinGW</code> 14.2</td>
+<code>clang</code> 14 and 17 to 21, Intel 2024.2,
+<code>Visual Studio</code> 2022 (17.4), <code>MinGW</code> 14.2</td>
 </tr>
 </tbody>
 </table>
+<p><code>clang</code> 16 cannot be used with <code>TFEL</code> 5.x: it
+rejects the constructors of the quantities and of the fixed-size arrays,
+or crashes on them, whereas <code>clang</code> 15 and 17 accept the same
+code. <code>clang</code> 14 and 15 require <code>TFEL</code> 5.0.2 or
+later. These versions are those of LLVM, not those of Apple
+<code>clang</code>.</p>
 <h2 data-number="1.2" id="third-party-libraries"><span
 class="header-section-number">1.2</span> Third party libraries</h2>
 <p><code>TFEL</code> has been designed to have no dependencies on
@@ -638,6 +653,12 @@ third-party libraries with the very exception of the <a
 href="https://github.com/pybind/pybind11">pybind11</a> library used to
 create optional bindings for the <a
 href="https://www.python.org/"><code>Python</code></a> language.</p>
+<p>The text user interface of <code>tfel-check</code> (enabled by the
+<code>--tui</code> option) optionally requires the <a
+href="https://www.gnu.org/software/ncurses/">ncurses</a> library. It is
+detected by <code>cmake</code>. When it is not available, or when the
+standard output is not a terminal, the <code>--tui</code> option of
+<code>tfel-check</code> is discarded.</p>
 <h2 data-number="1.3" id="third-party-tools"><span
 class="header-section-number">1.3</span> Third party tools</h2>
 <p>The best way to build the <code>TFEL</code> is to use the <a
@@ -714,8 +735,18 @@ use the <code>-Denable-python=ON</code> option.</li>
 href="https://www.python.org/"><code>Python</code></a> language, notably
 for the <code>MTest</code> tool, one may use the
 <code>-Denable-python-bindings=ON</code> option. This requires <a
-href="https://github.com/pybind/pybind11">pybind11</a> to be
-available.</li>
+href="https://github.com/pybind/pybind11">pybind11</a> to be available.
+Stubs (<code>.pyi</code> files) of the python modules are generated and
+installed if the <a
+href="https://github.com/pybind/pybind11-stubgen">pybind11-stubgen</a>
+tool is available. This behaviour can be turned off using the
+<code>-Denable-pybind11-stubgen=OFF</code> option.</li>
+<li>To enable the <code>arcane</code> configuration of the <a
+href="generic-parallel-material-property-interface.html"><code>generic-parallel</code>
+interface</a>, one may use the
+<code>-Dgeneric-parallel-configurations=arcane   -DArccore_ROOT=$ARCCOREPATH</code>
+option, where <code>$ARCCOREPATH</code> points to the installation
+directory of Arccore, the core component of the Arcane framework.</li>
 </ul>
 <p>Some default compiler settings are detected by <code>cmake</code>,
 depending on your system. To explicitly specify the compilers to be
@@ -913,8 +944,11 @@ after the installation: <code>TFELHOME</code>, <code>PATH</code>,
 installation directory:</p>
 <ul>
 <li><p><code>&lt;install_prefix&gt;/share/tfel/env/env.sh</code> for
-<code>UNIX</code> systems and the <code>bash</code> shell. This file
-shall be used as follows:</p>
+<code>UNIX</code> systems and the <code>bash</code> and <code>zsh</code>
+shells. This file is also installed when <code>TFEL</code> is built with
+a <code>MinGW</code> compiler, as in the <a
+href="https://www.msys2.org/"><code>MSYS2</code></a> environments. This
+file shall be used as follows:</p>
 <div class="sourceCode" id="cb4"><pre
 class="sourceCode sh"><code class="sourceCode bash"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="ex">$</span> source <span class="op">&lt;</span>install_prefix<span class="op">&gt;</span>/share/tfel/env/env.sh</span></code></pre></div></li>
 <li><p><code>&lt;install_prefix&gt;\share\tfel\env\env.ps1</code> for
@@ -934,8 +968,39 @@ class="sourceCode sh"><code class="sourceCode bash"><span id="cb6-1"><a href="#c
 system-wide (for instance in <code>/usr/local</code>) and that the
 <code>TFEL</code>’s binaries are not relocated.</p>
 </blockquote>
-<h1 data-number="8" id="sec:QuickUbuntu"><span
-class="header-section-number">8</span> A Quick installation procedure on
+<h1 data-number="8" id="installing-using-pip"><span
+class="header-section-number">8</span> Installing using
+<code>pip</code></h1>
+<p>The <code>tfel-mfront</code> wheel provides the <code>python</code>
+bindings, the executables, the headers and the libraries of
+<code>TFEL</code>:</p>
+<div class="sourceCode" id="cb7"><pre
+class="sourceCode bash"><code class="sourceCode bash"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="ex">$</span> pip install tfel-mfront</span></code></pre></div>
+<h2 data-number="8.1"
+id="using-the-headers-and-the-libraries-in-a-c-project"><span
+class="header-section-number">8.1</span> Using the headers and the
+libraries in a <code>C++</code> project</h2>
+<p>The headers and the libraries are installed in the <code>tfel</code>
+directory of the <code>python</code> package, whose paths are given by
+<code>tfel-config</code>. The libraries are not in the default search
+path of the dynamic loader, hence the <code>rpath</code> option
+below:</p>
+<div class="sourceCode" id="cb8"><pre
+class="sourceCode bash"><code class="sourceCode bash"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a><span class="ex">$</span> g++ <span class="at">-std</span><span class="op">=</span>c++20 <span class="va">$(</span><span class="ex">tfel-config</span> <span class="at">--includes</span><span class="va">)</span> main.cxx <span class="at">-o</span> main <span class="dt">\</span></span>
+<span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a>    <span class="va">$(</span><span class="ex">tfel-config</span> <span class="at">--libs</span> <span class="at">--material</span><span class="va">)</span> <span class="dt">\</span></span>
+<span id="cb8-3"><a href="#cb8-3" aria-hidden="true" tabindex="-1"></a>    <span class="at">-Wl,-rpath,</span><span class="va">$(</span><span class="ex">tfel-config</span> <span class="at">--library-path</span><span class="va">)</span></span></code></pre></div>
+<p>A <code>cmake</code> project uses the exported targets, as described
+in <a href="libraries_usage.html">this page</a>:</p>
+<div class="sourceCode" id="cb9"><pre
+class="sourceCode cmake"><code class="sourceCode cmake"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a><span class="kw">find_package</span>(TFELMaterial <span class="ot">REQUIRED</span>)</span>
+<span id="cb9-2"><a href="#cb9-2" aria-hidden="true" tabindex="-1"></a><span class="kw">add_executable</span>(<span class="bn">main</span> main.cxx)</span>
+<span id="cb9-3"><a href="#cb9-3" aria-hidden="true" tabindex="-1"></a><span class="kw">target_link_libraries</span>(<span class="bn">main</span> <span class="ot">PRIVATE</span> <span class="bn">tfel::TFELMaterial</span>)</span></code></pre></div>
+<p>The location of these targets is given by
+<code>tfel-config</code>:</p>
+<div class="sourceCode" id="cb10"><pre
+class="sourceCode bash"><code class="sourceCode bash"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a><span class="ex">$</span> cmake <span class="at">-S</span> . <span class="at">-B</span> build <span class="at">-DCMAKE_PREFIX_PATH</span><span class="op">=</span><span class="va">$(</span><span class="ex">tfel-config</span> <span class="at">--cmake-prefix-path</span><span class="va">)</span></span></code></pre></div>
+<h1 data-number="9" id="sec:QuickUbuntu"><span
+class="header-section-number">9</span> A Quick installation procedure on
 <code>Ubuntu</code></h1>
 <p>The following steps show a quick way of installing <code>TFEL</code>
 on <code>Ubuntu</code> systems. The configuration described in this
@@ -948,37 +1013,40 @@ project</a>, e.g. with <code>OpenGeoSys</code>, <code>FEniCS</code>,
 <code>python3</code> are installed, as well as the python module
 <code>numpy</code> and the <code>pybind11</code> library to build the
 <code>python</code> bindings. Those packages can be installed using:</p>
-<div class="sourceCode" id="cb7"><pre class="sourceCode sh"><code class="sourceCode bash"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="ex">$</span> sudo apt install python3 python3-numpy pybind11-dev cmake g++ gfortran</span></code></pre></div>
+<div class="sourceCode" id="cb11"><pre
+class="sourceCode sh"><code class="sourceCode bash"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a><span class="ex">$</span> sudo apt install python3 python3-numpy pybind11-dev cmake g++ gfortran</span></code></pre></div>
 <p>The next step is to get the <code>TFEL</code> source code:</p>
-<div class="sourceCode" id="cb8"><pre class="sourceCode sh"><code class="sourceCode bash"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a><span class="ex">$</span> cd <span class="op">&lt;</span>where_you_want_to_download_the_source<span class="op">&gt;</span></span>
-<span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a><span class="ex">$</span> mkdir <span class="at">-p</span> TFEL <span class="kw">&amp;&amp;</span> <span class="bu">cd</span> TFEL</span>
-<span id="cb8-3"><a href="#cb8-3" aria-hidden="true" tabindex="-1"></a><span class="ex">$</span> git clone https://github.com/thelfer/tfel.git</span></code></pre></div>
+<div class="sourceCode" id="cb12"><pre
+class="sourceCode sh"><code class="sourceCode bash"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a><span class="ex">$</span> cd <span class="op">&lt;</span>where_you_want_to_download_the_source<span class="op">&gt;</span></span>
+<span id="cb12-2"><a href="#cb12-2" aria-hidden="true" tabindex="-1"></a><span class="ex">$</span> mkdir <span class="at">-p</span> TFEL <span class="kw">&amp;&amp;</span> <span class="bu">cd</span> TFEL</span>
+<span id="cb12-3"><a href="#cb12-3" aria-hidden="true" tabindex="-1"></a><span class="ex">$</span> git clone https://github.com/thelfer/tfel.git</span></code></pre></div>
 <p>This will download the current development version of
 <code>TFEL</code>.</p>
 <p>Then we create a <code>build</code> directory and call
 <code>ccmake</code>.</p>
-<div class="sourceCode" id="cb9"><pre class="sourceCode sh"><code class="sourceCode bash"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a><span class="ex">$</span> mkdir build <span class="kw">&amp;&amp;</span> <span class="bu">cd</span> build</span>
-<span id="cb9-2"><a href="#cb9-2" aria-hidden="true" tabindex="-1"></a><span class="ex">$</span> ccmake ../tfel</span></code></pre></div>
+<div class="sourceCode" id="cb13"><pre
+class="sourceCode sh"><code class="sourceCode bash"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a><span class="ex">$</span> mkdir build <span class="kw">&amp;&amp;</span> <span class="bu">cd</span> build</span>
+<span id="cb13-2"><a href="#cb13-2" aria-hidden="true" tabindex="-1"></a><span class="ex">$</span> ccmake ../tfel</span></code></pre></div>
 <p><code>ccmake</code> allows you to select various options. In this
 tutorial, we choose the following options:</p>
-<div class="sourceCode" id="cb10"><pre
-class="sourceCode sh"><code class="sourceCode bash"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a>  <span class="ex">CMAKE_INSTALL_PREFIX</span>    ~/.local</span>
-<span id="cb10-2"><a href="#cb10-2" aria-hidden="true" tabindex="-1"></a>  <span class="ex">TFEL_APPEND_VERSION</span>           ON</span>
-<span id="cb10-3"><a href="#cb10-3" aria-hidden="true" tabindex="-1"></a>  <span class="ex">enable-numpy-support</span>          ON</span>
-<span id="cb10-4"><a href="#cb10-4" aria-hidden="true" tabindex="-1"></a>  <span class="ex">enable-python</span>                 ON</span>
-<span id="cb10-5"><a href="#cb10-5" aria-hidden="true" tabindex="-1"></a>  <span class="ex">enable-python-bindings</span>        ON</span></code></pre></div>
+<div class="sourceCode" id="cb14"><pre
+class="sourceCode sh"><code class="sourceCode bash"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a>  <span class="ex">CMAKE_INSTALL_PREFIX</span>    ~/.local</span>
+<span id="cb14-2"><a href="#cb14-2" aria-hidden="true" tabindex="-1"></a>  <span class="ex">TFEL_APPEND_VERSION</span>           ON</span>
+<span id="cb14-3"><a href="#cb14-3" aria-hidden="true" tabindex="-1"></a>  <span class="ex">enable-numpy-support</span>          ON</span>
+<span id="cb14-4"><a href="#cb14-4" aria-hidden="true" tabindex="-1"></a>  <span class="ex">enable-python</span>                 ON</span>
+<span id="cb14-5"><a href="#cb14-5" aria-hidden="true" tabindex="-1"></a>  <span class="ex">enable-python-bindings</span>        ON</span></code></pre></div>
 <p>The <code>TFEL_APPEND_VERSION</code> option allows you to install
 different versions of <code>TFEL</code> at the same location.</p>
 <p>Then configure twice <code>[c]</code>,<code>[c]</code> and generate
 <code>[g]</code>. Once done, just type:</p>
-<div class="sourceCode" id="cb11"><pre
-class="sourceCode sh"><code class="sourceCode bash"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a><span class="ex">$</span> make</span>
-<span id="cb11-2"><a href="#cb11-2" aria-hidden="true" tabindex="-1"></a><span class="ex">$</span> make install</span></code></pre></div>
+<div class="sourceCode" id="cb15"><pre
+class="sourceCode sh"><code class="sourceCode bash"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a><span class="ex">$</span> make</span>
+<span id="cb15-2"><a href="#cb15-2" aria-hidden="true" tabindex="-1"></a><span class="ex">$</span> make install</span></code></pre></div>
 <p>Finally, add the paths in your local <code>.bashrc</code> file:</p>
-<div class="sourceCode" id="cb12"><pre
-class="sourceCode sh"><code class="sourceCode bash"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a><span class="bu">export</span> <span class="va">PATH</span><span class="op">=</span><span class="va">$PATH</span>:~/.local/bin</span>
-<span id="cb12-2"><a href="#cb12-2" aria-hidden="true" tabindex="-1"></a><span class="bu">export</span> <span class="va">LD_LIBRARY_PATH</span><span class="op">=</span><span class="va">${LD_LIBRARY_PATH}</span>:~/.local/lib</span>
-<span id="cb12-3"><a href="#cb12-3" aria-hidden="true" tabindex="-1"></a><span class="bu">export</span> <span class="va">PYTHONPATH</span><span class="op">=</span><span class="va">${PYTHONPATH}</span>:~/.local/lib/python3.8/site-packages</span></code></pre></div>
+<div class="sourceCode" id="cb16"><pre
+class="sourceCode sh"><code class="sourceCode bash"><span id="cb16-1"><a href="#cb16-1" aria-hidden="true" tabindex="-1"></a><span class="bu">export</span> <span class="va">PATH</span><span class="op">=</span><span class="va">$PATH</span>:~/.local/bin</span>
+<span id="cb16-2"><a href="#cb16-2" aria-hidden="true" tabindex="-1"></a><span class="bu">export</span> <span class="va">LD_LIBRARY_PATH</span><span class="op">=</span><span class="va">${LD_LIBRARY_PATH}</span>:~/.local/lib</span>
+<span id="cb16-3"><a href="#cb16-3" aria-hidden="true" tabindex="-1"></a><span class="bu">export</span> <span class="va">PYTHONPATH</span><span class="op">=</span><span class="va">${PYTHONPATH}</span>:~/.local/lib/python3.8/site-packages</span></code></pre></div>
 <p>Now you can use the local <code>TFEL</code> binaries such as
 <code>mfront-X.Y.Z-dev</code> and <code>mtest-X.Y.Z-dev</code> or define
 some global alias names for them.</p>

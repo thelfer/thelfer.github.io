@@ -516,11 +516,22 @@ mode is declared in <code>MFront</code>, in the
 <code>CompatibilityMode</code> structure, as described in <a
 href="mfront-compatibility-modes.html#adding-a-new-compatibility-mode">this
 section</a>.</p>
+<p>An entity declared in a nested namespace of <code>tfel</code> follows
+the same convention within this namespace. For instance, the Powell dog
+leg solvers of the <code>TFEL/Math</code> library, such as
+<code>TinyPowellDogLegNewtonRaphsonSolver</code>, are declared in the
+<code>TFEL/Math/&lt;Name&gt;-5.2.0.hxx</code> and
+<code>TFEL/Math/&lt;Name&gt;-6.0.0.hxx</code> headers, in the
+<code>tfel::math::v5_2_0</code> and <code>tfel::math::v6_0_0</code>
+namespaces, and gathered by the <code>TFEL/Math/&lt;Name&gt;.hxx</code>
+header: <code>tfel::math::&lt;Name&gt;</code> refers to the solver of
+the mode of the current version and
+<code>tfel::math::future::&lt;Name&gt;</code> to the solver of the next
+major version.</p>
 <h2 id="example">Example</h2>
-<p>The <code>TFEL/PhysicalConstants</code> library, which is at the time
-of writing the only versioned library of <code>TFEL</code>, illustrates
-this convention. The value of the molar gas constant is accessed in four
-different ways:</p>
+<p>The <code>TFEL/PhysicalConstants</code> library, which is the first
+versioned library of <code>TFEL</code>, illustrates this convention. The
+value of the molar gas constant is accessed in four different ways:</p>
 <div class="sourceCode" id="cb1"><pre
 class="sourceCode cxx"><code class="sourceCode cpp"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="pp">#include </span><span class="im">&quot;TFEL/PhysicalConstants.hxx&quot;</span></span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a></span>
@@ -554,7 +565,7 @@ class="sourceCode python"><code class="sourceCode python"><span id="cb2-1"><a hr
 <span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a><span class="op">&gt;&gt;&gt;</span> tfel.v5_2_0.PhysicalConstants.R</span>
 <span id="cb2-5"><a href="#cb2-5" aria-hidden="true" tabindex="-1"></a><span class="fl">8.31446</span></span>
 <span id="cb2-6"><a href="#cb2-6" aria-hidden="true" tabindex="-1"></a><span class="op">&gt;&gt;&gt;</span> tfel.future.PhysicalConstants.R</span>
-<span id="cb2-7"><a href="#cb2-7" aria-hidden="true" tabindex="-1"></a><span class="fl">8.3144598</span></span></code></pre></div>
+<span id="cb2-7"><a href="#cb2-7" aria-hidden="true" tabindex="-1"></a><span class="fl">8.31446261815324</span></span></code></pre></div>
 <p><code>tfel.PhysicalConstants</code> gives the values of the current
 version, <code>tfel.v5_2_0.PhysicalConstants</code> those of the
 <code>5.2.0</code> compatibility mode and
@@ -574,11 +585,20 @@ change: the previous version keeps the names it has, whereas the new
 entity is defined in the header and in the namespace of the new mode, as
 described in <a href="#naming-convention">the previous section</a>. Both
 entities declare the same names, so that switching from a mode to
-another one does not require any other modification.</p></li>
+another one does not require any other modification. When an entity is
+versioned for the first time, its existing code is moved to the header
+and to the namespace of the mode of the current version, and its names
+are kept by using-declarations in the header gathering all the
+modes.</p></li>
 <li><p>Keep the names which do not mention a mode pointing to the entity
 of the mode of the current version of <code>TFEL</code> and those of the
 <code>tfel::future</code> namespace pointing to the entity of the next
-major version.</p></li>
+major version. In the versioned code, a free function of a mode is
+called by its qualified name, such as
+<code>tfel::math::v6_0_0::applyPowellDogLegAlgorithm</code>: otherwise,
+argument-dependent lookup may also find the function of another mode
+through the names which do not mention a mode, and the call is
+ambiguous.</p></li>
 <li><p>Install the new header in
 <code>include/CMakeLists.txt</code>:</p>
 <div class="sourceCode" id="cb3"><pre
@@ -613,12 +633,13 @@ single data file.</p>
 <li>The <code>Fortran</code> bindings are not versioned yet: they expose
 a single set of constants, which is that of the next major version.</li>
 <li>Compatibility modes only cover the entities which are versioned in
-this way at the time of writing, that is to say the physical constants.
-Extending them to other parts of the <code>TFEL</code> libraries raises
-no fundamental difficulty, as long as the versioned entities are
-<code>constexpr</code> entities or templates: the mechanism does not
-rely on a preprocessor definition, since the values are resolved when
-the generated code is compiled.</li>
+this way at the time of writing, that is to say the physical constants
+and the Powell dog leg solvers of <code>TFEL/Math</code>. Extending them
+to other parts of the <code>TFEL</code> libraries raises no fundamental
+difficulty, as long as the versioned entities are <code>constexpr</code>
+entities or templates: the mechanism does not rely on a preprocessor
+definition, since the values are resolved when the generated code is
+compiled.</li>
 </ul>
 <h1 id="see-also">See also</h1>
 <ul>

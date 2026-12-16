@@ -1677,7 +1677,7 @@ incompatible.</p>
 <p>Abritray non linear constraints can be used to:</p>
 <ul>
 <li>Impose a constant stress triaxiality.</li>
-<li>Impose a constant first Piola-Kirchoff stress in a creep test
+<li>Impose a constant first Piola-Kirchhoff stress in a creep test
 described in finite strain.</li>
 </ul>
 <h2 id="on-the-physical-meaning-of-a-constraint">On the physical meaning
@@ -1721,7 +1721,7 @@ of magnitude of the thermodynamic force.</li>
 class="sourceCode cpp"><code class="sourceCode cpp"><span id="cb56-1"><a href="#cb56-1" aria-hidden="true" tabindex="-1"></a><span class="co">// ensure that the loading is isochoric in 1D</span></span>
 <span id="cb56-2"><a href="#cb56-2" aria-hidden="true" tabindex="-1"></a><span class="er">@</span>NonLinearConstraint<span class="op">&lt;</span>Strain<span class="op">&gt;</span> <span class="ch">&#39;F</span><span class="er">RR*FTT*FZZ-1</span><span class="ch">&#39;</span><span class="op">;</span></span></code></pre></div>
 <div class="sourceCode" id="cb57"><pre
-class="sourceCode cpp"><code class="sourceCode cpp"><span id="cb57-1"><a href="#cb57-1" aria-hidden="true" tabindex="-1"></a><span class="co">// impose the first piola kirchoff stress</span></span>
+class="sourceCode cpp"><code class="sourceCode cpp"><span id="cb57-1"><a href="#cb57-1" aria-hidden="true" tabindex="-1"></a><span class="co">// impose the first piola kirchhoff stress</span></span>
 <span id="cb57-2"><a href="#cb57-2" aria-hidden="true" tabindex="-1"></a><span class="co">// in an uniaxial compression test</span></span>
 <span id="cb57-3"><a href="#cb57-3" aria-hidden="true" tabindex="-1"></a><span class="er">@</span>Real <span class="ch">&#39;P</span><span class="er">i0</span><span class="ch">&#39;</span> <span class="op">-</span><span class="fl">40e6</span><span class="op">;</span></span>
 <span id="cb57-4"><a href="#cb57-4" aria-hidden="true" tabindex="-1"></a><span class="er">@</span>NonLinearConstraint<span class="op">&lt;</span>Stress<span class="op">&gt;</span> <span class="ch">&#39;S</span><span class="er">XX*FYY*FZZ-Pi0</span><span class="ch">&#39;</span><span class="op">;</span></span>

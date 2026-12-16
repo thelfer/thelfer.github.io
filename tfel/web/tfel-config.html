@@ -367,20 +367,47 @@ of <code>cmake</code>:</p>
 or <code>sycl-default-icpx</code>,</li>
 <li><code>TFEL_ACPP_COMPILER</code>: <code>sycl-default-acpp</code> or
 <code>sycl-gpu-acpp</code>,</li>
-<li><code>TFEL_NVHPC_COMPILER</code>:
+<li><code>TFEL_NVHPC_COMPILER</code> and <code>TFEL_NVHPC_FLAGS</code>:
 <code>stlpar-parunseq-nvhpc-gpu</code>,</li>
-<li><code>TFEL_HIPCC_COMPILER</code>, <code>TFEL_HIPCC_FLAGS</code> and
-<code>TFEL_HIP_INCLUDE_DIR</code>: <code>hip-hipcc</code> or
+<li><code>TFEL_HIPCC_COMPILER</code>, <code>TFEL_HIPCC_FLAGS</code>,
+<code>TFEL_HIPCC_NVCC_FLAGS</code>, <code>TFEL_HIPCC_LINKER_FLAGS</code>
+and <code>TFEL_HIP_INCLUDE_DIR</code>: <code>hip-hipcc</code> or
 <code>hip-clang</code>,</li>
-<li><code>TFEL_NVCC_COMPILER</code>, <code>TFEL_CUDA_PATH</code> and
-<code>TFEL_CUDA_LIBRARY_DIR</code>: <code>cuda-nvcc</code>,
-<code>cuda-clang</code>, or <code>hip-hipcc</code> and
+<li><code>TFEL_NVCC_COMPILER</code>, <code>TFEL_NVCC_FLAGS</code>,
+<code>TFEL_CUDA_PATH</code>, <code>TFEL_CUDA_LIBRARY_DIR</code>,
+<code>TFEL_CLANG_CUDA_PATH</code>,
+<code>TFEL_CLANG_CUDA_LIBRARY_DIR</code> and
+<code>TFEL_CLANG_CUDA_FLAGS</code>: <code>cuda-nvcc</code>,
+<code>cuda-clang</code>, <code>hip-hipcc</code> and
 <code>hip-clang</code> on the NVIDIA platform (<code>HIP_PLATFORM</code>
-set to <code>nvidia</code>).</li>
+set to <code>nvidia</code>), or <code>arcane</code> with an Arccore
+built with <code>CUDA</code>, or with <code>HIP</code> on the NVIDIA
+platform,</li>
+<li><code>TFEL_ARCANE_CXX_COMPILER</code>,
+<code>TFEL_ARCANE_CXX_FLAGS</code> and
+<code>TFEL_ARCANE_LINKER_FLAGS</code>: <code>arcane</code>,</li>
+<li><code>TFEL_KOKKOS_CXX_COMPILER</code>,
+<code>TFEL_KOKKOS_CXX_FLAGS</code> and
+<code>TFEL_KOKKOS_LINKER_FLAGS</code>: <code>kokkos</code>,</li>
+<li><code>TFEL_TBB_GXX_CXX_FLAGS</code> and
+<code>TFEL_TBB_GXX_LINKER_FLAGS</code>:
+<code>stlpar-parunseq-gcc</code>,</li>
+<li><code>TFEL_TBB_CLANGXX_CXX_FLAGS</code> and
+<code>TFEL_TBB_CLANGXX_LINKER_FLAGS</code>:
+<code>stlpar-parunseq-clang</code>,</li>
+<li><code>TFEL_TBB_ICPX_CXX_FLAGS</code> and
+<code>TFEL_TBB_ICPX_LINKER_FLAGS</code>:
+<code>stlpar-parunseq-icpx</code>.</li>
 </ul>
 <p>Without such a configuration, these keys are not substituted, and the
 variables <code>TFEL_xxx_COMPILER</code> passed to <code>cmake</code>
 are not used.</p>
+<p>In the descriptions below, the <code>C++</code> compiler of
+<code>TFEL</code>, or its main compiler, is the compiler which builds
+<code>TFEL</code>. Its recorded path is given by the
+<code>TFEL_CXX_COMPILER</code> variable of <code>cmake</code> (by
+default, <code>CMAKE_CXX_COMPILER</code>): this path must point to that
+compiler.</p>
 <h3 id="general-substitutions">General substitutions</h3>
 <ul>
 <li><code>TFEL_CXX_STANDARD</code>: the <code>C++</code> standard used
@@ -441,6 +468,13 @@ invocation of <code>cmake</code>,</li>
 <li>by searching <code>nvc++</code> using <code>cmake</code>’s
 <code>find_program</code> function.</li>
 </ol></li>
+<li><p><code>TFEL_NVHPC_FLAGS</code>: flag of <code>nvc++</code> for the
+GPU architectures of the <code>stlpar-parunseq-nvhpc-gpu</code>
+configuration (for instance <code>-gpu=cc90,cc120</code>), given by the
+<code>CMAKE_CUDA_ARCHITECTURES</code> variable of <code>cmake</code> or,
+by default, by the <code>CUDAARCHS</code> environment variable. Empty
+without architectures (<code>nvc++</code> then uses its default
+ones).</p></li>
 <li><p><code>TFEL_NVCC_COMPILER</code>: path to NVIDIA’s
 <code>nvcc</code> as found by <code>FindCUDAToolkit</code>.</p></li>
 <li><p><code>TFEL_HIPCC_COMPILER</code>: path to AMD’s
@@ -457,19 +491,174 @@ invocation of <code>cmake</code>,</li>
 related to the <code>HIPCC</code> compiler</h3>
 <ul>
 <li><code>TFEL_HIPCC_FLAGS</code>: additional flags to be passed to the
-<code>hipcc</code> compiler.</li>
+<code>hipcc</code> compiler. They also give the include directory of the
+<code>HIP</code> package found by <code>cmake</code>: to
+<code>nvcc</code>, which <code>hipcc</code> calls, on the NVIDIA
+platform, and as a system directory on the AMD platform. On the AMD
+platform, they also give the GPU architectures set by the
+<code>CMAKE_HIP_ARCHITECTURES</code> variable of <code>cmake</code>
+(<code>--offload-arch</code>): without them, <code>hipcc</code> uses its
+default ones.</li>
+<li><code>TFEL_HIPCC_NVCC_FLAGS</code>: flags of <code>nvcc</code>
+appended to the compiler by the <code>hip-hipcc</code> configuration,
+for the compilation and for the link: on the NVIDIA platform, the flags
+of <code>TFEL_NVCC_FLAGS</code>. Empty on the AMD platform.</li>
+<li><code>TFEL_HIPCC_LINKER_FLAGS</code>: linker flags of the
+<code>hipcc</code> compiler: the directory of the runtime that
+<code>hipcc</code> links, as a run path. On the NVIDIA platform, this
+directory is <code>TFEL_CUDA_LIBRARY_DIR</code>: the toolkit used by
+<code>hipcc</code> (<code>CUDA_PATH</code>) must be this one. On the AMD
+platform, it is the one of the runtime of the <code>HIP</code> package
+found by <code>cmake</code>, which must be the one used by
+<code>hipcc</code>: it is also given as a link directory.</li>
 <li><code>TFEL_HIP_INCLUDE_DIR</code>: paths to <code>HIP</code>
 headers</li>
 </ul>
 <h3 id="substitutions-related-to-the-cuda-platform">Substitutions
 related to the <code>CUDA</code> platform</h3>
 <ul>
+<li><code>TFEL_NVCC_FLAGS</code>: flags of <code>nvcc</code> appended to
+the compiler by the <code>cuda-nvcc</code> configuration: host compiler
+of <code>nvcc</code> (<code>-ccbin</code>) given by the
+<code>CMAKE_CUDA_HOST_COMPILER</code> variable of <code>cmake</code> or,
+by default, by the <code>CUDAHOSTCXX</code> environment variable, and
+GPU architectures given by the <code>CMAKE_CUDA_ARCHITECTURES</code>
+variable of <code>cmake</code> or, by default, by the
+<code>CUDAARCHS</code> environment variable. Without host compiler,
+<code>nvcc</code> uses its default one. Without architectures, it uses
+its default ones. Empty if neither the <code>cuda-nvcc</code>
+configuration nor the <code>hip-hipcc</code> configuration on the NVIDIA
+platform is enabled.</li>
 <li><code>TFEL_CUDA_PATH</code>: path to NVIDIA’s <code>CUDA</code>
 toolkit as found by <code>CMake</code>’s <code>FindCUDAToolkit</code>
 module.</li>
 <li><code>TFEL_CUDA_LIBRARY_DIR</code>: path to the libraries of the
 NVIDIA’s <code>CUDA</code> toolkit as found by <code>CMake</code>’s
 <code>FindCUDAToolkit</code> module.</li>
+<li><code>TFEL_CLANG_CUDA_PATH</code>: path to the <code>CUDA</code>
+toolkit used by <code>clang</code> (<code>cuda-clang</code> and
+<code>hip-clang</code> configurations), given by the
+<code>TFEL_CLANG_CUDA_PATH</code> variable of <code>cmake</code>. By
+default, the toolkit of <code>nvcc</code> is used. A version of
+<code>clang</code> only supports the versions of <code>CUDA</code>
+released before it.</li>
+<li><code>TFEL_CLANG_CUDA_LIBRARY_DIR</code>: path to the libraries of
+this toolkit.</li>
+<li><code>TFEL_CLANG_CUDA_FLAGS</code>: flags of <code>clang</code> for
+the GPU architectures of the <code>cuda-clang</code> and
+<code>hip-clang</code> configurations, given by the
+<code>CMAKE_CUDA_ARCHITECTURES</code> variable of <code>cmake</code> or,
+by default, by the <code>CUDAARCHS</code> environment variable (without
+architectures, <code>--cuda-gpu-arch=native</code>). Empty if neither
+the <code>cuda-clang</code> configuration nor the <code>hip-clang</code>
+configuration on the NVIDIA platform is enabled.</li>
+</ul>
+<h3 id="substitutions-related-to-arcane">Substitutions related to
+<code>Arcane</code></h3>
+<p>Those substitutions are deduced from the installation of Arccore, the
+core component of the Arcane framework, found in
+<code>Arccore_ROOT</code>, and from its accelerator mode
+(<code>arcane</code> configuration):</p>
+<ul>
+<li><code>TFEL_ARCANE_CXX_COMPILER</code>: compiler of the generated
+sources: the compiler that built Arccore, depending on its accelerator
+mode: its <code>CUDA</code> compiler (<code>clang++</code> or
+<code>nvcc</code>), its <code>HIP</code> compiler (<code>clang++</code>
+on the AMD platform, <code>nvcc</code> on the NVIDIA platform) or its
+<code>SYCL</code> compiler (<code>acpp</code> or <code>icpx</code>), or
+the one given by the <code>TFEL_ARCANE_CUDA_COMPILER</code>,
+<code>TFEL_ARCANE_HIP_COMPILER</code> or
+<code>TFEL_ARCANE_SYCL_COMPILER</code> variable of <code>cmake</code>.
+If Arccore is built without accelerator, the <code>C++</code> compiler
+of <code>TFEL</code>, or the one given by the
+<code>TFEL_ARCANE_HOST_COMPILER</code> variable of
+<code>cmake</code>.</li>
+<li><code>TFEL_ARCANE_CXX_FLAGS</code>: compilation flags: language of
+the <code>C++</code> sources with <code>CUDA</code> and <code>HIP</code>
+(<code>-x cuda</code> or <code>-x hip</code> with <code>clang++</code>,
+<code>-x cu</code> with <code>nvcc</code>), GPU architectures given by
+the <code>TFEL_ARCANE_GPU_ARCHITECTURES</code> variable of
+<code>cmake</code> with <code>CUDA</code> and <code>HIP</code> (by
+default, the ones of Arccore; if it is false, the default ones of
+<code>nvcc</code>, or the GPUs of the machine with
+<code>clang++</code>), <code>CUDA</code> toolkit of <code>clang</code>
+(<code>TFEL_CLANG_CUDA_PATH</code>) with <code>CUDA</code>, prefix of
+the <code>HIP</code> package found by <code>cmake</code> on the AMD
+platform (<code>--hip-path</code>, except with old versions of
+<code>HIP</code>), exclusion of the device functions from the overloads
+in the compilation for the host with <code>clang++</code>
+(<code>CUDA</code>, and <code>HIP</code> on the AMD platform), support
+of lambdas as template arguments with <code>nvcc</code>
+(<code>--extended-lambda</code>), host compiler of <code>nvcc</code>
+(see below), and include directories of Arccore and of <code>HIP</code>
+as system directories. With <code>SYCL</code>, the flags of the
+<code>SYCL</code> sources of Arccore, or the ones given by the
+<code>TFEL_ARCANE_SYCL_FLAGS</code> variable of <code>cmake</code>, are
+added.</li>
+<li><code>TFEL_ARCANE_LINKER_FLAGS</code>: linker flags: libraries of
+Arccore and their directory, shared <code>CUDA</code> runtime with
+<code>nvcc</code> and with <code>clang++</code> (<code>CUDA</code>),
+host compiler of <code>nvcc</code> (see below), runtime of the
+<code>HIP</code> package found by <code>cmake</code> on the AMD platform
+(<code>--hip-link</code>, <code>--hip-path</code>, and its directory as
+a link directory and as a run path), and flags of the <code>SYCL</code>
+sources with <code>SYCL</code>.</li>
+</ul>
+<p>With <code>CUDA</code>, the host compiler of <code>nvcc</code>
+(<code>-ccbin</code>) is given by the
+<code>CMAKE_CUDA_HOST_COMPILER</code> variable of <code>cmake</code> or,
+by default, by the <code>CUDAHOSTCXX</code> environment variable. With
+<code>HIP</code> on the NVIDIA platform, it is given by
+<code>CMAKE_HIP_HOST_COMPILER</code> or, by default, by
+<code>HIPHOSTCXX</code>. Without such a compiler, <code>nvcc</code> uses
+its default host compiler.</p>
+<h3 id="substitutions-related-to-kokkos">Substitutions related to
+<code>Kokkos</code></h3>
+<p>Those substitutions are read in the <code>Kokkos::kokkoscore</code>
+target of the installation of Kokkos found by <code>cmake</code>
+(<code>kokkos</code> configuration):</p>
+<ul>
+<li><code>TFEL_KOKKOS_CXX_COMPILER</code>: compiler of the codes using
+Kokkos: the compiler used to build Kokkos, or its
+<code>nvcc_wrapper</code> if Kokkos is built by <code>nvcc</code>.</li>
+<li><code>TFEL_KOKKOS_CXX_FLAGS</code>: compilation flags of Kokkos:
+compile options, compile definitions and include directories of Kokkos
+and of the libraries it links, the <code>C++</code> compiler of
+<code>TFEL</code> as host compiler of <code>nvcc_wrapper</code> and the
+<code>-expt-relaxed-constexpr</code> flag of <code>nvcc</code> with
+<code>nvcc_wrapper</code>, and, if Kokkos is built with
+<code>OpenMP</code>, the <code>OpenMP</code> flags of the compiler of
+the host code (the one of Kokkos, or the one of <code>TFEL</code> with
+<code>nvcc_wrapper</code>) and the include directories of its
+<code>OpenMP</code> runtime.</li>
+<li><code>TFEL_KOKKOS_LINKER_FLAGS</code>: linker flags of Kokkos: link
+options of Kokkos, <code>kokkoscore</code> library and its directory,
+libraries linked by Kokkos (for instance the ones of the
+<code>HIP</code> runtime), <code>OpenMP</code> flags and libraries of
+the <code>OpenMP</code> runtime if Kokkos is built with
+<code>OpenMP</code>, shared <code>CUDA</code> runtime if Kokkos is built
+with <code>CUDA</code>, and directory of the runtime of the
+<code>HIP</code> package found by <code>cmake</code> if Kokkos is built
+with <code>HIP</code>.</li>
+</ul>
+<h3 id="substitutions-related-to-tbb">Substitutions related to
+<code>TBB</code></h3>
+<p>Those substitutions are read in the <code>TBB::tbb</code> target of
+the installation of TBB found by <code>cmake</code>, for the compiler of
+each configuration (<code>stlpar-parunseq-gcc</code>,
+<code>stlpar-parunseq-clang</code> and
+<code>stlpar-parunseq-icpx</code>):</p>
+<ul>
+<li><code>TFEL_TBB_GXX_CXX_FLAGS</code>,
+<code>TFEL_TBB_CLANGXX_CXX_FLAGS</code> and
+<code>TFEL_TBB_ICPX_CXX_FLAGS</code>: compile options, compile
+definitions and include directories of TBB and of the libraries it
+links.</li>
+<li><code>TFEL_TBB_GXX_LINKER_FLAGS</code>,
+<code>TFEL_TBB_CLANGXX_LINKER_FLAGS</code> and
+<code>TFEL_TBB_ICPX_LINKER_FLAGS</code>: link options of TBB,
+<code>tbb</code> library and libraries it links, with their directories
+as run paths.</li>
 </ul>
     <script>
       (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){

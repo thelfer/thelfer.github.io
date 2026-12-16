@@ -435,6 +435,13 @@ selected.</li>
 <li><code>--show-libs</code>: show library name in front of entry
 points.</li>
 </ul>
+<p>An argument which is neither a file nor a directory is reported on
+the standard error stream, unless the <code>quiet</code> verbosity level
+is selected. On the contrary, the files which can’t be analysed, because
+they are not shared libraries for example, are silently ignored: this
+allows passing all the files of a directory to <code>mfm</code>, as in
+the example below. The reason why a file can’t be analysed is displayed
+with the <code>debug</code> verbosity level.</p>
 <h1 id="usage">Usage</h1>
 <div class="sourceCode" id="cb2"><pre
 class="sourceCode bash"><code class="sourceCode bash"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="ex">$</span> mfm <span class="at">--filter-by-material</span><span class="op">=</span><span class="st">&#39;M5&#39;</span> <span class="at">--filter-by-type</span><span class="op">=</span>material_property <span class="at">--filter-by-name</span><span class="op">=</span><span class="st">&#39;.*YoungModulus.*&#39;</span> <span class="at">--filter-by-interface</span><span class="op">=</span>castem <span class="at">--show-libs</span>  <span class="va">$(</span><span class="fu">find</span> . <span class="at">-type</span> f<span class="va">)</span></span>

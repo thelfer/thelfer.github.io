@@ -482,15 +482,31 @@ lines:</p>
 class="sourceCode bash"><code class="sourceCode bash"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="ex">$</span> export TFELHOME=/mingw64</span>
 <span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a><span class="ex">$</span> export PATH=/mingw64/bin:<span class="va">$PATH</span></span>
 <span id="cb7-3"><a href="#cb7-3" aria-hidden="true" tabindex="-1"></a><span class="ex">$</span> export LD_LIBRARY_PATH=/mingw64/lib:<span class="va">$LD_LIBRARY_PATH</span></span>
-<span id="cb7-4"><a href="#cb7-4" aria-hidden="true" tabindex="-1"></a><span class="ex">$</span> export PYTHONPATH=/mingw64/bin/python3.XX/site-packages</span>
-<span id="cb7-5"><a href="#cb7-5" aria-hidden="true" tabindex="-1"></a><span class="ex">$</span> export MAKE=mingw32-make.exe</span></code></pre></div>
-<p>Note: <code>XX</code> corresponds to the <code>Python</code> version
-installed in <a
-href="https://www.msys2.org/"><code>MSYS2</code></a>.</p>
+<span id="cb7-4"><a href="#cb7-4" aria-hidden="true" tabindex="-1"></a><span class="ex">$</span> export MAKE=mingw32-make.exe</span></code></pre></div>
+<p>The <code>Python</code> modules are installed in the
+<code>lib/python3.XX/site-packages</code> directory of the installation
+prefix, where <code>XX</code> corresponds to the <code>Python</code>
+version installed in <a
+href="https://www.msys2.org/"><code>MSYS2</code></a>. With the
+<code>/mingw64</code> prefix, this is the directory where the
+<code>Python</code> interpreter of <a
+href="https://www.msys2.org/"><code>MSYS2</code></a> looks for modules,
+so the <code>PYTHONPATH</code> variable does not have to be set. With
+another installation prefix, this directory shall be added to the
+<code>PYTHONPATH</code> variable.</p>
+<p>When <code>TFEL</code> is built from sources, the
+<code>share/tfel/env/env.sh</code> file of the installation prefix
+defines the <code>TFELHOME</code>, <code>PATH</code>,
+<code>LD_LIBRARY_PATH</code> and <code>PYTHONPATH</code> variables. It
+can be sourced in place of the first three lines of the previous
+file:</p>
+<div class="sourceCode" id="cb8"><pre
+class="sourceCode bash"><code class="sourceCode bash"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a><span class="ex">$</span> source /mingw64/share/tfel/env/env.sh</span>
+<span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a><span class="ex">$</span> export MAKE=mingw32-make.exe</span></code></pre></div>
 <h1 id="loading-the-environment">Loading the environment</h1>
 <p>Before using TFEL/MFront, load the environment with:</p>
-<div class="sourceCode" id="cb8"><pre
-class="sourceCode bash"><code class="sourceCode bash"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a><span class="ex">$</span> source env.sh</span></code></pre></div>
+<div class="sourceCode" id="cb9"><pre
+class="sourceCode bash"><code class="sourceCode bash"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a><span class="ex">$</span> source env.sh</span></code></pre></div>
 <h1 id="usage">Usage</h1>
 <p>Once done, MFront can be used as “usual” (like in Posix environments)
 in <a href="https://www.msys2.org/"><code>MSYS2</code></a>.</p>

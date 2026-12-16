@@ -751,44 +751,46 @@ when plastic loading occurs.</p>
 <p>Several algorithms are available to solve the previous implicit
 system:</p>
 <ul>
-<li><code>NewtonRaphson</code> is the standard Newton-Raphson algorithm:
-<span class="math display">\[
+<li><p><code>NewtonRaphson</code> is the standard Newton-Raphson
+algorithm: <span class="math display">\[
 \Delta\,Y^{\left(n+1\right)}=\Delta\,Y^{\left(n\right)}-J^{-1}\,.\,F\left(\Delta\,Y^{\left(n\right)}\right)
 \]</span> The user must explicitly compute the jacobian matrix, which
 constitutes the main difficulty of this method. For debugging purposes,
 <code>MFront</code> may generate the comparison of each block of the
-jacobian matrix with a numerical approximation.</li>
-<li><code>NewtonRaphson_NumericalJacobian</code> is a variation of the
-standard Newton-Raphson algorithm using a jacobian matrix computed by a
-second order finite difference. Writing behaviour implementations using
-this algorithm is as easy as using the domain specific languages based
-on <code>RungeKutta</code> algorithm. It can be considered as a first
-step toward an implicit implementation with an analytical jacobian
-matrix.</li>
-<li><code>Broyden</code> algorithms which do not require the computation
-of the jacobian matrix: these algorithms update an approximation of the
-jacobian matrix (first Broyden algorithm) or its inverse (second Broyden
-algorithm) at each iteration. The first Broyden algorithm can sometimes
-be interesting as one may compute analytically some part of the jacobian
-matrix and let the algorithm compute the other parts. If the computation
-of those other parts takes a significant amount of CPU time, this
-algorithm can in some cases outperform the Newton-Raphson
-algorithm.</li>
-<li><code>PowellDogLeg_XX</code> algorithm, where <code>XX</code> is one
-of the previous algorithms. Those algorithms limit the corrections given
-by the <code>XX</code> algorithm using Powell’s dog leg step <span
-class="citation" data-cites="chen_modification_1981">[see <a
-href="#ref-chen_modification_1981" role="doc-biblioref">15</a>]</span>:
-when the sum of the absolute values of the components of the correction
-exceeds <span class="math inline">\(N\)</span> times the trust region
-size, <span class="math inline">\(N\)</span> being the number of
-unknowns, the correction is replaced by the point of the dog leg path
-(from the current estimate to the minimum of the linearised residual
-along the steepest descent direction, then to the correction) whose
-euclidean norm is equal to the trust region size. Contrary to the
-classical trust region methods, the trust region size is fixed: it is
-not updated from the ratio of the actual and predicted reductions of the
-residual, and no step is rejected. This size is set by the
+jacobian matrix with a numerical approximation.</p></li>
+<li><p><code>NewtonRaphson_NumericalJacobian</code> is a variation of
+the standard Newton-Raphson algorithm using a jacobian matrix computed
+by a second order finite difference. Writing behaviour implementations
+using this algorithm is as easy as using the domain specific languages
+based on <code>RungeKutta</code> algorithm. It can be considered as a
+first step toward an implicit implementation with an analytical jacobian
+matrix.</p></li>
+<li><p><code>Broyden</code> algorithms which do not require the
+computation of the jacobian matrix: these algorithms update an
+approximation of the jacobian matrix (first Broyden algorithm) or its
+inverse (second Broyden algorithm) at each iteration. The first Broyden
+algorithm can sometimes be interesting as one may compute analytically
+some part of the jacobian matrix and let the algorithm compute the other
+parts. If the computation of those other parts takes a significant
+amount of CPU time, this algorithm can in some cases outperform the
+Newton-Raphson algorithm.</p></li>
+<li><p><code>PowellDogLeg_XX</code> algorithm, where <code>XX</code> is
+one of the previous algorithms. In the <code>5.2.0</code> compatibility
+mode, which is the default of Version 5.2, those algorithms limit the
+corrections given by the <code>XX</code> algorithm using Powell’s dog
+leg step <span class="citation" data-cites="chen_modification_1981">[see
+<a href="#ref-chen_modification_1981"
+role="doc-biblioref">15</a>]</span>: when the sum of the absolute values
+of the components of the correction exceeds <span
+class="math inline">\(N\)</span> times the trust region size, <span
+class="math inline">\(N\)</span> being the number of unknowns, the
+correction is replaced by the point of the dog leg path (from the
+current estimate to the minimum of the linearised residual along the
+steepest descent direction, then to the correction) whose euclidean norm
+is equal to the trust region size. Contrary to the classical trust
+region methods, the trust region size is fixed: it is not updated from
+the ratio of the actual and predicted reductions of the residual, and no
+step is rejected. This size is set by the
 <code>@PowellDogLegTrustRegionSize</code> keyword (or by the
 <code>powell_dogleg_trust_region_size</code> parameter) and is equal to
 <span class="math inline">\(10^{-4}\)</span> by default. Since the
@@ -796,7 +798,38 @@ progress per iteration is limited to about this size, it must be chosen
 according to the expected increments of the integration variables over a
 time step: otherwise, the algorithm may need many more iterations than
 the <code>XX</code> algorithm, or even fail where the latter
-converges.</li>
+converges.</p>
+<p>In the <code>future</code> compatibility mode, those algorithms
+couple the corrections given by the <code>XX</code> algorithm with the
+classical trust region method, using Powell’s dog leg step. A correction
+whose euclidean norm exceeds the trust region radius is replaced by the
+point of the dog leg path (from the current estimate to the minimum of
+the linearised residual along the steepest descent direction, then to
+the correction) located on the boundary of the trust region. Once the
+residual is evaluated at the new estimate, the radius is updated from
+the ratio <span class="math inline">\(\rho\)</span> of the actual
+reduction of the squared norm of the residual to the reduction predicted
+by its linearisation (see Algorithm 4.1 of Nocedal and Wright,
+<em>Numerical Optimization</em>):</p>
+<ul>
+<li>if <span class="math inline">\(\rho&lt;10^{-4}\)</span>, the
+correction is rejected: the previous estimate and the previous residual
+are restored and a new correction is computed with a smaller radius.
+This counts as an iteration. The <code>PowellDogLeg_Broyden</code>
+algorithm also updates the jacobian with the rejected correction, unless
+the residual has been multiplied by more than <span
+class="math inline">\(10\)</span>.</li>
+<li>if <span class="math inline">\(\rho&lt;1/4\)</span>, the radius is
+reduced to a quarter of the norm of the correction.</li>
+<li>if <span class="math inline">\(\rho&gt;3/4\)</span>, the radius is
+increased, if needed, to twice the norm of the correction.</li>
+</ul>
+<p>The initial radius, used at the beginning of each resolution, is set
+by the <code>@PowellDogLegTrustRegionSize</code> keyword (or by the
+<code>powell_dogleg_trust_region_size</code> parameter) and is equal to
+<span class="math inline">\(10^{-4}\)</span> by default. A value close
+to the expected increments of the integration variables over a time step
+saves the first iterations, which enlarge the radius.</p></li>
 </ul>
 <h3 id="consistent-tangent-operator">Consistent tangent operator</h3>
 <p>For most small strain behaviours, algorithms providing the jacobian

@@ -371,15 +371,23 @@ for details):</p>
 <li><p><code>CXX</code>: this variable defines the <code>C++</code>
 compiler to be used. Note that this choice must be consistent with the
 compiler used to compile <code>mfront</code> if the compiler flags
-defined by default by `<code>mfront</code> are used (see
-below).</p></li>
+defined by default by <code>mfront</code> are used (see below). With the
+<code>make</code> generator, the compiler given by the configuration
+files or by <code>MFRONT_CXX_COMPILER</code> takes precedence over
+it.</p></li>
 <li><p><code>CXXFLAGS</code>: this variable defines the compiler flags
 to be used. If this variable is not defined, <code>mfront</code> will
 use the following outputs of <code>tfel-config</code> (see
 <code>tfel-config --help</code> for details):
-<code>tfel-config   --warnings --compiler-flags --cppflags --cxx-standard</code></p></li>
+<code>tfel-config   --warning --compiler-flags --cppflags --cxx-standard</code>.
+When the configuration files give compilation or optimisation flags for
+the <code>C++</code> sources, the default flags of <code>mfront</code>
+(<code>-Wall -Wfatal-errors   -ansi</code>, and the flags of
+<code>--obuild</code> and <code>-g</code> below) are not used, and
+<code>CXXFLAGS</code> replaces the optimisation flags of the
+files.</p></li>
 <li><p><code>LDFLAGS</code>: this variable defines flags passed to the
-linker.</p></li>
+linker, after the ones given by the configuration files.</p></li>
 </ul>
 <p>Those compiler flags are completed by the following outputs of
 <code>tfel-config</code> depending on the level of optimisation
@@ -401,6 +409,18 @@ class="header-section-number">2</span> Variables affecting the
 <code>make</code> generator</h1>
 <ul>
 <li><code>MAKE</code>: executable to be used</li>
+<li><code>MFRONT_C_COMPILER</code>, <code>MFRONT_CXX_COMPILER</code>,
+<code>MFRONT_CUDA_COMPILER</code> and <code>MFRONT_HIP_COMPILER</code>:
+compilers of the <code>C</code>, <code>C++</code>, <code>CUDA</code> and
+<code>HIP</code> sources, if not blank. They take precedence over the
+compilers given by the configuration files (see the
+<code>--configuration-file</code> option), which take precedence over
+<code>CC</code>, <code>CXX</code>, <code>CUDACXX</code> and
+<code>HIPCXX</code>.</li>
+<li><code>MFRONT_CUDA_FLAGS</code> and <code>MFRONT_HIP_FLAGS</code>:
+flags of the <code>CUDA</code> and <code>HIP</code> sources. They
+replace the optimisation flags given by the configuration files, as
+<code>CXXFLAGS</code> does for the <code>C++</code> sources.</li>
 </ul>
 <h1 data-number="3" id="variables-affecting-the-cmake-generator"><span
 class="header-section-number">3</span> Variables affecting the

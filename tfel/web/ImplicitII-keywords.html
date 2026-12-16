@@ -2299,11 +2299,14 @@ Currently, two solvers are supported:</p>
 used by default.</li>
 <li><code>TDLS</code> (or equivalently
 <code>TinyDeviceCallableLinearSolver</code>). See <a
-href="https://trsxvz.github.io/TDLS/getting_started.html"
-class="uri">https://trsxvz.github.io/TDLS/getting_started.html</a> for
-details. If <code>TFEL</code> is not compiled with support for the
+href="https://trsxvz.github.io/TDLS/main/getting_started.html"
+class="uri">https://trsxvz.github.io/TDLS/main/getting_started.html</a>
+for details. If <code>TFEL</code> is not compiled with support for the
 <code>TDLS</code> library, selecting this solver falls back to the
-<code>Default</code> solver.</li>
+<code>Default</code> solver and a warning is reported. The parameters of
+the <code>TDLS</code> solver are checked, but not used. The
+<code>safe</code> option disables this warning, as in
+<code>@LinearSystemSolver&lt;safe&gt; TDLS;</code>.</li>
 </ul>
 <p>The name of the solver can optionally be followed by a dictionary
 allowing to parametrize the solver.</p>
@@ -2638,10 +2641,11 @@ the definition of the orthotropic axes in most solvers.</li>
 convention described in the MFront behaviour manual. With this
 convention, the results of various keywords depends on the modelling
 hypothesis. For example, this option allows a consistent definition of
-the elastic material properties (see <code>@StiffnessTensor</code>,
-<code>@ElasticProperties</code>), thermal expansion coefficients (see
-<code>@ComputeThermalExpansion</code>) and the proper application of
-swelling (see <code>@AxialGrowth</code>, <code>Swelling</code>).</li>
+the elastic material properties (see
+<code>@ComputeStiffnessTensor</code>,
+<code>@ElasticMaterialProperties</code>), thermal expansion coefficients
+(see <code>@ComputeThermalExpansion</code>) and the proper application
+of swelling (see <code>@AxialGrowth</code>, <code>Swelling</code>).</li>
 <li><code>Plate</code>: when modelling plates, an appropriate convention
 is the following:
 <ul>

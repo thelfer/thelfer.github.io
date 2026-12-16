@@ -588,11 +588,86 @@ href="DDIF2StressPotential.html">here</a>.</p>
 class="header-section-number">2</span> Inelastic flows</h1>
 <h2 data-number="2.1" id="generalities"><span
 class="header-section-number">2.1</span> Generalities</h2>
-<h3 data-number="2.1.1" id="about-the-equivalent-strain"><span
-class="header-section-number">2.1.1</span> About the equivalent
+<h3 data-number="2.1.1"
+id="sec:StandardElastoViscoPlasticity:inelastic_flow_general_form"><span
+class="header-section-number">2.1.1</span> General form of an inelastic
+flow</h3>
+<p>All the inelastic flows described on this page have the same form.
+The plastic strain rate <span
+class="math inline">\(\underline{\dot{\epsilon}}^{\mathrm{p}}\)</span>
+of a plastic flow, or the viscoplastic strain rate <span
+class="math inline">\(\underline{\dot{\epsilon}}^{\mathrm{vp}}\)</span>
+of a viscoplastic flow, is given by:</p>
+<p><span class="math display">\[
+\underline{\dot{\epsilon}}^{\mathrm{p}}=\dot{p}\,\underline{n}
+\quad\text{or}\quad
+\underline{\dot{\epsilon}}^{\mathrm{vp}}=\dot{p}\,\underline{n}
+\quad\text{with}\quad
+\underline{n}={{\displaystyle \frac{\displaystyle \partial
+g}{\displaystyle \partial \underline{\sigma}}}}
+\]</span></p>
+<p>where:</p>
+<ul>
+<li><span class="math inline">\(p\)</span> is the equivalent plastic
+strain (or the equivalent viscoplastic strain). Its rate <span
+class="math inline">\(\dot{p}\)</span> gives the intensity of the
+flow.</li>
+<li><span class="math inline">\(\underline{n}\)</span> is the flow
+direction.</li>
+<li><span class="math inline">\(g\)</span> is the plastic potential (or
+the viscoplastic potential).</li>
+</ul>
+<p>The elastic domain is described by the yield function <span
+class="math inline">\(f\)</span>:</p>
+<p><span class="math display">\[
+f{\left(\underline{\sigma},p\right)}=
+\phi{\left(\underline{\sigma}-\sum_{i}\underline{X}_{i}\right)}-\sum_{i}R_{i}{\left(p\right)}
+\]</span></p>
+<p>where:</p>
+<ul>
+<li><span class="math inline">\(\phi\)</span> is the stress criterion,
+given by the <code>criterion</code> option.</li>
+<li><span class="math inline">\(\underline{X}_{i}\)</span> are the back
+stresses, given by the kinematic hardening rules
+(<code>kinematic_hardening</code> option, optional).</li>
+<li><span class="math inline">\(R_{i}\)</span> are the contributions to
+the radius of the yield surface, given by the isotropic hardening rules
+(<code>isotropic_hardening</code> option, optional for the viscoplastic
+flows). The sum <span
+class="math inline">\(\sum_{i}R_{i}{\left(p\right)}\)</span> indicates
+that this radius may be defined by combining various predefined forms of
+isotropic hardening rules (Voce, Linear, etc.) defined hereafter.</li>
+</ul>
+<p>The potential <span class="math inline">\(g\)</span> is built on a
+second stress criterion <span class="math inline">\(\phi_{g}\)</span>,
+given by the <code>flow_criterion</code> option:</p>
+<p><span class="math display">\[
+g{\left(\underline{\sigma}\right)}=
+\phi_{g}{\left(\underline{\sigma}-\sum_{i}\underline{X}_{i}\right)}
+\]</span></p>
+<p>If the <code>flow_criterion</code> option is not used, <span
+class="math inline">\(\phi_{g}\)</span> is equal to <span
+class="math inline">\(\phi\)</span> and the flow is associated.</p>
+<p>The inelastic flows only differ by the way the rate <span
+class="math inline">\(\dot{p}\)</span> is determined:</p>
+<ul>
+<li>for the <code>Plastic</code> flow, <span
+class="math inline">\(\dot{p}\)</span> is the plastic multiplier,
+determined by the consistency conditions.</li>
+<li>for the viscoplastic flows, <span
+class="math inline">\(\dot{p}\)</span> is an explicit function of the
+yield function <span class="math inline">\(f\)</span>, and possibly of
+<span class="math inline">\(p\)</span>.</li>
+</ul>
+<p>In the following, <span
+class="math inline">\(\left&lt;x\right&gt;\)</span> denotes the positive
+part of <span class="math inline">\(x\)</span>.</p>
+<h3 data-number="2.1.2" id="about-the-equivalent-strain"><span
+class="header-section-number">2.1.2</span> About the equivalent
 strain</h3>
 <p>Most inelastic flows introduce an equivalent strain as a measure of
-the material’s hardening.</p>
+the material’s hardening. This equivalent strain is the variable <span
+class="math inline">\(p\)</span> introduced in Section 2.1.1.</p>
 <p>This state variable is named <code>p</code>+<code>id</code> where
 <code>id</code> is an identifier associated with the inelastic flow.
 <code>id</code> is empty if only one inelastic flow is defined and
@@ -618,38 +693,37 @@ class="header-section-number">2.2.1</span> The <code>Plastic</code>
 inelastic flow</h3>
 <p>The plastic flow is defined by:</p>
 <ul>
-<li>a yield surface <span class="math inline">\(f\)</span></li>
+<li>a yield function <span class="math inline">\(f\)</span></li>
 <li>a plastic potential <span class="math inline">\(g\)</span></li>
 </ul>
+<p>with the notations of Section 2.1.1.</p>
 <p>The plastic strain rate satisfies: <span class="math display">\[
-\underline{\dot{\epsilon}}^{\mathrm{p}}=\dot{\lambda}\,{{\displaystyle
-\frac{\displaystyle \partial g}{\displaystyle \partial
-\underline{\sigma}}}}
+\underline{\dot{\epsilon}}^{\mathrm{p}}=\dot{p}\,\underline{n}
+\quad\text{with}\quad
+\underline{n}={{\displaystyle \frac{\displaystyle \partial
+g}{\displaystyle \partial \underline{\sigma}}}}
 \]</span></p>
-<p>The plastic multiplier satisfies the Kuhn-Tucker relation: <span
-class="math display">\[
+<p>The rate <span class="math inline">\(\dot{p}\)</span> of the
+equivalent plastic strain is the plastic multiplier. It satisfies the
+Kuhn-Tucker relations: <span class="math display">\[
 \left\{
 \begin{aligned}
-\dot{\lambda}\,f{\left(\underline{\sigma},p\right)}&amp;=0\\
-\dot{\lambda}&amp;\geq 0
+\dot{p}\,f{\left(\underline{\sigma},p\right)}&amp;=0\\
+\dot{p}&amp;\geq 0\\
+f{\left(\underline{\sigma},p\right)}&amp;\leq 0
 \end{aligned}
 \right.
 \]</span></p>
-<p>The flow is associated if <span class="math inline">\(f\)</span> is
-equal to <span class="math inline">\(g\)</span>. In practice <span
-class="math inline">\(f\)</span> is defined by a stress criterion <span
-class="math inline">\(\phi\)</span>, a set of kinematic hardening rules,
-and an isotropic hardening rule, as follows:</p>
+<p>The yield function <span class="math inline">\(f\)</span> is defined
+by a stress criterion <span class="math inline">\(\phi\)</span>, a set
+of kinematic hardening rules (optional), and at least one isotropic
+hardening rule, as follows:</p>
 <p><span class="math display">\[
 f{\left(\underline{\sigma},p\right)}=
 \phi{\left(\underline{\sigma}-\sum_{i}\underline{X}_{i}\right)}-\sum_{i}R_{i}{\left(p\right)}
 \]</span></p>
-<p>where <span class="math inline">\(p\)</span> is the equivalent
-plastic strain. Here we have decomposed the limit of the elastic domain
-as a sum, denoted <span
-class="math inline">\(\sum_{i}R_{i}{\left(p\right)}\)</span>, to
-indicate that one may define it by combining various predefined forms of
-isotropic hardening rules (Voce, Linear, etc.) defined hereafter.</p>
+<p>The flow is associated if the <code>flow_criterion</code> option is
+not used.</p>
 <h4 data-number="2.2.1.1"
 id="maximum-equivalent-stress-in-the-plastic-flow"><span
 class="header-section-number">2.2.1.1</span> Maximum equivalent stress
@@ -694,65 +768,118 @@ class="sourceCode cxx"><code class="sourceCode cpp"><span id="cb2-1"><a href="#c
 <h3 data-number="2.2.2" id="the-norton-inelastic-flow"><span
 class="header-section-number">2.2.2</span> The <code>Norton</code>
 inelastic flow</h3>
-<p>The plastic flow is defined by:</p>
+<p>The viscoplastic strain rate satisfies: <span class="math display">\[
+\underline{\dot{\epsilon}}^{\mathrm{vp}}=\dot{p}\,\underline{n}
+\quad\text{with}\quad
+\underline{n}={{\displaystyle \frac{\displaystyle \partial
+g}{\displaystyle \partial \underline{\sigma}}}}
+\]</span></p>
+<p>The rate <span class="math inline">\(\dot{p}\)</span> of the
+equivalent viscoplastic strain is given by the Norton law: <span
+class="math display">\[
+\dot{p}=A\,\left&lt;\dfrac{f{\left(\underline{\sigma},p\right)}}{K}\right&gt;^{n}
+\quad\text{with}\quad
+f{\left(\underline{\sigma},p\right)}=\phi{\left(\underline{\sigma}-\sum_{i}\underline{X}_{i}\right)}-\sum_{i}R_{i}{\left(p\right)}
+\]</span></p>
+<p>in which appear:</p>
 <ul>
-<li>a function <span
-class="math inline">\(f{\left(\underline{\sigma}\right)}\)</span> giving
-the flow intensity: <span class="math display">\[
-f{\left(\underline{\sigma}\right)}=A\,\left&lt;\dfrac{\phi{\left(\underline{\sigma}-\sum_{i}\underline{X}_{i}\right)}-\sum_{i}R_{i}{\left(p\right)}}{K}\right&gt;^{n}
-\]</span></li>
 <li>a stress criterion <span class="math inline">\(\phi\)</span></li>
 <li>a viscoplastic potential <span class="math inline">\(g\)</span></li>
-<li>one or more kinematic hardening rule (optional), denoted <span
+<li>one or more kinematic hardening rules (optional), denoted <span
 class="math inline">\(\underline{X}_{i}\)</span></li>
-<li>one isotropic hardening rule (optional), denoted <span
+<li>one or more isotropic hardening rules (optional), denoted <span
 class="math inline">\(R_{i}\)</span></li>
+<li>the coefficients <span class="math inline">\(A\)</span>, <span
+class="math inline">\(K\)</span> and <span
+class="math inline">\(n\)</span>, given by the options <code>A</code>,
+<code>K</code> and <code>n</code>. <code>A</code> is optional and equal
+to <span class="math inline">\(1\)</span> by default.</li>
 </ul>
+<h4 data-number="2.2.2.1" id="newton-steps-rejection"><span
+class="header-section-number">2.2.2.1</span> Newton steps rejection</h4>
+<p>One may specify a relative threshold denoted <span
+class="math inline">\(K_{sf}\)</span>, given by the <code>Ksf</code>
+option: if the estimate of <span class="math inline">\(f\)</span> is
+greater than <span class="math inline">\(K_{sf}\,K\)</span>, the Newton
+step is rejected.</p>
 <h3 data-number="2.2.3" id="the-hyperbolicsine-inelastic-flow"><span
 class="header-section-number">2.2.3</span> The
 <code>HyperbolicSine</code> inelastic flow</h3>
-<p>The viscoplastic flow is defined by:</p>
+<p>The viscoplastic strain rate satisfies: <span class="math display">\[
+\underline{\dot{\epsilon}}^{\mathrm{vp}}=\dot{p}\,\underline{n}
+\quad\text{with}\quad
+\underline{n}={{\displaystyle \frac{\displaystyle \partial
+g}{\displaystyle \partial \underline{\sigma}}}}
+\]</span></p>
+<p>The rate <span class="math inline">\(\dot{p}\)</span> of the
+equivalent viscoplastic strain is given by: <span
+class="math display">\[
+\dot{p}=A\,\sinh{\left(\dfrac{\left&lt;f{\left(\underline{\sigma},p\right)}\right&gt;}{K}\right)}^{n}
+\quad\text{with}\quad
+f{\left(\underline{\sigma},p\right)}=\phi{\left(\underline{\sigma}-\sum_{i}\underline{X}_{i}\right)}-\sum_{i}R_{i}{\left(p\right)}
+\]</span></p>
+<p>in which appear:</p>
 <ul>
-<li>a function <span
-class="math inline">\(f{\left(\underline{\sigma}\right)}\)</span> giving
-the flow intensity given by: <span class="math display">\[
-f{\left(\underline{\sigma}\right)}=A\,\sinh{\left(\dfrac{\left&lt;\phi{\left(\underline{\sigma}-\sum_{i}\underline{X}_{i}\right)}-\sum_{i}R_{i}{\left(p\right)}\right&gt;}{K}\right)}^{n}
-\]</span></li>
 <li>a stress criterion <span class="math inline">\(\phi\)</span></li>
-<li>one or more kinematic hardening rule (optional), denoted <span
+<li>a viscoplastic potential <span class="math inline">\(g\)</span></li>
+<li>one or more kinematic hardening rules (optional), denoted <span
 class="math inline">\(\underline{X}_{i}\)</span></li>
-<li>one isotropic hardening rule (optional), denoted <span
+<li>one or more isotropic hardening rules (optional), denoted <span
 class="math inline">\(R_{i}\)</span></li>
+<li>the coefficients <span class="math inline">\(A\)</span>, <span
+class="math inline">\(K\)</span> and <span
+class="math inline">\(n\)</span>, given by the options <code>A</code>,
+<code>K</code> and <code>n</code>. <code>A</code> and <code>n</code> are
+optional and equal to <span class="math inline">\(1\)</span> by
+default.</li>
 </ul>
-<h4 data-number="2.2.3.1" id="newton-steps-rejection"><span
+<h4 data-number="2.2.3.1" id="newton-steps-rejection-1"><span
 class="header-section-number">2.2.3.1</span> Newton steps rejection</h4>
 <p>The exponential nature of the hyperbolic sinus function may lead to
 divergence of the Newton method. To avoid this, one may specify a
-relative threshold denoted <span class="math inline">\(K_{sf}\)</span>:
-if the stress estimate is greater than <span
-class="math inline">\(K_{sf}\,K\)</span>, the step is rejected.</p>
+relative threshold denoted <span class="math inline">\(K_{sf}\)</span>,
+given by the <code>Ksf</code> option: if the estimate of <span
+class="math inline">\(f\)</span> is greater than <span
+class="math inline">\(K_{sf}\,K\)</span>, the Newton step is
+rejected.</p>
 <h3 data-number="2.2.4"
 id="the-harmonicsumofnortonhoffviscoplasticflows-inelastic-flow"><span
 class="header-section-number">2.2.4</span> The
 <code>HarmonicSumOfNortonHoffViscoplasticFlows</code> inelastic
 flow</h3>
-<p>The equivalent viscoplastic strain rate <span
-class="math inline">\(\dot{p}\)</span> is defined as:</p>
+<p>The viscoplastic strain rate satisfies: <span class="math display">\[
+\underline{\dot{\epsilon}}^{\mathrm{vp}}=\dot{p}\,\underline{n}
+\quad\text{with}\quad
+\underline{n}={{\displaystyle \frac{\displaystyle \partial
+g}{\displaystyle \partial \underline{\sigma}}}}
+\]</span></p>
+<p>The rate <span class="math inline">\(\dot{p}\)</span> of the
+equivalent viscoplastic strain is defined as:</p>
 <p><span class="math display">\[
 \dfrac{1}{\dot{p}}=\sum_{i=1}^{N}\dfrac{1}{\dot{p}_{i}}
 \]</span></p>
 <p>where <span class="math inline">\(\dot{p}_{i}\)</span> has an
-expression similar to the Norton-Hoff viscoplastic flow:</p>
+expression similar to the Norton viscoplastic flow:</p>
 <p><span class="math display">\[
-\dot{p}_{i}=A_{i}\,{\left(\dfrac{\left&lt;\phi{\left(\underline{\sigma}-\sum_{j}\underline{X}_{j}\right)}-\sum_{j}R_{j}{\left(p\right)}\right&gt;}{K_{i}}\right)}^{n_{i}}
+\dot{p}_{i}=A_{i}\,\left&lt;\dfrac{f{\left(\underline{\sigma},p\right)}}{K_{i}}\right&gt;^{n_{i}}
+\quad\text{with}\quad
+f{\left(\underline{\sigma},p\right)}=\phi{\left(\underline{\sigma}-\sum_{j}\underline{X}_{j}\right)}-\sum_{j}R_{j}{\left(p\right)}
 \]</span></p>
 <p>in which appear:</p>
 <ul>
 <li>a stress criterion <span class="math inline">\(\phi\)</span></li>
-<li>one or more kinematic hardening rule (optional), denoted <span
-class="math inline">\(\underline{X}_{i}\)</span></li>
-<li>one isotropic hardening rule (optional), denoted <span
-class="math inline">\(R_{i}\)</span></li>
+<li>a viscoplastic potential <span class="math inline">\(g\)</span></li>
+<li>one or more kinematic hardening rules (optional), denoted <span
+class="math inline">\(\underline{X}_{j}\)</span></li>
+<li>one or more isotropic hardening rules (optional), denoted <span
+class="math inline">\(R_{j}\)</span></li>
+<li>the coefficients <span class="math inline">\(A_{i}\)</span>, <span
+class="math inline">\(K_{i}\)</span> and <span
+class="math inline">\(n_{i}\)</span>, given by the options
+<code>A</code>, <code>K</code> and <code>n</code>, which are arrays of
+the same size <span class="math inline">\(N\)</span>. <code>A</code> is
+optional and its values are equal to <span
+class="math inline">\(1\)</span> by default.</li>
 </ul>
 <h4 data-number="2.2.4.1" id="example-1"><span
 class="header-section-number">2.2.4.1</span> Example</h4>
@@ -770,15 +897,25 @@ class="sourceCode cxx"><code class="sourceCode cpp"><span id="cb3-1"><a href="#c
 id="the-userdefinedviscoplasticity-inelastic-flow"><span
 class="header-section-number">2.2.5</span> The
 <code>UserDefinedViscoplasticity</code> inelastic flow</h3>
+<p>The viscoplastic strain rate satisfies: <span class="math display">\[
+\underline{\dot{\epsilon}}^{\mathrm{vp}}=\dot{p}\,\underline{n}
+\quad\text{with}\quad
+\underline{n}={{\displaystyle \frac{\displaystyle \partial
+g}{\displaystyle \partial \underline{\sigma}}}}
+\]</span></p>
 <p>The <code>UserDefinedViscoplasticity</code> inelastic flow allows the
-user to specify the viscoplastic strain rate <code>vp</code> as a
-function of <code>f</code> and <code>p</code> where:</p>
+user to specify the rate <span class="math inline">\(\dot{p}\)</span> of
+the equivalent viscoplastic strain, named <code>vp</code>, as a function
+of <code>f</code> and <code>p</code> where:</p>
 <ul>
-<li><code>f</code> is the positive part of the <span
-class="math inline">\(\phi{\left(\underline{\sigma}-\sum_{i}\underline{X}_{i}\right)}-\sum_{i}R_{i}{\left(p\right)}\)</span>
+<li><code>f</code> is the positive part <span
+class="math inline">\(\left&lt;f{\left(\underline{\sigma},p\right)}\right&gt;\)</span>
+of the yield function <span
+class="math inline">\(f{\left(\underline{\sigma},p\right)}=\phi{\left(\underline{\sigma}-\sum_{i}\underline{X}_{i}\right)}-\sum_{i}R_{i}{\left(p\right)}\)</span>
 where <span class="math inline">\(\phi\)</span> is the stress
 criterion.</li>
-<li><code>p</code> is the equivalent viscoplastic strain.</li>
+<li><code>p</code> is the equivalent viscoplastic strain <span
+class="math inline">\(p\)</span>.</li>
 </ul>
 <p>This function shall be given by a string option named
 <code>vp</code>. This function must depend on <code>f</code>. Dependence
@@ -800,7 +937,7 @@ material properties, etc…).</li>
 <code>dvp_df</code> and <code>dvp_dp</code>. The derivatives
 <code>dvp_df</code> and <code>dvp_dp</code> can depend on two additional
 variables, <code>vp</code> and <code>seps</code>, which denotes the
-viscoplastic strain rate and a stress threshold.</p>
+equivalent viscoplastic strain rate and a stress threshold.</p>
 <p>If those derivatives are not provided, automatic differentiation will
 be used. The user shall be warned that the automatic differentiation
 provided by the <code>tfel::math::Evaluator</code> class may result in

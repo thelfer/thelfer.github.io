@@ -571,14 +571,15 @@ and the associated code blocks.</figcaption>
 href="tfel-math.html"><code>TFEL/Math</code> library</a>. The main steps
 of those algorithms and the associated code blocks are depicted in
 Figure 1.</p>
-<p>The <code>PowellDogLeg_</code> algorithms limit the corrections of
-the underlying algorithm using Powell’s dog leg step: when the sum of
-the absolute values of the components of the correction exceeds <span
-class="math inline">\(N\)</span> times the trust region size, <span
-class="math inline">\(N\)</span> being the number of unknowns, the
-correction is replaced by a step of euclidean norm equal to the trust
-region size. This size is fixed during the iterations (it is not
-updated, and no step is rejected): it is set by the
+<p>In the <code>5.2.0</code> compatibility mode, which is the default of
+Version 5.2, the <code>PowellDogLeg_</code> algorithms limit the
+corrections of the underlying algorithm using Powell’s dog leg step:
+when the sum of the absolute values of the components of the correction
+exceeds <span class="math inline">\(N\)</span> times the trust region
+size, <span class="math inline">\(N\)</span> being the number of
+unknowns, the correction is replaced by a step of euclidean norm equal
+to the trust region size. This size is fixed during the iterations (it
+is not updated, and no step is rejected): it is set by the
 <code>@PowellDogLegTrustRegionSize</code> keyword, followed by a
 positive value, or by the <code>powell_dogleg_trust_region_size</code>
 parameter, and is equal to <span class="math inline">\(10^{-4}\)</span>
@@ -588,6 +589,24 @@ iteration is limited to about this size:</p>
 <div class="sourceCode" id="cb1"><pre
 class="sourceCode cpp"><code class="sourceCode cpp"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="er">@</span>Algorithm PowellDogLeg_NewtonRaphson<span class="op">;</span></span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="er">@</span>PowellDogLegTrustRegionSize <span class="fl">1.e-2</span><span class="op">;</span></span></code></pre></div>
+<p>In the <code>future</code> compatibility mode, the
+<code>PowellDogLeg_</code> algorithms couple the corrections of the
+underlying algorithm with the classical trust region method: a
+correction whose euclidean norm exceeds the trust region radius is
+replaced by Powell’s dog leg step, of norm equal to this radius. The
+radius is updated at each iteration from the ratio of the actual and
+predicted reductions of the squared norm of the residual, and a
+correction which does not reduce it enough is rejected (see the <a
+href="behaviours.html">description of the algorithms</a>). The initial
+radius of each resolution is set by the
+<code>@PowellDogLegTrustRegionSize</code> keyword, followed by a
+positive value, or by the <code>powell_dogleg_trust_region_size</code>
+parameter, and is equal to <span class="math inline">\(10^{-4}\)</span>
+by default. A value close to the expected increments of the integration
+variables over a time step saves the first iterations, which enlarge the
+radius. The norm of the corrections is computed on the unknowns of the
+solver, i.e. the normalised increments of the integration variables
+having a normalisation factor.</p>
 <h2 data-number="2.1"
 id="notes-about-updating-auxiliary-state-variable-or-local-variables-in-the-integrator-code-blocks-when-the-numerical-evaluation-of-the-jacobian-is-requested"><span
 class="header-section-number">2.1</span> Notes about updating auxiliary

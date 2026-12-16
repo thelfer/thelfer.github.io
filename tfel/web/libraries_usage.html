@@ -518,6 +518,11 @@ library.</li>
 <code>TFELGlossary</code> library.</li>
 <li><code>--mfront-profiling</code> : requests flags for the
 <code>libMFrontProfiling</code> library.</li>
+<li><code>--mfront-generic-parallel-runtime</code> : requests flags for
+the <code>libMFrontGenericParallelRuntime</code> library, which defines
+the base class of the execution policies of the
+<code>generic-parallel</code> interfaces. It must be linked by the codes
+creating execution policies.</li>
 </ul>
 <h2 id="examples-of-usage">Examples of usage</h2>
 <p>The following examples showcase typical usages of
@@ -552,8 +557,8 @@ namespace.</p>
 <p>The following <code>CMakeLists.txt</code> file declares a simple
 executable relying on the <code>TFELMathCubicSpline</code> library:</p>
 <div class="sourceCode" id="cb2"><pre
-class="sourceCode cmake"><code class="sourceCode cmake"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="kw">project</span>(Test)</span>
-<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="kw">cmake_minimum_required</span>(<span class="ot">VERSION</span> <span class="dt">3.13</span>)</span>
+class="sourceCode cmake"><code class="sourceCode cmake"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="kw">cmake_minimum_required</span>(<span class="ot">VERSION</span> <span class="dt">3.13</span>)</span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="kw">project</span>(Test)</span>
 <span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a><span class="kw">set</span>(<span class="dv">CMAKE_CXX_STANDARD</span> 20)</span>
 <span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a><span class="kw">set</span>(<span class="dv">CMAKE_CXX_STANDARD_REQUIRED</span> <span class="ot">ON</span>)</span>
 <span id="cb2-5"><a href="#cb2-5" aria-hidden="true" tabindex="-1"></a><span class="kw">find_package</span>(TFELMathCubicSpline <span class="ot">REQUIRED</span> <span class="ot">HINTS</span> <span class="st">&quot;</span><span class="dv">${TFEL_DIR}</span><span class="st">/share/tfel/cmake&quot;</span>)</span>

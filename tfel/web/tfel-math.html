@@ -1111,15 +1111,15 @@ evaluation of an expression, as follows:</p>
 class="sourceCode cxx"><code class="sourceCode cpp"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a><span class="at">const</span> <span class="kw">auto</span> c <span class="op">=</span> eval<span class="op">(</span>a <span class="op">+</span> b<span class="op">);</span></span></code></pre></div>
 <h2 data-number="1.7" id="sec:tfel_math:views"><span
 class="header-section-number">1.7</span> Views</h2>
-<p>Views allows to map memory area to mathematical objets. Two kind of
-view are available in <code>TFEL/Math</code>:</p>
+<p>Views allows to map memory area to mathematical objets. Three kinds
+of views are available in <code>TFEL/Math</code>:</p>
 <ul>
 <li>the <code>View</code> class which assumes a mapping from a
 contiguous memory,</li>
-<li>the <code>CoalescedView</code> class which allows to give a pointer
-for each component of the mapped mathematical object.</li>
-<li>the <code>StrideCoalescedView</code> class which allows to give a
-pointer and a stride separating two successive components of the mapped
+<li>the <code>ScatteredView</code> class which allows to give a pointer
+for each component of the mapped mathematical object,</li>
+<li>the <code>StridedView</code> class which allows to give a pointer
+and a stride separating two successive components of the mapped
 mathematical object.</li>
 </ul>
 <blockquote>
@@ -1255,17 +1255,35 @@ class="sourceCode cxx"><code class="sourceCode cpp"><span id="cb18-1"><a href="#
 \end{pmatrix}
 \]</span></p>
 <h3 data-number="1.7.4"
-id="views-of-tensorial-objects-with-coalescent-memory-access"><span
+id="views-of-tensorial-objects-whose-components-are-not-stored-contiguously"><span
 class="header-section-number">1.7.4</span> Views of tensorial objects
-with coalescent memory access</h3>
+whose components are not stored contiguously</h3>
 <p>The <code>View</code> class allows to interpret a contiguous memory
-area as a tensorial object. Such views are not efficient on GPUs where
-coalescent memory access are preferable. The newly introduced
-<code>CoalescedView</code> class offers a solution to this issue by
-storing one pointer per component. This is essentially a “scattered”
-view that achieves coalescent memory access when the backend storage is
-properly organized.</p>
-<p>A coalesced view is initialized by an array of pointers to the
+area as a tensorial object. The <code>ScatteredView</code> and
+<code>StridedView</code> classes map tensorial objects whose components
+are not stored contiguously. They are named after the way they address
+those components:</p>
+<ul>
+<li>a <code>ScatteredView</code> stores one pointer per component,</li>
+<li>a <code>StridedView</code> stores a pointer to the first component
+and the stride between two successive components.</li>
+</ul>
+<p>Such views are typically used on GPUs, where coalesced memory
+accesses are preferable, i.e. where the threads executing the same
+instruction shall access neighbouring memory locations. The views make
+no assumption on the layout of the data: whether memory accesses are
+coalesced depends on this layout and on the mapping of the threads to
+the data.</p>
+<blockquote>
+<p><strong>Former names</strong></p>
+<p>The <code>ScatteredView</code> and <code>StridedView</code> classes
+were named <code>CoalescedView</code> and
+<code>StridedCoalescedView</code>. Those names are deprecated, see the
+<a href="release-notes-5.2.html">release notes of Version 5.2</a>.</p>
+</blockquote>
+<h4 data-number="1.7.4.1" id="scattered-views"><span
+class="header-section-number">1.7.4.1</span> Scattered views</h4>
+<p>A scattered view is initialized by an array of pointers to the
 components of the mapped object, as illustrated in the following
 snippet:</p>
 <div class="sourceCode" id="cb19"><pre
@@ -1275,13 +1293,12 @@ class="sourceCode cxx"><code class="sourceCode cpp"><span id="cb19-1"><a href="#
 <p>In this snippet, the components of the symmetric tensor
 <code>s1</code> are not stored continuously but each component is
 associated to an independent pointer.</p>
-<h3 data-number="1.7.5"
-id="views-of-tensorial-objects-with-strided-coalescent-memory-access-soa-layout"><span
-class="header-section-number">1.7.5</span> Views of tensorial objects
-with strided coalescent memory access (SoA layout)</h3>
-<p>While <code>CoalescedView</code> stores one pointer per component,
-the <code>StridedCoalescedView</code> class provides an alternative
-approach using a single pointer and a stride value. This is particularly
+<h4 data-number="1.7.4.2" id="strided-views-soa-layout"><span
+class="header-section-number">1.7.4.2</span> Strided views (SoA
+layout)</h4>
+<p>While <code>ScatteredView</code> stores one pointer per component,
+the <code>StridedView</code> class provides an alternative approach
+using a single pointer and a stride value. This is particularly
 advantageous for Structure-of-Arrays (SoA) layouts where components are
 regularly spaced in memory.</p>
 <p>The main benefits of this approach are:</p>
@@ -1295,9 +1312,8 @@ for each access costs only one floating-point operation (one
 multiplication and one addition), which is essentially free on modern
 GPU architectures.</li>
 </ul>
-<p>A strided coalesced view is created using the
-<code>map_strided</code> function, as illustrated in the following
-snippet:</p>
+<p>A strided view is created using the <code>map_strided</code>
+function, as illustrated in the following snippet:</p>
 <div class="sourceCode" id="cb20"><pre
 class="sourceCode cxx"><code class="sourceCode cpp"><span id="cb20-1"><a href="#cb20-1" aria-hidden="true" tabindex="-1"></a><span class="co">// SoA layout: [s0_c0, s1_c0, s0_c1, s1_c1, s0_c2, s1_c2, s0_c3, s1_c3]</span></span>
 <span id="cb20-2"><a href="#cb20-2" aria-hidden="true" tabindex="-1"></a><span class="dt">int</span> values<span class="op">[</span><span class="dv">8</span><span class="op">]</span> <span class="op">=</span> <span class="op">{</span><span class="dv">1</span><span class="op">,</span> <span class="dv">10</span><span class="op">,</span> <span class="dv">2</span><span class="op">,</span> <span class="dv">20</span><span class="op">,</span> <span class="dv">3</span><span class="op">,</span> <span class="dv">30</span><span class="op">,</span> <span class="dv">4</span><span class="op">,</span> <span class="dv">40</span><span class="op">};</span></span>
@@ -1308,15 +1324,30 @@ symmetric tensors stored in SoA format with a stride of 2. The component
 <code>s1[i]</code> is located at address
 <code>&amp;values[0] + i * 2</code>, while <code>s2[i]</code> is at
 <code>&amp;values[1] + i * 2</code>.</p>
-<h3 data-number="1.7.6"
-id="views-of-derivatives-with-strided-coalescent-memory-access"><span
-class="header-section-number">1.7.6</span> Views of derivatives with
-strided coalescent memory access</h3>
+<h4 data-number="1.7.4.3" id="arrays-of-strided-views"><span
+class="header-section-number">1.7.4.3</span> Arrays of strided
+views</h4>
+<p>The <code>map_strided_array</code> function returns an object of type
+<code>StridedViewsArray</code> which acts like a fixed size array of
+mathematical objects stored component by component, each element being a
+strided view. As for the <code>map_array</code> function, its template
+argument describes an array of mathematical objects:</p>
+<div class="sourceCode" id="cb21"><pre
+class="sourceCode cxx"><code class="sourceCode cpp"><span id="cb21-1"><a href="#cb21-1" aria-hidden="true" tabindex="-1"></a><span class="co">// SoA layout: [s0_c0, s1_c0, s0_c1, s1_c1, s0_c2, s1_c2, s0_c3, s1_c3]</span></span>
+<span id="cb21-2"><a href="#cb21-2" aria-hidden="true" tabindex="-1"></a><span class="dt">int</span> values<span class="op">[</span><span class="dv">8</span><span class="op">]</span> <span class="op">=</span> <span class="op">{</span><span class="dv">1</span><span class="op">,</span> <span class="dv">10</span><span class="op">,</span> <span class="dv">2</span><span class="op">,</span> <span class="dv">20</span><span class="op">,</span> <span class="dv">3</span><span class="op">,</span> <span class="dv">30</span><span class="op">,</span> <span class="dv">4</span><span class="op">,</span> <span class="dv">40</span><span class="op">};</span></span>
+<span id="cb21-3"><a href="#cb21-3" aria-hidden="true" tabindex="-1"></a><span class="kw">auto</span> a <span class="op">=</span> map_strided_array<span class="op">&lt;</span>tvector<span class="op">&lt;</span><span class="dv">2</span><span class="bu">u</span><span class="op">,</span> stensor<span class="op">&lt;</span><span class="dv">2</span><span class="bu">u</span><span class="op">,</span> <span class="dt">int</span><span class="op">&gt;&gt;&gt;(</span>values<span class="op">);</span></span></code></pre></div>
+<p>In this example, <code>a[0]</code> and <code>a[1]</code> refer to the
+same components as the views <code>s1</code> and <code>s2</code> of the
+previous snippet: the stride is the number of objects of the array. When
+the mapped objects hold quantities, the memory location holds values of
+their base type, as for the <code>map_array</code> function.</p>
+<h4 data-number="1.7.4.4" id="strided-views-of-derivatives"><span
+class="header-section-number">1.7.4.4</span> Strided views of
+derivatives</h4>
 <p>The <code>map_derivative_strided</code> function creates a view of a
 derivative sub-block of a base matrix whose components are stored in SoA
-layout. It is typically used on the GPU to assemble a Jacobian block by
-block with coalescent memory access, without materialising a
-<code>tmatrix</code>.</p>
+layout. It is typically used on GPUs to assemble a Jacobian block by
+block, without materialising a <code>tmatrix</code>.</p>
 <p>Its template parameters are the block position <code>I, J</code>, the
 function and variable types, and the number of rows <code>N</code> and
 columns <code>M</code> of the base matrix; the base matrix is passed as
@@ -1327,13 +1358,37 @@ class="math inline">\(4\times 4\)</span> sub-block whose top-left corner
 is element <span class="math inline">\((4, 0)\)</span> of an <span
 class="math inline">\(8\times 8\)</span> base matrix stored in SoA
 layout:</p>
-<div class="sourceCode" id="cb21"><pre
-class="sourceCode cxx"><code class="sourceCode cpp"><span id="cb21-1"><a href="#cb21-1" aria-hidden="true" tabindex="-1"></a><span class="co">// base pointer `p` to element (0, 0), stride `s` between consecutive components</span></span>
-<span id="cb21-2"><a href="#cb21-2" aria-hidden="true" tabindex="-1"></a>map_derivative_strided<span class="op">&lt;</span><span class="dv">4</span><span class="op">,</span> <span class="dv">0</span><span class="op">,</span> stensor<span class="op">&lt;</span><span class="dv">2</span><span class="bu">u</span><span class="op">,</span> <span class="dt">double</span><span class="op">&gt;,</span> stensor<span class="op">&lt;</span><span class="dv">2</span><span class="bu">u</span><span class="op">,</span> <span class="dt">double</span><span class="op">&gt;,</span> <span class="dv">8</span><span class="op">,</span> <span class="dv">8</span><span class="op">&gt;(</span>p<span class="op">,</span> s<span class="op">)</span> <span class="op">=</span></span>
-<span id="cb21-3"><a href="#cb21-3" aria-hidden="true" tabindex="-1"></a>    st2tost2<span class="op">&lt;</span><span class="dv">2</span><span class="bu">u</span><span class="op">,</span> <span class="dt">double</span><span class="op">&gt;::</span>Id<span class="op">();</span></span></code></pre></div>
+<div class="sourceCode" id="cb22"><pre
+class="sourceCode cxx"><code class="sourceCode cpp"><span id="cb22-1"><a href="#cb22-1" aria-hidden="true" tabindex="-1"></a><span class="co">// base pointer `p` to element (0, 0), stride `s` between consecutive components</span></span>
+<span id="cb22-2"><a href="#cb22-2" aria-hidden="true" tabindex="-1"></a>map_derivative_strided<span class="op">&lt;</span><span class="dv">4</span><span class="op">,</span> <span class="dv">0</span><span class="op">,</span> stensor<span class="op">&lt;</span><span class="dv">2</span><span class="bu">u</span><span class="op">,</span> <span class="dt">double</span><span class="op">&gt;,</span> stensor<span class="op">&lt;</span><span class="dv">2</span><span class="bu">u</span><span class="op">,</span> <span class="dt">double</span><span class="op">&gt;,</span> <span class="dv">8</span><span class="op">,</span> <span class="dv">8</span><span class="op">&gt;(</span>p<span class="op">,</span> s<span class="op">)</span> <span class="op">=</span></span>
+<span id="cb22-3"><a href="#cb22-3" aria-hidden="true" tabindex="-1"></a>    st2tost2<span class="op">&lt;</span><span class="dv">2</span><span class="bu">u</span><span class="op">,</span> <span class="dt">double</span><span class="op">&gt;::</span>Id<span class="op">();</span></span></code></pre></div>
 <p>Its component <span class="math inline">\((a, b)\)</span> is element
 <span class="math inline">\((4 + a, b)\)</span> of the base matrix,
 located at address <code>p + ((4 + a) * 8 + b) * s</code>.</p>
+<h4 data-number="1.7.4.5" id="scattered-views-of-derivatives"><span
+class="header-section-number">1.7.4.5</span> Scattered views of
+derivatives</h4>
+<p>The <code>map_derivative_scattered</code> function is the counterpart
+of the <code>map_derivative_strided</code> function for a base matrix
+whose components are not separated by a constant stride. It has the same
+template parameters; the base matrix is passed as an array of pointers
+to its components, ordered in row-major format:</p>
+<div class="sourceCode" id="cb23"><pre
+class="sourceCode cxx"><code class="sourceCode cpp"><span id="cb23-1"><a href="#cb23-1" aria-hidden="true" tabindex="-1"></a><span class="co">// pointers to the components of the base matrix</span></span>
+<span id="cb23-2"><a href="#cb23-2" aria-hidden="true" tabindex="-1"></a><span class="bu">std::</span>array<span class="op">&lt;</span><span class="dt">double</span><span class="op">*,</span> <span class="dv">8</span> <span class="op">*</span> <span class="dv">8</span><span class="op">&gt;</span> ptrs <span class="op">=</span> <span class="op">...;</span></span>
+<span id="cb23-3"><a href="#cb23-3" aria-hidden="true" tabindex="-1"></a>map_derivative_scattered<span class="op">&lt;</span><span class="dv">4</span><span class="op">,</span> <span class="dv">0</span><span class="op">,</span> stensor<span class="op">&lt;</span><span class="dv">2</span><span class="bu">u</span><span class="op">,</span> <span class="dt">double</span><span class="op">&gt;,</span> stensor<span class="op">&lt;</span><span class="dv">2</span><span class="bu">u</span><span class="op">,</span> <span class="dt">double</span><span class="op">&gt;,</span> <span class="dv">8</span><span class="op">,</span> <span class="dv">8</span><span class="op">&gt;(</span>ptrs<span class="op">)</span> <span class="op">=</span></span>
+<span id="cb23-4"><a href="#cb23-4" aria-hidden="true" tabindex="-1"></a>    st2tost2<span class="op">&lt;</span><span class="dv">2</span><span class="bu">u</span><span class="op">,</span> <span class="dt">double</span><span class="op">&gt;::</span>Id<span class="op">();</span></span></code></pre></div>
+<p>Its component <span class="math inline">\((a, b)\)</span> is element
+<span class="math inline">\((4 + a, b)\)</span> of the base matrix,
+pointed to by <code>ptrs[(4 + a) * 8 + b]</code>.</p>
+<p>The view stores a copy of the pointers to its components, i.e. one
+pointer per component (<span class="math inline">\(16\)</span> in this
+example, <span class="math inline">\(36\)</span> for the derivative of a
+symmetric tensor with respect to a symmetric tensor in <span
+class="math inline">\(3D\)</span>). The
+<code>map_derivative_strided</code> function, which returns a view
+storing a single pointer and a stride, shall be preferred when the
+components of the base matrix are regularly spaced.</p>
 <h1 data-number="2" id="sec:tfel_math:non_linear_solvers"><span
 class="header-section-number">2</span> Solvers for fixed size non-linear
 systems</h1>
@@ -1357,6 +1412,23 @@ step in the <code>TinyPowellDogLegBroydenSolver</code> class.</li>
 <li>The Levenberg-Marquardt algorithm is implemented in the
 <code>TinyLevenbergMarquardtSolver</code> class.</li>
 </ul>
+<p>The solvers based on Powell’ dog leg step are versioned entities, as
+described in the page devoted to <a
+href="tfel-compatibility-modes.html">compatibility modes</a>. The
+classes of the <code>tfel::math::future</code> namespace, which are
+those of the <code>6.0.0</code> mode (<code>tfel::math::v6_0_0</code>),
+implement the classical trust region method: the radius of the trust
+region is updated at each iteration from the ratio of the actual and
+predicted reductions of the squared norm of the residual, and a
+correction which does not reduce it enough is rejected. The derived
+class must set the initial radius of each resolution in the
+<code>powell_dogleg_trust_region_size</code> data member. The names
+which do not mention a mode, such as
+<code>tfel::math::TinyPowellDogLegNewtonRaphsonSolver</code>, refer to
+the classes of the <code>5.2.0</code> mode
+(<code>tfel::math::v5_2_0</code>), for which the
+<code>powell_dogleg_trust_region_size</code> data member is a fixed
+limit of the corrections.</p>
 <p>Those classes implements the curiously recurring template pattern
 (CRTP) to avoid the use of virtual calls <span class="citation"
 data-cites="coplien_curiously_1995">[<a
@@ -1367,33 +1439,33 @@ current estimate of the unknowns and, if required by the solver, the
 jacobian.</p>
 <p>A typical usage of those classes is given by the following
 example:</p>
-<div class="sourceCode" id="cb22"><pre
-class="sourceCode cxx"><code class="sourceCode cpp"><span id="cb22-1"><a href="#cb22-1" aria-hidden="true" tabindex="-1"></a><span class="kw">struct</span> NewtonRaphsonSolver</span>
-<span id="cb22-2"><a href="#cb22-2" aria-hidden="true" tabindex="-1"></a>    <span class="op">:</span> <span class="kw">public</span> tfel<span class="op">::</span>math<span class="op">::</span></span>
-<span id="cb22-3"><a href="#cb22-3" aria-hidden="true" tabindex="-1"></a>          TinyNewtonRaphsonSolver<span class="op">&lt;</span><span class="dv">2</span><span class="bu">u</span><span class="op">,</span> <span class="dt">double</span><span class="op">,</span> NewtonRaphsonSolver<span class="op">&gt;</span> <span class="op">{</span></span>
-<span id="cb22-4"><a href="#cb22-4" aria-hidden="true" tabindex="-1"></a>  NewtonRaphsonSolver<span class="op">()</span> <span class="op">{</span></span>
-<span id="cb22-5"><a href="#cb22-5" aria-hidden="true" tabindex="-1"></a>    <span class="kw">this</span><span class="op">-&gt;</span>zeros <span class="op">=</span> <span class="op">{</span><span class="fl">0.</span><span class="op">,</span> <span class="fl">0.</span><span class="op">};</span></span>
-<span id="cb22-6"><a href="#cb22-6" aria-hidden="true" tabindex="-1"></a>    <span class="kw">this</span><span class="op">-&gt;</span>epsilon <span class="op">=</span> <span class="fl">1.e-14</span><span class="op">;</span></span>
-<span id="cb22-7"><a href="#cb22-7" aria-hidden="true" tabindex="-1"></a>    <span class="kw">this</span><span class="op">-&gt;</span>iterMax <span class="op">=</span> <span class="dv">20</span><span class="op">;</span></span>
-<span id="cb22-8"><a href="#cb22-8" aria-hidden="true" tabindex="-1"></a>  <span class="op">}</span></span>
-<span id="cb22-9"><a href="#cb22-9" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb22-10"><a href="#cb22-10" aria-hidden="true" tabindex="-1"></a>  <span class="dt">bool</span> solve<span class="op">()</span> <span class="op">{</span> <span class="cf">return</span> <span class="kw">this</span><span class="op">-&gt;</span>solveNonLinearSystem<span class="op">();</span> <span class="op">}</span></span>
-<span id="cb22-11"><a href="#cb22-11" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb22-12"><a href="#cb22-12" aria-hidden="true" tabindex="-1"></a>  <span class="kw">auto</span> getCurrentEstimate<span class="op">()</span> <span class="at">const</span> <span class="kw">noexcept</span> <span class="op">{</span> <span class="cf">return</span> <span class="kw">this</span><span class="op">-&gt;</span>zeros<span class="op">;</span> <span class="op">}</span></span>
-<span id="cb22-13"><a href="#cb22-13" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb22-14"><a href="#cb22-14" aria-hidden="true" tabindex="-1"></a>  <span class="dt">bool</span> computeResidual<span class="op">()</span> <span class="kw">noexcept</span> <span class="op">{</span></span>
-<span id="cb22-15"><a href="#cb22-15" aria-hidden="true" tabindex="-1"></a>    <span class="kw">constexpr</span> <span class="dt">double</span> a <span class="op">=</span> <span class="fl">1.</span><span class="op">;</span></span>
-<span id="cb22-16"><a href="#cb22-16" aria-hidden="true" tabindex="-1"></a>    <span class="kw">constexpr</span> <span class="dt">double</span> b <span class="op">=</span> <span class="fl">10.</span><span class="op">;</span></span>
-<span id="cb22-17"><a href="#cb22-17" aria-hidden="true" tabindex="-1"></a>    <span class="kw">auto</span><span class="op">&amp;</span> x <span class="op">=</span> <span class="kw">this</span><span class="op">-&gt;</span>zeros<span class="op">;</span></span>
-<span id="cb22-18"><a href="#cb22-18" aria-hidden="true" tabindex="-1"></a>    <span class="kw">auto</span><span class="op">&amp;</span> f <span class="op">=</span> <span class="kw">this</span><span class="op">-&gt;</span>fzeros<span class="op">;</span></span>
-<span id="cb22-19"><a href="#cb22-19" aria-hidden="true" tabindex="-1"></a>    <span class="kw">auto</span><span class="op">&amp;</span> J <span class="op">=</span> <span class="kw">this</span><span class="op">-&gt;</span>jacobian<span class="op">;</span></span>
-<span id="cb22-20"><a href="#cb22-20" aria-hidden="true" tabindex="-1"></a>    f <span class="op">=</span> <span class="op">{</span><span class="dv">1</span> <span class="op">-</span> x<span class="op">(</span><span class="dv">0</span><span class="op">),</span> <span class="dv">100</span> <span class="op">*</span> <span class="op">(</span>x<span class="op">(</span><span class="dv">1</span><span class="op">)</span> <span class="op">-</span> x<span class="op">(</span><span class="dv">0</span><span class="op">)</span> <span class="op">*</span> x<span class="op">(</span><span class="dv">0</span><span class="op">))};</span></span>
-<span id="cb22-21"><a href="#cb22-21" aria-hidden="true" tabindex="-1"></a>    J <span class="op">=</span> <span class="op">{-</span><span class="fl">1.</span><span class="op">,</span> <span class="fl">0.</span><span class="op">,</span>  <span class="co">//</span></span>
-<span id="cb22-22"><a href="#cb22-22" aria-hidden="true" tabindex="-1"></a>         <span class="op">-</span><span class="dv">200</span> <span class="op">*</span> x<span class="op">(</span><span class="dv">0</span><span class="op">),</span> <span class="fl">100.</span><span class="op">};</span></span>
-<span id="cb22-23"><a href="#cb22-23" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> <span class="kw">true</span><span class="op">;</span></span>
-<span id="cb22-24"><a href="#cb22-24" aria-hidden="true" tabindex="-1"></a>  <span class="op">}</span>  <span class="co">// end of computeResidual</span></span>
-<span id="cb22-25"><a href="#cb22-25" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb22-26"><a href="#cb22-26" aria-hidden="true" tabindex="-1"></a><span class="op">};</span>  <span class="co">// end of struct NewtonRaphsonSolver</span></span></code></pre></div>
+<div class="sourceCode" id="cb24"><pre
+class="sourceCode cxx"><code class="sourceCode cpp"><span id="cb24-1"><a href="#cb24-1" aria-hidden="true" tabindex="-1"></a><span class="kw">struct</span> NewtonRaphsonSolver</span>
+<span id="cb24-2"><a href="#cb24-2" aria-hidden="true" tabindex="-1"></a>    <span class="op">:</span> <span class="kw">public</span> tfel<span class="op">::</span>math<span class="op">::</span></span>
+<span id="cb24-3"><a href="#cb24-3" aria-hidden="true" tabindex="-1"></a>          TinyNewtonRaphsonSolver<span class="op">&lt;</span><span class="dv">2</span><span class="bu">u</span><span class="op">,</span> <span class="dt">double</span><span class="op">,</span> NewtonRaphsonSolver<span class="op">&gt;</span> <span class="op">{</span></span>
+<span id="cb24-4"><a href="#cb24-4" aria-hidden="true" tabindex="-1"></a>  NewtonRaphsonSolver<span class="op">()</span> <span class="op">{</span></span>
+<span id="cb24-5"><a href="#cb24-5" aria-hidden="true" tabindex="-1"></a>    <span class="kw">this</span><span class="op">-&gt;</span>zeros <span class="op">=</span> <span class="op">{</span><span class="fl">0.</span><span class="op">,</span> <span class="fl">0.</span><span class="op">};</span></span>
+<span id="cb24-6"><a href="#cb24-6" aria-hidden="true" tabindex="-1"></a>    <span class="kw">this</span><span class="op">-&gt;</span>epsilon <span class="op">=</span> <span class="fl">1.e-14</span><span class="op">;</span></span>
+<span id="cb24-7"><a href="#cb24-7" aria-hidden="true" tabindex="-1"></a>    <span class="kw">this</span><span class="op">-&gt;</span>iterMax <span class="op">=</span> <span class="dv">20</span><span class="op">;</span></span>
+<span id="cb24-8"><a href="#cb24-8" aria-hidden="true" tabindex="-1"></a>  <span class="op">}</span></span>
+<span id="cb24-9"><a href="#cb24-9" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb24-10"><a href="#cb24-10" aria-hidden="true" tabindex="-1"></a>  <span class="dt">bool</span> solve<span class="op">()</span> <span class="op">{</span> <span class="cf">return</span> <span class="kw">this</span><span class="op">-&gt;</span>solveNonLinearSystem<span class="op">();</span> <span class="op">}</span></span>
+<span id="cb24-11"><a href="#cb24-11" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb24-12"><a href="#cb24-12" aria-hidden="true" tabindex="-1"></a>  <span class="kw">auto</span> getCurrentEstimate<span class="op">()</span> <span class="at">const</span> <span class="kw">noexcept</span> <span class="op">{</span> <span class="cf">return</span> <span class="kw">this</span><span class="op">-&gt;</span>zeros<span class="op">;</span> <span class="op">}</span></span>
+<span id="cb24-13"><a href="#cb24-13" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb24-14"><a href="#cb24-14" aria-hidden="true" tabindex="-1"></a>  <span class="dt">bool</span> computeResidual<span class="op">()</span> <span class="kw">noexcept</span> <span class="op">{</span></span>
+<span id="cb24-15"><a href="#cb24-15" aria-hidden="true" tabindex="-1"></a>    <span class="kw">constexpr</span> <span class="dt">double</span> a <span class="op">=</span> <span class="fl">1.</span><span class="op">;</span></span>
+<span id="cb24-16"><a href="#cb24-16" aria-hidden="true" tabindex="-1"></a>    <span class="kw">constexpr</span> <span class="dt">double</span> b <span class="op">=</span> <span class="fl">10.</span><span class="op">;</span></span>
+<span id="cb24-17"><a href="#cb24-17" aria-hidden="true" tabindex="-1"></a>    <span class="kw">auto</span><span class="op">&amp;</span> x <span class="op">=</span> <span class="kw">this</span><span class="op">-&gt;</span>zeros<span class="op">;</span></span>
+<span id="cb24-18"><a href="#cb24-18" aria-hidden="true" tabindex="-1"></a>    <span class="kw">auto</span><span class="op">&amp;</span> f <span class="op">=</span> <span class="kw">this</span><span class="op">-&gt;</span>fzeros<span class="op">;</span></span>
+<span id="cb24-19"><a href="#cb24-19" aria-hidden="true" tabindex="-1"></a>    <span class="kw">auto</span><span class="op">&amp;</span> J <span class="op">=</span> <span class="kw">this</span><span class="op">-&gt;</span>jacobian<span class="op">;</span></span>
+<span id="cb24-20"><a href="#cb24-20" aria-hidden="true" tabindex="-1"></a>    f <span class="op">=</span> <span class="op">{</span><span class="dv">1</span> <span class="op">-</span> x<span class="op">(</span><span class="dv">0</span><span class="op">),</span> <span class="dv">100</span> <span class="op">*</span> <span class="op">(</span>x<span class="op">(</span><span class="dv">1</span><span class="op">)</span> <span class="op">-</span> x<span class="op">(</span><span class="dv">0</span><span class="op">)</span> <span class="op">*</span> x<span class="op">(</span><span class="dv">0</span><span class="op">))};</span></span>
+<span id="cb24-21"><a href="#cb24-21" aria-hidden="true" tabindex="-1"></a>    J <span class="op">=</span> <span class="op">{-</span><span class="fl">1.</span><span class="op">,</span> <span class="fl">0.</span><span class="op">,</span>  <span class="co">//</span></span>
+<span id="cb24-22"><a href="#cb24-22" aria-hidden="true" tabindex="-1"></a>         <span class="op">-</span><span class="dv">200</span> <span class="op">*</span> x<span class="op">(</span><span class="dv">0</span><span class="op">),</span> <span class="fl">100.</span><span class="op">};</span></span>
+<span id="cb24-23"><a href="#cb24-23" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> <span class="kw">true</span><span class="op">;</span></span>
+<span id="cb24-24"><a href="#cb24-24" aria-hidden="true" tabindex="-1"></a>  <span class="op">}</span>  <span class="co">// end of computeResidual</span></span>
+<span id="cb24-25"><a href="#cb24-25" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb24-26"><a href="#cb24-26" aria-hidden="true" tabindex="-1"></a><span class="op">};</span>  <span class="co">// end of struct NewtonRaphsonSolver</span></span></code></pre></div>
 <p>which solves the non-linear system:</p>
 <p><span class="math display">\[
 \vec{f}{\left(x,y\right)} =
@@ -1695,15 +1767,15 @@ automatically resets the <code>is_delta_zeros_defined</code> member to
 <code>false</code>. More precisely, here is the implementation of the
 <code>checkConvergence</code> method when the user has defined
 additional convergence checks:</p>
-<div class="sourceCode" id="cb23"><pre
-class="sourceCode cxx"><code class="sourceCode cpp"><span id="cb23-1"><a href="#cb23-1" aria-hidden="true" tabindex="-1"></a><span class="dt">bool</span> checkConvergence<span class="op">(</span><span class="at">const</span> NumericType error<span class="op">)</span> <span class="op">{</span></span>
-<span id="cb23-2"><a href="#cb23-2" aria-hidden="true" tabindex="-1"></a>  <span class="kw">auto</span> converged <span class="op">=</span> error <span class="op">&lt;</span> <span class="kw">this</span><span class="op">-&gt;</span>epsilon<span class="op">;</span></span>
-<span id="cb23-3"><a href="#cb23-3" aria-hidden="true" tabindex="-1"></a>  <span class="kw">auto</span> mfront_internals_converged <span class="op">=</span> converged<span class="op">;</span></span>
-<span id="cb23-4"><a href="#cb23-4" aria-hidden="true" tabindex="-1"></a>  <span class="kw">this</span><span class="op">-&gt;</span>additionalConvergenceChecks<span class="op">(</span>converged<span class="op">,</span> error<span class="op">);</span></span>
-<span id="cb23-5"><a href="#cb23-5" aria-hidden="true" tabindex="-1"></a>  <span class="cf">if</span><span class="op">((</span>mfront_internals_converged<span class="op">)</span> <span class="op">&amp;&amp;</span> <span class="op">(!</span>converged<span class="op">)){</span></span>
-<span id="cb23-6"><a href="#cb23-6" aria-hidden="true" tabindex="-1"></a>    <span class="kw">this</span><span class="op">-&gt;</span>is_delta_zeros_defined <span class="op">=</span> <span class="kw">false</span><span class="op">;</span></span>
-<span id="cb23-7"><a href="#cb23-7" aria-hidden="true" tabindex="-1"></a>  <span class="op">}</span></span>
-<span id="cb23-8"><a href="#cb23-8" aria-hidden="true" tabindex="-1"></a><span class="op">}</span></span></code></pre></div>
+<div class="sourceCode" id="cb25"><pre
+class="sourceCode cxx"><code class="sourceCode cpp"><span id="cb25-1"><a href="#cb25-1" aria-hidden="true" tabindex="-1"></a><span class="dt">bool</span> checkConvergence<span class="op">(</span><span class="at">const</span> NumericType error<span class="op">)</span> <span class="op">{</span></span>
+<span id="cb25-2"><a href="#cb25-2" aria-hidden="true" tabindex="-1"></a>  <span class="kw">auto</span> converged <span class="op">=</span> error <span class="op">&lt;</span> <span class="kw">this</span><span class="op">-&gt;</span>epsilon<span class="op">;</span></span>
+<span id="cb25-3"><a href="#cb25-3" aria-hidden="true" tabindex="-1"></a>  <span class="kw">auto</span> mfront_internals_converged <span class="op">=</span> converged<span class="op">;</span></span>
+<span id="cb25-4"><a href="#cb25-4" aria-hidden="true" tabindex="-1"></a>  <span class="kw">this</span><span class="op">-&gt;</span>additionalConvergenceChecks<span class="op">(</span>converged<span class="op">,</span> error<span class="op">);</span></span>
+<span id="cb25-5"><a href="#cb25-5" aria-hidden="true" tabindex="-1"></a>  <span class="cf">if</span><span class="op">((</span>mfront_internals_converged<span class="op">)</span> <span class="op">&amp;&amp;</span> <span class="op">(!</span>converged<span class="op">)){</span></span>
+<span id="cb25-6"><a href="#cb25-6" aria-hidden="true" tabindex="-1"></a>    <span class="kw">this</span><span class="op">-&gt;</span>is_delta_zeros_defined <span class="op">=</span> <span class="kw">false</span><span class="op">;</span></span>
+<span id="cb25-7"><a href="#cb25-7" aria-hidden="true" tabindex="-1"></a>  <span class="op">}</span></span>
+<span id="cb25-8"><a href="#cb25-8" aria-hidden="true" tabindex="-1"></a><span class="op">}</span></span></code></pre></div>
 <h1 class="unnumbered" id="references">References</h1>
 <div id="refs" class="references csl-bib-body" role="list">
 <div id="ref-abrahams_cxx_2004" class="csl-entry" role="listitem">

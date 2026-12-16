@@ -231,7 +231,7 @@ var searchData=
   ['mfront_2finclude_2fmfront_2fgenericbehaviour_2fbehaviourdata_2ehxx_228',['BehaviourData.hxx',['../mfront_2include_2_m_front_2_generic_behaviour_2_behaviour_data_8hxx.html',1,'']]],
   ['mfront_2finclude_2fmfront_2fgenericbehaviour_2ftypes_2ehxx_229',['Types.hxx',['../mfront_2include_2_m_front_2_generic_behaviour_2_types_8hxx.html',1,'']]],
   ['mfront_2finclude_2fmfront_2fgenericmaterialproperty_2ftypes_2ehxx_230',['Types.hxx',['../mfront_2include_2_m_front_2_generic_material_property_2_types_8hxx.html',1,'']]],
-  ['mfront_2finclude_2fmfront_2fgenericparallel_2fbatch_2ehxx_231',['Batch.hxx',['../mfront_2include_2_m_front_2_generic_parallel_2batch_8hxx.html',1,'']]],
+  ['mfront_2finclude_2fmfront_2fgenericparallel_2fbatch_2ehxx_231',['Batch.hxx',['../mfront_2include_2_m_front_2_generic_parallel_2_batch_8hxx.html',1,'']]],
   ['mfront_3a_3ageneric_5fparallel_232',['generic_parallel',['../namespacemfront_1_1generic__parallel.html',1,'mfront']]],
   ['mfront_5fgeneric_5fparallel_5fgpu_5fgrid_5fconstant_233',['MFRONT_GENERIC_PARALLEL_GPU_GRID_CONSTANT',['../_g_p_u_8hxx.html#af1ef03f2cacc8ed2470ecc3030c2df02',1,'GPU.hxx']]],
   ['mfront_5finterface_234',['mfront_interface',['../structtfel_1_1system_1_1_external_material_knowledge_description.html#acadda738993d78ac9a569af934b330dd',1,'tfel::system::ExternalMaterialKnowledgeDescription']]],

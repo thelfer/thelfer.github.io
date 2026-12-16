@@ -11,7 +11,10 @@ var searchData=
   ['javamaterialpropertyinterface_8',['JavaMaterialPropertyInterface',['../structmfront_1_1_java_material_property_interface.html',1,'mfront::JavaMaterialPropertyInterface'],['../structmfront_1_1_java_material_property_interface.html#a5a3e9dea0a9d6cd162e70167d18e7ddb',1,'mfront::JavaMaterialPropertyInterface::JavaMaterialPropertyInterface()']]],
   ['javamaterialpropertyinterface_2ehxx_9',['JavaMaterialPropertyInterface.hxx',['../_java_material_property_interface_8hxx.html',1,'']]],
   ['jedynak_5f2015_10',['JEDYNAK_2015',['../namespacetfel_1_1material.html#ac92a48e87100f343ebb78ba53a5ad48fa794aca4204ab3c66766081bc918c18ec',1,'tfel::material']]],
-  ['johnsoncookstrainratesensitivityfactor_11',['JohnsonCookStrainRateSensitivityFactor',['../structmfront_1_1bbrick_1_1_johnson_cook_strain_rate_sensitivity_factor.html',1,'mfront::bbrick']]],
-  ['johnsoncookstrainratesensitivityfactor_2ehxx_12',['JohnsonCookStrainRateSensitivityFactor.hxx',['../_johnson_cook_strain_rate_sensitivity_factor_8hxx.html',1,'']]],
-  ['joincxxtwocharactersseparators_13',['joinCxxTwoCharactersSeparators',['../structtfel_1_1utilities_1_1_cxx_tokenizer_options.html#a1b2982263a67021ec3f21eac2d26fcd0',1,'tfel::utilities::CxxTokenizerOptions']]]
+  ['jobfinished_11',['jobFinished',['../structtfel_1_1check_1_1_textual_user_interface.html#a06405a228ff7476f4d94b867a4498310',1,'tfel::check::TextualUserInterface']]],
+  ['jobstarted_12',['jobStarted',['../structtfel_1_1check_1_1_textual_user_interface.html#ac71f12f690b50a6833d3f2fbdbea3817',1,'tfel::check::TextualUserInterface']]],
+  ['jobstatus_13',['JobStatus',['../_textual_user_interface_8hxx.html#ad1191799633d37499e34e281b4372d97',1,'tfel::check']]],
+  ['johnsoncookstrainratesensitivityfactor_14',['JohnsonCookStrainRateSensitivityFactor',['../structmfront_1_1bbrick_1_1_johnson_cook_strain_rate_sensitivity_factor.html',1,'mfront::bbrick']]],
+  ['johnsoncookstrainratesensitivityfactor_2ehxx_15',['JohnsonCookStrainRateSensitivityFactor.hxx',['../_johnson_cook_strain_rate_sensitivity_factor_8hxx.html',1,'']]],
+  ['joincxxtwocharactersseparators_16',['joinCxxTwoCharactersSeparators',['../structtfel_1_1utilities_1_1_cxx_tokenizer_options.html#a1b2982263a67021ec3f21eac2d26fcd0',1,'tfel::utilities::CxxTokenizerOptions']]]
 ];

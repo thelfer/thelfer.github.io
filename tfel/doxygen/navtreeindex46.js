@@ -1,5 +1,6 @@
 var NAVTREEINDEX46 =
 {
+"structmfront_1_1generic__parallel_1_1_abstract_backend.html":[5,0,7,0,0],
 "structmfront_1_1generic__parallel_1_1_abstract_backend.html":[7,0,10,2,4],
 "structmfront_1_1generic__parallel_1_1_abstract_backend.html#a0b259ae1819de47513fd4f8283d540cd":[5,0,7,0,0,0],
 "structmfront_1_1generic__parallel_1_1_abstract_backend.html#a0b259ae1819de47513fd4f8283d540cd":[7,0,10,2,4,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX46 =
 "structmfront_1_1generic__parallel_1_1_parallel_s_t_l_backend_execution_policy.html":[5,0,7,0,25],
 "structmfront_1_1generic__parallel_1_1_parallel_s_t_l_backend_execution_policy.html":[7,0,10,2,29],
 "structmfront_1_1generic__parallel_1_1_parallel_s_t_l_backend_execution_policy.html#a6b7359ea315c005e72875b3ac082e77b":[5,0,7,0,25,1],
-"structmfront_1_1generic__parallel_1_1_parallel_s_t_l_backend_execution_policy.html#a6b7359ea315c005e72875b3ac082e77b":[7,0,10,2,29,1],
-"structmfront_1_1generic__parallel_1_1_parallel_s_t_l_backend_execution_policy.html#afb2b3d1c86c799949d41e8fa49be41bf":[5,0,7,0,25,0]
+"structmfront_1_1generic__parallel_1_1_parallel_s_t_l_backend_execution_policy.html#a6b7359ea315c005e72875b3ac082e77b":[7,0,10,2,29,1]
 };

@@ -3978,6 +3978,7 @@ var hierarchy =
       [ "tfel::math::IntegerEvaluator::TVariable", "structtfel_1_1math_1_1_integer_evaluator_1_1_t_variable.html", null ]
     ] ],
     [ "tfel::utilities::TextData", "structtfel_1_1utilities_1_1_text_data.html", null ],
+    [ "tfel::check::TextualUserInterface", "structtfel_1_1check_1_1_textual_user_interface.html", null ],
     [ "tfel::config::internals::ThermalConductivityMatrixType&lt; N, T, use_qt &gt;", "structtfel_1_1config_1_1internals_1_1_thermal_conductivity_matrix_type.html", null ],
     [ "tfel::config::internals::ThermalConductivityMatrixType&lt; 1u, T, false &gt;", "structtfel_1_1config_1_1internals_1_1_thermal_conductivity_matrix_type_3_011u_00_01_t_00_01false_01_4.html", null ],
     [ "tfel::config::internals::ThermalConductivityMatrixType&lt; 1u, T, use_qt &gt;", "structtfel_1_1config_1_1internals_1_1_thermal_conductivity_matrix_type_3_011u_00_01_t_00_01use__qt_01_4.html", null ],

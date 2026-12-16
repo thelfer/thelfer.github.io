@@ -1,5 +1,6 @@
 var NAVTREEINDEX38 =
 {
+"structmfront_1_1_model_description.html#a25693d8764b926872f79f1f069cddcd8":[7,0,10,154,18],
 "structmfront_1_1_model_description.html#a4449a33b2ce6a8aeefb0bfc3d1b9468f":[5,0,7,151,38],
 "structmfront_1_1_model_description.html#a4449a33b2ce6a8aeefb0bfc3d1b9468f":[7,0,10,154,38],
 "structmfront_1_1_model_description.html#a452d7b5651f25d78a8756d1903b077e5":[5,0,7,151,14],
@@ -248,6 +249,5 @@ var NAVTREEINDEX38 =
 "structmfront_1_1_overridable_implementation.html#a643aea578fd4b54b7a8e9b7bedc1a4a2":[7,0,10,173,11],
 "structmfront_1_1_overridable_implementation.html#ab194d9e822f2564e450e18ad07055b98":[5,0,7,170,13],
 "structmfront_1_1_overridable_implementation.html#ab194d9e822f2564e450e18ad07055b98":[7,0,10,173,13],
-"structmfront_1_1_overridable_implementation.html#abbd40c195fa3176ea5cedff17820991d":[5,0,7,170,12],
-"structmfront_1_1_overridable_implementation.html#abbd40c195fa3176ea5cedff17820991d":[7,0,10,173,12]
+"structmfront_1_1_overridable_implementation.html#abbd40c195fa3176ea5cedff17820991d":[5,0,7,170,12]
 };

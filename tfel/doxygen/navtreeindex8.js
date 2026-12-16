@@ -1,5 +1,6 @@
 var NAVTREEINDEX8 =
 {
+"globals_func.html":[8,1,1],
 "globals_type.html":[8,1,2],
 "hierarchy.html":[7,2],
 "include_2_cyrano_2_behaviour_8hxx.html":[8,0,0,0,0],
@@ -49,7 +50,7 @@ var NAVTREEINDEX8 =
 "mfront_2include_2_m_front_2_generic_behaviour_2_behaviour_data_8hxx.html":[8,0,2,0,0,8,0],
 "mfront_2include_2_m_front_2_generic_behaviour_2_types_8hxx.html":[8,0,2,0,0,8,10],
 "mfront_2include_2_m_front_2_generic_material_property_2_types_8hxx.html":[8,0,2,0,0,9,0],
-"mfront_2include_2_m_front_2_generic_parallel_2_batch_8hxx.html":[8,0,2,0,0,10,9],
+"mfront_2include_2_m_front_2_generic_parallel_2batch_8hxx.html":[8,0,2,0,0,10,9],
 "mfront_8doxygen.html":[8,0,2,0,0,157],
 "min__element_8hxx.html":[8,0,0,3,2,11],
 "mtest.html":[3],
@@ -248,6 +249,5 @@ var NAVTREEINDEX8 =
 "namespacemfront.html#a2575b43a986fde7734431e814d649bfe":[5,0,7,424],
 "namespacemfront.html#a26538c9f41448a623ad71498546dd5c1":[5,0,7,278],
 "namespacemfront.html#a26abb5dd5e2290a178035c7f45d2c197":[5,0,7,262],
-"namespacemfront.html#a26dc1f9e80952f4d823e233a845b3559":[5,0,7,268],
-"namespacemfront.html#a2788b4f8e27d07163d1fe30be9dce28c":[5,0,7,423]
+"namespacemfront.html#a26dc1f9e80952f4d823e233a845b3559":[5,0,7,268]
 };

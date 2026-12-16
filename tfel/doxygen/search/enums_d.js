@@ -1,8 +1,6 @@
 var searchData=
 [
-  ['porosityeffectonflowrule_0',['PorosityEffectOnFlowRule',['../structmfront_1_1bbrick_1_1_inelastic_flow_base.html#adf1152f285c2f87b72bf871d9decd0c9',1,'mfront::bbrick::InelasticFlowBase::PorosityEffectOnFlowRule'],['../structmfront_1_1bbrick_1_1_stress_criterion.html#a1343e0fe4aa42fb9895b70b5e63e988c',1,'mfront::bbrick::StressCriterion::PorosityEffectOnFlowRule']]],
-  ['porosityevolutionalgorithm_1',['PorosityEvolutionAlgorithm',['../_porosity_evolution_algorithm_8hxx.html#a491dbbce32aecb8f9d9f88e3d90d40c6',1,'mfront::bbrick']]],
-  ['position_2',['Position',['../structmfront_1_1_behaviour_data.html#a2ee171d22d3b83ccee9f89c0334e059b',1,'mfront::BehaviourData']]],
-  ['postprocessingvariabletype_3',['PostProcessingVariableType',['../structmtest_1_1_current_state.html#a49173b1697b421280be1fc1105973d51',1,'mtest::CurrentState']]],
-  ['predictionpolicy_4',['PredictionPolicy',['../namespacemtest.html#ae1be4e758e0ed732b6c81c08d49a86ce',1,'mtest']]]
+  ['optimisationlevel_0',['OptimisationLevel',['../structmfront_1_1_generator_options.html#a88d570fddb6018f0720ff0d668276540',1,'mfront::GeneratorOptions']]],
+  ['orthotropicaxesconvention_1',['OrthotropicAxesConvention',['../namespacetfel_1_1material.html#a635967dfb061b858e428c9d62417ce6f',1,'tfel::material']]],
+  ['outputtype_2',['OutputType',['../structmfront_1_1_documentation_generator_base.html#adf6fb18c65bd0ba967d85be42a568a16',1,'mfront::DocumentationGeneratorBase']]]
 ];

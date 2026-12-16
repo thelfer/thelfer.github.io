@@ -1,5 +1,6 @@
 var NAVTREEINDEX45 =
 {
+"structmfront_1_1bbrick_1_1_porous_stress_criterion_equivalent_stress.html#a049eb294ae2fbb65fb4b96a9e8a94ecf":[7,0,10,0,42,0],
 "structmfront_1_1bbrick_1_1_porous_stress_criterion_equivalent_stress.html#a26641b4ae489399b6396430fa2d8ef43":[7,0,10,0,42,6],
 "structmfront_1_1bbrick_1_1_porous_stress_criterion_equivalent_stress.html#a3ce4cd52147cbedf7d3080f81c3875e9":[7,0,10,0,42,1],
 "structmfront_1_1bbrick_1_1_porous_stress_criterion_equivalent_stress.html#a4efb01a55f97756945b49785ba5444a8":[7,0,10,0,42,8],
@@ -248,6 +249,5 @@ var NAVTREEINDEX45 =
 "structmfront_1_1gb_1_1_thermo_elastic_material_properties_number_3_01_h_00_01false_00_01es_00_01false_00_01bs_01_4.html":[7,0,10,1,11],
 "structmfront_1_1gb_1_1_thermo_elastic_material_properties_number_3_01_h_00_01false_00_01es_00_01true_00_01bs_01_4.html":[7,0,10,1,13],
 "structmfront_1_1gb_1_1_thermo_elastic_material_properties_number_3_01_h_00_01true_00_01es_00_01false_00_01bs_01_4.html":[7,0,10,1,12],
-"structmfront_1_1gb_1_1_thermo_elastic_material_properties_number_3_01_h_00_01true_00_01es_00_01true_00_01bs_01_4.html":[7,0,10,1,14],
-"structmfront_1_1generic__parallel_1_1_abstract_backend.html":[5,0,7,0,0]
+"structmfront_1_1gb_1_1_thermo_elastic_material_properties_number_3_01_h_00_01true_00_01es_00_01true_00_01bs_01_4.html":[7,0,10,1,14]
 };

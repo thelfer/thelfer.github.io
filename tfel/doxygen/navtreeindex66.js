@@ -1,5 +1,6 @@
 var NAVTREEINDEX66 =
 {
+"structtfel_1_1math_1_1_derivative_type_3_01_function_type_00_01_variable_type_00_01_other_variables_types_8_8_8_01_4.html#adc9f406e418cf92929c49ec7eca079e1":[7,0,14,5,208,0],
 "structtfel_1_1math_1_1_derivative_type_3_01_function_type_00_01_variable_type_01_4.html":[5,0,9,1,203],
 "structtfel_1_1math_1_1_derivative_type_3_01_function_type_00_01_variable_type_01_4.html":[7,0,14,5,209],
 "structtfel_1_1math_1_1_derivative_type_3_01_function_type_00_01_variable_type_01_4.html#ab0de5ebfd1024f5389ab02f4c316b372":[5,0,9,1,203,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX66 =
 "structtfel_1_1math_1_1_difference_random_access_iterator.html#ab008b2efea453bb24142476d3b20e86f":[7,0,14,5,213,10],
 "structtfel_1_1math_1_1_difference_random_access_iterator.html#abd339c2dfb01aa4df22e2b7c7ff451e2":[5,0,9,1,207,9],
 "structtfel_1_1math_1_1_difference_random_access_iterator.html#abd339c2dfb01aa4df22e2b7c7ff451e2":[7,0,14,5,213,9],
-"structtfel_1_1math_1_1_difference_random_access_iterator.html#ac9c802b9f32f8d4194bf0c191d2879b2":[5,0,9,1,207,1],
-"structtfel_1_1math_1_1_difference_random_access_iterator.html#ac9c802b9f32f8d4194bf0c191d2879b2":[7,0,14,5,213,1]
+"structtfel_1_1math_1_1_difference_random_access_iterator.html#ac9c802b9f32f8d4194bf0c191d2879b2":[5,0,9,1,207,1]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX64 =
 {
+"structtfel_1_1material_1_1internals_1_1_compute_hill_tensor_base_3_012u_00_01real_01_4.html":[7,0,14,4,1,2],
 "structtfel_1_1material_1_1internals_1_1_compute_hill_tensor_base_3_013u_00_01real_01_4.html":[5,0,9,0,1,3],
 "structtfel_1_1material_1_1internals_1_1_compute_hill_tensor_base_3_013u_00_01real_01_4.html":[7,0,14,4,1,3],
 "structtfel_1_1material_1_1internals_1_1_compute_isotropic_stiffness_tensor_i.html":[5,0,9,0,1,37],
@@ -248,6 +249,5 @@ var NAVTREEINDEX64 =
 "structtfel_1_1math_1_1_compute_binary_operation_handler_3_01_scalar_tag_00_01_scalar_tag_00_01_a_00_01_b_00_01_op_plus_01_4.html#ad7817eaccbf4011413215226b7945879":[7,0,14,5,177,1],
 "structtfel_1_1math_1_1_compute_binary_operation_handler_3_01_vector_tag_00_01_matrix_tag_00_01_a87d91f3701914f11c151d60834a61054.html":[5,0,9,1,273,0],
 "structtfel_1_1math_1_1_compute_binary_operation_handler_3_01_vector_tag_00_01_matrix_tag_00_01_a87d91f3701914f11c151d60834a61054.html":[7,0,14,5,279,0],
-"structtfel_1_1math_1_1_compute_binary_operation_handler_3_01_vector_tag_00_01_matrix_tag_00_01_a_00_01_b_00_01_op_mult_01_4.html":[5,0,9,1,273],
-"structtfel_1_1math_1_1_compute_binary_operation_handler_3_01_vector_tag_00_01_matrix_tag_00_01_a_00_01_b_00_01_op_mult_01_4.html":[7,0,14,5,279]
+"structtfel_1_1math_1_1_compute_binary_operation_handler_3_01_vector_tag_00_01_matrix_tag_00_01_a_00_01_b_00_01_op_mult_01_4.html":[5,0,9,1,273]
 };

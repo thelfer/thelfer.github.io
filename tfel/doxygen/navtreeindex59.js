@@ -1,5 +1,6 @@
 var NAVTREEINDEX59 =
 {
+"structmtest_1_1_u_anderson_acceleration_algorithm.html#a81d7688cf3369254dea2e36b21a901e8":[7,0,11,104,3],
 "structmtest_1_1_u_anderson_acceleration_algorithm.html#a865aab1b305fe22e349904815df3effd":[5,0,8,104,2],
 "structmtest_1_1_u_anderson_acceleration_algorithm.html#a865aab1b305fe22e349904815df3effd":[7,0,11,104,2],
 "structmtest_1_1_u_anderson_acceleration_algorithm.html#a9e73941b53554cf4001f2791f6b58b63":[5,0,8,104,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX59 =
 "structtfel_1_1check_1_1_p_c_j_unit_driver.html#a074a72664b0aee3d526f45570a514918":[7,0,14,15,14,2],
 "structtfel_1_1check_1_1_p_c_j_unit_driver.html#a19da4f1b4a268586a8ddd3f0795d2b4f":[7,0,14,15,14,0],
 "structtfel_1_1check_1_1_p_c_j_unit_driver.html#a48e37efa8365366222aa69b112007775":[7,0,14,15,14,3],
-"structtfel_1_1check_1_1_p_c_j_unit_driver.html#aa5c7d48114d9a3c900b11a93af7f4a1d":[7,0,14,15,14,1],
-"structtfel_1_1check_1_1_p_c_logger.html":[7,0,14,15,15]
+"structtfel_1_1check_1_1_p_c_j_unit_driver.html#aa5c7d48114d9a3c900b11a93af7f4a1d":[7,0,14,15,14,1]
 };

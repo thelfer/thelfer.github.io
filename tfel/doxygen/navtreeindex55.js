@@ -1,5 +1,6 @@
 var NAVTREEINDEX55 =
 {
+"structmtest_1_1_pipe_test.html#a3f743cfe7ffc3fe6ad4715dde4c7f71e":[7,0,11,85,52],
 "structmtest_1_1_pipe_test.html#a4325175c38d5f84dbe39ff85fd6edd37":[5,0,8,85,39],
 "structmtest_1_1_pipe_test.html#a4325175c38d5f84dbe39ff85fd6edd37":[7,0,11,85,39],
 "structmtest_1_1_pipe_test.html#a4357eb770c3c49418c35d966eb53807d":[5,0,8,85,19],
@@ -248,6 +249,5 @@ var NAVTREEINDEX55 =
 "structmtest_1_1_scheme_base.html#a1ea9cf2e3f30806b5d77fea207f5e7be":[7,0,11,89,46],
 "structmtest_1_1_scheme_base.html#a2a9713e81344943aeea7a94d74972bb9":[5,0,8,89,41],
 "structmtest_1_1_scheme_base.html#a2a9713e81344943aeea7a94d74972bb9":[7,0,11,89,41],
-"structmtest_1_1_scheme_base.html#a2d3fe199c9bb2e9b0dd9e8b56d2626a7":[5,0,8,89,35],
-"structmtest_1_1_scheme_base.html#a2d3fe199c9bb2e9b0dd9e8b56d2626a7":[7,0,11,89,35]
+"structmtest_1_1_scheme_base.html#a2d3fe199c9bb2e9b0dd9e8b56d2626a7":[5,0,8,89,35]
 };

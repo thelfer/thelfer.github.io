@@ -1,5 +1,6 @@
 var NAVTREEINDEX8 =
 {
+"globals_type.html":[8,1,2],
 "hierarchy.html":[7,2],
 "include_2_cyrano_2_behaviour_8hxx.html":[8,0,0,0,0],
 "include_2_cyrano_2_behaviour_8hxx.html#a1f775cf4fa3cbc5f015abdd0796e276c":[8,0,0,0,0,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX8 =
 "namespacemfront.html#a26538c9f41448a623ad71498546dd5c1":[5,0,7,278],
 "namespacemfront.html#a26abb5dd5e2290a178035c7f45d2c197":[5,0,7,262],
 "namespacemfront.html#a26dc1f9e80952f4d823e233a845b3559":[5,0,7,268],
-"namespacemfront.html#a2788b4f8e27d07163d1fe30be9dce28c":[5,0,7,423],
-"namespacemfront.html#a28778f1ee34a037518a4adc60041149b":[5,0,7,227]
+"namespacemfront.html#a2788b4f8e27d07163d1fe30be9dce28c":[5,0,7,423]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX79 =
 {
+"structtfel_1_1math_1_1_strided_random_access_iterator_base.html":[7,0,14,5,234],
 "structtfel_1_1math_1_1_strided_views_array.html":[5,0,9,1,71],
 "structtfel_1_1math_1_1_strided_views_array.html":[7,0,14,5,77],
 "structtfel_1_1math_1_1_strided_views_array.html#a1141f63bdbfb9286d04f71f2b1360066":[5,0,9,1,71,4],
@@ -248,6 +249,5 @@ var NAVTREEINDEX79 =
 "structtfel_1_1math_1_1_tiny_powell_dog_leg_broyden_solver.html#aeaecef226d4d206e920ad6692ae83790":[7,0,14,5,655,0],
 "structtfel_1_1math_1_1_tiny_powell_dog_leg_broyden_solver.html#af67a1aa5637ba938634ce6093ad1abb5":[5,0,9,1,649,6],
 "structtfel_1_1math_1_1_tiny_powell_dog_leg_broyden_solver.html#af67a1aa5637ba938634ce6093ad1abb5":[7,0,14,5,655,6],
-"structtfel_1_1math_1_1_tiny_powell_dog_leg_newton_raphson_solver.html":[5,0,9,1,650],
-"structtfel_1_1math_1_1_tiny_powell_dog_leg_newton_raphson_solver.html":[7,0,14,5,656]
+"structtfel_1_1math_1_1_tiny_powell_dog_leg_newton_raphson_solver.html":[5,0,9,1,650]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX61 =
 {
+"structtfel_1_1material_1_1_finite_strain_behaviour_tangent_operator.html#a7cd8acb094a99f26c7f8ebd4e3c06727":[7,0,14,4,12,1],
 "structtfel_1_1material_1_1_finite_strain_behaviour_tangent_operator.html#aa3aafd915de9a7e0e778a0e3d91fcc48":[5,0,9,0,13,3],
 "structtfel_1_1material_1_1_finite_strain_behaviour_tangent_operator.html#aa3aafd915de9a7e0e778a0e3d91fcc48":[7,0,14,4,12,3],
 "structtfel_1_1material_1_1_finite_strain_behaviour_tangent_operator.html#add9b8e82ea733acaf38678f95dee359f":[5,0,9,0,13,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX61 =
 "structtfel_1_1material_1_1_logarithmic_strain_handler_3_012u_00_01_stress_type_01_4.html#ad38f40b43f85639694cfb179548c3bba":[7,0,14,4,49,21],
 "structtfel_1_1material_1_1_logarithmic_strain_handler_3_012u_00_01_stress_type_01_4.html#ad5d506d5346a93915b2aa36a475fb379":[5,0,9,0,50,23],
 "structtfel_1_1material_1_1_logarithmic_strain_handler_3_012u_00_01_stress_type_01_4.html#ad5d506d5346a93915b2aa36a475fb379":[7,0,14,4,49,23],
-"structtfel_1_1material_1_1_logarithmic_strain_handler_3_012u_00_01_stress_type_01_4.html#af30832cdc9e6e30512194da7ba0646cc":[5,0,9,0,50,10],
-"structtfel_1_1material_1_1_logarithmic_strain_handler_3_012u_00_01_stress_type_01_4.html#af30832cdc9e6e30512194da7ba0646cc":[7,0,14,4,49,10]
+"structtfel_1_1material_1_1_logarithmic_strain_handler_3_012u_00_01_stress_type_01_4.html#af30832cdc9e6e30512194da7ba0646cc":[5,0,9,0,50,10]
 };

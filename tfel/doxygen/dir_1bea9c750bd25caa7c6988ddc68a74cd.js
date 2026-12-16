@@ -27,6 +27,7 @@ var dir_1bea9c750bd25caa7c6988ddc68a74cd =
     [ "System.hxx", "_system_8hxx.html", "_system_8hxx" ],
     [ "SystemError.hxx", "_system_error_8hxx.html", "_system_error_8hxx" ],
     [ "SystemError.ixx", "_system_error_8ixx.html", null ],
+    [ "TaskScheduler.hxx", "_task_scheduler_8hxx.html", "_task_scheduler_8hxx" ],
     [ "ThreadedTaskResult.hxx", "_threaded_task_result_8hxx.html", "_threaded_task_result_8hxx" ],
     [ "ThreadedTaskResult.ixx", "_threaded_task_result_8ixx.html", null ],
     [ "ThreadPool.hxx", "_thread_pool_8hxx.html", "_thread_pool_8hxx" ],

@@ -1,5 +1,6 @@
 var NAVTREEINDEX57 =
 {
+"structmtest_1_1_single_structure_scheme.html#a756aa5f98e7c85e7ca280d11e292d154":[7,0,11,92,27],
 "structmtest_1_1_single_structure_scheme.html#a7d3c8aec492156660d71ac8c77c4f8ac":[5,0,8,92,24],
 "structmtest_1_1_single_structure_scheme.html#a7d3c8aec492156660d71ac8c77c4f8ac":[7,0,11,92,24],
 "structmtest_1_1_single_structure_scheme.html#a8a3f4b08c0f25f22b6a0fcb6ceb4d74d":[5,0,8,92,28],
@@ -248,6 +249,5 @@ var NAVTREEINDEX57 =
 "structmtest_1_1_standard_behaviour_base.html#a7ff8302c7197acb8ee21e2e67a8bd950":[7,0,11,99,11],
 "structmtest_1_1_standard_behaviour_base.html#a89f9c6c3959f5ef8566df54240badaa2":[5,0,8,99,16],
 "structmtest_1_1_standard_behaviour_base.html#a89f9c6c3959f5ef8566df54240badaa2":[7,0,11,99,16],
-"structmtest_1_1_standard_behaviour_base.html#a8a3b79794086b5750d47561a2f611db9":[5,0,8,99,34],
-"structmtest_1_1_standard_behaviour_base.html#a8a3b79794086b5750d47561a2f611db9":[7,0,11,99,34]
+"structmtest_1_1_standard_behaviour_base.html#a8a3b79794086b5750d47561a2f611db9":[5,0,8,99,34]
 };

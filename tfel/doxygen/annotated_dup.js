@@ -2357,6 +2357,7 @@ var annotated_dup =
         [ "systemCall", "structtfel_1_1system_1_1system_call.html", null ],
         [ "SystemError", "structtfel_1_1system_1_1_system_error.html", null ],
         [ "PosixError", "structtfel_1_1system_1_1_posix_error.html", null ],
+        [ "TaskScheduler", "structtfel_1_1system_1_1_task_scheduler.html", "structtfel_1_1system_1_1_task_scheduler" ],
         [ "ThreadedTaskResultBase", "structtfel_1_1system_1_1_threaded_task_result_base.html", null ],
         [ "ThreadedTaskResult", "structtfel_1_1system_1_1_threaded_task_result.html", "structtfel_1_1system_1_1_threaded_task_result" ],
         [ "ThreadedTaskResult&lt; void &gt;", "structtfel_1_1system_1_1_threaded_task_result_3_01void_01_4.html", "structtfel_1_1system_1_1_threaded_task_result_3_01void_01_4" ],

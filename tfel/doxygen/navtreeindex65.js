@@ -1,5 +1,6 @@
 var NAVTREEINDEX65 =
 {
+"structtfel_1_1math_1_1_compute_binary_operation_handler_3_01_vector_tag_00_01_matrix_tag_00_01_a_00_01_b_00_01_op_mult_01_4.html":[7,0,14,5,279],
 "structtfel_1_1math_1_1_compute_binary_operation_result.html":[5,0,9,1,219],
 "structtfel_1_1math_1_1_compute_binary_operation_result.html":[7,0,14,5,225],
 "structtfel_1_1math_1_1_compute_binary_operation_result.html#a0bc243f3f3d546f0afa997d3b517d3ce":[5,0,9,1,219,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX65 =
 "structtfel_1_1math_1_1_derivative_type.html":[7,0,14,5,207],
 "structtfel_1_1math_1_1_derivative_type_3_01_function_type_00_01_variable_type_00_01_other_variables_types_8_8_8_01_4.html":[5,0,9,1,202],
 "structtfel_1_1math_1_1_derivative_type_3_01_function_type_00_01_variable_type_00_01_other_variables_types_8_8_8_01_4.html":[7,0,14,5,208],
-"structtfel_1_1math_1_1_derivative_type_3_01_function_type_00_01_variable_type_00_01_other_variables_types_8_8_8_01_4.html#adc9f406e418cf92929c49ec7eca079e1":[5,0,9,1,202,0],
-"structtfel_1_1math_1_1_derivative_type_3_01_function_type_00_01_variable_type_00_01_other_variables_types_8_8_8_01_4.html#adc9f406e418cf92929c49ec7eca079e1":[7,0,14,5,208,0]
+"structtfel_1_1math_1_1_derivative_type_3_01_function_type_00_01_variable_type_00_01_other_variables_types_8_8_8_01_4.html#adc9f406e418cf92929c49ec7eca079e1":[5,0,9,1,202,0]
 };

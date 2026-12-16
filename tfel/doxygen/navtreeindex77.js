@@ -1,5 +1,6 @@
 var NAVTREEINDEX77 =
 {
+"structtfel_1_1math_1_1_result_type.html#a5ceb9809a3e1521d0910eb415ab5403b":[7,0,14,5,365,2],
 "structtfel_1_1math_1_1_result_type.html#a5ceb9809a3e1521d0910eb415ab5403b":[7,0,14,5,366,2],
 "structtfel_1_1math_1_1_result_type.html#a5ceb9809a3e1521d0910eb415ab5403b":[7,0,14,5,407,2],
 "structtfel_1_1math_1_1_result_type.html#a5ceb9809a3e1521d0910eb415ab5403b":[7,0,14,5,408,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX77 =
 "structtfel_1_1math_1_1_runge_kutta42.html":[7,0,14,5,330],
 "structtfel_1_1math_1_1_runge_kutta42.html#ae5ec78740957b2756ae133813c3c5bb4":[5,0,9,1,324,0],
 "structtfel_1_1math_1_1_runge_kutta42.html#ae5ec78740957b2756ae133813c3c5bb4":[7,0,14,5,330,0],
-"structtfel_1_1math_1_1_runge_kutta54.html":[5,0,9,1,325],
-"structtfel_1_1math_1_1_runge_kutta54.html":[7,0,14,5,331]
+"structtfel_1_1math_1_1_runge_kutta54.html":[5,0,9,1,325]
 };

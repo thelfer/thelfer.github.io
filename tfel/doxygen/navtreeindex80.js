@@ -1,5 +1,6 @@
 var NAVTREEINDEX80 =
 {
+"structtfel_1_1math_1_1_tiny_powell_dog_leg_newton_raphson_solver.html":[7,0,14,5,656],
 "structtfel_1_1math_1_1_tiny_powell_dog_leg_newton_raphson_solver.html#a2ae79ab59c93f016618a050b70a7bc85":[5,0,9,1,650,5],
 "structtfel_1_1math_1_1_tiny_powell_dog_leg_newton_raphson_solver.html#a2ae79ab59c93f016618a050b70a7bc85":[7,0,14,5,656,5],
 "structtfel_1_1math_1_1_tiny_powell_dog_leg_newton_raphson_solver.html#a2d081df055cb86f42daef47b77c9ab8a":[5,0,9,1,650,7],
@@ -248,6 +249,5 @@ var NAVTREEINDEX80 =
 "structtfel_1_1math_1_1future_1_1_tiny_powell_dog_leg_broyden_solver.html#a843eea7ae89d118c09b2615707fe6976":[7,0,14,5,6,0,3],
 "structtfel_1_1math_1_1future_1_1_tiny_powell_dog_leg_broyden_solver.html#ab26f40733b15b47a0617ce417b96b5cd":[7,0,14,5,6,0,1],
 "structtfel_1_1math_1_1future_1_1_tiny_powell_dog_leg_broyden_solver.html#ad441ff8fc338bc0ec46b1874c560d9b3":[7,0,14,5,6,0,6],
-"structtfel_1_1math_1_1future_1_1_tiny_powell_dog_leg_newton_raphson_solver.html":[7,0,14,5,6,1],
-"structtfel_1_1math_1_1future_1_1_tiny_powell_dog_leg_newton_raphson_solver.html#a01b540fcfd72e71e2452d67604bddc03":[7,0,14,5,6,1,9]
+"structtfel_1_1math_1_1future_1_1_tiny_powell_dog_leg_newton_raphson_solver.html":[7,0,14,5,6,1]
 };

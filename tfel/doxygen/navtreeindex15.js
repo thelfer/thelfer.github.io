@@ -1,5 +1,6 @@
 var NAVTREEINDEX15 =
 {
+"structaster_1_1_aster_invalid_n_t_e_n_s_value.html":[5,0,2,31],
 "structaster_1_1_aster_invalid_n_t_e_n_s_value.html":[7,0,2,31],
 "structaster_1_1_aster_isotropic_behaviour_handler.html":[5,0,2,36],
 "structaster_1_1_aster_isotropic_behaviour_handler.html":[7,0,2,36],
@@ -248,6 +249,5 @@ var NAVTREEINDEX15 =
 "structcyrano_1_1_cyrano_out_of_bounds_policy.html":[5,0,5,15],
 "structcyrano_1_1_cyrano_out_of_bounds_policy.html":[7,0,5,15],
 "structcyrano_1_1_cyrano_traits.html":[5,0,5,16],
-"structcyrano_1_1_cyrano_traits.html":[7,0,5,16],
-"structcyrano_1_1_cyrano_un_supported_case_handler.html":[5,0,5,13]
+"structcyrano_1_1_cyrano_traits.html":[7,0,5,16]
 };

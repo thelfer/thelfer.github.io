@@ -1,5 +1,6 @@
 var NAVTREEINDEX74 =
 {
+"structtfel_1_1math_1_1_kriging_model_adaptator.html":[7,0,14,5,109],
 "structtfel_1_1math_1_1_kriging_piece_wise_linear_model1_d.html":[5,0,9,1,242],
 "structtfel_1_1math_1_1_kriging_piece_wise_linear_model1_d.html":[7,0,14,5,248],
 "structtfel_1_1math_1_1_kriging_utilities.html":[5,0,9,1,243],
@@ -248,6 +249,5 @@ var NAVTREEINDEX74 =
 "structtfel_1_1math_1_1_q_r_exception.html#a49758beac355287731b682a29e17d064":[7,0,14,5,306,0],
 "structtfel_1_1math_1_1_q_r_invalid_matrix_size.html":[5,0,9,1,302],
 "structtfel_1_1math_1_1_q_r_invalid_matrix_size.html":[7,0,14,5,308],
-"structtfel_1_1math_1_1_q_r_invalid_matrix_size.html#a7fd97a4d49cfb2791c496e8c7d94861b":[5,0,9,1,302,0],
-"structtfel_1_1math_1_1_q_r_invalid_matrix_size.html#a7fd97a4d49cfb2791c496e8c7d94861b":[7,0,14,5,308,0]
+"structtfel_1_1math_1_1_q_r_invalid_matrix_size.html#a7fd97a4d49cfb2791c496e8c7d94861b":[5,0,9,1,302,0]
 };

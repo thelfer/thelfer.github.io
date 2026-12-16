@@ -3840,6 +3840,7 @@ var hierarchy =
       [ "tfel::material::MechanicalBehaviour< btype, H, NumType, use_qt >", "structtfel_1_1material_1_1_mechanical_behaviour.html", null ]
     ] ],
     [ "mfront::TargetsDescription", "structmfront_1_1_targets_description.html", null ],
+    [ "tfel::system::TaskScheduler", "structtfel_1_1system_1_1_task_scheduler.html", null ],
     [ "tfel::config::internals::TemperatureGradientType&lt; N, T, use_qt &gt;", "structtfel_1_1config_1_1internals_1_1_temperature_gradient_type.html", null ],
     [ "tfel::config::internals::TemperatureGradientType&lt; N, T, false &gt;", "structtfel_1_1config_1_1internals_1_1_temperature_gradient_type_3_01_n_00_01_t_00_01false_01_4.html", null ],
     [ "tfel::math::TensorConceptBase&lt; T &gt;", "structtfel_1_1math_1_1_tensor_concept_base.html", [

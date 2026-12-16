@@ -1,5 +1,6 @@
 var NAVTREEINDEX44 =
 {
+"structmfront_1_1bbrick_1_1_hosford1972_stress_criterion.html#a6a1fd2d403111b03c0c22f4fe9e6776d":[7,0,10,0,21,1],
 "structmfront_1_1bbrick_1_1_hosford1972_stress_criterion.html#a6f8d51986d4eeb22ca58a2957cd106b5":[7,0,10,0,21,4],
 "structmfront_1_1bbrick_1_1_hosford1972_stress_criterion.html#a8dd874386589572af7c2669d0b557107":[7,0,10,0,21,3],
 "structmfront_1_1bbrick_1_1_hosford1972_stress_criterion.html#a9ae6982fe1d958c8c38297edce72d52a":[7,0,10,0,21,11],
@@ -248,6 +249,5 @@ var NAVTREEINDEX44 =
 "structmfront_1_1bbrick_1_1_porosity_nucleation_model_factory.html#ac4889359b1326f05f59f6f49d532d11e":[7,0,10,0,41,2],
 "structmfront_1_1bbrick_1_1_porosity_nucleation_model_factory.html#adfcdb4dd5145b7ab1fa3608416e256e1":[7,0,10,0,41,0],
 "structmfront_1_1bbrick_1_1_porous_stress_criterion_equivalent_stress.html":[7,0,10,0,42],
-"structmfront_1_1bbrick_1_1_porous_stress_criterion_equivalent_stress.html#a049eb294ae2fbb65fb4b96a9e8a94ecf":[7,0,10,0,42,0],
-"structmfront_1_1bbrick_1_1_porous_stress_criterion_equivalent_stress.html#a26641b4ae489399b6396430fa2d8ef43":[7,0,10,0,42,6]
+"structmfront_1_1bbrick_1_1_porous_stress_criterion_equivalent_stress.html#a049eb294ae2fbb65fb4b96a9e8a94ecf":[7,0,10,0,42,0]
 };

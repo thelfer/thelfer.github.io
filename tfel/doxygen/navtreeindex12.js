@@ -1,5 +1,6 @@
 var NAVTREEINDEX12 =
 {
+"namespacetfel_1_1math.html#a427438e754be327ae86c6f99bd52ffad":[5,0,9,1,763],
 "namespacetfel_1_1math.html#a436e63c3cd130da359aee3f6dac646c9":[5,0,9,1,794],
 "namespacetfel_1_1math.html#a43a87f1daee86d37020bff65e68ca486":[5,0,9,1,846],
 "namespacetfel_1_1math.html#a43ba394f9d15f271085358c91fd1e5fe":[5,0,9,1,1000],
@@ -248,6 +249,5 @@ var NAVTREEINDEX12 =
 "pages.html":[],
 "power_8hxx.html":[8,0,0,3,5,49],
 "power_8ixx.html":[8,0,0,3,5,50],
-"promote-header_8hxx.html":[8,0,7,0,0,5],
-"qt_8hxx.html":[8,0,0,3,5,51]
+"promote-header_8hxx.html":[8,0,7,0,0,5]
 };

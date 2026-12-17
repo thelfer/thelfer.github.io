@@ -1,10 +1,5 @@
 var NAVTREEINDEX4 =
 {
-"structmgis_1_1behaviour_1_1_material_state_manager_1_1_mutable_field_holder.html#ad0366b34a562eec7ba37f5d026167c23":[3,0,1,3,17,0,2],
-"structmgis_1_1behaviour_1_1_material_state_manager_initializer.html":[3,0,1,3,16],
-"structmgis_1_1behaviour_1_1_material_state_manager_initializer.html#a30c6dea85dd343bb89111f25dfd8609f":[3,0,1,3,16,5],
-"structmgis_1_1behaviour_1_1_material_state_manager_initializer.html#a47a626ba8f980b04dfc697520855b8ba":[3,0,1,3,16,4],
-"structmgis_1_1behaviour_1_1_material_state_manager_initializer.html#a6f32622bc584137988b82c709002266f":[3,0,1,3,16,6],
 "structmgis_1_1behaviour_1_1_material_state_manager_initializer.html#a7514099015c9a099275450b22454cf6d":[3,0,1,3,16,1],
 "structmgis_1_1behaviour_1_1_material_state_manager_initializer.html#a99a5c8bec1499fd9d22f2dd9d65ec54c":[3,0,1,3,16,0],
 "structmgis_1_1behaviour_1_1_material_state_manager_initializer.html#abb7ebfa94979f6154efc92394f188e0f":[3,0,1,3,16,2],
@@ -249,5 +244,10 @@ var NAVTREEINDEX4 =
 "structmgis_1_1function_1_1_lightweight_view_traits_3_01_quantity_view_3_01_function_type_00_01_unit_type_01_4_01_4.html":[3,0,1,5,34],
 "structmgis_1_1function_1_1_lightweight_view_traits_3_01_scattered_memory_access_tensor_view_3_010637360591be808dcffce826c925c23d.html":[3,0,1,5,41],
 "structmgis_1_1function_1_1_lightweight_view_traits_3_01_strided_memory_access_tensor_view_3_01_s3a71528062c9cfdfccb5eeda08c8e0c9.html":[3,0,1,5,48],
-"structmgis_1_1function_1_1_lightweight_view_traits_3_01_tensor_view_3_01_function_type_00_01_tensor_type_01_4_01_4.html":[3,0,1,5,52]
+"structmgis_1_1function_1_1_lightweight_view_traits_3_01_tensor_view_3_01_function_type_00_01_tensor_type_01_4_01_4.html":[3,0,1,5,52],
+"structmgis_1_1function_1_1_quantity_modifier.html":[3,0,1,5,32],
+"structmgis_1_1function_1_1_quantity_modifier.html#a1f6e64b5413e745563054a009db44e3e":[3,0,1,5,32,1],
+"structmgis_1_1function_1_1_quantity_modifier.html#a32cb48858c3b1f19a78edef7c934e072":[3,0,1,5,32,3],
+"structmgis_1_1function_1_1_quantity_modifier.html#a3cd696890bbe0da1251a681e09a1c7e3":[3,0,1,5,32,8],
+"structmgis_1_1function_1_1_quantity_modifier.html#a54d088c1a1c1b8f4864e8eb04df50c7b":[3,0,1,5,32,6]
 };

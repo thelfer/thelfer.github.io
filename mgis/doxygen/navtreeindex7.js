@@ -1,9 +1,5 @@
 var NAVTREEINDEX7 =
 {
-"structmgis__bv___behaviour_data_view.html#a61233257a12e24e444e4c04826c43cc4":[3,0,3,4],
-"structmgis__bv___behaviour_data_view.html#a643b21e5542ba9e95a94d4856b58d42e":[3,0,3,2],
-"structmgis__bv___behaviour_data_view.html#a6f272a3569708c8d07d8c3f07d99fdac":[3,0,3,5],
-"structmgis__bv___behaviour_data_view.html#a81716d68975765ed3160668f5b98dc5b":[3,0,3,3],
 "structmgis__bv___behaviour_data_view.html#ae315babd9ec8453daa7c8f7db405ea3f":[3,0,3,1],
 "structmgis__bv___initial_state_view.html":[3,0,4],
 "structmgis__bv___initial_state_view.html#a0301a1a3f79f719b95d78ef94ec6b767":[3,0,4,4],

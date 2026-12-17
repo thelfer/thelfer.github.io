@@ -1,0 +1,730 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<!--[if lt IE 7]>      <html class="no-js lt-ie9 lt-ie8 lt-ie7"> <![endif]-->
+<!--[if IE 7]>         <html class="no-js lt-ie9 lt-ie8"> <![endif]-->
+<!--[if IE 8]>         <html class="no-js lt-ie9"> <![endif]-->
+<!--[if gt IE 8]><!--> <html class="no-js"> <!--<![endif]-->
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en-EN" xml:lang="en-EN">
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <meta http-equiv="Content-Style-Type" content="text/css" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+    <meta name="generator" content="pandoc" />
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <title>Building official Debian packages for a new TFEL/MFront release</title>
+        <meta name="author" content="Thomas Helfer" />
+            <!-- Place favicon.ico and apple-touch-icon.png in the root directory -->
+    <style type="text/css">code{white-space: pre;}</style>
+            <style type="text/css">
+      pre > code.sourceCode { white-space: pre; position: relative; }
+      pre > code.sourceCode > span { line-height: 1.25; }
+      pre > code.sourceCode > span:empty { height: 1.2em; }
+      .sourceCode { overflow: visible; }
+      code.sourceCode > span { color: inherit; text-decoration: inherit; }
+      div.sourceCode { margin: 1em 0; }
+      pre.sourceCode { margin: 0; }
+      @media screen {
+      div.sourceCode { overflow: auto; }
+      }
+      @media print {
+      pre > code.sourceCode { white-space: pre-wrap; }
+      pre > code.sourceCode > span { display: inline-block; text-indent: -5em; padding-left: 5em; }
+      }
+      pre.numberSource code
+        { counter-reset: source-line 0; }
+      pre.numberSource code > span
+        { position: relative; left: -4em; counter-increment: source-line; }
+      pre.numberSource code > span > a:first-child::before
+        { content: counter(source-line);
+          position: relative; left: -1em; text-align: right; vertical-align: baseline;
+          border: none; display: inline-block;
+          -webkit-touch-callout: none; -webkit-user-select: none;
+          -khtml-user-select: none; -moz-user-select: none;
+          -ms-user-select: none; user-select: none;
+          padding: 0 4px; width: 4em;
+          color: #aaaaaa;
+        }
+      pre.numberSource { margin-left: 3em; border-left: 1px solid #aaaaaa;  padding-left: 4px; }
+      div.sourceCode
+        {  background-color: #f8f8f8; }
+      @media screen {
+      pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+      }
+      code span.al { color: #ef2929; } /* Alert */
+      code span.an { color: #8f5902; font-weight: bold; font-style: italic; } /* Annotation */
+      code span.at { color: #204a87; } /* Attribute */
+      code span.bn { color: #0000cf; } /* BaseN */
+      code span.cf { color: #204a87; font-weight: bold; } /* ControlFlow */
+      code span.ch { color: #4e9a06; } /* Char */
+      code span.cn { color: #8f5902; } /* Constant */
+      code span.co { color: #8f5902; font-style: italic; } /* Comment */
+      code span.cv { color: #8f5902; font-weight: bold; font-style: italic; } /* CommentVar */
+      code span.do { color: #8f5902; font-weight: bold; font-style: italic; } /* Documentation */
+      code span.dt { color: #204a87; } /* DataType */
+      code span.dv { color: #0000cf; } /* DecVal */
+      code span.er { color: #a40000; font-weight: bold; } /* Error */
+      code span.ex { } /* Extension */
+      code span.fl { color: #0000cf; } /* Float */
+      code span.fu { color: #204a87; font-weight: bold; } /* Function */
+      code span.im { } /* Import */
+      code span.in { color: #8f5902; font-weight: bold; font-style: italic; } /* Information */
+      code span.kw { color: #204a87; font-weight: bold; } /* Keyword */
+      code span.op { color: #ce5c00; font-weight: bold; } /* Operator */
+      code span.ot { color: #8f5902; } /* Other */
+      code span.pp { color: #8f5902; font-style: italic; } /* Preprocessor */
+      code span.sc { color: #ce5c00; font-weight: bold; } /* SpecialChar */
+      code span.ss { color: #4e9a06; } /* SpecialString */
+      code span.st { color: #4e9a06; } /* String */
+      code span.va { color: #000000; } /* Variable */
+      code span.vs { color: #4e9a06; } /* VerbatimString */
+      code span.wa { color: #8f5902; font-weight: bold; font-style: italic; } /* Warning */
+    </style>
+            <link rel="stylesheet" href="css/normalize.css"/>
+    <link rel="stylesheet" href="css/main.css"/>
+        <script
+        src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js"
+        type="text/javascript"></script>
+          </head>
+  <body>
+    <!--[if lt IE 7]>
+        <p class="browsehappy">You are using an <strong>outdated</strong> browser. Please <a href="http://browsehappy.com/">upgrade your browser</a> to improve your experience.</p>
+    <![endif]-->
+    <header>
+      <ul id="nav">
+	<li><a href="news.html">News</a></li>
+	<li><a href="index.html">Overview</a>
+	  <ul>
+	    <li><a>Domain specific languages</a>
+	      <ul>
+		<li><a href="material-properties.html">Material properties</a></li>
+		<li><a href="behaviours.html">Mechanical behaviours</a></li>
+		<li><a href="models.html">Models</a></li>
+	      </ul>
+            </li>
+	    <li><a href="interfaces.html">Available interfaces</a></li>
+	    <li><a href="associated-projects.html">Associated projects</a></li>
+	  </ul>
+	</li>
+	<li><a>Getting started</a>
+	  <ul>
+	    <li><a href="https://github.com/thelfer/tfel/">Github repository</a></li>
+	    <li><a href="https://github.com/thelfer/tfel/releases">Download</a></li>
+	    <li><a href="release-notes.html">Release notes</a>
+	      <ul>
+		<li><a>Versions 2.0.x</a>
+                  <ul>
+                    <li><a href="release-notes.html">Versions prior to 2.0.5</a></li>
+	 	    <li><a href="release-notes-2.0.5.html">Version 2.0.5</a></li>
+                  </ul>
+		</li>
+		<li><a>Versions 3.0.x</a>
+                  <ul>
+		    <li><a href="release-notes-3.0.html">Version 3.0.0</a></li>
+		    <li><a href="release-notes-3.0.1.html">Version 3.0.1</a></li>
+		    <li><a href="release-notes-3.0.2.html">Version 3.0.2</a></li>
+		    <li><a href="release-notes-3.0.3.html">Version 3.0.3</a></li>
+		    <li><a href="release-notes-3.0.4.html">Version 3.0.4</a></li>
+		    <li><a href="release-notes-3.0.5.html">Version 3.0.5</a></li>
+		    <li><a href="release-notes-3.0.6.html">Version 3.0.6</a></li>
+		    <li><a href="release-notes-3.0.7.html">Version 3.0.7</a></li>
+		    <li><a href="release-notes-3.0.8.html">Version 3.0.8</a></li>
+		    <li><a href="release-notes-3.0.9.html">Version 3.0.9</a></li>
+		    <li><a href="release-notes-3.0.10.html">Version 3.0.10</a></li>
+		    <li><a href="release-notes-3.0.11.html">Version 3.0.11</a></li>
+		    <li><a href="release-notes-3.0.12.html">Version 3.0.12</a></li>
+		    <li><a href="release-notes-3.0.13.html">Version 3.0.13</a></li>
+		    <li><a href="release-notes-3.0.14.html">Version 3.0.14</a></li>
+		    <li><a href="release-notes-3.0.15.html">Version 3.0.15</a></li>
+		    <li><a href="release-notes-3.0.16.html">Version 3.0.16</a></li>
+		    <li><a href="release-notes-3.0.17.html">Version 3.0.17</a></li>
+		    <li><a href="release-notes-3.0.18.html">Version 3.0.18</a></li>
+		  </ul>
+		</li>
+		<li><a>Versions 3.1.x</a>
+		  <ul>
+		    <li><a href="release-notes-3.1.html">Version 3.1.0</a></li>
+		    <li><a href="release-notes-3.1.1.html">Version 3.1.1</a></li>
+		    <li><a href="release-notes-3.1.2.html">Version 3.1.2</a></li>
+		    <li><a href="release-notes-3.1.3.html">Version 3.1.3</a></li>
+		    <li><a href="release-notes-3.1.4.html">Version 3.1.4</a></li>
+		    <li><a href="release-notes-3.1.5.html">Version 3.1.5</a></li>
+		    <li><a href="release-notes-3.1.6.html">Version 3.1.6</a></li>
+		    <li><a href="release-notes-3.1.7.html">Version 3.1.7</a></li>
+		    <li><a href="release-notes-3.1.8.html">Version 3.1.8</a></li>
+		    <li><a href="release-notes-3.1.9.html">Version 3.1.9</a></li>
+		    <li><a href="release-notes-3.1.10.html">Version 3.1.10</a></li>
+		    <li><a href="release-notes-3.1.11.html">Version 3.1.11</a></li>
+		    <li><a href="release-notes-3.1.12.html">Version 3.1.12</a></li>
+		    <li><a href="release-notes-3.1.13.html">Version 3.1.13</a></li>
+		    <li><a href="release-notes-3.1.14.html">Version 3.1.14</a></li>
+		    <li><a href="release-notes-3.1.15.html">Version 3.1.15</a></li>
+		    <li><a href="release-notes-3.1.16.html">Version 3.1.16</a></li>
+		    <li><a href="release-notes-3.1.17.html">Version 3.1.17</a></li>
+		    <li><a href="release-notes-3.1.18.html">Version 3.1.18</a></li>
+		  </ul>
+		</li>
+		<li><a>Versions 3.2.x</a>
+		  <ul>
+		    <li><a href="release-notes-3.2.html">Version 3.2.0</a></li>
+		    <li><a href="release-notes-3.2.1.html">Version 3.2.1</a></li>
+		    <li><a href="release-notes-3.2.2.html">Version 3.2.2</a></li>
+		    <li><a href="release-notes-3.2.3.html">Version 3.2.3</a></li>
+		    <li><a href="release-notes-3.2.4.html">Version 3.2.4</a></li>
+		    <li><a href="release-notes-3.2.5.html">Version 3.2.5</a></li>
+		    <li><a href="release-notes-3.2.6.html">Version 3.2.6</a></li>
+		    <li><a href="release-notes-3.2.7.html">Version 3.2.7</a></li>
+		    <li><a href="release-notes-3.2.8.html">Version 3.2.8</a></li>
+		    <li><a href="release-notes-3.2.9.html">Version 3.2.9</a></li>
+		    <li><a href="release-notes-3.2.10.html">Version 3.2.10</a></li>
+		    <li><a href="release-notes-3.2.11.html">Version 3.2.11</a></li>
+		    <li><a href="release-notes-3.2.12.html">Version 3.2.12</a></li>
+		    <li><a href="release-notes-3.2.13.html">Version 3.2.13</a></li>
+		    <li><a href="release-notes-3.2.14.html">Version 3.2.14</a></li>
+		    <li><a href="release-notes-3.2.15.html">Version 3.2.15</a></li>
+		  </ul>
+		</li>
+		<li><a>Versions 3.3.x</a>
+		  <ul>
+		    <li><a href="release-notes-3.3.html">Version 3.3.0</a></li>
+		    <li><a href="release-notes-3.3.1.html">Version 3.3.1</a></li>
+		    <li><a href="release-notes-3.3.1.html">Version 3.3.2</a></li>
+		    <li><a href="release-notes-3.3.2.html">Version 3.3.2</a></li>
+		    <li><a href="release-notes-3.3.3.html">Version 3.3.3</a></li>
+		    <li><a href="release-notes-3.3.4.html">Version 3.3.4</a></li>
+		    <li><a href="release-notes-3.3.5.html">Version 3.3.5</a></li>
+		    <li><a href="release-notes-3.3.6.html">Version 3.3.6</a></li>
+		    <li><a href="release-notes-3.3.7.html">Version 3.3.7</a></li>
+		    <li><a href="release-notes-3.3.8.html">Version 3.3.8</a></li>
+		    <li><a href="release-notes-3.3.9.html">Version 3.3.9</a></li>
+		    <li><a href="release-notes-3.3.10.html">Version 3.3.10</a></li>
+		  </ul>
+		</li>
+		<li><a>Versions 3.4.x</a>
+		  <ul>
+		    <li><a href="release-notes-3.4.html">Version 3.4.0</a></li>
+		    <li><a href="release-notes-3.4.1.html">Version 3.4.1</a></li>
+		    <li><a href="release-notes-3.4.2.html">Version 3.4.2</a></li>
+		    <li><a href="release-notes-3.4.3.html">Version 3.4.3</a></li>
+		    <li><a href="release-notes-3.4.4.html">Version 3.4.4</a></li>
+		    <li><a href="release-notes-3.4.5.html">Version 3.4.5</a></li>
+		    <li><a href="release-notes-3.4.6.html">Version 3.4.6</a></li>
+		    <li><a href="release-notes-3.4.7.html">Version 3.4.7</a></li>
+		    <li><a href="release-notes-3.4.8.html">Version 3.4.8</a></li>
+		    <li><a href="release-notes-3.4.9.html">Version 3.4.9</a></li>
+		    <li><a href="release-notes-3.4.10.html">Version 3.4.10</a></li>
+		    <li><a href="release-notes-3.4.11.html">Version 3.4.11</a></li>
+		  </ul>
+		</li>
+		<li><a>Versions 4.0.x</a>
+		  <ul>
+		    <li><a href="release-notes-4.0.html">Version 4.0.0</a></li>
+		    <li><a href="release-notes-4.0.1.html">Version 4.0.1</a></li>
+		    <li><a href="release-notes-4.0.2.html">Version 4.0.2</a></li>
+		    <li><a href="release-notes-4.0.3.html">Version 4.0.3</a></li>
+		    <li><a href="release-notes-4.0.4.html">Version 4.0.4</a></li>
+		    <li><a href="release-notes-4.0.5.html">Version 4.0.5</a></li>
+		    <li><a href="release-notes-4.0.6.html">Version 4.0.6</a></li>
+		    <li><a href="release-notes-4.0.7.html">Version 4.0.7</a></li>
+		    <li><a href="release-notes-4.0.8.html">Version 4.0.8</a></li>
+		  </ul>
+		</li>
+		<li><a>Versions 4.1.x</a>
+		  <ul>
+		    <li><a href="release-notes-4.1.html">Version 4.1.0</a></li>
+		    <li><a href="release-notes-4.1.1.html">Version 4.1.1</a></li>
+		    <li><a href="release-notes-4.1.2.html">Version 4.1.2</a></li>
+		    <li><a href="release-notes-4.1.3.html">Version 4.1.3</a></li>
+		    <li><a href="release-notes-4.1.4.html">Version 4.1.4</a></li>
+		    <li><a href="release-notes-4.1.5.html">Version 4.1.5</a></li>
+		    <li><a href="release-notes-4.1.6.html">Version 4.1.6</a></li>
+		    <li><a href="release-notes-4.1.7.html">Version 4.1.7</a></li>
+		  </ul>
+		</li>
+		<li><a>Versions 4.2.x</a>
+		  <ul>
+		    <li><a href="release-notes-4.2.html">Version 4.2.0</a></li>
+		    <li><a href="release-notes-4.2.1.html">Version 4.2.1</a></li>
+		    <li><a href="release-notes-4.2.2.html">Version 4.2.2</a></li>
+		    <li><a href="release-notes-4.2.3.html">Version 4.2.3</a></li>
+		    <li><a href="release-notes-4.2.4.html">Version 4.2.4</a></li>
+		    <li><a href="release-notes-4.2.5.html">Version 4.2.5</a></li>
+		    <li><a href="release-notes-4.2.6.html">Version 4.2.6</a></li>
+		  </ul>
+		</li>
+		<li><a>Versions 5.0.x</a>
+		  <ul>
+		    <li><a href="release-notes-5.0.html">Version 5.0.0</a></li>
+		    <li><a href="release-notes-5.0.1.html">Version 5.0.1</a></li>
+		    <li><a href="release-notes-5.0.2.html">Version 5.0.2</a></li>
+		    <li><a href="release-notes-5.0.3.html">Version 5.0.3</a></li>
+		  </ul>
+		</li>
+		<li><a>Versions 5.1.x</a>
+		  <ul>
+		    <li><a href="release-notes-5.1.html">Version 5.1.0</a></li>
+		    <li><a href="release-notes-5.1.1.html">Version 5.1.1</a></li>
+		  </ul>
+		</li>
+		<li><a>Versions 5.2.x</a>
+		  <ul>
+		    <li><a href="release-notes-5.2.html">Version 5.2.0</a></li>
+		  </ul>
+		</li>
+	      </ul>
+	    </li>
+	    <li><a href="coverity-scan.html">Coverity scan</a></li>
+	    <li><a href="install.html">Installation</a></li>
+	    <li><a href="packaging-debian.html">Debian packaging</a></li>
+	  </ul>
+	</li>
+	<li><a>Documentation</a>
+	  <ul>
+	    <li><a href="documentations.html">General documentation</a></li>
+	    <li><a href="gallery.html">Gallery</a></li>
+	    <li><a href="https://thelfer.github.io/tfel/doxygen/index.html">Doxygen documentation</a></li>
+	    <li><a>MFront</a>
+	      <ul>
+		<li><a href="tutorial.html">Tutorial</a></li>
+		<li><a href="implicit-dsl.html">The Implicit DSL</a></li>
+		<li><a href="benchmark.html">Benchmark</a></li>
+		<li><a href="parameters.html">Parameters</a></li>
+		<li><a href="BehaviourBricks.html">Behaviour bricks</a></li>
+                 <li><a href="behaviour-variable.html">Behaviour variables</a></li>
+                 <li><a href="mfront-compatibility-modes.html">Compatibility modes</a></li>
+		<li><a href="interfaces.html">Solver interfaces</a>
+		  <ul>
+		    <li><a href="castem.html">Cast3M</a></li>
+		    <li><a href="amitex.html">AMITEX_FFTP</a></li>
+		    <li><a href="aster.html">Code-Aster</a></li>
+    		    <li><a href="abaqus.html">Abaqus</a></li>
+		    <li><a href="zmat.html">ZeBuLoN</a></li>
+   		    <li><a href="calculix.html">CalculiX</a></li>
+		    <!-- <li><a >TMFFT</a></li> -->
+		    <li><a href="cyrano.html">Cyrano</a></li>
+   		    <li><a href="generic-material-property-interface.html">Generic interface for material properties</a></li>
+   		    <li><a href="generic-behaviours-interface.html">Generic interface for behaviours</a></li>
+		  </ul>
+		</li>
+                 <li><a>MFront keywords</a>
+    	              <ul>
+    	        <li><a href="Default-keywords.html">Default</a></li>
+    	        <li><a href="DefaultCZM-keywords.html">DefaultCZM</a></li>
+    	        <li><a href="DefaultFiniteStrain-keywords.html">DefaultFiniteStrain</a></li>
+    	        <li><a href="DefaultGenericBehaviour-keywords.html">DefaultGenericBehaviour</a></li>
+    	        <li><a href="DefaultModel-keywords.html">DefaultModel</a></li>
+    	        <li><a href="Implicit-keywords.html">Implicit</a></li>
+    	        <li><a href="ImplicitCZM-keywords.html">ImplicitCZM</a></li>
+    	        <li><a href="ImplicitFiniteStrain-keywords.html">ImplicitFiniteStrain</a></li>
+    	        <li><a href="ImplicitGenericBehaviour-keywords.html">ImplicitGenericBehaviour</a></li>
+    	        <li><a href="ImplicitModel-keywords.html">ImplicitModel</a></li>
+    	        <li><a href="ImplicitII-keywords.html">ImplicitII</a></li>
+    	        <li><a href="IsotropicMisesCreep-keywords.html">IsotropicMisesCreep</a></li>
+    	        <li><a href="IsotropicMisesPlasticFlow-keywords.html">IsotropicMisesPlasticFlow</a></li>
+    	        <li><a href="IsotropicPlasticMisesFlow-keywords.html">IsotropicPlasticMisesFlow</a></li>
+    	        <li><a href="IsotropicStrainHardeningMisesCreep-keywords.html">IsotropicStrainHardeningMisesCreep</a></li>
+    	        <li><a href="MaterialLaw-keywords.html">MaterialLaw</a></li>
+    	        <li><a href="MaterialProperty-keywords.html">MaterialProperty</a></li>
+    	        <li><a href="Model-keywords.html">Model</a></li>
+    	        <li><a href="MultipleIsotropicMisesFlows-keywords.html">MultipleIsotropicMisesFlows</a></li>
+    	        <li><a href="RungeKutta-keywords.html">RungeKutta</a></li>
+    	        <li><a href="RungeKuttaFiniteStrain-keywords.html">RungeKuttaFiniteStrain</a></li>
+    	        <li><a href="RungeKuttaGenericBehaviour-keywords.html">RungeKuttaGenericBehaviour</a></li>
+    	        <li><a href="RungeKuttaModel-keywords.html">RungeKuttaModel</a></li>
+    	      </ul>
+                </li>
+	      </ul>
+	    </li>
+	    <li><a href="mtest.html">MTest</a>
+               <ul>
+	      <li><a href="ptest.html">Simulation of pipes</a></li>
+	      <li><a href="mtest-nonlinear-constraints.html">Nonlinear constraints</a></li>
+              <li><a href="MTest-keywords.html">MTest keywords</a></li>
+	      </ul>
+            </li>
+     	    <li><a>Tools</a>
+	      <ul>
+	        <li><a href="mfront-doc.html">mfront-doc</a></li>
+	        <li><a href="mfm.html">mfm</a></li>
+	        <li><a href="mfm-test-generator.html">mfm-test-generator</a></li>
+	        <li><a href="tfel-check.html">tfel-check</a></li>
+	      </ul>
+	    </li>
+	    <li><a>TFEL libraries</a>
+	      <ul>
+		<li><a href="libraries_usage.html">Usage of the TFEL libraries in C++</a></li>
+		<li><a href="tfel-math.html">TFEL/Math</a></li>
+                 <ul>
+		  <li><a href="tfel-math-numerical-integration.html">Numerical integeration</a></li>
+		  <li><a href="tfel-math-data-interpolation.html">Data interpolation</a></li>
+	        </ul>
+		<li><a href="tfel-material.html">TFEL/Material</a></li>
+		<li><a href="tfel-material-homogenization.html">TFEL/Material homogenization</a></li>
+                 <li><a href="glossary.html">Glossary</a></li>
+                 <li><a href="physical-constants.html">Physical constants</a></li>
+                 <li><a href="tfel-compatibility-modes.html">Compatibility modes</a></li>
+		<li><a href="tfel-mfront-database.html">TFELMFrontDatabase</a></li>
+	      </ul>
+	    </li>
+	    <li><a>Python modules</a>
+	      <ul>
+		<li><a href="tfel-python.html">TFEL modules</a></li>
+		<li><a href="mfront-python.html">mfront module</a></li>
+		<li><a href="mtest-python.html">mtest module</a></li>
+	      </ul>
+	    </li>
+	    <li><a href="publications.html">Publications</a></li>
+	    <li><a href="faq.html">FAQ</a></li>
+	    <li><a href="about.html">About</a></li>
+	  </ul>
+	</li>
+	<li><a>Contributing</a>
+	  <ul>
+	    <li><a href="https://github.com/thelfer/tfel">Access to sources</a></li>
+	    <li><a href="contributing.html">Contributing guidelines</a></li>
+	    <li><a href="coding-guidelines.html">Coding guidelines</a></li>
+	    <li><a href="https://github.com/thelfer/tfel/issues">Report bugs</a></li>
+	  </ul>
+	</li>
+	<li><a>Getting Help</a>
+	  <ul>
+	    <li><a href="search.html">Search on this site</a></li>
+	    <li><a href="https://github.com/thelfer/tfel/discussions">Forum</a></li>
+	    <li><a href="https://github.com/thelfer/tfel/issues">Bug report</a></li>
+	    <li><a href="https://github.com/thelfer/tfel/issues">Feature request</a></li>
+	    <li><a href="mailto:tfel-contact@cea.fr">Contact</a></li>
+	  </ul>
+	</li>
+      </ul>
+    </header>
+<div id="header">
+<h1 class="title">Building official Debian packages for a new
+TFEL/MFront release</h1>
+<h2 class="author">Thomas Helfer</h2>
+<h3 class="date">19/11/2026</h3>
+</div>
+<div id="TOC">
+<ul>
+<li><a href="#building-the-packages"
+id="toc-building-the-packages">Building the packages</a>
+<ul>
+<li><a href="#install-the-build-tools"
+id="toc-install-the-build-tools">Install the build tools</a></li>
+<li><a href="#binary-only-build-test-a-release"
+id="toc-binary-only-build-test-a-release">Binary-only build (test a
+release)</a></li>
+<li><a href="#analysing-the-packages-with-lintian"
+id="toc-analysing-the-packages-with-lintian">Analysing the packages with
+<code>lintian</code></a></li>
+</ul></li>
+<li><a href="#preparing-a-release-for-a-debian-upload"
+id="toc-preparing-a-release-for-a-debian-upload">Preparing a release for
+a Debian upload</a></li>
+<li><a href="#updating-the-packaging-for-a-new-release"
+id="toc-updating-the-packaging-for-a-new-release">Updating the packaging
+for a new release</a></li>
+<li><a href="#publishing" id="toc-publishing">Publishing</a></li>
+<li><a href="#limitations-and-follow-up-work"
+id="toc-limitations-and-follow-up-work">Limitations and follow-up
+work</a></li>
+</ul>
+</div>
+<p>The latest version of this document is always available at <a
+href="https://thelfer.github.io/tfel/web/packaging-debian.html"
+class="uri">https://thelfer.github.io/tfel/web/packaging-debian.html</a>.</p>
+<p>This document describes how to create official quality
+<code>Debian</code> packages of <code>TFEL</code>/<code>MFront</code>
+for a new release, either to publish a <code>Ubuntu</code> PPA, to
+attach binary packages to a <code>GitHub</code> release, or to prepare a
+Debian upload (NEW queue). It is a complement to the general <a
+href="packages.html">packaging document</a> which deals with the binary
+packages generated with <code>CPack</code>.</p>
+<p>The packaging metadata is maintained in the <a
+href="https://github.com/thelfer/tfel/tree/master/packages/debian"><code>packages/debian</code></a>
+directory of the sources (see <a
+href="https://github.com/thelfer/tfel/issues/1466">issue #1466</a> for
+the overall strategy). This directory is a plain <code>debian/</code>
+directory, so that <code>TFEL</code> can be packaged with the standard
+<code>debhelper</code> tool chain.</p>
+<h1 id="building-the-packages">Building the packages</h1>
+<h2 id="install-the-build-tools">Install the build tools</h2>
+<p>On a <code>Debian</code> or <code>Ubuntu</code> system:</p>
+<div class="sourceCode" id="tools"><pre
+class="sourceCode bash"><code class="sourceCode bash"><span id="tools-1"><a href="#tools-1" aria-hidden="true" tabindex="-1"></a><span class="ex">$</span> sudo apt-get update</span>
+<span id="tools-2"><a href="#tools-2" aria-hidden="true" tabindex="-1"></a><span class="ex">$</span> sudo apt-get install <span class="at">-y</span> <span class="at">--no-install-recommends</span> <span class="dt">\</span></span>
+<span id="tools-3"><a href="#tools-3" aria-hidden="true" tabindex="-1"></a>  build-essential cmake debhelper default-jdk-headless devscripts <span class="dt">\</span></span>
+<span id="tools-4"><a href="#tools-4" aria-hidden="true" tabindex="-1"></a>  dpkg-dev fakeroot gfortran gnuplot-nox libpython3-dev pybind11-dev <span class="dt">\</span></span>
+<span id="tools-5"><a href="#tools-5" aria-hidden="true" tabindex="-1"></a>  python3-dev python3-numpy</span></code></pre></div>
+<p><code>dpkg-checkbuilddeps</code>, run from the directory of the
+sources, checks the installed packages against the
+<code>Build-Depends</code> of <code>packages/debian/control</code>: the
+<code>Debian</code> workflow uses it to make sure that this list stays
+complete.</p>
+<h2 id="binary-only-build-test-a-release">Binary-only build (test a
+release)</h2>
+<p>This is the way to check that the packaging is still valid for a new
+release. <code>TFEL</code> is packaged from the sources with the
+following commands:</p>
+<div class="sourceCode" id="binary_build"><pre
+class="sourceCode bash"><code class="sourceCode bash"><span id="binary_build-1"><a href="#binary_build-1" aria-hidden="true" tabindex="-1"></a><span class="ex">$</span> git checkout TFEL-x.y.z</span>
+<span id="binary_build-2"><a href="#binary_build-2" aria-hidden="true" tabindex="-1"></a><span class="ex">$</span> ln <span class="at">-sfn</span> packages/debian debian</span>
+<span id="binary_build-3"><a href="#binary_build-3" aria-hidden="true" tabindex="-1"></a><span class="ex">$</span> DEB_BUILD_OPTIONS=nocheck dpkg-buildpackage <span class="at">-us</span> <span class="at">-uc</span> <span class="at">-b</span></span></code></pre></div>
+<p>The unit tests are not built nor run by the package build
+(<code>-Denable-testing=OFF</code> in <code>debian/rules</code>): they
+are built and run by the <code>GitHub Actions</code> CMake workflow. The
+<code>DEB_BUILD_OPTIONS=nocheck</code> variable is passed for
+consistency and is otherwise superfluous.</p>
+<p>The <code>.deb</code> files are written in the parent directory of
+the sources. The following binary packages are generated:</p>
+<table>
+<colgroup>
+<col style="width: 46%" />
+<col style="width: 53%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: center;">Package</th>
+<th style="text-align: left;">Contents</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;"><code>libtfel-x.y.z</code></td>
+<td style="text-align: left;"><code>TFEL</code> and <code>MFront</code>
+shared libraries</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;"><code>libtfel-dev</code></td>
+<td style="text-align: left;"><code>TFEL</code> headers, CMake
+configuration files, <code>tfel-config</code></td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;"><code>mfront</code></td>
+<td style="text-align: left;">the <code>MFront</code> code generator and
+companion tools</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;"><code>mfront-dev</code></td>
+<td style="text-align: left;">headers and CMake configuration files of
+the <code>MFront</code> libraries</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;"><code>mtest</code></td>
+<td style="text-align: left;">the <code>MTest</code> solver and its
+markdown documentation</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;"><code>mtest-dev</code></td>
+<td style="text-align: left;">headers and CMake configuration files of
+the <code>MTest</code> library</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;"><code>mfront-examples</code></td>
+<td style="text-align: left;">gallery of MFront source files</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;"><code>tfel-check</code></td>
+<td style="text-align: left;">validation tool and test suite</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;"><code>python3-tfel</code></td>
+<td style="text-align: left;">python 3 bindings of
+<code>TFEL</code></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;"><code>python3-mfront</code></td>
+<td style="text-align: left;">python 3 bindings of
+<code>MFront</code></td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;"><code>python3-mtest</code></td>
+<td style="text-align: left;">python 3 bindings of
+<code>MTest</code></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;"><code>tfel-mfront-all</code></td>
+<td style="text-align: left;">metapackage installing all the above</td>
+</tr>
+</tbody>
+</table>
+<p>All the solver interfaces are enabled except those of
+<code>ZMAT</code>, <code>Comsol</code> and <code>LS-DYNA</code> (which
+require the proprietary solver to be installed for the build to even
+configure); the <code>Cast3M</code> interface uses the
+<code>castem.h</code> header shipped by <code>TFEL</code>.</p>
+<p>Automatic debug symbol packages (<code>*-dbgsym</code>) are also
+produced.</p>
+<p>A typical failure after a release is a <code>dh_missing</code> or
+<code>dh_install</code> error complaining about files which are not
+installed to anywhere or missing matches: this means that new files
+appeared (or disappeared) in the install tree. Update the corresponding
+<code>packages/debian/&lt;package&gt;.install</code> files (see the
+<code>dh_missing</code> output, which lists the candidates) and, if a
+new binary is introduced in the release, decide which package it belongs
+to in <code>packages/debian/control</code>.</p>
+<h2 id="analysing-the-packages-with-lintian">Analysing the packages with
+<code>lintian</code></h2>
+<div class="sourceCode" id="lintian"><pre
+class="sourceCode bash"><code class="sourceCode bash"><span id="lintian-1"><a href="#lintian-1" aria-hidden="true" tabindex="-1"></a><span class="ex">$</span> sudo apt-get install <span class="at">-y</span> lintian</span>
+<span id="lintian-2"><a href="#lintian-2" aria-hidden="true" tabindex="-1"></a><span class="ex">$</span> lintian <span class="at">--no-tag-display-limit</span> ../<span class="pp">*</span>.changes</span></code></pre></div>
+<p>The <code>GitHub Actions</code> <code>Debian</code> workflow runs the
+same commands on every push to <code>master</code>. The
+<code>tfel-doc</code> package, which is still to be introduced, is
+discussed in <a href="https://github.com/thelfer/tfel/issues/1466">issue
+#1466</a>, as well as the absence of man pages.</p>
+<h1 id="preparing-a-release-for-a-debian-upload">Preparing a release for
+a Debian upload</h1>
+<p>A <code>.changes</code>/<code>.dsc</code> source package cannot be
+built from a symlinked <code>debian/</code> directory: the packaging
+metadata must be the top-level <code>debian/</code> directory of a
+source tree whose <code>orig</code> tarball is the release archive. A
+convenient workflow uses <code>git-buildpackage</code>
+(<code>sudo apt-get install git-buildpackage pristine-tar</code>):</p>
+<div class="sourceCode" id="source_package"><pre
+class="sourceCode bash"><code class="sourceCode bash"><span id="source_package-1"><a href="#source_package-1" aria-hidden="true" tabindex="-1"></a><span class="ex">$</span> git clone https://github.com/thelfer/tfel.git</span>
+<span id="source_package-2"><a href="#source_package-2" aria-hidden="true" tabindex="-1"></a><span class="ex">$</span> cd tfel</span>
+<span id="source_package-3"><a href="#source_package-3" aria-hidden="true" tabindex="-1"></a><span class="ex">$</span> git checkout <span class="at">-b</span> debian/x.y.z TFEL-x.y.z</span>
+<span id="source_package-4"><a href="#source_package-4" aria-hidden="true" tabindex="-1"></a><span class="ex">$</span> git mv packages/debian debian</span>
+<span id="source_package-5"><a href="#source_package-5" aria-hidden="true" tabindex="-1"></a><span class="ex">$</span> git commit <span class="at">-m</span> <span class="st">&quot;Move packages/debian to debian/ (packaging branch)&quot;</span></span></code></pre></div>
+<p>The <code>packages/debian/gbp.conf</code> file is used by
+<code>git-buildpackage</code>. The packaging branch must update the
+packaging metadata for the new release (next section) before building
+the source package:</p>
+<div class="sourceCode" id="gbp_build"><pre
+class="sourceCode bash"><code class="sourceCode bash"><span id="gbp_build-1"><a href="#gbp_build-1" aria-hidden="true" tabindex="-1"></a><span class="ex">$</span> gbp buildpackage</span></code></pre></div>
+<p>which fetches the upstream tarball from the <code>TFEL-x.y.z</code>
+tag (<code>pristine-tar</code> keeps it reproducible; upstream tags are
+named <code>TFEL-&lt;major&gt;.&lt;minor&gt;.&lt;patch&gt;</code> and
+<code>debian/watch</code> can check for new releases with
+<code>uscan</code>).</p>
+<p>If a source package must be generated without
+<code>git-buildpackage</code>, run
+<code>dpkg-buildpackage -us -uc</code> in a tree where the content of
+<code>packages/debian/</code> is the <code>debian/</code> directory and
+where the release archive is available as
+<code>../tfel_x.y.z.orig.tar.gz</code>.</p>
+<h1 id="updating-the-packaging-for-a-new-release">Updating the packaging
+for a new release</h1>
+<p>The release process itself is not modified: the packaging metadata
+lives in <code>packages/debian/</code> on <code>master</code> and should
+be kept in sync as much as possible so that the release tag is directly
+packageable.</p>
+<p>When the new release does not use version <code>5.2.0</code>, which
+is hard coded in the name of the library package, the following steps
+are required:</p>
+<ol type="1">
+<li>rename the library package <code>libtfel-5.2.0</code> to the new
+SONAME-based name in <code>packages/debian/control</code>,
+<code>packages/debian/libtfel-dev.install</code>,
+<code>packages/debian/libtfel-5.2.0.install</code> (rename the file too)
+and all <code>Depends</code> references, e.g. with:</li>
+</ol>
+<div class="sourceCode" id="rename"><pre
+class="sourceCode bash"><code class="sourceCode bash"><span id="rename-1"><a href="#rename-1" aria-hidden="true" tabindex="-1"></a><span class="ex">$</span> cd packages/debian</span>
+<span id="rename-2"><a href="#rename-2" aria-hidden="true" tabindex="-1"></a><span class="ex">$</span> old=5.2.0</span>
+<span id="rename-3"><a href="#rename-3" aria-hidden="true" tabindex="-1"></a><span class="ex">$</span> new=x.y.z</span>
+<span id="rename-4"><a href="#rename-4" aria-hidden="true" tabindex="-1"></a><span class="ex">$</span> git mv libtfel-<span class="va">${old}</span>.install libtfel-<span class="va">${new}</span>.install</span>
+<span id="rename-5"><a href="#rename-5" aria-hidden="true" tabindex="-1"></a><span class="ex">$</span> sed <span class="at">-i</span> <span class="st">&quot;s/libtfel-</span><span class="va">${old}</span><span class="st">/libtfel-</span><span class="va">${new}</span><span class="st">/g&quot;</span> <span class="dt">\</span></span>
+<span id="rename-6"><a href="#rename-6" aria-hidden="true" tabindex="-1"></a>  control libtfel-<span class="va">${new}</span>.install libtfel-dev.install README.md</span></code></pre></div>
+<ol type="1">
+<li>update the new entry of <code>debian/changelog</code> with the
+release number:</li>
+</ol>
+<div class="sourceCode" id="dch"><pre
+class="sourceCode bash"><code class="sourceCode bash"><span id="dch-1"><a href="#dch-1" aria-hidden="true" tabindex="-1"></a><span class="ex">$</span> dch <span class="at">-v</span> x.y.z-1 <span class="st">&quot;New upstream release TFEL x.y.z.&quot;</span></span></code></pre></div>
+<ol type="1">
+<li>check the packaging metadata for the new release:
+<ul>
+<li><code>debian/copyright</code>: copyright years, new third party
+code,</li>
+<li><code>debian/control</code>: new build dependencies if the release
+requires a new optional dependency (remember that <code>TFEL</code>
+depends on <code>pybind11</code> and <code>NumPy</code> for the
+<code>python</code> bindings, which are enabled in the current
+packaging),</li>
+<li><code>debian/install</code> files, as explained above, using the
+<code>dh_missing</code> diagnostics,</li>
+<li><code>debian/README.md</code> (binary package table).</li>
+</ul></li>
+<li>build the binary packages, analyse them with <code>lintian</code>
+and run a smoke test (install the <code>.deb</code> files in a
+container, run <code>mfront --version</code>, <code>mtest</code> on a
+gallery example, etc.).</li>
+</ol>
+<h1 id="publishing">Publishing</h1>
+<p>At the moment, three publication channels are planned, in increasing
+order of effort:</p>
+<ol type="1">
+<li>attach the generated <code>.deb</code> files to the
+<code>GitHub</code> release: this is automated by the
+<code>Debian packages release</code> workflow
+(<code>.github/workflows/debian-release.yml</code>), which:
+<ul>
+<li>publishes the packages of every published <code>GitHub</code>
+release (tag <code>TFEL-x.y.z</code>), attaching the <code>.deb</code>
+files and the <code>.changes</code> file to the release,</li>
+<li>every week, builds <code>master</code> and all <code>rliv-x.y</code>
+maintenance branches which carry the packaging metadata
+(<code>packages/debian/changelog</code>), publishing them to rolling
+prereleases named <code>deb-rolling-&lt;branch&gt;</code>; the packages
+are marked with a date stamped version
+(<code>&lt;version&gt;~dev.&lt;YYYYMMDD&gt;-1</code>),</li>
+<li>can be run manually for any branch or tag,</li>
+</ul>
+so that the latest packages of every maintained version
+(<code>master</code>, <code>rliv-5.1</code>, <code>rliv-5.0</code>, …)
+are always available for download and installation with
+<code>sudo apt install ./&lt;package&gt;.deb</code>. Only branches to
+which the packaging has been backported are built;</li>
+<li>publish the source package to a <code>Ubuntu</code> PPA with
+<code>dput</code>: this provides <code>apt</code> users with a
+repository kept in sync with the releases;</li>
+<li>upload to <code>Debian</code> itself: open a Request For Packaging
+bug, ask for sponsorship by the <code>debian-science</code> team (<a
+href="https://alioth-lists.debian.net/"
+class="uri">https://alioth-lists.debian.net/</a>), and follow the
+<code>MENTORS</code> procedure.</li>
+</ol>
+<h1 id="limitations-and-follow-up-work">Limitations and follow-up
+work</h1>
+<p>The following points are tracked in <a
+href="https://github.com/thelfer/tfel/issues/1466">issue #1466</a>:</p>
+<ul>
+<li><code>dh-python</code>: the <code>python</code> bindings are
+installed in <code>dist-packages</code> through the
+<code>TFEL_PYTHON_SITE_PACKAGES_DIR</code> CMake variable, but the
+modules are not byte-compiled and <code>python3</code> is a plain
+dependency (<code>dh-python</code> and <code>${python3:Depends}</code>
+should be used to let the tool chain handle them);</li>
+<li><code>tfel-doc</code>: the reference documentation and the website
+require the <code>pandoc</code> and <code>texlive</code> tool chains and
+are disabled in <code>debian/rules</code>;</li>
+<li><code>GNUInstallDirs</code>: <code>TFEL</code> installs the
+libraries in <code>lib${LIB_SUFFIX}</code>; the multiarch path is
+currently injected with <code>-DLIB_SUFFIX=/$(DEB_HOST_MULTIARCH)</code>
+in <code>debian/rules</code> until upstream honours
+<code>CMAKE_INSTALL_LIBDIR</code>;</li>
+<li><code>SOVERSION</code>: the shared libraries use the full version as
+SONAME, which forces the renaming of the <code>libtfel-x.y.z</code>
+package at each release (see above); a major-only SONAME policy should
+be discussed;</li>
+<li><code>Multi-Arch</code>: <code>libtfel-dev</code>,
+<code>mfront-dev</code> and <code>mtest-dev</code> do not declare
+<code>Multi-Arch: same</code> because <code>libtfel-dev</code> installs
+the <code>tfel-config</code> binary program in <code>/usr/bin</code> and
+the <code>CMake</code> configuration files, with architecture dependent
+paths, in <code>/usr/share</code>; both paths should become architecture
+specific (<code>CMAKE_INSTALL_BINDIR</code> and
+<code>CMAKE_INSTALL_LIBDIR</code>) upstream;</li>
+<li>man pages for <code>mfront</code>, <code>mtest</code>, etc. are
+missing (expected <code>lintian</code> tags).</li>
+</ul>
+<!-- Local IspellDict: english -->
+    <script>
+      (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+      (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+      m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+      })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+      ga('create', 'UA-62273823-1', 'auto');
+      ga('send', 'pageview');
+    </script>
+  </body>
+</html>

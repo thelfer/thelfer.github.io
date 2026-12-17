@@ -159,6 +159,7 @@
 		    <li><a href="release-notes-3.1.15.html">Version 3.1.15</a></li>
 		    <li><a href="release-notes-3.1.16.html">Version 3.1.16</a></li>
 		    <li><a href="release-notes-3.1.17.html">Version 3.1.17</a></li>
+		    <li><a href="release-notes-3.1.18.html">Version 3.1.18</a></li>
 		  </ul>
 		</li>
 		<li><a>Versions 3.2.x</a>
@@ -178,6 +179,7 @@
 		    <li><a href="release-notes-3.2.12.html">Version 3.2.12</a></li>
 		    <li><a href="release-notes-3.2.13.html">Version 3.2.13</a></li>
 		    <li><a href="release-notes-3.2.14.html">Version 3.2.14</a></li>
+		    <li><a href="release-notes-3.2.15.html">Version 3.2.15</a></li>
 		  </ul>
 		</li>
 		<li><a>Versions 3.3.x</a>
@@ -209,6 +211,7 @@
 		    <li><a href="release-notes-3.4.8.html">Version 3.4.8</a></li>
 		    <li><a href="release-notes-3.4.9.html">Version 3.4.9</a></li>
 		    <li><a href="release-notes-3.4.10.html">Version 3.4.10</a></li>
+		    <li><a href="release-notes-3.4.11.html">Version 3.4.11</a></li>
 		  </ul>
 		</li>
 		<li><a>Versions 4.0.x</a>
@@ -270,6 +273,7 @@
 	    </li>
 	    <li><a href="coverity-scan.html">Coverity scan</a></li>
 	    <li><a href="install.html">Installation</a></li>
+	    <li><a href="packaging-debian.html">Debian packaging</a></li>
 	  </ul>
 	</li>
 	<li><a>Documentation</a>
@@ -403,6 +407,27 @@ class="uri">https://thelfer.github.io/tfel/web/packages.html</a>.</p>
 <code>TFEL</code>. It relies on the instructions given <a
 href="install.html">here</a> to build <code>TFEL</code> from the sources
 using the <code>cmake</code> build system.</p>
+<p>Note that <code>TFEL</code> also provides:</p>
+<ul>
+<li>native <code>Debian</code> packaging metadata in the <a
+href="https://github.com/thelfer/tfel/tree/master/packages/debian"><code>packages/debian</code></a>
+directory of the sources, which is used to build official quality
+<code>Debian</code> packages with <code>dpkg-buildpackage</code> (see
+the <a href="packaging-debian.html">Debian packaging guide</a> and <a
+href="https://github.com/thelfer/tfel/issues/1466">issue
+#1466</a>).</li>
+<li>native <code>Fedora</code> packaging metadata in the <a
+href="https://github.com/thelfer/tfel/tree/master/packages/fedora"><code>packages/fedora</code></a>
+directory of the sources, which is used to build official quality
+<code>Fedora</code> packages with <code>rpmbuild</code> or
+<code>mock</code> (see the <a href="packaging-fedora.html">Fedora
+packaging guide</a> and <a
+href="https://github.com/thelfer/tfel/issues/1468">issue
+#1468</a>).</li>
+</ul>
+<p>The rest of this document deals with the binary packages generated
+with <code>CPack</code>, which are only intended for personal or
+internal use.</p>
 <h1 id="building-portable-binaries">Building portable binaries</h1>
 <p>The section is only meaningful if you wish to share the generated
 packages between various computers: it can be skipped if you only want

@@ -1,0 +1,641 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<!--[if lt IE 7]>      <html class="no-js lt-ie9 lt-ie8 lt-ie7"> <![endif]-->
+<!--[if IE 7]>         <html class="no-js lt-ie9 lt-ie8"> <![endif]-->
+<!--[if IE 8]>         <html class="no-js lt-ie9"> <![endif]-->
+<!--[if gt IE 8]><!--> <html class="no-js"> <!--<![endif]-->
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en-EN" xml:lang="en-EN">
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <meta http-equiv="Content-Style-Type" content="text/css" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+    <meta name="generator" content="pandoc" />
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <title>Building official Fedora packages for a new TFEL/MFront release</title>
+        <meta name="author" content="Thomas Helfer" />
+            <!-- Place favicon.ico and apple-touch-icon.png in the root directory -->
+    <style type="text/css">code{white-space: pre;}</style>
+            <style type="text/css">
+      pre > code.sourceCode { white-space: pre; position: relative; }
+      pre > code.sourceCode > span { line-height: 1.25; }
+      pre > code.sourceCode > span:empty { height: 1.2em; }
+      .sourceCode { overflow: visible; }
+      code.sourceCode > span { color: inherit; text-decoration: inherit; }
+      div.sourceCode { margin: 1em 0; }
+      pre.sourceCode { margin: 0; }
+      @media screen {
+      div.sourceCode { overflow: auto; }
+      }
+      @media print {
+      pre > code.sourceCode { white-space: pre-wrap; }
+      pre > code.sourceCode > span { display: inline-block; text-indent: -5em; padding-left: 5em; }
+      }
+      pre.numberSource code
+        { counter-reset: source-line 0; }
+      pre.numberSource code > span
+        { position: relative; left: -4em; counter-increment: source-line; }
+      pre.numberSource code > span > a:first-child::before
+        { content: counter(source-line);
+          position: relative; left: -1em; text-align: right; vertical-align: baseline;
+          border: none; display: inline-block;
+          -webkit-touch-callout: none; -webkit-user-select: none;
+          -khtml-user-select: none; -moz-user-select: none;
+          -ms-user-select: none; user-select: none;
+          padding: 0 4px; width: 4em;
+          color: #aaaaaa;
+        }
+      pre.numberSource { margin-left: 3em; border-left: 1px solid #aaaaaa;  padding-left: 4px; }
+      div.sourceCode
+        {  background-color: #f8f8f8; }
+      @media screen {
+      pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+      }
+      code span.al { color: #ef2929; } /* Alert */
+      code span.an { color: #8f5902; font-weight: bold; font-style: italic; } /* Annotation */
+      code span.at { color: #204a87; } /* Attribute */
+      code span.bn { color: #0000cf; } /* BaseN */
+      code span.cf { color: #204a87; font-weight: bold; } /* ControlFlow */
+      code span.ch { color: #4e9a06; } /* Char */
+      code span.cn { color: #8f5902; } /* Constant */
+      code span.co { color: #8f5902; font-style: italic; } /* Comment */
+      code span.cv { color: #8f5902; font-weight: bold; font-style: italic; } /* CommentVar */
+      code span.do { color: #8f5902; font-weight: bold; font-style: italic; } /* Documentation */
+      code span.dt { color: #204a87; } /* DataType */
+      code span.dv { color: #0000cf; } /* DecVal */
+      code span.er { color: #a40000; font-weight: bold; } /* Error */
+      code span.ex { } /* Extension */
+      code span.fl { color: #0000cf; } /* Float */
+      code span.fu { color: #204a87; font-weight: bold; } /* Function */
+      code span.im { } /* Import */
+      code span.in { color: #8f5902; font-weight: bold; font-style: italic; } /* Information */
+      code span.kw { color: #204a87; font-weight: bold; } /* Keyword */
+      code span.op { color: #ce5c00; font-weight: bold; } /* Operator */
+      code span.ot { color: #8f5902; } /* Other */
+      code span.pp { color: #8f5902; font-style: italic; } /* Preprocessor */
+      code span.sc { color: #ce5c00; font-weight: bold; } /* SpecialChar */
+      code span.ss { color: #4e9a06; } /* SpecialString */
+      code span.st { color: #4e9a06; } /* String */
+      code span.va { color: #000000; } /* Variable */
+      code span.vs { color: #4e9a06; } /* VerbatimString */
+      code span.wa { color: #8f5902; font-weight: bold; font-style: italic; } /* Warning */
+    </style>
+            <link rel="stylesheet" href="css/normalize.css"/>
+    <link rel="stylesheet" href="css/main.css"/>
+        <script
+        src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js"
+        type="text/javascript"></script>
+          </head>
+  <body>
+    <!--[if lt IE 7]>
+        <p class="browsehappy">You are using an <strong>outdated</strong> browser. Please <a href="http://browsehappy.com/">upgrade your browser</a> to improve your experience.</p>
+    <![endif]-->
+    <header>
+      <ul id="nav">
+	<li><a href="news.html">News</a></li>
+	<li><a href="index.html">Overview</a>
+	  <ul>
+	    <li><a>Domain specific languages</a>
+	      <ul>
+		<li><a href="material-properties.html">Material properties</a></li>
+		<li><a href="behaviours.html">Mechanical behaviours</a></li>
+		<li><a href="models.html">Models</a></li>
+	      </ul>
+            </li>
+	    <li><a href="interfaces.html">Available interfaces</a></li>
+	    <li><a href="associated-projects.html">Associated projects</a></li>
+	  </ul>
+	</li>
+	<li><a>Getting started</a>
+	  <ul>
+	    <li><a href="https://github.com/thelfer/tfel/">Github repository</a></li>
+	    <li><a href="https://github.com/thelfer/tfel/releases">Download</a></li>
+	    <li><a href="release-notes.html">Release notes</a>
+	      <ul>
+		<li><a>Versions 2.0.x</a>
+                  <ul>
+                    <li><a href="release-notes.html">Versions prior to 2.0.5</a></li>
+	 	    <li><a href="release-notes-2.0.5.html">Version 2.0.5</a></li>
+                  </ul>
+		</li>
+		<li><a>Versions 3.0.x</a>
+                  <ul>
+		    <li><a href="release-notes-3.0.html">Version 3.0.0</a></li>
+		    <li><a href="release-notes-3.0.1.html">Version 3.0.1</a></li>
+		    <li><a href="release-notes-3.0.2.html">Version 3.0.2</a></li>
+		    <li><a href="release-notes-3.0.3.html">Version 3.0.3</a></li>
+		    <li><a href="release-notes-3.0.4.html">Version 3.0.4</a></li>
+		    <li><a href="release-notes-3.0.5.html">Version 3.0.5</a></li>
+		    <li><a href="release-notes-3.0.6.html">Version 3.0.6</a></li>
+		    <li><a href="release-notes-3.0.7.html">Version 3.0.7</a></li>
+		    <li><a href="release-notes-3.0.8.html">Version 3.0.8</a></li>
+		    <li><a href="release-notes-3.0.9.html">Version 3.0.9</a></li>
+		    <li><a href="release-notes-3.0.10.html">Version 3.0.10</a></li>
+		    <li><a href="release-notes-3.0.11.html">Version 3.0.11</a></li>
+		    <li><a href="release-notes-3.0.12.html">Version 3.0.12</a></li>
+		    <li><a href="release-notes-3.0.13.html">Version 3.0.13</a></li>
+		    <li><a href="release-notes-3.0.14.html">Version 3.0.14</a></li>
+		    <li><a href="release-notes-3.0.15.html">Version 3.0.15</a></li>
+		    <li><a href="release-notes-3.0.16.html">Version 3.0.16</a></li>
+		    <li><a href="release-notes-3.0.17.html">Version 3.0.17</a></li>
+		    <li><a href="release-notes-3.0.18.html">Version 3.0.18</a></li>
+		  </ul>
+		</li>
+		<li><a>Versions 3.1.x</a>
+		  <ul>
+		    <li><a href="release-notes-3.1.html">Version 3.1.0</a></li>
+		    <li><a href="release-notes-3.1.1.html">Version 3.1.1</a></li>
+		    <li><a href="release-notes-3.1.2.html">Version 3.1.2</a></li>
+		    <li><a href="release-notes-3.1.3.html">Version 3.1.3</a></li>
+		    <li><a href="release-notes-3.1.4.html">Version 3.1.4</a></li>
+		    <li><a href="release-notes-3.1.5.html">Version 3.1.5</a></li>
+		    <li><a href="release-notes-3.1.6.html">Version 3.1.6</a></li>
+		    <li><a href="release-notes-3.1.7.html">Version 3.1.7</a></li>
+		    <li><a href="release-notes-3.1.8.html">Version 3.1.8</a></li>
+		    <li><a href="release-notes-3.1.9.html">Version 3.1.9</a></li>
+		    <li><a href="release-notes-3.1.10.html">Version 3.1.10</a></li>
+		    <li><a href="release-notes-3.1.11.html">Version 3.1.11</a></li>
+		    <li><a href="release-notes-3.1.12.html">Version 3.1.12</a></li>
+		    <li><a href="release-notes-3.1.13.html">Version 3.1.13</a></li>
+		    <li><a href="release-notes-3.1.14.html">Version 3.1.14</a></li>
+		    <li><a href="release-notes-3.1.15.html">Version 3.1.15</a></li>
+		    <li><a href="release-notes-3.1.16.html">Version 3.1.16</a></li>
+		    <li><a href="release-notes-3.1.17.html">Version 3.1.17</a></li>
+		    <li><a href="release-notes-3.1.18.html">Version 3.1.18</a></li>
+		  </ul>
+		</li>
+		<li><a>Versions 3.2.x</a>
+		  <ul>
+		    <li><a href="release-notes-3.2.html">Version 3.2.0</a></li>
+		    <li><a href="release-notes-3.2.1.html">Version 3.2.1</a></li>
+		    <li><a href="release-notes-3.2.2.html">Version 3.2.2</a></li>
+		    <li><a href="release-notes-3.2.3.html">Version 3.2.3</a></li>
+		    <li><a href="release-notes-3.2.4.html">Version 3.2.4</a></li>
+		    <li><a href="release-notes-3.2.5.html">Version 3.2.5</a></li>
+		    <li><a href="release-notes-3.2.6.html">Version 3.2.6</a></li>
+		    <li><a href="release-notes-3.2.7.html">Version 3.2.7</a></li>
+		    <li><a href="release-notes-3.2.8.html">Version 3.2.8</a></li>
+		    <li><a href="release-notes-3.2.9.html">Version 3.2.9</a></li>
+		    <li><a href="release-notes-3.2.10.html">Version 3.2.10</a></li>
+		    <li><a href="release-notes-3.2.11.html">Version 3.2.11</a></li>
+		    <li><a href="release-notes-3.2.12.html">Version 3.2.12</a></li>
+		    <li><a href="release-notes-3.2.13.html">Version 3.2.13</a></li>
+		    <li><a href="release-notes-3.2.14.html">Version 3.2.14</a></li>
+		    <li><a href="release-notes-3.2.15.html">Version 3.2.15</a></li>
+		  </ul>
+		</li>
+		<li><a>Versions 3.3.x</a>
+		  <ul>
+		    <li><a href="release-notes-3.3.html">Version 3.3.0</a></li>
+		    <li><a href="release-notes-3.3.1.html">Version 3.3.1</a></li>
+		    <li><a href="release-notes-3.3.1.html">Version 3.3.2</a></li>
+		    <li><a href="release-notes-3.3.2.html">Version 3.3.2</a></li>
+		    <li><a href="release-notes-3.3.3.html">Version 3.3.3</a></li>
+		    <li><a href="release-notes-3.3.4.html">Version 3.3.4</a></li>
+		    <li><a href="release-notes-3.3.5.html">Version 3.3.5</a></li>
+		    <li><a href="release-notes-3.3.6.html">Version 3.3.6</a></li>
+		    <li><a href="release-notes-3.3.7.html">Version 3.3.7</a></li>
+		    <li><a href="release-notes-3.3.8.html">Version 3.3.8</a></li>
+		    <li><a href="release-notes-3.3.9.html">Version 3.3.9</a></li>
+		    <li><a href="release-notes-3.3.10.html">Version 3.3.10</a></li>
+		  </ul>
+		</li>
+		<li><a>Versions 3.4.x</a>
+		  <ul>
+		    <li><a href="release-notes-3.4.html">Version 3.4.0</a></li>
+		    <li><a href="release-notes-3.4.1.html">Version 3.4.1</a></li>
+		    <li><a href="release-notes-3.4.2.html">Version 3.4.2</a></li>
+		    <li><a href="release-notes-3.4.3.html">Version 3.4.3</a></li>
+		    <li><a href="release-notes-3.4.4.html">Version 3.4.4</a></li>
+		    <li><a href="release-notes-3.4.5.html">Version 3.4.5</a></li>
+		    <li><a href="release-notes-3.4.6.html">Version 3.4.6</a></li>
+		    <li><a href="release-notes-3.4.7.html">Version 3.4.7</a></li>
+		    <li><a href="release-notes-3.4.8.html">Version 3.4.8</a></li>
+		    <li><a href="release-notes-3.4.9.html">Version 3.4.9</a></li>
+		    <li><a href="release-notes-3.4.10.html">Version 3.4.10</a></li>
+		    <li><a href="release-notes-3.4.11.html">Version 3.4.11</a></li>
+		  </ul>
+		</li>
+		<li><a>Versions 4.0.x</a>
+		  <ul>
+		    <li><a href="release-notes-4.0.html">Version 4.0.0</a></li>
+		    <li><a href="release-notes-4.0.1.html">Version 4.0.1</a></li>
+		    <li><a href="release-notes-4.0.2.html">Version 4.0.2</a></li>
+		    <li><a href="release-notes-4.0.3.html">Version 4.0.3</a></li>
+		    <li><a href="release-notes-4.0.4.html">Version 4.0.4</a></li>
+		    <li><a href="release-notes-4.0.5.html">Version 4.0.5</a></li>
+		    <li><a href="release-notes-4.0.6.html">Version 4.0.6</a></li>
+		    <li><a href="release-notes-4.0.7.html">Version 4.0.7</a></li>
+		    <li><a href="release-notes-4.0.8.html">Version 4.0.8</a></li>
+		  </ul>
+		</li>
+		<li><a>Versions 4.1.x</a>
+		  <ul>
+		    <li><a href="release-notes-4.1.html">Version 4.1.0</a></li>
+		    <li><a href="release-notes-4.1.1.html">Version 4.1.1</a></li>
+		    <li><a href="release-notes-4.1.2.html">Version 4.1.2</a></li>
+		    <li><a href="release-notes-4.1.3.html">Version 4.1.3</a></li>
+		    <li><a href="release-notes-4.1.4.html">Version 4.1.4</a></li>
+		    <li><a href="release-notes-4.1.5.html">Version 4.1.5</a></li>
+		    <li><a href="release-notes-4.1.6.html">Version 4.1.6</a></li>
+		    <li><a href="release-notes-4.1.7.html">Version 4.1.7</a></li>
+		  </ul>
+		</li>
+		<li><a>Versions 4.2.x</a>
+		  <ul>
+		    <li><a href="release-notes-4.2.html">Version 4.2.0</a></li>
+		    <li><a href="release-notes-4.2.1.html">Version 4.2.1</a></li>
+		    <li><a href="release-notes-4.2.2.html">Version 4.2.2</a></li>
+		    <li><a href="release-notes-4.2.3.html">Version 4.2.3</a></li>
+		    <li><a href="release-notes-4.2.4.html">Version 4.2.4</a></li>
+		    <li><a href="release-notes-4.2.5.html">Version 4.2.5</a></li>
+		    <li><a href="release-notes-4.2.6.html">Version 4.2.6</a></li>
+		  </ul>
+		</li>
+		<li><a>Versions 5.0.x</a>
+		  <ul>
+		    <li><a href="release-notes-5.0.html">Version 5.0.0</a></li>
+		    <li><a href="release-notes-5.0.1.html">Version 5.0.1</a></li>
+		    <li><a href="release-notes-5.0.2.html">Version 5.0.2</a></li>
+		    <li><a href="release-notes-5.0.3.html">Version 5.0.3</a></li>
+		  </ul>
+		</li>
+		<li><a>Versions 5.1.x</a>
+		  <ul>
+		    <li><a href="release-notes-5.1.html">Version 5.1.0</a></li>
+		    <li><a href="release-notes-5.1.1.html">Version 5.1.1</a></li>
+		  </ul>
+		</li>
+		<li><a>Versions 5.2.x</a>
+		  <ul>
+		    <li><a href="release-notes-5.2.html">Version 5.2.0</a></li>
+		  </ul>
+		</li>
+	      </ul>
+	    </li>
+	    <li><a href="coverity-scan.html">Coverity scan</a></li>
+	    <li><a href="install.html">Installation</a></li>
+	    <li><a href="packaging-debian.html">Debian packaging</a></li>
+	  </ul>
+	</li>
+	<li><a>Documentation</a>
+	  <ul>
+	    <li><a href="documentations.html">General documentation</a></li>
+	    <li><a href="gallery.html">Gallery</a></li>
+	    <li><a href="https://thelfer.github.io/tfel/doxygen/index.html">Doxygen documentation</a></li>
+	    <li><a>MFront</a>
+	      <ul>
+		<li><a href="tutorial.html">Tutorial</a></li>
+		<li><a href="implicit-dsl.html">The Implicit DSL</a></li>
+		<li><a href="benchmark.html">Benchmark</a></li>
+		<li><a href="parameters.html">Parameters</a></li>
+		<li><a href="BehaviourBricks.html">Behaviour bricks</a></li>
+                 <li><a href="behaviour-variable.html">Behaviour variables</a></li>
+                 <li><a href="mfront-compatibility-modes.html">Compatibility modes</a></li>
+		<li><a href="interfaces.html">Solver interfaces</a>
+		  <ul>
+		    <li><a href="castem.html">Cast3M</a></li>
+		    <li><a href="amitex.html">AMITEX_FFTP</a></li>
+		    <li><a href="aster.html">Code-Aster</a></li>
+    		    <li><a href="abaqus.html">Abaqus</a></li>
+		    <li><a href="zmat.html">ZeBuLoN</a></li>
+   		    <li><a href="calculix.html">CalculiX</a></li>
+		    <!-- <li><a >TMFFT</a></li> -->
+		    <li><a href="cyrano.html">Cyrano</a></li>
+   		    <li><a href="generic-material-property-interface.html">Generic interface for material properties</a></li>
+   		    <li><a href="generic-behaviours-interface.html">Generic interface for behaviours</a></li>
+		  </ul>
+		</li>
+                 <li><a>MFront keywords</a>
+    	              <ul>
+    	        <li><a href="Default-keywords.html">Default</a></li>
+    	        <li><a href="DefaultCZM-keywords.html">DefaultCZM</a></li>
+    	        <li><a href="DefaultFiniteStrain-keywords.html">DefaultFiniteStrain</a></li>
+    	        <li><a href="DefaultGenericBehaviour-keywords.html">DefaultGenericBehaviour</a></li>
+    	        <li><a href="DefaultModel-keywords.html">DefaultModel</a></li>
+    	        <li><a href="Implicit-keywords.html">Implicit</a></li>
+    	        <li><a href="ImplicitCZM-keywords.html">ImplicitCZM</a></li>
+    	        <li><a href="ImplicitFiniteStrain-keywords.html">ImplicitFiniteStrain</a></li>
+    	        <li><a href="ImplicitGenericBehaviour-keywords.html">ImplicitGenericBehaviour</a></li>
+    	        <li><a href="ImplicitModel-keywords.html">ImplicitModel</a></li>
+    	        <li><a href="ImplicitII-keywords.html">ImplicitII</a></li>
+    	        <li><a href="IsotropicMisesCreep-keywords.html">IsotropicMisesCreep</a></li>
+    	        <li><a href="IsotropicMisesPlasticFlow-keywords.html">IsotropicMisesPlasticFlow</a></li>
+    	        <li><a href="IsotropicPlasticMisesFlow-keywords.html">IsotropicPlasticMisesFlow</a></li>
+    	        <li><a href="IsotropicStrainHardeningMisesCreep-keywords.html">IsotropicStrainHardeningMisesCreep</a></li>
+    	        <li><a href="MaterialLaw-keywords.html">MaterialLaw</a></li>
+    	        <li><a href="MaterialProperty-keywords.html">MaterialProperty</a></li>
+    	        <li><a href="Model-keywords.html">Model</a></li>
+    	        <li><a href="MultipleIsotropicMisesFlows-keywords.html">MultipleIsotropicMisesFlows</a></li>
+    	        <li><a href="RungeKutta-keywords.html">RungeKutta</a></li>
+    	        <li><a href="RungeKuttaFiniteStrain-keywords.html">RungeKuttaFiniteStrain</a></li>
+    	        <li><a href="RungeKuttaGenericBehaviour-keywords.html">RungeKuttaGenericBehaviour</a></li>
+    	        <li><a href="RungeKuttaModel-keywords.html">RungeKuttaModel</a></li>
+    	      </ul>
+                </li>
+	      </ul>
+	    </li>
+	    <li><a href="mtest.html">MTest</a>
+               <ul>
+	      <li><a href="ptest.html">Simulation of pipes</a></li>
+	      <li><a href="mtest-nonlinear-constraints.html">Nonlinear constraints</a></li>
+              <li><a href="MTest-keywords.html">MTest keywords</a></li>
+	      </ul>
+            </li>
+     	    <li><a>Tools</a>
+	      <ul>
+	        <li><a href="mfront-doc.html">mfront-doc</a></li>
+	        <li><a href="mfm.html">mfm</a></li>
+	        <li><a href="mfm-test-generator.html">mfm-test-generator</a></li>
+	        <li><a href="tfel-check.html">tfel-check</a></li>
+	      </ul>
+	    </li>
+	    <li><a>TFEL libraries</a>
+	      <ul>
+		<li><a href="libraries_usage.html">Usage of the TFEL libraries in C++</a></li>
+		<li><a href="tfel-math.html">TFEL/Math</a></li>
+                 <ul>
+		  <li><a href="tfel-math-numerical-integration.html">Numerical integeration</a></li>
+		  <li><a href="tfel-math-data-interpolation.html">Data interpolation</a></li>
+	        </ul>
+		<li><a href="tfel-material.html">TFEL/Material</a></li>
+		<li><a href="tfel-material-homogenization.html">TFEL/Material homogenization</a></li>
+                 <li><a href="glossary.html">Glossary</a></li>
+                 <li><a href="physical-constants.html">Physical constants</a></li>
+                 <li><a href="tfel-compatibility-modes.html">Compatibility modes</a></li>
+		<li><a href="tfel-mfront-database.html">TFELMFrontDatabase</a></li>
+	      </ul>
+	    </li>
+	    <li><a>Python modules</a>
+	      <ul>
+		<li><a href="tfel-python.html">TFEL modules</a></li>
+		<li><a href="mfront-python.html">mfront module</a></li>
+		<li><a href="mtest-python.html">mtest module</a></li>
+	      </ul>
+	    </li>
+	    <li><a href="publications.html">Publications</a></li>
+	    <li><a href="faq.html">FAQ</a></li>
+	    <li><a href="about.html">About</a></li>
+	  </ul>
+	</li>
+	<li><a>Contributing</a>
+	  <ul>
+	    <li><a href="https://github.com/thelfer/tfel">Access to sources</a></li>
+	    <li><a href="contributing.html">Contributing guidelines</a></li>
+	    <li><a href="coding-guidelines.html">Coding guidelines</a></li>
+	    <li><a href="https://github.com/thelfer/tfel/issues">Report bugs</a></li>
+	  </ul>
+	</li>
+	<li><a>Getting Help</a>
+	  <ul>
+	    <li><a href="search.html">Search on this site</a></li>
+	    <li><a href="https://github.com/thelfer/tfel/discussions">Forum</a></li>
+	    <li><a href="https://github.com/thelfer/tfel/issues">Bug report</a></li>
+	    <li><a href="https://github.com/thelfer/tfel/issues">Feature request</a></li>
+	    <li><a href="mailto:tfel-contact@cea.fr">Contact</a></li>
+	  </ul>
+	</li>
+      </ul>
+    </header>
+<div id="header">
+<h1 class="title">Building official Fedora packages for a new
+TFEL/MFront release</h1>
+<h2 class="author">Thomas Helfer</h2>
+<h3 class="date">19/11/2026</h3>
+</div>
+<div id="TOC">
+<ul>
+<li><a href="#building-the-packages"
+id="toc-building-the-packages">Building the packages</a>
+<ul>
+<li><a href="#install-the-build-tools"
+id="toc-install-the-build-tools">Install the build tools</a></li>
+<li><a href="#build-from-a-release-tag"
+id="toc-build-from-a-release-tag">Build from a release tag</a></li>
+<li><a href="#build-from-a-development-checkout"
+id="toc-build-from-a-development-checkout">Build from a development
+checkout</a></li>
+<li><a href="#reproducible-builds"
+id="toc-reproducible-builds">Reproducible builds</a></li>
+</ul></li>
+<li><a href="#binary-packages" id="toc-binary-packages">Binary
+packages</a></li>
+<li><a href="#configuration-options"
+id="toc-configuration-options">Configuration options</a></li>
+<li><a href="#tests" id="toc-tests">Tests</a></li>
+<li><a href="#updating-the-packaging-for-a-new-release"
+id="toc-updating-the-packaging-for-a-new-release">Updating the packaging
+for a new release</a></li>
+<li><a href="#continuous-integration-and-published-packages"
+id="toc-continuous-integration-and-published-packages">Continuous
+integration and published packages</a></li>
+</ul>
+</div>
+<p>The latest version of this document is always available at <a
+href="https://thelfer.github.io/tfel/web/packaging-fedora.html"
+class="uri">https://thelfer.github.io/tfel/web/packaging-fedora.html</a>.</p>
+<p>This document describes how to create official quality
+<code>Fedora</code> packages of <code>TFEL</code>/<code>MFront</code>
+for a new release, either to publish a <a
+href="https://fedora-copr.github.io/">COPR</a> repository, to attach
+binary packages to a <code>GitHub</code> release, or to prepare a
+<code>Fedora</code> package review. It is a complement to the general <a
+href="packages.html">packaging document</a> which deals with the binary
+packages generated with <code>CPack</code>.</p>
+<p>The packaging metadata is maintained in the <a
+href="https://github.com/thelfer/tfel/tree/master/packages/fedora"><code>packages/fedora</code></a>
+directory of the sources (see <a
+href="https://github.com/thelfer/tfel/issues/1468">issue #1468</a> for
+the overall strategy). It contains a single spec file and the
+<code>sources</code> file used by <code>rpmbuild</code> and
+<code>mock</code>, so that <code>TFEL</code> can be packaged with the
+standard <code>RPM</code> tool chain.</p>
+<h1 id="building-the-packages">Building the packages</h1>
+<h2 id="install-the-build-tools">Install the build tools</h2>
+<p>On a <code>Fedora</code> system:</p>
+<div class="sourceCode" id="tools"><pre
+class="sourceCode bash"><code class="sourceCode bash"><span id="tools-1"><a href="#tools-1" aria-hidden="true" tabindex="-1"></a><span class="ex">$</span> sudo dnf install <span class="at">-y</span> rpm-build cmake gcc gcc-c++ gcc-gfortran <span class="dt">\</span></span>
+<span id="tools-2"><a href="#tools-2" aria-hidden="true" tabindex="-1"></a>  make python3-devel</span></code></pre></div>
+<p>Only free packages are required: the default configuration of
+<code>TFEL</code> has no external dependency. The optional interfaces to
+third party solvers (<code>aster</code>, <code>abaqus</code>,
+<code>calculix</code>, <code>cyrano</code>, <code>zmat</code>, etc.) and
+the private linear solver <code>tdls</code> are disabled, as they
+require prerequisites which are not part of <code>Fedora</code>.</p>
+<h2 id="build-from-a-release-tag">Build from a release tag</h2>
+<p>The archive of the packaged release must be in <code>SOURCES/</code>;
+the <code>update-release.sh</code> script downloads it and keeps the
+spec file and the <code>sources</code> file in sync (it is the
+recommended way of bumping the packaging to a new release):</p>
+<div class="sourceCode" id="binary_build"><pre
+class="sourceCode bash"><code class="sourceCode bash"><span id="binary_build-1"><a href="#binary_build-1" aria-hidden="true" tabindex="-1"></a><span class="ex">$</span> git checkout TFEL-x.y.z</span>
+<span id="binary_build-2"><a href="#binary_build-2" aria-hidden="true" tabindex="-1"></a><span class="ex">$</span> cd packages/fedora</span>
+<span id="binary_build-3"><a href="#binary_build-3" aria-hidden="true" tabindex="-1"></a><span class="ex">$</span> ./update-release.sh x.y.z   <span class="co"># only if the archive is not in SOURCES/</span></span>
+<span id="binary_build-4"><a href="#binary_build-4" aria-hidden="true" tabindex="-1"></a><span class="ex">$</span> rpmbuild <span class="at">--define</span> <span class="st">&#39;_topdir &#39;&quot;</span><span class="va">${PWD}</span><span class="st">&quot;</span> <span class="at">-ba</span> tfel.spec</span></code></pre></div>
+<p>This builds the sources package (<code>SRPMS/</code>, which embeds
+the archive) and the binary packages (<code>RPMS/</code>).</p>
+<h2 id="build-from-a-development-checkout">Build from a development
+checkout</h2>
+<p>The spec file always refers to a released version. To test the
+packaging of unreleased sources, build the tarball of the working tree,
+name it as the release archive it replaces, and override the
+version:</p>
+<div class="sourceCode" id="devel_build"><pre
+class="sourceCode bash"><code class="sourceCode bash"><span id="devel_build-1"><a href="#devel_build-1" aria-hidden="true" tabindex="-1"></a><span class="ex">$</span> mkdir <span class="at">-p</span> packages/fedora/SOURCES</span>
+<span id="devel_build-2"><a href="#devel_build-2" aria-hidden="true" tabindex="-1"></a><span class="ex">$</span> git archive <span class="at">--prefix</span><span class="op">=</span>tfel-TFEL-x.y.z/ <span class="at">-o</span> <span class="dt">\</span></span>
+<span id="devel_build-3"><a href="#devel_build-3" aria-hidden="true" tabindex="-1"></a>  packages/fedora/SOURCES/TFEL-x.y.z.tar.gz HEAD</span>
+<span id="devel_build-4"><a href="#devel_build-4" aria-hidden="true" tabindex="-1"></a><span class="ex">$</span> cd packages/fedora</span>
+<span id="devel_build-5"><a href="#devel_build-5" aria-hidden="true" tabindex="-1"></a><span class="ex">$</span> rpmbuild <span class="at">--define</span> <span class="st">&#39;_topdir &#39;&quot;</span><span class="va">${PWD}</span><span class="st">&quot;</span> <span class="at">--define</span> <span class="st">&#39;tfel_version x.y.z&#39;</span> <span class="dt">\</span></span>
+<span id="devel_build-6"><a href="#devel_build-6" aria-hidden="true" tabindex="-1"></a>  <span class="at">-ba</span> tfel.spec</span></code></pre></div>
+<p>The <code>sources</code> file is only used to fetch archives which
+are not already in <code>SOURCES/</code>: it may point to another
+version during such a trial, which is harmless as long as the archive of
+the version being built is provided locally.</p>
+<h2 id="reproducible-builds">Reproducible builds</h2>
+<p>Reproducible builds against a clean <code>Fedora</code> root, with
+the build dependencies installed automatically, are obtained with
+<code>mock</code>: first a sources package (which embeds the tarball),
+then its rebuild in a chroot:</p>
+<div class="sourceCode" id="mock"><pre
+class="sourceCode bash"><code class="sourceCode bash"><span id="mock-1"><a href="#mock-1" aria-hidden="true" tabindex="-1"></a><span class="ex">$</span> sudo dnf install <span class="at">-y</span> mock</span>
+<span id="mock-2"><a href="#mock-2" aria-hidden="true" tabindex="-1"></a><span class="ex">$</span> rpmbuild <span class="at">--define</span> <span class="st">&#39;_topdir &#39;&quot;</span><span class="va">${PWD}</span><span class="st">&quot;</span> <span class="at">-bs</span> tfel.spec</span>
+<span id="mock-3"><a href="#mock-3" aria-hidden="true" tabindex="-1"></a><span class="ex">$</span> mock <span class="at">-r</span> fedora-rawhide-x86_64 <span class="at">--rebuild</span> SRPMS/<span class="pp">*</span>.src.rpm</span></code></pre></div>
+<p>Without installing anything on the host, a container can be used
+instead:</p>
+<div class="sourceCode" id="container"><pre
+class="sourceCode bash"><code class="sourceCode bash"><span id="container-1"><a href="#container-1" aria-hidden="true" tabindex="-1"></a><span class="ex">$</span> podman run <span class="at">--rm</span> <span class="at">-v</span> <span class="st">&quot;</span><span class="va">$PWD</span><span class="st">&quot;</span>:/pkg:z <span class="at">-w</span> /pkg fedora:rawhide <span class="dt">\</span></span>
+<span id="container-2"><a href="#container-2" aria-hidden="true" tabindex="-1"></a>    bash <span class="at">-c</span> <span class="st">&#39;dnf -y install rpm-build &amp;&amp; \</span></span>
+<span id="container-3"><a href="#container-3" aria-hidden="true" tabindex="-1"></a><span class="st">             rpmbuild --define &quot;_topdir /pkg&quot; -ba tfel.spec&#39;</span></span></code></pre></div>
+<h1 id="binary-packages">Binary packages</h1>
+<table>
+<colgroup>
+<col style="width: 46%" />
+<col style="width: 53%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: center;">Package</th>
+<th style="text-align: left;">Contents</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;"><code>tfel</code></td>
+<td style="text-align: left;">shared libraries and licences (pulls
+<code>mfront</code>, recommends <code>mtest</code>)</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;"><code>tfel-devel</code></td>
+<td style="text-align: left;">headers, unversioned library links, CMake
+configuration files, <code>tfel-config</code></td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;"><code>mfront</code></td>
+<td style="text-align: left;">the <code>MFront</code> code generator and
+companion tools, its documentation and gallery</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;"><code>mtest</code></td>
+<td style="text-align: left;">the <code>MTest</code> solver and its
+markdown documentation</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;"><code>tfel-check</code></td>
+<td style="text-align: left;">the <code>tfel-check</code> validation
+suite and its test files</td>
+</tr>
+</tbody>
+</table>
+<p>Compiling the interfaces generated by <code>MFront</code>
+(<code>--obuild</code> option) or running a behaviour with
+<code>MTest</code> requires a C++ compiler and the
+<code>tfel-devel</code> package: both are <code>Recommends</code> of the
+<code>mfront</code> and <code>mtest</code> packages, so that they are
+installed by default but can be explicitly excluded.</p>
+<p>The <code>python3-tfel</code> and <code>tfel-doc</code> packages are
+not built yet: the install path of the python bindings and the
+<code>pandoc</code> based documentation generation are shared open
+points with the <a
+href="https://github.com/thelfer/tfel/issues/1466">Debian packaging</a>
+effort.</p>
+<h1 id="configuration-options">Configuration options</h1>
+<p>The packages are built with:</p>
+<ul>
+<li><code>-Denable-portable-build=ON</code>: <code>Fedora</code> forbids
+<code>-march=native</code> for the binaries it distributes,</li>
+<li><code>-DTFEL_APPEND_VERSION=OFF</code>: unversioned install tree
+(<code>/usr/include/TFEL</code>, <code>/usr/share/tfel</code>) and
+conventional SONAMEs,</li>
+<li><code>-DLIB_SUFFIX=64</code>: <code>TFEL</code> installs the
+libraries in <code>lib${LIB_SUFFIX}</code> rather than in the
+<code>GNUInstallDirs</code> <code>CMAKE_INSTALL_LIBDIR</code> directory,
+so the multilib directory has to be injected this way,</li>
+<li><code>-Denable-fortran=ON</code>: the <code>Fortran</code> bindings
+only require <code>gcc-gfortran</code>, which is part of every build
+root.</li>
+</ul>
+<h1 id="tests">Tests</h1>
+<p><code>ctest</code> knows thousands of tests, but the test executables
+are not built by the default target and the <code>generic-*</code>,
+<code>mfront-*</code> and <code>*_mtest</code> matrices require an
+installed tree, as they call <code>tfel-config</code> and
+<code>mfront</code>. Those tests are run by the
+<code>GitHub Actions</code> workflow which validates each release, and
+can be run on an installed system with the <code>tfel-check</code>
+package.</p>
+<p>The <code>%check</code> phase of the build therefore builds and runs
+the self-contained unit tests of the libraries only, which takes a few
+minutes.</p>
+<h1 id="updating-the-packaging-for-a-new-release">Updating the packaging
+for a new release</h1>
+<p>The <code>update-release.sh</code> script of the
+<code>packages/fedora</code> directory downloads the tarball of a new
+release, checks its checksums and updates both the version of the spec
+file and the <code>sources</code> file:</p>
+<div class="sourceCode" id="update"><pre
+class="sourceCode bash"><code class="sourceCode bash"><span id="update-1"><a href="#update-1" aria-hidden="true" tabindex="-1"></a><span class="ex">$</span> cd packages/fedora</span>
+<span id="update-2"><a href="#update-2" aria-hidden="true" tabindex="-1"></a><span class="ex">$</span> ./update-release.sh x.y.z</span></code></pre></div>
+<p>One then has to update the <code>%changelog</code> section, to check
+that the file lists still match the install tree of the new release, and
+to rebuild the packages:</p>
+<div class="sourceCode" id="after_update"><pre
+class="sourceCode bash"><code class="sourceCode bash"><span id="after_update-1"><a href="#after_update-1" aria-hidden="true" tabindex="-1"></a><span class="ex">$</span> rpmbuild <span class="at">--define</span> <span class="st">&#39;_topdir &#39;&quot;</span><span class="va">${PWD}</span><span class="st">&quot;</span> <span class="at">-ba</span> tfel.spec</span>
+<span id="after_update-2"><a href="#after_update-2" aria-hidden="true" tabindex="-1"></a><span class="ex">$</span> rpmlint tfel.spec RPMS/<span class="pp">*</span>/<span class="pp">*</span>.rpm SRPMS/<span class="pp">*</span>.src.rpm</span></code></pre></div>
+<h1 id="continuous-integration-and-published-packages">Continuous
+integration and published packages</h1>
+<p>The <a
+href="https://github.com/thelfer/tfel/blob/master/.github/workflows/fedora-release.yml"><code>fedora-release.yml</code></a>
+<code>GitHub Actions</code> workflow builds the packages in a
+<code>Fedora</code> container and publishes them as assets of the
+<code>GitHub</code> releases:</p>
+<ul>
+<li>on every published release (tag <code>TFEL-x.y.z</code>): the source
+and binary packages of the release are attached to that release;</li>
+<li>every week: <code>master</code> and every <code>rliv-x.y</code>
+maintenance branch (one build per major and minor version) carrying the
+packaging metadata are built and published to rolling prereleases named
+<code>rpm-rolling-&lt;branch&gt;</code>;</li>
+<li>manually, for any branch or tag.</li>
+</ul>
+<p>The weekly packages are experimental development packages; the
+version they carry is the version declared by the branch, with a
+<code>.github</code> suffix instead of the <code>.fcXX</code> suffix of
+<code>Fedora</code>, so that they can be installed side by side with the
+official packages once they exist. The unit tests of the
+<code>%check</code> phase are only run for the release builds
+(<code>--with check</code>, versus <code>--without check</code> for the
+weekly builds).</p>
+<p>This complements the <a
+href="https://fedora-copr.github.io/">COPR</a> repository and the
+<code>Fedora</code> official repositories, which remain the recommended
+ways of installing <code>TFEL</code> (see the <a
+href="https://github.com/thelfer/tfel/tree/master/packages/fedora#path-to-an-official-package">path
+to an official package</a>).</p>
+    <script>
+      (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+      (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+      m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+      })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+      ga('create', 'UA-62273823-1', 'auto');
+      ga('send', 'pageview');
+    </script>
+  </body>
+</html>

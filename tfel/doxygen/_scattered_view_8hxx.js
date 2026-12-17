@@ -17,8 +17,15 @@ var _scattered_view_8hxx =
     [ "tfel::math::MappableMathObjectUsingCoalescedViewConcept", "concepttfel_1_1math_1_1_mappable_math_object_using_coalesced_view_concept.html", null ],
     [ "tfel::math::ScatteredView", "namespacetfel_1_1math.html#a022f716a6524662a2de306416a376c77", null ],
     [ "tfel::math::ScatteredView", "namespacetfel_1_1math.html#a022f716a6524662a2de306416a376c77", null ],
+    [ "tfel::math::selectAccessPolicyBasedViewBase", "namespacetfel_1_1math.html#a21d9b043ada39eb0655314fec4d43557", null ],
     [ "tfel::math::map", "namespacetfel_1_1math.html#a8ed22674b9f87b838f022a04c9505638", null ],
     [ "tfel::math::map", "namespacetfel_1_1math.html#a0879f9747f90d973d06a5b33ff2334c1", null ],
     [ "tfel::math::map", "namespacetfel_1_1math.html#a7fe437202721f851da0fa77abc7ca1ea", null ],
-    [ "tfel::math::map", "namespacetfel_1_1math.html#a48ac3cb6407e541f8e87821d77e9e351", null ]
+    [ "tfel::math::map", "namespacetfel_1_1math.html#a48ac3cb6407e541f8e87821d77e9e351", null ],
+    [ "tfel::math::map_scattered", "namespacetfel_1_1math.html#a9433ae2c32c2899082c096f9b3ba72de", null ],
+    [ "tfel::math::map_scattered", "namespacetfel_1_1math.html#ad42a24c750b25de6b438afc50de372d0", null ],
+    [ "tfel::math::map_scattered", "namespacetfel_1_1math.html#a717fe6231f9f4653f6e03357faaf9938", null ],
+    [ "tfel::math::map_scattered", "namespacetfel_1_1math.html#a90eba68cd80e3e32ad0e6f2ca983c572", null ],
+    [ "tfel::math::map_scattered", "namespacetfel_1_1math.html#af0f3ee377af3f5eeca6854eb162f386a", null ],
+    [ "tfel::math::map_scattered", "namespacetfel_1_1math.html#ae3dc0c2469c97eaef072d442c799a18f", null ]
 ];

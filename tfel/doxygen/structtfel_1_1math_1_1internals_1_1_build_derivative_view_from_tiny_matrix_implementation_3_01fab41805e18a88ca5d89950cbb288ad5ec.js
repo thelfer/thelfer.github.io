@@ -1,5 +1,6 @@
 var structtfel_1_1math_1_1internals_1_1_build_derivative_view_from_tiny_matrix_implementation_3_01fab41805e18a88ca5d89950cbb288ad5ec =
 [
+    [ "const_type", "structtfel_1_1math_1_1internals_1_1_build_derivative_view_from_tiny_matrix_implementation_3_01fab41805e18a88ca5d89950cbb288ad5ec.html#a8b2e9b39bcba61eb62873555ace5bef5", null ],
     [ "DerivativeViewIndexingPolicy", "structtfel_1_1math_1_1internals_1_1_build_derivative_view_from_tiny_matrix_implementation_3_01fab41805e18a88ca5d89950cbb288ad5ec.html#ac02e3b2db02bb54e0504cd4631a7441d", null ],
     [ "FunctionIndexingPolicy", "structtfel_1_1math_1_1internals_1_1_build_derivative_view_from_tiny_matrix_implementation_3_01fab41805e18a88ca5d89950cbb288ad5ec.html#a0b62385de7b3e286cecac7fdfd73a420", null ],
     [ "type", "structtfel_1_1math_1_1internals_1_1_build_derivative_view_from_tiny_matrix_implementation_3_01fab41805e18a88ca5d89950cbb288ad5ec.html#a5d1c2bbdc805646b91435ca3ea602260", null ],

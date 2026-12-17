@@ -49,7 +49,7 @@ var searchData=
   ['is_5fdelta_5fzeros_5fdefined_46',['is_delta_zeros_defined',['../namespacetfel_1_1math.html#a92a70c5868c1e14980dd976dd63518c1',1,'tfel::math']]],
   ['is_5fdevice_5fexecution_5fspace_47',['is_device_execution_space',['../_kokkos_utilities_8hxx.html#ac5caf454baee4849904a454fd1bce45c',1,'mfront::generic_parallel::kokkos']]],
   ['is_5fgpu_5fexecution_5fspace_48',['is_gpu_execution_space',['../_kokkos_utilities_8hxx.html#ae46da41d59ddd18b1f31f51e40bb7123',1,'mfront::generic_parallel::kokkos']]],
-  ['is_5fscalar_49',['is_scalar',['../structtfel_1_1math_1_1_strided_views_array.html#a03e2c14204fe0c509d8614f1c000b87f',1,'tfel::math::StridedViewsArray::is_scalar'],['../structtfel_1_1math_1_1_views_array.html#aa4a38f5203844289d78b5e53de254ca4',1,'tfel::math::ViewsArray::is_scalar']]],
+  ['is_5fscalar_49',['is_scalar',['../structtfel_1_1math_1_1_views_array.html#a775862e69149e829977f5e4183d873c0',1,'tfel::math::ViewsArray']]],
   ['is_5fspecialized_50',['is_specialized',['../structtfel_1_1math_1_1_math_object_traits_base.html#a66e67980c4c73ddef9e131b14bc682c7',1,'tfel::math::MathObjectTraitsBase']]],
   ['is_5fsycl_5fexecution_5fspace_51',['is_sycl_execution_space',['../_kokkos_utilities_8hxx.html#a8f6a3127d1c6c96335e8f8146ffaca24',1,'mfront::generic_parallel::kokkos']]],
   ['isconsistenttangentoperatorsymmetric_52',['isConsistentTangentOperatorSymmetric',['../structtfel_1_1material_1_1_mechanical_behaviour_traits.html#a999579e3f47d3cdc5c2e2656bddf5912',1,'tfel::material::MechanicalBehaviourTraits::isConsistentTangentOperatorSymmetric'],['../structmfront_1_1_behaviour_data.html#a3d9151cf9d968563cc9b764e6ebe0355',1,'mfront::BehaviourData::isConsistentTangentOperatorSymmetric']]],

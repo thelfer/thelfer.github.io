@@ -1,4 +1,5 @@
 var structtfel_1_1math_1_1internals_1_1_build_scattered_derivative_view_from_tiny_matrix_implementat51947b0f142ec85104dcdad69aebc5b5 =
 [
+    [ "const_type", "structtfel_1_1math_1_1internals_1_1_build_scattered_derivative_view_from_tiny_matrix_implementat51947b0f142ec85104dcdad69aebc5b5.html#abbe39a736f88c28edd93ec34f3c7fbd9", null ],
     [ "type", "structtfel_1_1math_1_1internals_1_1_build_scattered_derivative_view_from_tiny_matrix_implementat51947b0f142ec85104dcdad69aebc5b5.html#adedccbb953b3844081008a1b47366ca9", null ]
 ];

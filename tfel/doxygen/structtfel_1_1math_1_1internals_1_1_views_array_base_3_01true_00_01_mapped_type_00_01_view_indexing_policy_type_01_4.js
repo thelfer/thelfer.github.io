@@ -1,5 +1,0 @@
-var structtfel_1_1math_1_1internals_1_1_views_array_base_3_01true_00_01_mapped_type_00_01_view_indexing_policy_type_01_4 =
-[
-    [ "const_view_type", "structtfel_1_1math_1_1internals_1_1_views_array_base_3_01true_00_01_mapped_type_00_01_view_indexing_policy_type_01_4.html#a7654cc61b9307eecc22cda3270eb63e7", null ],
-    [ "view_type", "structtfel_1_1math_1_1internals_1_1_views_array_base_3_01true_00_01_mapped_type_00_01_view_indexing_policy_type_01_4.html#a781fba0401d6608eb6cfe2e3e41fe4a3", null ]
-];

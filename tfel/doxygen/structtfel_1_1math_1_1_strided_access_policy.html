@@ -125,7 +125,8 @@ constexpr&#160;</td><td class="memItemRight" valign="bottom"><b>StridedAccessPol
 <tr class="memitem:a60281263e945b60aee7649f1d827603f" id="r_a60281263e945b60aee7649f1d827603f"><td class="memItemLeft" align="right" valign="top"><a id="a60281263e945b60aee7649f1d827603f" name="a60281263e945b60aee7649f1d827603f"></a>
 constexpr&#160;</td><td class="memItemRight" valign="bottom"><b>StridedAccessPolicy</b> (StridedAccessPolicy &amp;&amp;) noexcept=default</td></tr>
 <tr class="memdesc:a60281263e945b60aee7649f1d827603f"><td class="mdescLeft">&#160;</td><td class="mdescRight">move constructor <br /></td></tr>
-<tr class="memitem:af8708dcb8b8a754f78e6438a9e401baa" id="r_af8708dcb8b8a754f78e6438a9e401baa"><td class="memItemLeft" align="right" valign="top">TFEL_HOST_DEVICE constexpr auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af8708dcb8b8a754f78e6438a9e401baa">data</a> () const noexcept</td></tr>
+<tr class="memitem:a78f62cbfdf9130d60ceabdeb91c505a4" id="r_a78f62cbfdf9130d60ceabdeb91c505a4"><td class="memItemLeft" align="right" valign="top">TFEL_HOST_DEVICE constexpr std::pair&lt; ViewDataPointerType&lt; MappedType &gt;, std::size_t &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a78f62cbfdf9130d60ceabdeb91c505a4">data</a> () noexcept</td></tr>
+<tr class="memitem:a31d5a7f4db3a20926c0662c81e93bfa6" id="r_a31d5a7f4db3a20926c0662c81e93bfa6"><td class="memItemLeft" align="right" valign="top">TFEL_HOST_DEVICE constexpr std::pair&lt; ViewConstDataPointerType&lt; MappedType &gt;, std::size_t &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a31d5a7f4db3a20926c0662c81e93bfa6">data</a> () const noexcept</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-static-attribs" class="groupheader"><a id="pub-static-attribs" name="pub-static-attribs"></a>
 Static Public Attributes</h2></td></tr>
@@ -151,8 +152,8 @@ std::size_t&#160;</td><td class="memItemRight" valign="bottom"><b>stride</b></td
 <div class="textblock"><div class="compoundTemplParams">template&lt;MappableMathObjectUsingScatteredViewConcept MappedType, typename IndexingPolicyType&gt;<br />
 struct tfel::math::StridedAccessPolicy&lt; MappedType, IndexingPolicyType &gt;</div><p>access policy storing a pointer to the first component of the mapped object and the stride between two successive components </p>
 </div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
-<a id="af8708dcb8b8a754f78e6438a9e401baa" name="af8708dcb8b8a754f78e6438a9e401baa"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#af8708dcb8b8a754f78e6438a9e401baa">&#9670;&#160;</a></span>data()</h2>
+<a id="a31d5a7f4db3a20926c0662c81e93bfa6" name="a31d5a7f4db3a20926c0662c81e93bfa6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a31d5a7f4db3a20926c0662c81e93bfa6">&#9670;&#160;</a></span>data() <span class="overload">[1/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -163,10 +164,39 @@ template&lt;MappableMathObjectUsingScatteredViewConcept MappedType, typename Ind
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">TFEL_HOST_DEVICE constexpr auto <a class="el" href="structtfel_1_1math_1_1_strided_access_policy.html">tfel::math::StridedAccessPolicy</a>&lt; MappedType, IndexingPolicyType &gt;::data </td>
+          <td class="memname">TFEL_HOST_DEVICE constexpr std::pair&lt; ViewConstDataPointerType&lt; MappedType &gt;, std::size_t &gt; <a class="el" href="structtfel_1_1math_1_1_strided_access_policy.html">tfel::math::StridedAccessPolicy</a>&lt; MappedType, IndexingPolicyType &gt;::data </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel nodiscard">nodiscard</span><span class="mlabel constexpr">constexpr</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<dl class="section return"><dt>Returns</dt><dd>the pointer to the first component of the mapped object and the stride between successive components </dd></dl>
+<dl class="section note"><dt>Note</dt><dd>as for the <span class="tt"><a class="el" href="structtfel_1_1math_1_1_view.html" title="view of an object from a continuous memory area">View</a></span> class, the pointer returned by an immutable view gives a read-only access to the components </dd></dl>
+
+</div>
+</div>
+<a id="a78f62cbfdf9130d60ceabdeb91c505a4" name="a78f62cbfdf9130d60ceabdeb91c505a4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a78f62cbfdf9130d60ceabdeb91c505a4">&#9670;&#160;</a></span>data() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;MappableMathObjectUsingScatteredViewConcept MappedType, typename IndexingPolicyType&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">TFEL_HOST_DEVICE constexpr std::pair&lt; ViewDataPointerType&lt; MappedType &gt;, std::size_t &gt; <a class="el" href="structtfel_1_1math_1_1_strided_access_policy.html">tfel::math::StridedAccessPolicy</a>&lt; MappedType, IndexingPolicyType &gt;::data </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
         </tr>
       </table>
   </td>

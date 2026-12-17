@@ -985,7 +985,6 @@ var hierarchy =
       ] ],
       [ "tfel::math::View< const std::remove_cv_t< MappedType >, IndexingPolicyType >", "structtfel_1_1math_1_1_view.html", null ],
       [ "tfel::math::View< MappedType, ViewIndexingPolicyType >", "structtfel_1_1math_1_1_view.html", null ],
-      [ "tfel::math::View< const MappedType, ViewIndexingPolicyType >", "structtfel_1_1math_1_1_view.html", null ],
       [ "tfel::math::View< st2tost2< N, T > >", "structtfel_1_1math_1_1_view.html", null ],
       [ "tfel::math::View< st2tot2< N, T > >", "structtfel_1_1math_1_1_view.html", null ],
       [ "tfel::math::View< stensor< N, T > >", "structtfel_1_1math_1_1_view.html", null ],
@@ -993,6 +992,7 @@ var hierarchy =
       [ "tfel::math::View< t2tot2< N, T > >", "structtfel_1_1math_1_1_view.html", null ],
       [ "tfel::math::View< tensor< N, T > >", "structtfel_1_1math_1_1_view.html", null ],
       [ "tfel::math::View< tfel::math::derivative_type< FunctionType, VariableType >, DerivativeViewIndexingPolicy >", "structtfel_1_1math_1_1_view.html", null ],
+      [ "tfel::math::View< const tfel::math::derivative_type< FunctionType, VariableType >, DerivativeViewIndexingPolicy >", "structtfel_1_1math_1_1_view.html", null ],
       [ "tfel::math::View< tmatrix< N, M, T > >", "structtfel_1_1math_1_1_view.html", null ],
       [ "tfel::math::View< tvector< N, T > >", "structtfel_1_1math_1_1_view.html", null ],
       [ "tfel::system::BinaryReader< std::basic_string< charT, traits, Alloc > >", "structtfel_1_1system_1_1_binary_reader_3_01std_1_1basic__string_3_01char_t_00_01traits_00_01_alloc_01_4_01_4.html", null ],
@@ -1274,6 +1274,7 @@ var hierarchy =
     [ "mtest::ConstraintOptions", "structmtest_1_1_constraint_options.html", [
       [ "mtest::ConstraintBase", "structmtest_1_1_constraint_base.html", null ]
     ] ],
+    [ "tfel::math::ContiguousViewsArrayPolicy", "structtfel_1_1math_1_1_contiguous_views_array_policy.html", null ],
     [ "tfel::math::ConvertKirchhoffStressJaumanRateModuliToKirchhoffStressDerivative&lt; N, T &gt;", "structtfel_1_1math_1_1_convert_kirchhoff_stress_jauman_rate_moduli_to_kirchhoff_stress_derivative.html", null ],
     [ "tfel::math::ConvertKirchhoffStressJaumanRateModuliToKirchhoffStressDerivative&lt; 1u, T &gt;", "structtfel_1_1math_1_1_convert_kirchhoff_stress_jauman_rate_moduli_to_kirchhoff_stress_derivative_3_011u_00_01_t_01_4.html", null ],
     [ "tfel::math::ConvertKirchhoffStressJaumanRateModuliToKirchhoffStressDerivative&lt; 2u, T &gt;", "structtfel_1_1math_1_1_convert_kirchhoff_stress_jauman_rate_moduli_to_kirchhoff_stress_derivative_3_012u_00_01_t_01_4.html", null ],
@@ -1936,9 +1937,7 @@ var hierarchy =
       ] ]
     ] ],
     [ "tfel::math::FixedSizeVectorIndexingPolicy&lt; SizeType, N, 1 &gt;", "structtfel_1_1math_1_1_fixed_size_vector_indexing_policy.html", [
-      [ "tfel::math::StridedViewsFixedSizeVectorIndexingPolicy< MappedType, SizeType, N >", "structtfel_1_1math_1_1_strided_views_fixed_size_vector_indexing_policy.html", [
-        [ "tfel::math::StridedViewsArray< MappedType, StridedViewsFixedSizeVectorIndexingPolicy< MappedType, SizeType, N > >", "structtfel_1_1math_1_1_strided_views_array.html", null ]
-      ] ]
+      [ "tfel::math::StridedViewsFixedSizeVectorIndexingPolicy< MappedType, SizeType, N >", "structtfel_1_1math_1_1_strided_views_fixed_size_vector_indexing_policy.html", null ]
     ] ],
     [ "tfel::fsalgo::for_each&lt; N &gt;", "structtfel_1_1fsalgo_1_1for__each.html", null ],
     [ "numodis::FrankRead", "structnumodis_1_1_frank_read.html", null ],
@@ -2235,8 +2234,8 @@ var hierarchy =
     [ "tfel::typetraits::IsAssignableTo&lt; tfel::math::vector&lt; ValueType &gt;, tfel::math::vector&lt; ValueType2 &gt; &gt;", "structtfel_1_1typetraits_1_1_is_assignable_to_3_01tfel_1_1math_1_1vector_3_01_value_type_01_4_0060b14d73ecc6690fe4e668f2fe2f377b.html", null ],
     [ "tfel::typetraits::IsAssignableTo&lt; tfel::math::View&lt; MathObject, IndexingPolicyType &gt;, MathObject2 &gt;", "structtfel_1_1typetraits_1_1_is_assignable_to_3_01tfel_1_1math_1_1_view_3_01_math_object_00_01_i61fe246f28389011921d314385eff435.html", null ],
     [ "tfel::typetraits::IsAssignableTo&lt; tfel::math::View&lt; MathObject, IndexingPolicyType &gt;, tfel::math::View&lt; MathObject2, IndexingPolicyType2 &gt; &gt;", "structtfel_1_1typetraits_1_1_is_assignable_to_3_01tfel_1_1math_1_1_view_3_01_math_object_00_01_i5fc087ff2d764e04dc4ec86c862f56d6.html", null ],
-    [ "tfel::typetraits::IsAssignableTo&lt; tfel::math::ViewsArray&lt; MappedType, MemoryIndexingPolicyType, ViewIndexingPolicyType &gt;, tfel::math::fsarray&lt; N, ValueType &gt; &gt;", "structtfel_1_1typetraits_1_1_is_assignable_to_3_01tfel_1_1math_1_1_views_array_3_01_mapped_type_8e55c9fbc6d6658eb3bbcce0209addc4.html", null ],
-    [ "tfel::typetraits::IsAssignableTo&lt; tfel::math::ViewsArray&lt; MappedType, MemoryIndexingPolicyType, ViewIndexingPolicyType &gt;, tfel::math::runtime_array&lt; ValueType &gt; &gt;", "structtfel_1_1typetraits_1_1_is_assignable_to_3_01tfel_1_1math_1_1_views_array_3_01_mapped_type_9d41c19b61cd3dc8b324b6f56c30a411.html", null ],
+    [ "tfel::typetraits::IsAssignableTo&lt; tfel::math::ViewsArray&lt; MappedType, MemoryIndexingPolicyType, ViewIndexingPolicyType, ViewsPolicyType &gt;, tfel::math::fsarray&lt; N, ValueType &gt; &gt;", "structtfel_1_1typetraits_1_1_is_assignable_to_3_01tfel_1_1math_1_1_views_array_3_01_mapped_type_ae1f03b3f3492785ffa9d2d9824ad55b.html", null ],
+    [ "tfel::typetraits::IsAssignableTo&lt; tfel::math::ViewsArray&lt; MappedType, MemoryIndexingPolicyType, ViewIndexingPolicyType, ViewsPolicyType &gt;, tfel::math::runtime_array&lt; ValueType &gt; &gt;", "structtfel_1_1typetraits_1_1_is_assignable_to_3_01tfel_1_1math_1_1_views_array_3_01_mapped_type_06e6275f8f0034d2cf134c993d044fbb.html", null ],
     [ "tfel::typetraits::IsComplex&lt; T &gt;", "structtfel_1_1typetraits_1_1_is_complex.html", null ],
     [ "tfel::typetraits::IsComplex&lt; cadna::numeric_type&lt; T &gt; &gt;", "structtfel_1_1typetraits_1_1_is_complex_3_01cadna_1_1numeric__type_3_01_t_01_4_01_4.html", null ],
     [ "tfel::typetraits::IsComplex&lt; const QuantityType &gt;", "structtfel_1_1typetraits_1_1_is_complex_3_01const_01_quantity_type_01_4.html", null ],
@@ -2545,12 +2544,9 @@ var hierarchy =
     ] ],
     [ "tfel::material::MechanicalBehaviourTraits&lt; Behaviour &gt;", "structtfel_1_1material_1_1_mechanical_behaviour_traits.html", null ],
     [ "MemoryIndexingPolicyType", null, [
-      [ "tfel::math::StridedViewsArray< MappedType, MemoryIndexingPolicyType, ViewIndexingPolicyType >", "structtfel_1_1math_1_1_strided_views_array.html", null ],
-      [ "tfel::math::ViewsArray< MappedType, MemoryIndexingPolicyType, ViewIndexingPolicyType >", "structtfel_1_1math_1_1_views_array.html", null ]
-    ] ],
-    [ "tfel::math::MemoryIndexingPolicyType", "classtfel_1_1math_1_1_memory_indexing_policy_type.html", [
-      [ "tfel::math::StridedViewsArray< MappedType, MemoryIndexingPolicyType, ViewIndexingPolicyType >", "structtfel_1_1math_1_1_strided_views_array.html", null ],
-      [ "tfel::math::ViewsArray< MappedType, MemoryIndexingPolicyType, ViewIndexingPolicyType >", "structtfel_1_1math_1_1_views_array.html", null ]
+      [ "tfel::math::ViewsArray< MappedType, MemoryIndexingPolicyType, ViewIndexingPolicyType, ScatteredViewsArrayPolicy >", "structtfel_1_1math_1_1_views_array.html", null ],
+      [ "tfel::math::ViewsArray< MappedType, MemoryIndexingPolicyType, ViewIndexingPolicyType, StridedViewsArrayPolicy >", "structtfel_1_1math_1_1_views_array.html", null ],
+      [ "tfel::math::ViewsArray< MappedType, MemoryIndexingPolicyType, ViewIndexingPolicyType, ViewsPolicyType >", "structtfel_1_1math_1_1_views_array.html", null ]
     ] ],
     [ "tfel::material::MetallicCFCGenericSlidingSystemsInteractionMatrix&lt; NumType &gt;", "structtfel_1_1material_1_1_metallic_c_f_c_generic_sliding_systems_interaction_matrix.html", null ],
     [ "tfel::material::MetallicCFCSlidingSystems&lt; NumType &gt;", "structtfel_1_1material_1_1_metallic_c_f_c_sliding_systems.html", null ],
@@ -3169,7 +3165,13 @@ var hierarchy =
     [ "tfel::math::ScatteredAccessPolicy&lt; MappedType, IndexingPolicyType &gt;", "structtfel_1_1math_1_1_scattered_access_policy.html", [
       [ "tfel::math::AccessPolicyBasedView< MappedType, IndexingPolicyType, ScatteredAccessPolicy< MappedType, IndexingPolicyType > >", "structtfel_1_1math_1_1_access_policy_based_view.html", null ]
     ] ],
+    [ "tfel::math::ScatteredViewsArrayPolicy", "structtfel_1_1math_1_1_scattered_views_array_policy.html", null ],
     [ "mfront::SearchPathsHandler", "structmfront_1_1_search_paths_handler.html", null ],
+    [ "selectAccessPolicyBasedViewBase", null, [
+      [ "tfel::math::AccessPolicyBasedView< MappedType, IndexingPolicyType, ScatteredAccessPolicy< MappedType, IndexingPolicyType > >", "structtfel_1_1math_1_1_access_policy_based_view.html", null ],
+      [ "tfel::math::AccessPolicyBasedView< MappedType, IndexingPolicyType, StridedAccessPolicy< MappedType, IndexingPolicyType > >", "structtfel_1_1math_1_1_access_policy_based_view.html", null ],
+      [ "tfel::math::AccessPolicyBasedView< MappedType, IndexingPolicyType, AccessPolicy >", "structtfel_1_1math_1_1_access_policy_based_view.html", null ]
+    ] ],
     [ "selectViewArrayBase", null, [
       [ "tfel::math::View< MappedType, IndexingPolicyType >", "structtfel_1_1math_1_1_view.html", null ]
     ] ],
@@ -3670,13 +3672,7 @@ var hierarchy =
       [ "tfel::math::StridedRandomAccessIterator< const T * >", "structtfel_1_1math_1_1_strided_random_access_iterator.html", null ],
       [ "tfel::math::StridedRandomAccessIterator< iterator_base >", "structtfel_1_1math_1_1_strided_random_access_iterator.html", null ]
     ] ],
-    [ "tfel::math::internals::StridedViewsArrayBase&lt; is_scalar, MappedType, ViewIndexingPolicyType &gt;", "structtfel_1_1math_1_1internals_1_1_strided_views_array_base.html", [
-      [ "tfel::math::StridedViewsArray< MappedType, StridedViewsFixedSizeVectorIndexingPolicy< MappedType, SizeType, N > >", "structtfel_1_1math_1_1_strided_views_array.html", null ],
-      [ "tfel::math::StridedViewsArray< MappedType, MemoryIndexingPolicyType, ViewIndexingPolicyType >", "structtfel_1_1math_1_1_strided_views_array.html", null ]
-    ] ],
-    [ "tfel::math::internals::StridedViewsArrayBase&lt; true, MappedType, ViewIndexingPolicyType &gt;", "structtfel_1_1math_1_1internals_1_1_strided_views_array_base_3_01true_00_01_mapped_type_00_01_view_indexing_policy_type_01_4.html", null ],
-    [ "tfel::math::internals::StridedViewsArrayDefaultViewIndexingPolicy&lt; is_scalar, MappedType &gt;", "structtfel_1_1math_1_1internals_1_1_strided_views_array_default_view_indexing_policy.html", null ],
-    [ "tfel::math::internals::StridedViewsArrayDefaultViewIndexingPolicy&lt; true, MappedType &gt;", "structtfel_1_1math_1_1internals_1_1_strided_views_array_default_view_indexing_policy_3_01true_00_01_mapped_type_01_4.html", null ],
+    [ "tfel::math::StridedViewsArrayPolicy", "structtfel_1_1math_1_1_strided_views_array_policy.html", null ],
     [ "mtest::StructureCurrentState", "structmtest_1_1_structure_current_state.html", null ],
     [ "mtest::Study", "structmtest_1_1_study.html", [
       [ "mtest::SchemeBase", "structmtest_1_1_scheme_base.html", [
@@ -4203,7 +4199,6 @@ var hierarchy =
       [ "tfel::math::Expr< tmatrix< 3u, 3u, numeric_type< TensorType > >, MatrixViewFromTensorExpr< TensorType > >", "structtfel_1_1math_1_1_expr_3_01tmatrix_3_013u_00_013u_00_01numeric__type_3_01_tensor_type_01_4_0dbb3e0acd2a635f8343ce465cee3a2d.html", null ],
       [ "tfel::math::View< const std::remove_cv_t< MappedType >, IndexingPolicyType >", "structtfel_1_1math_1_1_view.html", null ],
       [ "tfel::math::View< MappedType, ViewIndexingPolicyType >", "structtfel_1_1math_1_1_view.html", null ],
-      [ "tfel::math::View< const MappedType, ViewIndexingPolicyType >", "structtfel_1_1math_1_1_view.html", null ],
       [ "tfel::math::View< st2tost2< N, T > >", "structtfel_1_1math_1_1_view.html", null ],
       [ "tfel::math::View< st2tot2< N, T > >", "structtfel_1_1math_1_1_view.html", null ],
       [ "tfel::math::View< stensor< N, T > >", "structtfel_1_1math_1_1_view.html", null ],
@@ -4211,6 +4206,7 @@ var hierarchy =
       [ "tfel::math::View< t2tot2< N, T > >", "structtfel_1_1math_1_1_view.html", null ],
       [ "tfel::math::View< tensor< N, T > >", "structtfel_1_1math_1_1_view.html", null ],
       [ "tfel::math::View< tfel::math::derivative_type< FunctionType, VariableType >, DerivativeViewIndexingPolicy >", "structtfel_1_1math_1_1_view.html", null ],
+      [ "tfel::math::View< const tfel::math::derivative_type< FunctionType, VariableType >, DerivativeViewIndexingPolicy >", "structtfel_1_1math_1_1_view.html", null ],
       [ "tfel::math::View< tmatrix< N, M, T > >", "structtfel_1_1math_1_1_view.html", null ],
       [ "tfel::math::View< tvector< N, T > >", "structtfel_1_1math_1_1_view.html", null ],
       [ "tfel::math::AccessPolicyBasedView< MappedType, IndexingPolicyType, AccessPolicy >", "structtfel_1_1math_1_1_access_policy_based_view.html", null ],
@@ -4542,11 +4538,13 @@ var hierarchy =
     [ "tfel::math::VectorVectorDotProduct", "structtfel_1_1math_1_1_vector_vector_dot_product.html", null ],
     [ "mfront::CompatibilityMode::Version", "structmfront_1_1_compatibility_mode_1_1_version.html", null ],
     [ "tfel::math::ViewArrayPolicy&lt; ValueType, IndexingPolicyType &gt;", "structtfel_1_1math_1_1_view_array_policy.html", null ],
-    [ "tfel::math::internals::ViewsArrayBase&lt; is_scalar, MappedType, ViewIndexingPolicyType &gt;", "structtfel_1_1math_1_1internals_1_1_views_array_base.html", [
+    [ "tfel::math::internals::ViewsArrayBase&lt; is_scalar, MappedType, ViewIndexingPolicyType, ViewsPolicyType &gt;", "structtfel_1_1math_1_1internals_1_1_views_array_base.html", [
+      [ "tfel::math::ViewsArray< MappedType, MemoryIndexingPolicyType, ViewIndexingPolicyType, ScatteredViewsArrayPolicy >", "structtfel_1_1math_1_1_views_array.html", null ],
+      [ "tfel::math::ViewsArray< MappedType, MemoryIndexingPolicyType, ViewIndexingPolicyType, StridedViewsArrayPolicy >", "structtfel_1_1math_1_1_views_array.html", null ],
       [ "tfel::math::ViewsArray< MappedType, ViewsFixedSizeVectorIndexingPolicy< MappedType, SizeType, N, Stride > >", "structtfel_1_1math_1_1_views_array.html", null ],
-      [ "tfel::math::ViewsArray< MappedType, MemoryIndexingPolicyType, ViewIndexingPolicyType >", "structtfel_1_1math_1_1_views_array.html", null ]
+      [ "tfel::math::ViewsArray< MappedType, MemoryIndexingPolicyType, ViewIndexingPolicyType, ViewsPolicyType >", "structtfel_1_1math_1_1_views_array.html", null ]
     ] ],
-    [ "tfel::math::internals::ViewsArrayBase&lt; true, MappedType, ViewIndexingPolicyType &gt;", "structtfel_1_1math_1_1internals_1_1_views_array_base_3_01true_00_01_mapped_type_00_01_view_indexing_policy_type_01_4.html", null ],
+    [ "tfel::math::internals::ViewsArrayBase&lt; true, MappedType, ViewIndexingPolicyType, ViewsPolicyType &gt;", "structtfel_1_1math_1_1internals_1_1_views_array_base_3_01true_00_01_mapped_type_00_01_view_indexa701b709392c7c5ec7064bc2237797ca.html", null ],
     [ "tfel::math::internals::ViewsArrayDefaultViewIndexingPolicy&lt; is_scalar, MappedType &gt;", "structtfel_1_1math_1_1internals_1_1_views_array_default_view_indexing_policy.html", null ],
     [ "tfel::math::internals::ViewsArrayDefaultViewIndexingPolicy&lt; true, MappedType &gt;", "structtfel_1_1math_1_1internals_1_1_views_array_default_view_indexing_policy_3_01true_00_01_mapped_type_01_4.html", null ],
     [ "mfront::BehaviourData::VolumeSwellingStressFreeExpansion", "structmfront_1_1_behaviour_data_1_1_volume_swelling_stress_free_expansion.html", null ],

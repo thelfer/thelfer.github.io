@@ -117,6 +117,8 @@ using&#160;</td><td class="memItemRight" valign="bottom"><b>VariableIndexingPoli
 <tr class="memdesc:acb639ea21914d2c520d48665ec776905"><td class="mdescLeft">&#160;</td><td class="mdescRight">a simple alias  <br /></td></tr>
 <tr class="memitem:ae8e505ee4dc82641080cc99569544dbb" id="r_ae8e505ee4dc82641080cc99569544dbb"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae8e505ee4dc82641080cc99569544dbb">type</a></td></tr>
 <tr class="memdesc:ae8e505ee4dc82641080cc99569544dbb"><td class="mdescLeft">&#160;</td><td class="mdescRight">result of the metafunction  <br /></td></tr>
+<tr class="memitem:a22b5dfa97f88056756ed4cc37a50408b" id="r_a22b5dfa97f88056756ed4cc37a50408b"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a22b5dfa97f88056756ed4cc37a50408b">const_type</a></td></tr>
+<tr class="memdesc:a22b5dfa97f88056756ed4cc37a50408b"><td class="mdescLeft">&#160;</td><td class="mdescRight">read-only counterpart of <span class="tt"><a class="el" href="#ae8e505ee4dc82641080cc99569544dbb" title="result of the metafunction">type</a></span>  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><div class="compoundTemplParams">template&lt;bool is_function_type_scalar, bool is_variable_type_scalar, unsigned short M, typename FunctionType, typename VariableType&gt;<br />
@@ -130,6 +132,30 @@ struct tfel::math::internals::BuildDerivativeViewFromTinyMatrixImplementation&lt
   </dd>
 </dl>
 </div><a name="doc-typedef-members" id="doc-typedef-members"></a><h2 id="header-doc-typedef-members" class="groupheader">Member Typedef Documentation</h2>
+<a id="a22b5dfa97f88056756ed4cc37a50408b" name="a22b5dfa97f88056756ed4cc37a50408b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a22b5dfa97f88056756ed4cc37a50408b">&#9670;&#160;</a></span>const_type</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;bool is_function_type_scalar, bool is_variable_type_scalar, unsigned short M, typename FunctionType, typename VariableType&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">using <a class="el" href="structtfel_1_1math_1_1internals_1_1_build_derivative_view_from_tiny_matrix_implementation.html">tfel::math::internals::BuildDerivativeViewFromTinyMatrixImplementation</a>&lt; is_function_type_scalar, is_variable_type_scalar, M, FunctionType, VariableType &gt;::const_type</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<b>Initial value:</b><div class="fragment"><div class="line"> <a class="code hl_struct" href="structtfel_1_1math_1_1_view.html">tfel::math::View</a>&lt;</div>
+<div class="line">        <span class="keyword">const</span> <a class="code hl_typedef" href="namespacetfel_1_1math.html#ab8410667681d135dfec7816e4352bef8">tfel::math::derivative_type&lt;FunctionType, VariableType&gt;</a>,</div>
+<div class="line">        <a class="code hl_typedef" href="#acb639ea21914d2c520d48665ec776905">DerivativeViewIndexingPolicy</a>&gt;</div>
+<div class="ttc" id="anamespacetfel_1_1math_html_ab8410667681d135dfec7816e4352bef8"><div class="ttname"><a href="namespacetfel_1_1math.html#ab8410667681d135dfec7816e4352bef8">tfel::math::derivative_type</a></div><div class="ttdeci">typename DerivativeTypeMetaFunction&lt; FunctionType, VariableTypes... &gt;::type derivative_type</div><div class="ttdoc">a simple alias giving the type representing the derivative of an object of type FunctionType with res...</div><div class="ttdef"><b>Definition</b> DerivativeType.hxx:223</div></div>
+<div class="ttc" id="astructtfel_1_1math_1_1_view_html"><div class="ttname"><a href="structtfel_1_1math_1_1_view.html">tfel::math::View</a></div><div class="ttdoc">view of an object from a continuous memory area</div><div class="ttdef"><b>Definition</b> View.hxx:157</div></div>
+<div class="ttc" id="astructtfel_1_1math_1_1internals_1_1_build_derivative_view_from_tiny_matrix_implementation_html_acb639ea21914d2c520d48665ec776905"><div class="ttname"><a href="#acb639ea21914d2c520d48665ec776905">tfel::math::internals::BuildDerivativeViewFromTinyMatrixImplementation::DerivativeViewIndexingPolicy</a></div><div class="ttdeci">tfel::math::FixedSizeIndexingPoliciesCartesianProduct&lt; FunctionIndexingPolicy, VariableIndexingPolicy, M &gt; DerivativeViewIndexingPolicy</div><div class="ttdoc">a simple alias</div><div class="ttdef"><b>Definition</b> tmatrix.hxx:57</div></div>
+</div><!-- fragment -->
+<p>read-only counterpart of <span class="tt"><a class="el" href="#ae8e505ee4dc82641080cc99569544dbb" title="result of the metafunction">type</a></span> </p>
+
+</div>
+</div>
 <a id="acb639ea21914d2c520d48665ec776905" name="acb639ea21914d2c520d48665ec776905"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#acb639ea21914d2c520d48665ec776905">&#9670;&#160;</a></span>DerivativeViewIndexingPolicy</h2>
 
@@ -172,9 +198,6 @@ template&lt;bool is_function_type_scalar, bool is_variable_type_scalar, unsigned
 <b>Initial value:</b><div class="fragment"><div class="line"> <a class="code hl_struct" href="structtfel_1_1math_1_1_view.html">tfel::math::View</a>&lt;</div>
 <div class="line">        <a class="code hl_typedef" href="namespacetfel_1_1math.html#ab8410667681d135dfec7816e4352bef8">tfel::math::derivative_type&lt;FunctionType, VariableType&gt;</a>,</div>
 <div class="line">        <a class="code hl_typedef" href="#acb639ea21914d2c520d48665ec776905">DerivativeViewIndexingPolicy</a>&gt;</div>
-<div class="ttc" id="anamespacetfel_1_1math_html_ab8410667681d135dfec7816e4352bef8"><div class="ttname"><a href="namespacetfel_1_1math.html#ab8410667681d135dfec7816e4352bef8">tfel::math::derivative_type</a></div><div class="ttdeci">typename DerivativeTypeMetaFunction&lt; FunctionType, VariableTypes... &gt;::type derivative_type</div><div class="ttdoc">a simple alias giving the type representing the derivative of an object of type FunctionType with res...</div><div class="ttdef"><b>Definition</b> DerivativeType.hxx:223</div></div>
-<div class="ttc" id="astructtfel_1_1math_1_1_view_html"><div class="ttname"><a href="structtfel_1_1math_1_1_view.html">tfel::math::View</a></div><div class="ttdoc">view of an object from a continuous memory area</div><div class="ttdef"><b>Definition</b> View.hxx:157</div></div>
-<div class="ttc" id="astructtfel_1_1math_1_1internals_1_1_build_derivative_view_from_tiny_matrix_implementation_html_acb639ea21914d2c520d48665ec776905"><div class="ttname"><a href="#acb639ea21914d2c520d48665ec776905">tfel::math::internals::BuildDerivativeViewFromTinyMatrixImplementation::DerivativeViewIndexingPolicy</a></div><div class="ttdeci">tfel::math::FixedSizeIndexingPoliciesCartesianProduct&lt; FunctionIndexingPolicy, VariableIndexingPolicy, M &gt; DerivativeViewIndexingPolicy</div><div class="ttdoc">a simple alias</div><div class="ttdef"><b>Definition</b> tmatrix.hxx:57</div></div>
 </div><!-- fragment -->
 <p>result of the metafunction </p>
 

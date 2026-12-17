@@ -150,6 +150,7 @@
 		  <ul>
 		    <li><a href="release-notes-2.0.html">Version 2.0</a></li>
 		    <li><a href="release-notes-2.0.1.html">Version 2.0.1</a></li>
+		    <li><a href="release-notes-2.0.2.html">Version 2.0.2</a></li>
 		  </ul>
 		<li><a>Version 2.1.x</a>
 		  <ul>
@@ -162,6 +163,7 @@
 		    <li><a href="release-notes-2.2.html">Version 2.2</a></li>
 		    <li><a href="release-notes-2.2.1.html">Version 2.2.1</a></li>
    		    <li><a href="release-notes-2.2.2.html">Version 2.2.2</a></li>
+   		    <li><a href="release-notes-2.2.3.html">Version 2.2.3</a></li>
 		  </ul>
 		</li>
 		<li><a>Version 3.0.x</a>
@@ -192,8 +194,6 @@
 		<li><a href="profiling.html">Profiling</a></li>
 	      </ul>
 	    </li>
-	    <li><a href="faq.html">FAQ</a></li>
-	    <li><a href="about.html">About</a></li>
 	  </ul>
 	</li>
 	<li><a>Contributing</a>
@@ -450,7 +450,9 @@ href="https://thelfer.github.io/mgis/web/mgis_fenics_nonlinear_heat_transfer.htm
 heat transfer demo</a>) so that we use the <code>DefaultDSL</code>.
 Material properties are defined, the history function and positive
 energy density are decleared as (internal) state variables whereas the
-damage field is declared as an external state variable.</p>
+damage field is declared as an external state variable. The compression
+modulus is declared as a local variable, so that it is also available
+when computing the stored energy.</p>
 <div class="sourceCode" id="cb1"><pre
 class="sourceCode cpp"><code class="sourceCode cpp"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="er">@</span>DSL DefaultDSL<span class="op">;</span></span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="er">@</span>Author Jérémy Bleyer<span class="op">,</span> Thomas Helfer<span class="op">;</span></span>
@@ -471,8 +473,10 @@ class="sourceCode cpp"><code class="sourceCode cpp"><span id="cb1-1"><a href="#c
 <span id="cb1-17"><a href="#cb1-17" aria-hidden="true" tabindex="-1"></a><span class="er">@</span>StateVariable real Ψ₊<span class="op">;</span></span>
 <span id="cb1-18"><a href="#cb1-18" aria-hidden="true" tabindex="-1"></a>Ψ₊<span class="op">.</span>setEntryName<span class="op">(</span><span class="st">&quot;PositiveEnergyDensity&quot;</span><span class="op">);</span></span>
 <span id="cb1-19"><a href="#cb1-19" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-20"><a href="#cb1-20" aria-hidden="true" tabindex="-1"></a><span class="er">@</span>ExternalStateVariable real d<span class="op">;</span></span>
-<span id="cb1-21"><a href="#cb1-21" aria-hidden="true" tabindex="-1"></a>d<span class="op">.</span>setGlossaryName<span class="op">(</span><span class="st">&quot;Damage&quot;</span><span class="op">);</span></span></code></pre></div>
+<span id="cb1-20"><a href="#cb1-20" aria-hidden="true" tabindex="-1"></a><span class="er">@</span>LocalVariable stress κ<span class="op">;</span></span>
+<span id="cb1-21"><a href="#cb1-21" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-22"><a href="#cb1-22" aria-hidden="true" tabindex="-1"></a><span class="er">@</span>ExternalStateVariable real d<span class="op">;</span></span>
+<span id="cb1-23"><a href="#cb1-23" aria-hidden="true" tabindex="-1"></a>d<span class="op">.</span>setGlossaryName<span class="op">(</span><span class="st">&quot;Damage&quot;</span><span class="op">);</span></span></code></pre></div>
 <p>We now write the behaviour and provide consistent tangent operators
 for the problem at fixed damage i.e. the tangent operator is actually
 the secant operator for the coupled <span
@@ -486,7 +490,7 @@ class="sourceCode cpp"><code class="sourceCode cpp"><span id="cb2-1"><a href="#c
 <span id="cb2-6"><a href="#cb2-6" aria-hidden="true" tabindex="-1"></a>  <span class="at">const</span> <span class="kw">auto</span> λ <span class="op">=</span> computeLambda<span class="op">(</span>Yg<span class="op">,</span> ν<span class="op">);</span></span>
 <span id="cb2-7"><a href="#cb2-7" aria-hidden="true" tabindex="-1"></a>  <span class="at">const</span> <span class="kw">auto</span> μ <span class="op">=</span> computeMu<span class="op">(</span>Yg<span class="op">,</span> ν<span class="op">);</span></span>
 <span id="cb2-8"><a href="#cb2-8" aria-hidden="true" tabindex="-1"></a>  <span class="co">// compression modulus</span></span>
-<span id="cb2-9"><a href="#cb2-9" aria-hidden="true" tabindex="-1"></a>  <span class="at">const</span> <span class="kw">auto</span> κ <span class="op">=</span> λ <span class="op">+</span> <span class="dv">2</span> <span class="op">/</span> <span class="dv">3</span> ⋅ μ<span class="op">;</span></span>
+<span id="cb2-9"><a href="#cb2-9" aria-hidden="true" tabindex="-1"></a>  κ <span class="op">=</span> λ <span class="op">+</span> <span class="op">(</span><span class="dv">2</span> ⋅ μ<span class="op">)</span> <span class="op">/</span> <span class="dv">3</span><span class="op">;</span></span>
 <span id="cb2-10"><a href="#cb2-10" aria-hidden="true" tabindex="-1"></a>  <span class="co">// computation of the stress, positive energy density and consistent</span></span>
 <span id="cb2-11"><a href="#cb2-11" aria-hidden="true" tabindex="-1"></a>  <span class="co">// tangent operator</span></span>
 <span id="cb2-12"><a href="#cb2-12" aria-hidden="true" tabindex="-1"></a>  <span class="at">const</span> <span class="kw">auto</span> ε <span class="op">=</span> eval<span class="op">(</span>eto <span class="op">+</span> deto<span class="op">);</span></span>
@@ -518,13 +522,19 @@ which correspond to <span class="math inline">\(\mathbb{K} =
 projection operator on the deviatoric space <span
 class="math inline">\(\mathbb{K}:\boldsymbol{\varepsilon}=
 \operatorname{dev}(\boldsymbol{\varepsilon})\)</span>.</p>
-<p>Finally, we compute the internal stored energy using
-<code>@InternalEnergy</code>:</p>
+<p>Finally, we compute the internal stored energy <span
+class="math inline">\(g(d)\psi^+ + \psi^-\)</span> using
+<code>@InternalEnergy</code>. In this code block, the external state
+variable <code>d</code> and the strain <code>eto</code> still hold their
+values at the beginning of the time step, so their increments must be
+added:</p>
 <div class="sourceCode" id="cb3"><pre
 class="sourceCode cpp"><code class="sourceCode cpp"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="er">@</span>InternalEnergy <span class="op">{</span></span>
-<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>  <span class="at">const</span> <span class="kw">auto</span> gᵈ <span class="op">=</span> <span class="op">((</span><span class="dv">1</span> <span class="op">-</span> d<span class="op">)</span> ⋅ <span class="op">(</span><span class="dv">1</span> <span class="op">-</span> d<span class="op">))</span> <span class="op">+</span> kres<span class="op">;</span></span>
-<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a>  Psi_s <span class="op">=</span> gᵈ ⋅ Ψ₊<span class="op">;</span></span>
-<span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a><span class="op">}</span></span></code></pre></div>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>  <span class="at">const</span> <span class="kw">auto</span> <span class="va">d_</span> <span class="op">=</span> d <span class="op">+</span> dd<span class="op">;</span></span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a>  <span class="at">const</span> <span class="kw">auto</span> gᵈ <span class="op">=</span> <span class="op">(</span><span class="dv">1</span> <span class="op">-</span> <span class="va">d_</span><span class="op">)</span> ⋅ <span class="op">(</span><span class="dv">1</span> <span class="op">-</span> <span class="va">d_</span><span class="op">)</span> <span class="op">+</span> kres<span class="op">;</span></span>
+<span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a>  <span class="at">const</span> <span class="kw">auto</span> tr_n <span class="op">=</span> min<span class="op">(</span>trace<span class="op">(</span>eto <span class="op">+</span> deto<span class="op">),</span> strain<span class="op">(</span><span class="dv">0</span><span class="op">));</span></span>
+<span id="cb3-5"><a href="#cb3-5" aria-hidden="true" tabindex="-1"></a>  Psi_s <span class="op">=</span> gᵈ ⋅ Ψ₊ <span class="op">+</span> <span class="op">(</span>κ <span class="op">/</span> <span class="dv">2</span><span class="op">)</span> ⋅ tr_n ⋅ tr_n<span class="op">;</span></span>
+<span id="cb3-6"><a href="#cb3-6" aria-hidden="true" tabindex="-1"></a><span class="op">}</span></span></code></pre></div>
 <h1 id="mfront-behaviour-for-the-damage-problem">MFront behaviour for
 the damage problem</h1>
 <p>The damage problem variational form using the history function
@@ -602,7 +612,8 @@ class="sourceCode cpp"><code class="sourceCode cpp"><span id="cb5-1"><a href="#c
 <span id="cb5-7"><a href="#cb5-7" aria-hidden="true" tabindex="-1"></a>H<span class="op">.</span>setEntryName<span class="op">(</span><span class="st">&quot;HistoryFunction&quot;</span><span class="op">);</span></span></code></pre></div>
 <p>Finally, the integrator writes the linear behaviour and defines the
 expressions for the tangent operator blocks and we also compute the
-dissipated fracture energy density:</p>
+dissipated fracture energy density, using the values of the damage and
+of its gradient at the end of the time step:</p>
 <div class="sourceCode" id="cb6"><pre
 class="sourceCode cpp"><code class="sourceCode cpp"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="er">@</span>ProvidesTangentOperator<span class="op">;</span></span>
 <span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a><span class="er">@</span>Integrator <span class="op">{</span></span>
@@ -616,8 +627,10 @@ class="sourceCode cpp"><code class="sourceCode cpp"><span id="cb6-1"><a href="#c
 <span id="cb6-10"><a href="#cb6-10" aria-hidden="true" tabindex="-1"></a><span class="op">}</span></span>
 <span id="cb6-11"><a href="#cb6-11" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb6-12"><a href="#cb6-12" aria-hidden="true" tabindex="-1"></a><span class="er">@</span>DissipatedEnergy<span class="op">{</span></span>
-<span id="cb6-13"><a href="#cb6-13" aria-hidden="true" tabindex="-1"></a>Psi_d <span class="op">=</span> Gc<span class="op">/</span><span class="dv">2</span><span class="op">/</span>l₀<span class="op">*(</span>d<span class="op">*</span>d <span class="op">+</span> l₀<span class="op">*</span>l₀<span class="op">*(</span>g<span class="op">|</span>g<span class="op">));</span></span>
-<span id="cb6-14"><a href="#cb6-14" aria-hidden="true" tabindex="-1"></a><span class="op">}</span></span></code></pre></div>
+<span id="cb6-13"><a href="#cb6-13" aria-hidden="true" tabindex="-1"></a><span class="at">const</span> <span class="kw">auto</span> <span class="va">d_</span> <span class="op">=</span> d <span class="op">+</span> Δd<span class="op">;</span></span>
+<span id="cb6-14"><a href="#cb6-14" aria-hidden="true" tabindex="-1"></a><span class="at">const</span> <span class="kw">auto</span> <span class="va">g_</span> <span class="op">=</span> eval<span class="op">(</span>g <span class="op">+</span> Δg<span class="op">);</span></span>
+<span id="cb6-15"><a href="#cb6-15" aria-hidden="true" tabindex="-1"></a>Psi_d <span class="op">=</span> Gc<span class="op">/</span><span class="dv">2</span><span class="op">/</span>l₀<span class="op">*(</span><span class="va">d_</span><span class="op">*</span><span class="va">d_</span> <span class="op">+</span> l₀<span class="op">*</span>l₀<span class="op">*(</span><span class="va">g_</span><span class="op">|</span><span class="va">g_</span><span class="op">));</span></span>
+<span id="cb6-16"><a href="#cb6-16" aria-hidden="true" tabindex="-1"></a><span class="op">}</span></span></code></pre></div>
 <h1 id="fenics-implementation">FEniCS implementation</h1>
 <div class="sourceCode" id="cb7"><pre
 class="sourceCode python"><code class="sourceCode python"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> dolfin <span class="im">import</span> <span class="op">*</span></span>
@@ -650,13 +663,13 @@ class="sourceCode python"><code class="sourceCode python"><span id="cb7-1"><a hr
 <span id="cb7-28"><a href="#cb7-28" aria-hidden="true" tabindex="-1"></a>bcd <span class="op">=</span> DirichletBC(Vd, Constant(<span class="fl">0.</span>), internal)</span></code></pre></div>
 <p>We now define the displacement <span
 class="math inline">\(u\)</span>-problem by loading the
-<code>PhaseFieldDisplacement</code> behaviour. Since the damage variable
-has been declared as an external state variable for this problem, we
-must register it with the damage field <code>d</code>. We also retrieve
-the <code>HistoryFunction</code> internal state variable <code>H</code>
-which will then be used as an external state variable for the damage
-problem. We finally recall that automatic registration of the strain is
-used here.</p>
+<code>PhaseFieldDisplacementDeviatoricSplit</code> behaviour. Since the
+damage variable has been declared as an external state variable for this
+problem, we must register it with the damage field <code>d</code>. We
+also retrieve the <code>HistoryFunction</code> internal state variable
+<code>H</code> which will then be used as an external state variable for
+the damage problem. We finally recall that automatic registration of the
+strain is used here.</p>
 <div class="sourceCode" id="cb8"><pre
 class="sourceCode python"><code class="sourceCode python"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a>E, nu <span class="op">=</span> <span class="dv">200</span>, <span class="fl">0.2</span></span>
 <span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a>material_u <span class="op">=</span> mf.MFrontNonlinearMaterial(<span class="st">&quot;./src/libBehaviour.so&quot;</span>,</span>
@@ -702,8 +715,8 @@ equal to 1 on the top boundary and zero everywhere. The action of the
 residual form in this field is precisely the resulting vertical force of
 the imposed boundary conditions. We also compute the total stored and
 dissipated energy. The former has been defined in
-<code>PhaseFieldDisplacement.mfront</code> and the second in
-<code>PhaseFieldDamage.mfront</code>.</p>
+<code>PhaseFieldDisplacementDeviatoricSplit.mfront</code> and the second
+in <code>PhaseFieldDamage.mfront</code>.</p>
 <div class="sourceCode" id="cb10"><pre
 class="sourceCode python"><code class="sourceCode python"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a>tol, Nitermax <span class="op">=</span> <span class="fl">1e-3</span>, <span class="dv">500</span></span>
 <span id="cb10-2"><a href="#cb10-2" aria-hidden="true" tabindex="-1"></a>loading <span class="op">=</span> np.concatenate((np.linspace(<span class="dv">0</span>, <span class="fl">70e-3</span>, <span class="dv">6</span>),</span>
@@ -729,15 +742,17 @@ class="sourceCode python"><code class="sourceCode python"><span id="cb10-1"><a h
 <span id="cb10-22"><a href="#cb10-22" aria-hidden="true" tabindex="-1"></a>        <span class="bu">print</span>(<span class="st">&quot;   Iteration </span><span class="sc">{}</span><span class="st">: </span><span class="sc">{}</span><span class="st">&quot;</span>.<span class="bu">format</span>(j, res))</span>
 <span id="cb10-23"><a href="#cb10-23" aria-hidden="true" tabindex="-1"></a>        j <span class="op">+=</span> <span class="dv">1</span></span>
 <span id="cb10-24"><a href="#cb10-24" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb10-25"><a href="#cb10-25" aria-hidden="true" tabindex="-1"></a>    results[i<span class="op">+</span><span class="dv">1</span>, <span class="dv">0</span>] <span class="op">=</span> assemble(action(problem_u.residual, v))</span>
-<span id="cb10-26"><a href="#cb10-26" aria-hidden="true" tabindex="-1"></a>    results[i<span class="op">+</span><span class="dv">1</span>, <span class="dv">1</span>] <span class="op">=</span> problem_u.get_stored_energy()</span>
-<span id="cb10-27"><a href="#cb10-27" aria-hidden="true" tabindex="-1"></a>    results[i<span class="op">+</span><span class="dv">1</span>, <span class="dv">2</span>] <span class="op">=</span> problem_d.get_dissipated_energy()</span>
-<span id="cb10-28"><a href="#cb10-28" aria-hidden="true" tabindex="-1"></a>    </span>
-<span id="cb10-29"><a href="#cb10-29" aria-hidden="true" tabindex="-1"></a>    clear_output(wait <span class="op">=</span> <span class="va">True</span>)</span>
-<span id="cb10-30"><a href="#cb10-30" aria-hidden="true" tabindex="-1"></a>    plt.figure()</span>
-<span id="cb10-31"><a href="#cb10-31" aria-hidden="true" tabindex="-1"></a>    p<span class="op">=</span>plot(d, vmin<span class="op">=</span><span class="dv">0</span>, vmax<span class="op">=</span><span class="dv">1</span>)</span>
-<span id="cb10-32"><a href="#cb10-32" aria-hidden="true" tabindex="-1"></a>    plt.colorbar(p)</span>
-<span id="cb10-33"><a href="#cb10-33" aria-hidden="true" tabindex="-1"></a>    plt.savefig(<span class="st">&quot;./results/phase_field_</span><span class="sc">{:04d}</span><span class="st">.png&quot;</span>.<span class="bu">format</span>(i), dpi<span class="op">=</span><span class="dv">400</span>)  </span></code></pre></div>
+<span id="cb10-25"><a href="#cb10-25" aria-hidden="true" tabindex="-1"></a>    <span class="cf">assert</span> res <span class="op">&lt;=</span> tol, <span class="st">&quot;Alternate minimization did not converge within maximum number of iterations.&quot;</span></span>
+<span id="cb10-26"><a href="#cb10-26" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb10-27"><a href="#cb10-27" aria-hidden="true" tabindex="-1"></a>    results[i<span class="op">+</span><span class="dv">1</span>, <span class="dv">0</span>] <span class="op">=</span> assemble(action(problem_u.residual, v))</span>
+<span id="cb10-28"><a href="#cb10-28" aria-hidden="true" tabindex="-1"></a>    results[i<span class="op">+</span><span class="dv">1</span>, <span class="dv">1</span>] <span class="op">=</span> problem_u.get_stored_energy()</span>
+<span id="cb10-29"><a href="#cb10-29" aria-hidden="true" tabindex="-1"></a>    results[i<span class="op">+</span><span class="dv">1</span>, <span class="dv">2</span>] <span class="op">=</span> problem_d.get_dissipated_energy()</span>
+<span id="cb10-30"><a href="#cb10-30" aria-hidden="true" tabindex="-1"></a>    </span>
+<span id="cb10-31"><a href="#cb10-31" aria-hidden="true" tabindex="-1"></a>    clear_output(wait <span class="op">=</span> <span class="va">True</span>)</span>
+<span id="cb10-32"><a href="#cb10-32" aria-hidden="true" tabindex="-1"></a>    plt.figure()</span>
+<span id="cb10-33"><a href="#cb10-33" aria-hidden="true" tabindex="-1"></a>    p<span class="op">=</span>plot(d, vmin<span class="op">=</span><span class="dv">0</span>, vmax<span class="op">=</span><span class="dv">1</span>)</span>
+<span id="cb10-34"><a href="#cb10-34" aria-hidden="true" tabindex="-1"></a>    plt.colorbar(p)</span>
+<span id="cb10-35"><a href="#cb10-35" aria-hidden="true" tabindex="-1"></a>    plt.savefig(<span class="st">&quot;./results/phase_field_</span><span class="sc">{:04d}</span><span class="st">.png&quot;</span>.<span class="bu">format</span>(i), dpi<span class="op">=</span><span class="dv">400</span>)  </span></code></pre></div>
 <p>Load-displacement and energy evolution curves show that there is a
 phase of brutal crack nucleation followed by a more stable crack
 propagation phase towards the plate boundaries. The solution vertical

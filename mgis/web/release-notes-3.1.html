@@ -149,6 +149,7 @@
 		  <ul>
 		    <li><a href="release-notes-2.0.html">Version 2.0</a></li>
 		    <li><a href="release-notes-2.0.1.html">Version 2.0.1</a></li>
+		    <li><a href="release-notes-2.0.2.html">Version 2.0.2</a></li>
 		  </ul>
 		<li><a>Version 2.1.x</a>
 		  <ul>
@@ -161,6 +162,7 @@
 		    <li><a href="release-notes-2.2.html">Version 2.2</a></li>
 		    <li><a href="release-notes-2.2.1.html">Version 2.2.1</a></li>
    		    <li><a href="release-notes-2.2.2.html">Version 2.2.2</a></li>
+   		    <li><a href="release-notes-2.2.3.html">Version 2.2.3</a></li>
 		  </ul>
 		</li>
 		<li><a>Version 3.0.x</a>
@@ -191,8 +193,6 @@
 		<li><a href="profiling.html">Profiling</a></li>
 	      </ul>
 	    </li>
-	    <li><a href="faq.html">FAQ</a></li>
-	    <li><a href="about.html">About</a></li>
 	  </ul>
 	</li>
 	<li><a>Contributing</a>
@@ -296,7 +296,7 @@ from the first Piola-Kirchhoff stress known in the material frame.</p>
 <div class="sourceCode" id="cb1"><pre
 class="sourceCode cxx"><code class="sourceCode cpp"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="at">const</span> <span class="kw">auto</span> evaluator <span class="op">=</span> pk1_function <span class="op">|</span> as_tensor<span class="op">&lt;</span><span class="dv">3</span><span class="op">&gt;</span>                    <span class="op">|</span></span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>                       from_pk1_to_cauchy <span class="op">(</span>F_function <span class="op">|</span> as_tensor<span class="op">&lt;</span><span class="dv">3</span><span class="op">&gt;)</span> <span class="op">|</span></span>
-<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>                       rotate_backwards <span class="op">(</span>R_function <span class="op">|</span> as_matrix<span class="op">&lt;</span><span class="dv">3</span><span class="op">,</span><span class="dv">3</span><span class="op">&gt;);</span></span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>                       rotate_backwards <span class="op">(</span>R_function <span class="op">|</span> as_tmatrix<span class="op">&lt;</span><span class="dv">3</span><span class="op">,</span><span class="dv">3</span><span class="op">&gt;);</span></span>
 <span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="at">const</span> <span class="kw">auto</span> ok <span class="op">=</span> assign<span class="op">(</span>ctx<span class="op">,</span> sig <span class="op">|</span> as_stensor<span class="op">&lt;</span><span class="dv">3</span><span class="op">&gt;,</span> evaluator<span class="op">);</span></span></code></pre></div>
 <p>The library is developed in <code>C++-20</code> with high-quality
 requirements and strives to be <code>constexpr</code> friendly,
@@ -339,7 +339,7 @@ class="sourceCode cxx"><code class="sourceCode cpp"><span id="cb2-1"><a href="#c
 </blockquote>
 <p>The <code>mgis::getDatabase</code> function returns a global instance
 of an <code>MFrontDatabase</code> object. See <a
-href="https://thelfer.github.iotfel/web/tfel-mfront-database.html">this
+href="https://thelfer.github.io/tfel/web/tfel-mfront-database.html">this
 page</a> for more details. This instance can be populated using a
 library, a directory or a list of directories specified in an
 environment variable.</p>

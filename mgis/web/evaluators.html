@@ -149,6 +149,7 @@
 		  <ul>
 		    <li><a href="release-notes-2.0.html">Version 2.0</a></li>
 		    <li><a href="release-notes-2.0.1.html">Version 2.0.1</a></li>
+		    <li><a href="release-notes-2.0.2.html">Version 2.0.2</a></li>
 		  </ul>
 		<li><a>Version 2.1.x</a>
 		  <ul>
@@ -161,6 +162,7 @@
 		    <li><a href="release-notes-2.2.html">Version 2.2</a></li>
 		    <li><a href="release-notes-2.2.1.html">Version 2.2.1</a></li>
    		    <li><a href="release-notes-2.2.2.html">Version 2.2.2</a></li>
+   		    <li><a href="release-notes-2.2.3.html">Version 2.2.3</a></li>
 		  </ul>
 		</li>
 		<li><a>Version 3.0.x</a>
@@ -191,8 +193,6 @@
 		<li><a href="profiling.html">Profiling</a></li>
 	      </ul>
 	    </li>
-	    <li><a href="faq.html">FAQ</a></li>
-	    <li><a href="about.html">About</a></li>
 	  </ul>
 	</li>
 	<li><a>Contributing</a>
@@ -305,7 +305,7 @@ parameter, the size of the array.</p></li>
 <li><p><code>as_tvector</code>: create an evaluator which returns
 vectorial values. This modifier takes an integer as template parameter,
 the size of the vector.</p></li>
-<li><p><code>as_matrix</code>: create an evaluator which returns matrix
+<li><p><code>as_tmatrix</code>: create an evaluator which returns matrix
 values. This modifier takes two integers as template parameters: the
 number of rows and the number of columns.</p></li>
 </ul>
@@ -345,8 +345,16 @@ modifier</p></li>
 <h2 id="binary-modifiers-on-tensor-valuated-evaluators">Binary modifiers
 on tensor-valuated evaluators</h2>
 <ul>
-<li><code>rotate</code>:</li>
-<li><code>rotate_backwards</code>:</li>
+<li><code>rotate</code>: rotation from the global frame to the material
+frame. <code>rotate(R)</code> computes <span
+class="math inline">\(R^{T}\,.\,t\,.\,R\)</span> (the
+<code>change_basis</code> function of <code>TFEL/Math</code>), where the
+columns of <code>R</code> are the material axes expressed in the global
+frame, as for the <code>@RotationMatrix</code> keyword of
+<code>MTest</code>.</li>
+<li><code>rotate_backwards</code>: rotation from the material frame to
+the global frame. <code>rotate_backwards(R)</code> computes <span
+class="math inline">\(R\,.\,t\,.\,R^{T}\)</span>.</li>
 </ul>
 <h2 id="binary-modifiers-dedicated-to-mechanics">Binary modifiers
 dedicated to mechanics</h2>

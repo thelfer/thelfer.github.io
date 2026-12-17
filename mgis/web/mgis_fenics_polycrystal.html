@@ -1,0 +1,899 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<!--[if lt IE 7]>      <html class="no-js lt-ie9 lt-ie8 lt-ie7"> <![endif]-->
+<!--[if IE 7]>         <html class="no-js lt-ie9 lt-ie8"> <![endif]-->
+<!--[if IE 8]>         <html class="no-js lt-ie9"> <![endif]-->
+<!--[if gt IE 8]><!--> <html class="no-js"> <!--<![endif]-->
+<html xmlns="http://www.w3.org/1999/xhtml">
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <meta http-equiv="Content-Style-Type" content="text/css" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+    <meta name="generator" content="pandoc" />
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <title>Small-strain and finite-strain crystal viscoplasticity of a polycrystal</title>
+            <!-- Place favicon.ico and apple-touch-icon.png in the root directory -->
+    <style type="text/css">code{white-space: pre;}</style>
+            <style type="text/css">
+      pre > code.sourceCode { white-space: pre; position: relative; }
+      pre > code.sourceCode > span { line-height: 1.25; }
+      pre > code.sourceCode > span:empty { height: 1.2em; }
+      .sourceCode { overflow: visible; }
+      code.sourceCode > span { color: inherit; text-decoration: inherit; }
+      div.sourceCode { margin: 1em 0; }
+      pre.sourceCode { margin: 0; }
+      @media screen {
+      div.sourceCode { overflow: auto; }
+      }
+      @media print {
+      pre > code.sourceCode { white-space: pre-wrap; }
+      pre > code.sourceCode > span { display: inline-block; text-indent: -5em; padding-left: 5em; }
+      }
+      pre.numberSource code
+        { counter-reset: source-line 0; }
+      pre.numberSource code > span
+        { position: relative; left: -4em; counter-increment: source-line; }
+      pre.numberSource code > span > a:first-child::before
+        { content: counter(source-line);
+          position: relative; left: -1em; text-align: right; vertical-align: baseline;
+          border: none; display: inline-block;
+          -webkit-touch-callout: none; -webkit-user-select: none;
+          -khtml-user-select: none; -moz-user-select: none;
+          -ms-user-select: none; user-select: none;
+          padding: 0 4px; width: 4em;
+          color: #aaaaaa;
+        }
+      pre.numberSource { margin-left: 3em; border-left: 1px solid #aaaaaa;  padding-left: 4px; }
+      div.sourceCode
+        {  background-color: #f8f8f8; }
+      @media screen {
+      pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+      }
+      code span.al { color: #ef2929; } /* Alert */
+      code span.an { color: #8f5902; font-weight: bold; font-style: italic; } /* Annotation */
+      code span.at { color: #204a87; } /* Attribute */
+      code span.bn { color: #0000cf; } /* BaseN */
+      code span.cf { color: #204a87; font-weight: bold; } /* ControlFlow */
+      code span.ch { color: #4e9a06; } /* Char */
+      code span.cn { color: #8f5902; } /* Constant */
+      code span.co { color: #8f5902; font-style: italic; } /* Comment */
+      code span.cv { color: #8f5902; font-weight: bold; font-style: italic; } /* CommentVar */
+      code span.do { color: #8f5902; font-weight: bold; font-style: italic; } /* Documentation */
+      code span.dt { color: #204a87; } /* DataType */
+      code span.dv { color: #0000cf; } /* DecVal */
+      code span.er { color: #a40000; font-weight: bold; } /* Error */
+      code span.ex { } /* Extension */
+      code span.fl { color: #0000cf; } /* Float */
+      code span.fu { color: #204a87; font-weight: bold; } /* Function */
+      code span.im { } /* Import */
+      code span.in { color: #8f5902; font-weight: bold; font-style: italic; } /* Information */
+      code span.kw { color: #204a87; font-weight: bold; } /* Keyword */
+      code span.op { color: #ce5c00; font-weight: bold; } /* Operator */
+      code span.ot { color: #8f5902; } /* Other */
+      code span.pp { color: #8f5902; font-style: italic; } /* Preprocessor */
+      code span.sc { color: #ce5c00; font-weight: bold; } /* SpecialChar */
+      code span.ss { color: #4e9a06; } /* SpecialString */
+      code span.st { color: #4e9a06; } /* String */
+      code span.va { color: #000000; } /* Variable */
+      code span.vs { color: #4e9a06; } /* VerbatimString */
+      code span.wa { color: #8f5902; font-weight: bold; font-style: italic; } /* Warning */
+    </style>
+            <link rel="stylesheet" href="/home/th202608/codes/mgis/master/src/MFrontGenericInterfaceSupport/docs/web/css/main.css" />
+        <link rel="stylesheet" href="css/normalize.css"/>
+    <link rel="stylesheet" href="css/main.css"/>
+        <script
+        src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js"
+        type="text/javascript"></script>
+          </head>
+  <body>
+    <!--[if lt IE 7]>
+        <p class="browsehappy">You are using an <strong>outdated</strong> browser. Please <a href="http://browsehappy.com/">upgrade your browser</a> to improve your experience.</p>
+    <![endif]-->
+        <header>
+      <ul id="nav">
+	<li><a href="index.html">Overview</a></li>
+	<li><a>Documentation</a>
+	  <ul>
+	    <li><a href="https://www.theoj.org/joss-papers/joss.02003/10.21105.joss.02003.pdf"> JOSS paper</a></li>
+	    <li><a href="https://thelfer.github.io/mgis/doxygen/index.html">Doxygen documentation</a></li>
+	    <li><a href="bindings-cxx.html">Description of the C++ library</a></li>
+	    <li><a href="install.html">Installation guide</a></li>
+	    <li><a href="error_handling.html">Error handling</a></li>
+	    <li><a>Bindings</a>
+	        <ul>
+		  <li><a>python</a>
+	            <ul>
+		       <li><a href="bindings-python-finite_strain.html">Interacting with a finite-strain `MFront` behaviour</a></li>
+		       <li><a href="bindings-python-small_strain.html">Interacting with a small-strain `MFront` behaviour</a></li>
+	            </ul>
+                   </li>
+	        </ul>
+	    </li>
+	    <li><a href="mgis_fenics.html">mgis.fenics</a>
+	      <ul>
+		<li><a href="mgis_fenics.html">Overview of mgis.fenics</a></li>
+		<li><a href="mgis_fenics_nonlinear_heat_transfer.html">Stationnary non-linear heat transfer</a></li>
+		<li><a href="mgis_fenics_nonlinear_heat_transfer_3D.html">Stationnary non-linear heat transfer: 3D problem and performance comparisons</a></li>
+		<li><a href="mgis_fenics_heat_equation_phase_change.html">Transient heat equation with phase change</a></li>
+		<li><a href="mgis_fenics_monolithic_transient_thermoelasticity.html">Monolithic transient thermoelasticity</a></li>
+		<li><a href="mgis_fenics_small_strain_elastoplasticity.html">Small-strain von Mises elastoplasticity</a></li>
+		<li><a href="mgis_fenics_finite_strain_elastoplasticity.html">Finite-strain elastoplasticity within the logarithmic strain framework</a></li>
+		<li><a href="mgis_fenics_multiphase_model.html">Multiphase model for fiber-reinforced materials</a></li>
+		<li><a href="mgis_fenics_phase_field.html">Phase-field approach to brittle fracture</a></li>
+	      </ul>
+	    </li>
+	    <li><a>Release notes</a>
+	      <ul>
+		<li><a>Version 1.0.x</a>
+		  <ul>
+		    <li><a href="release-notes-1.0.2.html">Version 1.0.2</a></li>
+		  </ul>
+		</li>
+		<li><a>Version 1.1.x</a>
+		  <ul>
+		    <li><a href="release-notes-1.1.html">Version 1.1</a></li>
+		    <li><a href="release-notes-1.1.1.html">Version 1.1.1</a></li>
+		    <li><a href="release-notes-1.1.2.html">Version 1.1.2</a></li>
+		  </ul>
+		</li>
+		<li><a>Version 1.2.x</a>
+		  <ul>
+		    <li><a href="release-notes-1.2.html">Version 1.2</a></li>
+		    <li><a href="release-notes-1.2.1.html">Version 1.2.1</a></li>
+		    <li><a href="release-notes-1.2.2.html">Version 1.2.2</a></li>
+		    <li><a href="release-notes-1.2.3.html">Version 1.2.3</a></li>
+		  </ul>
+		</li>
+		<li><a>Version 2.0.x</a>
+		  <ul>
+		    <li><a href="release-notes-2.0.html">Version 2.0</a></li>
+		    <li><a href="release-notes-2.0.1.html">Version 2.0.1</a></li>
+		    <li><a href="release-notes-2.0.2.html">Version 2.0.2</a></li>
+		  </ul>
+		<li><a>Version 2.1.x</a>
+		  <ul>
+		    <li><a href="release-notes-2.1.html">Version 2.1</a></li>
+		    <li><a href="release-notes-2.1.1.html">Version 2.1.1</a></li>
+		    <li><a href="release-notes-2.1.2.html">Version 2.1.2</a></li>
+		  </ul>
+		<li><a>Version 2.2.x</a>
+		  <ul>
+		    <li><a href="release-notes-2.2.html">Version 2.2</a></li>
+		    <li><a href="release-notes-2.2.1.html">Version 2.2.1</a></li>
+   		    <li><a href="release-notes-2.2.2.html">Version 2.2.2</a></li>
+   		    <li><a href="release-notes-2.2.3.html">Version 2.2.3</a></li>
+		  </ul>
+		</li>
+		<li><a>Version 3.0.x</a>
+		  <ul>
+		    <li><a href="release-notes-3.0.html">Version 3.0</a></li>
+		    <li><a href="release-notes-3.0.1.html">Version 3.0.1</a></li>
+		    <li><a href="release-notes-3.0.2.html">Version 3.0.2</a></li>
+		    <li><a href="release-notes-3.0.3.html">Version 3.0.3</a></li>
+		  </ul>
+		</li>
+		<li><a>Version 3.1.x</a>
+		  <ul>
+		    <li><a href="release-notes-3.1.html">Version 3.1</a></li>
+		    <li><a href="release-notes-3.1.1.html">Version 3.1.1</a></li>
+		  </ul>
+		<li><a>Version 3.2.x</a>
+		  <ul>
+		    <li><a href="release-notes-3.2.html">Version 3.2</a></li>
+		  </ul>
+		</li>
+	      </ul>
+	    </li>
+	    <li><a>Specific topics</a>
+	      <ul>
+		<li><a href="orthotropic-behaviours.html">Support for orthotropic behaviours</a></li>
+		<li><a href="behaviour-integration-failure-analysis.html">Analysing failure of behaviour integration</a></li>
+		<li><a href="functions.html">Functions</a></li>
+		<li><a href="profiling.html">Profiling</a></li>
+	      </ul>
+	    </li>
+	  </ul>
+	</li>
+	<li><a>Contributing</a>
+	  <ul>
+	    <li><a href="contributing.html">Contributing guidelines</a></li>
+	    <li><a href="https://github.com/thelfer/MFrontGenericInterfaceSupport/issues">Report bugs</a></li>
+	  </ul>
+	</li>
+	<li><a>Getting Help</a>
+	  <ul>
+	    <li><a href="https://github.com/thelfer/MFrontGenericInterfaceSupport/issues">Forum</a></li>
+	    <li><a href="mailto:tfel-contact@cea.fr">Contact</a></li>
+	  </ul>
+	</li>
+      </ul>
+    </header>
+    <br></br>
+<div id="header">
+<h1 class="title">Small-strain and finite-strain crystal viscoplasticity
+of a polycrystal</h1>
+</div>
+<div id="TOC">
+<ul>
+<li><a href="#multiplicative-and-additive-decompositions"
+id="toc-multiplicative-and-additive-decompositions">Multiplicative and
+additive decompositions</a></li>
+<li><a href="#stress-measures" id="toc-stress-measures">Stress
+measures</a></li>
+<li><a href="#mfront-implementation"
+id="toc-mfront-implementation"><code>MFront</code>
+implementation</a></li>
+<li><a href="#fenics-implementation"
+id="toc-fenics-implementation"><code>FEniCS</code>
+implementation</a></li>
+<li><a href="#bibliography" id="toc-bibliography">References</a></li>
+</ul>
+</div>
+<p>This demo, contributed by Jean-Michel Scherer, is dedicated to the
+tension of a polycrystal in which each grain has an orientation
+dependent viscoplastic behaviour, as proposed in <span class="citation"
+data-cites="meric_single_1991">Méric, Poubanne, and Cailletaud (<a
+href="#ref-meric_single_1991" role="doc-biblioref">1991</a>)</span>.
+Compared to the other demos, it illustrates the handling of a rate
+dependent behaviour, through the time increment given to the problem,
+and of a rotation matrix varying from one grain to another.</p>
+<p>As the <code>mgis.fenics</code> module, this demo requires the legacy
+version of <code>FEniCS</code> (<code>DOLFIN</code> 2019.2), not
+<code>FEniCSx</code>. It was tested with the <code>DOLFIN</code>
+packages of Ubuntu 24.04 and 26.04, with <code>numpy</code> 1.26 and
+2.3.</p>
+<blockquote>
+<p><strong>Source files:</strong></p>
+<ul>
+<li>Jupyter notebook: <a
+href="demos/mgis_fenics_polycrystal/mgis_fenics_polycrystal.ipynb">mgis_fenics_polycrystal.ipynb</a></li>
+<li>Python file: <a
+href="demos/mgis_fenics_polycrystal/mgis_fenics_polycrystal.py">mgis_fenics_polycrystal.py</a></li>
+<li>MFront behaviour files: <a
+href="demos/mgis_fenics_polycrystal/FCCMericCailletaudSingleCrystalViscoPlasticity.mfront">FCCMericCailletaudSingleCrystalViscoPlasticity.mfront</a>,
+<a
+href="demos/mgis_fenics_polycrystal/FCCMericCailletaudFiniteStrainSingleCrystalViscoPlasticity.mfront">FCCMericCailletaudFiniteStrainSingleCrystalViscoPlasticity.mfront</a></li>
+<li>Mesh and orientations: <a
+href="demos/mgis_fenics_polycrystal/meshes/n20-id1.xdmf">n20-id1.xdmf</a>,
+<a
+href="demos/mgis_fenics_polycrystal/meshes/n20-id1.h5">n20-id1.h5</a>,
+<a
+href="demos/mgis_fenics_polycrystal/meshes/n20-id1.ori">n20-id1.ori</a></li>
+</ul>
+<p>The behaviours are compiled in the directory of the demo, the mesh
+files being stored in the <code>meshes</code> subdirectory:</p>
+<div class="sourceCode" id="cb1"><pre
+class="sourceCode bash"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="ex">$</span> mfront <span class="at">--obuild</span> <span class="at">--interface</span><span class="op">=</span>generic FCCMericCailletaudSingleCrystalViscoPlasticity.mfront <span class="dt">\</span></span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>    FCCMericCailletaudFiniteStrainSingleCrystalViscoPlasticity.mfront</span></code></pre></div>
+</blockquote>
+<h1 id="multiplicative-and-additive-decompositions">Multiplicative and
+additive decompositions</h1>
+<p>At finite strains, the deformation gradient <span
+class="math inline">\(\boldsymbol{F}\)</span> is decomposed into an
+elastic part <span class="math inline">\(\boldsymbol{F}_e\)</span> and a
+plastic part <span class="math inline">\(\boldsymbol{F}_p\)</span> such
+that <span class="math inline">\(\boldsymbol{F} =
+\boldsymbol{F}_e\cdot\boldsymbol{F}_p\)</span>. The deformation rate is
+then:</p>
+<p><span class="math display">\[
+\dot{\boldsymbol{F}}\cdot\boldsymbol{F}^{-1} =
+\dot{\boldsymbol{F}}_e\cdot\boldsymbol{F}_e^{-1} +
+\boldsymbol{F}_e\cdot\dot{\boldsymbol{F}}_p\cdot\boldsymbol{F}_p^{-1}\cdot\boldsymbol{F}_e^{-1}
+\]</span></p>
+<p>In the crystal plasticity framework, the plastic deformation rate is
+decomposed into a sum of plastic slip rates:</p>
+<p><span class="math display">\[
+\dot{\boldsymbol{F}}_p\cdot\boldsymbol{F}_p^{-1} =
+\sum_{s=1}^{N_s}\dot{\gamma}^s\,\boldsymbol{m}^s\otimes\boldsymbol{n}^s
+=
+\sum_{s=1}^{N_s}\dot{\gamma}^s\,\boldsymbol{N}^s
+\]</span></p>
+<p>The sum is computed over a set of <span
+class="math inline">\(N_s\)</span> slip systems, each defined by a slip
+direction <span class="math inline">\(\boldsymbol{m}^s\)</span> and a
+slip plane normal <span class="math inline">\(\boldsymbol{n}^s\)</span>.
+More details about the multiplicative decomposition in the context of
+crystal plasticity are given in the documentation of <code>MFront</code>
+on the <a
+href="https://thelfer.github.io/tfel/web/FeFpImplicitPlasticity.html">implicit
+integration of finite strain behaviours based on a multiplicative
+decomposition of the deformation gradient</a>.</p>
+<p>Under the small strain assumption, the total strain <span
+class="math inline">\(\boldsymbol{\varepsilon}\)</span> is decomposed
+into an elastic part <span
+class="math inline">\(\boldsymbol{\varepsilon}_e\)</span> and a plastic
+part <span class="math inline">\(\boldsymbol{\varepsilon}_p\)</span>.
+Similarly, the plastic strain rate is decomposed as a sum of plastic
+slip rates:</p>
+<p><span class="math display">\[
+\dot{\boldsymbol{\varepsilon}}_p =
+\sum_{s=1}^{N_s}\dfrac{\dot{\gamma}^s}{2}\left(\boldsymbol{m}^s\otimes\boldsymbol{n}^s+\boldsymbol{n}^s\otimes\boldsymbol{m}^s\right)
+=
+\sum_{s=1}^{N_s}\dot{\gamma}^s\,\operatorname{sym}\left(\boldsymbol{N}^s\right)
+\]</span></p>
+<h1 id="stress-measures">Stress measures</h1>
+<p>At finite strains, the resolved shear stress acting on a slip system
+<span class="math inline">\(s\)</span> is the projection of the Mandel
+stress tensor <span class="math inline">\(\boldsymbol{M}\)</span> on the
+slip plane <span class="math inline">\(\boldsymbol{n}^s\)</span> in the
+slip direction <span class="math inline">\(\boldsymbol{m}^s\)</span>,
+i.e. <span class="math inline">\(\tau^s =
+\boldsymbol{M}\,\colon\,\boldsymbol{N}^s\)</span>. The Mandel stress
+tensor can be expressed in terms of the Cauchy stress tensor <span
+class="math inline">\(\boldsymbol{\sigma}\)</span> and of the elastic
+part of the deformation gradient: <span
+class="math inline">\(\boldsymbol{M} =
+\det\left(\boldsymbol{F}_e\right)\,\boldsymbol{F}_e^{T}\cdot\boldsymbol{\sigma}\cdot\boldsymbol{F}_e^{-T}\)</span>.</p>
+<p>Under the small strain assumption, the Mandel stress coincides with
+the Cauchy stress, so that the resolved shear stress acting on a system
+<span class="math inline">\(s\)</span> is <span
+class="math inline">\(\tau^s =
+\boldsymbol{\sigma}\,\colon\,\operatorname{sym}\left(\boldsymbol{N}^s\right)\)</span>.</p>
+<h1 id="mfront-implementation"><code>MFront</code> implementation</h1>
+<p>The implementation of the Méric-Cailletaud phenomenological model is
+described in details in the <a
+href="https://thelfer.github.io/tfel/web/MericCailletaudSingleCrystalPlasticity.html"><code>MFront</code>
+documentation</a> for small and finite strains. Here we only recall the
+finite strain implementation.</p>
+<p>The <code>FiniteStrainSingleCrystal</code> brick computes the second
+Piola-Kirchhoff stress in the intermediate configuration <span
+class="math inline">\(\boldsymbol{S}_e\)</span> from the elastic
+Green-Lagrange strain tensor <span
+class="math inline">\(\boldsymbol{\varepsilon}^{GL}_e =
+\dfrac{1}{2}\left(\boldsymbol{F}_e^{T}\cdot\boldsymbol{F}_e -
+\boldsymbol{I}\right)\)</span> as follows: <span
+class="math inline">\(\boldsymbol{S}_e =
+\mathbf{D}\,\colon\,\boldsymbol{\varepsilon}^{GL}_e\)</span>, where
+<span class="math inline">\(\mathbf{D}\)</span> is the stiffness tensor.
+The elastic strain <code>eel</code> of the brick is this Green-Lagrange
+strain. <code>MFront</code> allows to define orthotropic behaviours with
+9 independent elastic parameters. Here, we consider a material with
+cubic symmetry by setting equal values to the Young moduli, to the
+Poisson ratios and to the shear moduli. The
+<code>shifted_elastic_deformation_gradient</code> flag is set to
+<code>true</code> so that the elastic part of the deformation gradient
+is initialized to the identity.</p>
+<p>Several auxiliary state variables are defined. They are persistent
+variables, but not integration variables, and are available for
+post-processing.</p>
+<div class="sourceCode" id="cb2"><pre
+class="sourceCode cpp"><code class="sourceCode cpp"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="er">@</span>DSL ImplicitFiniteStrain<span class="op">;</span></span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="er">@</span>Behaviour FCCMericCailletaudFiniteStrainSingleCrystalViscoPlasticity<span class="op">;</span></span>
+<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a><span class="er">@</span>Author Thomas Helfer<span class="op">,</span> Jean<span class="op">-</span>Michel Scherer<span class="op">;</span></span>
+<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a><span class="er">@</span>Date <span class="bn">02</span> <span class="op">/</span> <span class="dv">11</span> <span class="op">/</span> <span class="dv">2022</span><span class="op">;</span></span>
+<span id="cb2-5"><a href="#cb2-5" aria-hidden="true" tabindex="-1"></a><span class="er">@</span>Description <span class="op">{</span></span>
+<span id="cb2-6"><a href="#cb2-6" aria-hidden="true" tabindex="-1"></a>  Meric<span class="op">-</span>Cailletaud single crystal viscoplasticity <span class="cf">for</span> FCC crystals<span class="op">,</span></span>
+<span id="cb2-7"><a href="#cb2-7" aria-hidden="true" tabindex="-1"></a>  at finite strains</span>
+<span id="cb2-8"><a href="#cb2-8" aria-hidden="true" tabindex="-1"></a><span class="op">}</span></span>
+<span id="cb2-9"><a href="#cb2-9" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-10"><a href="#cb2-10" aria-hidden="true" tabindex="-1"></a><span class="er">@</span>ModellingHypothesis Tridimensional<span class="op">;</span></span>
+<span id="cb2-11"><a href="#cb2-11" aria-hidden="true" tabindex="-1"></a><span class="er">@</span>OrthotropicBehaviour<span class="op">;</span></span>
+<span id="cb2-12"><a href="#cb2-12" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-13"><a href="#cb2-13" aria-hidden="true" tabindex="-1"></a><span class="er">@</span>Algorithm NewtonRaphson<span class="op">;</span></span>
+<span id="cb2-14"><a href="#cb2-14" aria-hidden="true" tabindex="-1"></a><span class="er">@</span>Epsilon <span class="fl">1.e-14</span><span class="op">;</span></span>
+<span id="cb2-15"><a href="#cb2-15" aria-hidden="true" tabindex="-1"></a><span class="er">@</span>Theta <span class="dv">1</span><span class="op">;</span></span>
+<span id="cb2-16"><a href="#cb2-16" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-17"><a href="#cb2-17" aria-hidden="true" tabindex="-1"></a><span class="er">@</span>Brick FiniteStrainSingleCrystal<span class="op">{</span></span>
+<span id="cb2-18"><a href="#cb2-18" aria-hidden="true" tabindex="-1"></a>  young_modulus1 <span class="op">:</span> <span class="st">&quot;E&quot;</span><span class="op">,</span></span>
+<span id="cb2-19"><a href="#cb2-19" aria-hidden="true" tabindex="-1"></a>  young_modulus2 <span class="op">:</span> <span class="st">&quot;E&quot;</span><span class="op">,</span></span>
+<span id="cb2-20"><a href="#cb2-20" aria-hidden="true" tabindex="-1"></a>  young_modulus3 <span class="op">:</span> <span class="st">&quot;E&quot;</span><span class="op">,</span></span>
+<span id="cb2-21"><a href="#cb2-21" aria-hidden="true" tabindex="-1"></a>  poisson_ratio12 <span class="op">:</span> <span class="st">&quot;nu&quot;</span><span class="op">,</span></span>
+<span id="cb2-22"><a href="#cb2-22" aria-hidden="true" tabindex="-1"></a>  poisson_ratio23 <span class="op">:</span> <span class="st">&quot;nu&quot;</span><span class="op">,</span></span>
+<span id="cb2-23"><a href="#cb2-23" aria-hidden="true" tabindex="-1"></a>  poisson_ratio13 <span class="op">:</span> <span class="st">&quot;nu&quot;</span><span class="op">,</span></span>
+<span id="cb2-24"><a href="#cb2-24" aria-hidden="true" tabindex="-1"></a>  shear_modulus12 <span class="op">:</span> <span class="st">&quot;G&quot;</span><span class="op">,</span></span>
+<span id="cb2-25"><a href="#cb2-25" aria-hidden="true" tabindex="-1"></a>  shear_modulus23 <span class="op">:</span> <span class="st">&quot;G&quot;</span><span class="op">,</span></span>
+<span id="cb2-26"><a href="#cb2-26" aria-hidden="true" tabindex="-1"></a>  shear_modulus13 <span class="op">:</span> <span class="st">&quot;G&quot;</span><span class="op">,</span></span>
+<span id="cb2-27"><a href="#cb2-27" aria-hidden="true" tabindex="-1"></a>  shifted_elastic_deformation_gradient <span class="op">:</span> <span class="kw">true</span></span>
+<span id="cb2-28"><a href="#cb2-28" aria-hidden="true" tabindex="-1"></a><span class="op">};</span></span>
+<span id="cb2-29"><a href="#cb2-29" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-30"><a href="#cb2-30" aria-hidden="true" tabindex="-1"></a><span class="er">@</span>CrystalStructure FCC<span class="op">;</span></span>
+<span id="cb2-31"><a href="#cb2-31" aria-hidden="true" tabindex="-1"></a><span class="er">@</span>SlipSystem<span class="op">&lt;</span><span class="dv">0</span><span class="op">,</span> <span class="dv">1</span><span class="op">,</span> <span class="op">-</span><span class="dv">1</span><span class="op">&gt;{</span><span class="dv">1</span><span class="op">,</span> <span class="dv">1</span><span class="op">,</span> <span class="dv">1</span><span class="op">};</span></span>
+<span id="cb2-32"><a href="#cb2-32" aria-hidden="true" tabindex="-1"></a><span class="er">@</span>InteractionMatrix<span class="op">{</span><span class="dv">1</span><span class="op">,</span> <span class="fl">0.</span><span class="op">,</span> <span class="fl">0.</span><span class="op">,</span> <span class="fl">0.</span><span class="op">,</span> <span class="fl">0.</span><span class="op">,</span> <span class="fl">0.</span><span class="op">,</span> <span class="fl">0.</span><span class="op">};</span></span>
+<span id="cb2-33"><a href="#cb2-33" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-34"><a href="#cb2-34" aria-hidden="true" tabindex="-1"></a><span class="er">@</span>MaterialProperty real E<span class="op">;</span>    <span class="co">// Young modulus (stress)</span></span>
+<span id="cb2-35"><a href="#cb2-35" aria-hidden="true" tabindex="-1"></a><span class="er">@</span>MaterialProperty real nu<span class="op">;</span>   <span class="co">// Poisson ratio</span></span>
+<span id="cb2-36"><a href="#cb2-36" aria-hidden="true" tabindex="-1"></a><span class="er">@</span>MaterialProperty real G<span class="op">;</span>    <span class="co">// Shear modulus (stress)</span></span>
+<span id="cb2-37"><a href="#cb2-37" aria-hidden="true" tabindex="-1"></a><span class="er">@</span>MaterialProperty real n<span class="op">;</span>    <span class="co">// Viscosity law exponent</span></span>
+<span id="cb2-38"><a href="#cb2-38" aria-hidden="true" tabindex="-1"></a><span class="er">@</span>MaterialProperty real K<span class="op">;</span>    <span class="co">// Viscosity law coefficient (stress)</span></span>
+<span id="cb2-39"><a href="#cb2-39" aria-hidden="true" tabindex="-1"></a><span class="er">@</span>MaterialProperty real Q<span class="op">;</span>    <span class="co">// Isotropic hardening law modulus (stress)</span></span>
+<span id="cb2-40"><a href="#cb2-40" aria-hidden="true" tabindex="-1"></a><span class="er">@</span>MaterialProperty real b<span class="op">;</span>    <span class="co">// Isotropic hardening law parameter</span></span>
+<span id="cb2-41"><a href="#cb2-41" aria-hidden="true" tabindex="-1"></a><span class="er">@</span>MaterialProperty real tau0<span class="op">;</span> <span class="co">// Initial CRSS (stress)</span></span>
+<span id="cb2-42"><a href="#cb2-42" aria-hidden="true" tabindex="-1"></a><span class="er">@</span>MaterialProperty real d<span class="op">;</span>    <span class="co">// Kinematic hardening law parameter</span></span>
+<span id="cb2-43"><a href="#cb2-43" aria-hidden="true" tabindex="-1"></a><span class="er">@</span>MaterialProperty real C<span class="op">;</span>    <span class="co">// Kinematic hardening law modulus (stress)</span></span>
+<span id="cb2-44"><a href="#cb2-44" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-45"><a href="#cb2-45" aria-hidden="true" tabindex="-1"></a><span class="er">@</span>AuxiliaryStateVariable strain p<span class="op">[</span>Nss<span class="op">];</span></span>
+<span id="cb2-46"><a href="#cb2-46" aria-hidden="true" tabindex="-1"></a>p<span class="op">.</span>setEntryName<span class="op">(</span><span class="st">&quot;EquivalentViscoplasticSlip&quot;</span><span class="op">);</span></span>
+<span id="cb2-47"><a href="#cb2-47" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-48"><a href="#cb2-48" aria-hidden="true" tabindex="-1"></a><span class="er">@</span>AuxiliaryStateVariable strain a<span class="op">[</span>Nss<span class="op">];</span></span>
+<span id="cb2-49"><a href="#cb2-49" aria-hidden="true" tabindex="-1"></a>a<span class="op">.</span>setEntryName<span class="op">(</span><span class="st">&quot;BackStrain&quot;</span><span class="op">);</span></span>
+<span id="cb2-50"><a href="#cb2-50" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-51"><a href="#cb2-51" aria-hidden="true" tabindex="-1"></a><span class="er">@</span>AuxiliaryStateVariable stress tau<span class="op">[</span>Nss<span class="op">];</span></span>
+<span id="cb2-52"><a href="#cb2-52" aria-hidden="true" tabindex="-1"></a>tau<span class="op">.</span>setEntryName<span class="op">(</span><span class="st">&quot;ResolvedShearStress&quot;</span><span class="op">);</span></span>
+<span id="cb2-53"><a href="#cb2-53" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-54"><a href="#cb2-54" aria-hidden="true" tabindex="-1"></a><span class="er">@</span>AuxiliaryStateVariable tensor<span class="op">&lt;</span><span class="dv">3</span><span class="bu">u</span><span class="op">,</span>real<span class="op">&gt;</span> Fp<span class="op">;</span></span>
+<span id="cb2-55"><a href="#cb2-55" aria-hidden="true" tabindex="-1"></a>Fp<span class="op">.</span>setEntryName<span class="op">(</span><span class="st">&quot;PlasticPartOfTheDeformationGradient&quot;</span><span class="op">);</span></span></code></pre></div>
+<p>Rate dependent viscoplastic flow rules are adopted, so that the
+residual equations of the plastic slip increments are given by:</p>
+<p><span class="math display">\[
+\begin{aligned}
+\Delta\gamma^s &amp;= \Delta t \left\langle
+\dfrac{\left|\tau^s-x^s\right| - r^s}{K}
+\right\rangle^n\operatorname{sign}\left(\tau^s-x^s\right)\\
+\text{with}\quad r^s &amp;= \tau_0 +
+Q\sum_{k=1}^{N_s}h^{sk}\left(1-\exp\left(-b\,p^k\right)\right)\\
+x^s &amp;= C\,\alpha^s\\
+\Delta\alpha^s &amp;= \Delta\gamma^s - d\,\alpha^s\,\Delta p^s\\
+\Delta p^s &amp;= \left|\Delta \gamma^s\right|
+\end{aligned}
+\]</span></p>
+<p>The rate sensitivity of this viscoplastic behaviour is reflected by
+the dependence of the evolution equations on the time step <span
+class="math inline">\(\Delta t\)</span>. In the <code>@Integrator</code>
+block, the above residuals are discretized using a <span
+class="math inline">\(\theta\)</span>-method and stored in the vector
+<code>fg</code>. Note that the resolved shear stresses
+<code>tau[i]</code> are computed from the Mandel stress <code>M</code>
+and the Schmid tensors <code>ss.mu[i]</code>, which are automatically
+defined by <code>MFront</code> for a finite strain crystal plasticity
+behaviour.</p>
+<div class="sourceCode" id="cb3"><pre
+class="sourceCode cpp"><code class="sourceCode cpp"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="er">@</span>Integrator <span class="op">{</span></span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>  <span class="kw">using</span> <span class="dt">size_type</span> <span class="op">=</span> <span class="dt">unsigned</span> <span class="dt">short</span><span class="op">;</span></span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a>  <span class="at">const</span> <span class="kw">auto</span><span class="op">&amp;</span> m <span class="op">=</span> ss<span class="op">.</span>him<span class="op">;</span></span>
+<span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a>  real exp_bp<span class="op">[</span>Nss<span class="op">];</span></span>
+<span id="cb3-5"><a href="#cb3-5" aria-hidden="true" tabindex="-1"></a>  <span class="cf">for</span> <span class="op">(</span><span class="dt">size_type</span> i <span class="op">=</span> <span class="dv">0</span><span class="op">;</span> i <span class="op">!=</span> Nss<span class="op">;</span> <span class="op">++</span>i<span class="op">)</span> <span class="op">{</span></span>
+<span id="cb3-6"><a href="#cb3-6" aria-hidden="true" tabindex="-1"></a>      <span class="at">const</span> <span class="kw">auto</span> <span class="va">p_</span> <span class="op">=</span> p<span class="op">[</span>i<span class="op">]</span> <span class="op">+</span> theta <span class="op">*</span> abs<span class="op">(</span>dg<span class="op">[</span>i<span class="op">]);</span></span>
+<span id="cb3-7"><a href="#cb3-7" aria-hidden="true" tabindex="-1"></a>      exp_bp<span class="op">[</span>i<span class="op">]</span> <span class="op">=</span> exp<span class="op">(-</span>b <span class="op">*</span> <span class="va">p_</span><span class="op">);</span></span>
+<span id="cb3-8"><a href="#cb3-8" aria-hidden="true" tabindex="-1"></a>  <span class="op">}</span></span>
+<span id="cb3-9"><a href="#cb3-9" aria-hidden="true" tabindex="-1"></a>  <span class="cf">for</span> <span class="op">(</span><span class="dt">size_type</span> i <span class="op">=</span> <span class="dv">0</span><span class="op">;</span> i <span class="op">!=</span> Nss<span class="op">;</span> <span class="op">++</span>i<span class="op">)</span> <span class="op">{</span></span>
+<span id="cb3-10"><a href="#cb3-10" aria-hidden="true" tabindex="-1"></a>    tau<span class="op">[</span>i<span class="op">]</span> <span class="op">=</span> M <span class="op">|</span> ss<span class="op">.</span>mu<span class="op">[</span>i<span class="op">];</span></span>
+<span id="cb3-11"><a href="#cb3-11" aria-hidden="true" tabindex="-1"></a>    <span class="kw">auto</span> r <span class="op">=</span> tau0<span class="op">;</span></span>
+<span id="cb3-12"><a href="#cb3-12" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> <span class="op">(</span><span class="dt">size_type</span> j <span class="op">=</span> <span class="dv">0</span><span class="op">;</span> j <span class="op">!=</span> Nss<span class="op">;</span> <span class="op">++</span>j<span class="op">)</span> <span class="op">{</span></span>
+<span id="cb3-13"><a href="#cb3-13" aria-hidden="true" tabindex="-1"></a>      r <span class="op">+=</span> Q <span class="op">*</span> m<span class="op">(</span>i<span class="op">,</span> j<span class="op">)</span> <span class="op">*</span> <span class="op">(</span><span class="dv">1</span> <span class="op">-</span> exp_bp<span class="op">[</span>j<span class="op">]);</span></span>
+<span id="cb3-14"><a href="#cb3-14" aria-hidden="true" tabindex="-1"></a>    <span class="op">}</span></span>
+<span id="cb3-15"><a href="#cb3-15" aria-hidden="true" tabindex="-1"></a>    <span class="at">const</span> <span class="kw">auto</span> da <span class="op">=</span>  <span class="co">//</span></span>
+<span id="cb3-16"><a href="#cb3-16" aria-hidden="true" tabindex="-1"></a>        <span class="op">(</span>dg<span class="op">[</span>i<span class="op">]</span> <span class="op">-</span> d <span class="op">*</span> a<span class="op">[</span>i<span class="op">]</span> <span class="op">*</span> abs<span class="op">(</span>dg<span class="op">[</span>i<span class="op">]))</span> <span class="op">/</span> <span class="op">(</span><span class="dv">1</span> <span class="op">+</span> theta <span class="op">*</span> d <span class="op">*</span> abs<span class="op">(</span>dg<span class="op">[</span>i<span class="op">]));</span></span>
+<span id="cb3-17"><a href="#cb3-17" aria-hidden="true" tabindex="-1"></a>    <span class="at">const</span> <span class="kw">auto</span> x <span class="op">=</span> C <span class="op">*</span> <span class="op">(</span>a<span class="op">[</span>i<span class="op">]</span> <span class="op">+</span> theta <span class="op">*</span> da<span class="op">);</span></span>
+<span id="cb3-18"><a href="#cb3-18" aria-hidden="true" tabindex="-1"></a>    <span class="at">const</span> <span class="kw">auto</span> f <span class="op">=</span> max<span class="op">(</span>abs<span class="op">(</span>tau<span class="op">[</span>i<span class="op">]</span> <span class="op">-</span> x<span class="op">)</span> <span class="op">-</span> r<span class="op">,</span> stress<span class="op">(</span><span class="dv">0</span><span class="op">));</span></span>
+<span id="cb3-19"><a href="#cb3-19" aria-hidden="true" tabindex="-1"></a>    <span class="co">// a test such as `if (f &gt; 1.1 * K) { return false; }` would reject</span></span>
+<span id="cb3-20"><a href="#cb3-20" aria-hidden="true" tabindex="-1"></a>    <span class="co">// the iterations leading to a too large viscoplastic slip rate, but</span></span>
+<span id="cb3-21"><a href="#cb3-21" aria-hidden="true" tabindex="-1"></a>    <span class="co">// requires the calling code to reduce the time step when the</span></span>
+<span id="cb3-22"><a href="#cb3-22" aria-hidden="true" tabindex="-1"></a>    <span class="co">// integration fails, which the demo does not do</span></span>
+<span id="cb3-23"><a href="#cb3-23" aria-hidden="true" tabindex="-1"></a>    <span class="at">const</span> <span class="kw">auto</span> sgn <span class="op">=</span> tau<span class="op">[</span>i<span class="op">]</span> <span class="op">-</span> x <span class="op">&gt;</span> <span class="dv">0</span> <span class="op">?</span> <span class="dv">1</span> <span class="op">:</span> <span class="op">-</span><span class="dv">1</span><span class="op">;</span></span>
+<span id="cb3-24"><a href="#cb3-24" aria-hidden="true" tabindex="-1"></a>    <span class="co">// viscoplasticity</span></span>
+<span id="cb3-25"><a href="#cb3-25" aria-hidden="true" tabindex="-1"></a>    <span class="at">const</span> <span class="kw">auto</span> v <span class="op">=</span> pow<span class="op">(</span>f <span class="op">/</span> K<span class="op">,</span> n<span class="op">);</span></span>
+<span id="cb3-26"><a href="#cb3-26" aria-hidden="true" tabindex="-1"></a>    <span class="at">const</span> <span class="kw">auto</span> dv <span class="op">=</span> <span class="op">(</span>n <span class="op">/</span> K<span class="op">)</span> <span class="op">*</span> pow<span class="op">(</span>f <span class="op">/</span> K<span class="op">,</span> n <span class="op">-</span> <span class="dv">1</span><span class="op">);</span></span>
+<span id="cb3-27"><a href="#cb3-27" aria-hidden="true" tabindex="-1"></a>    fg<span class="op">[</span>i<span class="op">]</span> <span class="op">-=</span> dt <span class="op">*</span> v <span class="op">*</span> sgn<span class="op">;</span></span>
+<span id="cb3-28"><a href="#cb3-28" aria-hidden="true" tabindex="-1"></a>    dfg_ddeel<span class="op">(</span>i<span class="op">)</span> <span class="op">=</span> <span class="op">-</span>dt <span class="op">*</span> dv <span class="op">*</span> <span class="op">(</span>ss<span class="op">.</span>mu<span class="op">[</span>i<span class="op">]</span> <span class="op">|</span> dM_ddeel<span class="op">);</span></span>
+<span id="cb3-29"><a href="#cb3-29" aria-hidden="true" tabindex="-1"></a>    <span class="at">const</span> <span class="kw">auto</span> sgn_gi <span class="op">=</span> dg<span class="op">(</span>i<span class="op">)</span> <span class="op">&gt;</span> <span class="dv">0</span> <span class="op">?</span> <span class="dv">1</span> <span class="op">:</span> <span class="op">-</span><span class="dv">1</span><span class="op">;</span></span>
+<span id="cb3-30"><a href="#cb3-30" aria-hidden="true" tabindex="-1"></a>    <span class="at">const</span> <span class="kw">auto</span> dda_ddg <span class="op">=</span></span>
+<span id="cb3-31"><a href="#cb3-31" aria-hidden="true" tabindex="-1"></a>        <span class="op">(</span><span class="dv">1</span> <span class="op">-</span> d <span class="op">*</span> a<span class="op">[</span>i<span class="op">]</span> <span class="op">*</span> sgn_gi<span class="op">)</span> <span class="op">/</span> <span class="op">(</span>power<span class="op">&lt;</span><span class="dv">2</span><span class="op">&gt;(</span><span class="dv">1</span> <span class="op">+</span> theta <span class="op">*</span> d <span class="op">*</span> abs<span class="op">(</span>dg<span class="op">[</span>i<span class="op">])));</span></span>
+<span id="cb3-32"><a href="#cb3-32" aria-hidden="true" tabindex="-1"></a>    dfg_ddg<span class="op">(</span>i<span class="op">,</span> i<span class="op">)</span> <span class="op">+=</span> dt <span class="op">*</span> dv <span class="op">*</span> C <span class="op">*</span> theta <span class="op">*</span> dda_ddg<span class="op">;</span></span>
+<span id="cb3-33"><a href="#cb3-33" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> <span class="op">(</span><span class="dt">size_type</span> j <span class="op">=</span> <span class="dv">0</span><span class="op">;</span> j <span class="op">!=</span> Nss<span class="op">;</span> <span class="op">++</span>j<span class="op">)</span> <span class="op">{</span></span>
+<span id="cb3-34"><a href="#cb3-34" aria-hidden="true" tabindex="-1"></a>      <span class="at">const</span> <span class="kw">auto</span> sgn_gj <span class="op">=</span> dg<span class="op">(</span>j<span class="op">)</span> <span class="op">&gt;</span> <span class="dv">0</span> <span class="op">?</span> <span class="dv">1</span> <span class="op">:</span> <span class="op">-</span><span class="dv">1</span><span class="op">;</span></span>
+<span id="cb3-35"><a href="#cb3-35" aria-hidden="true" tabindex="-1"></a>      <span class="at">const</span> <span class="kw">auto</span> dr <span class="op">=</span> Q <span class="op">*</span> m<span class="op">(</span>i<span class="op">,</span> j<span class="op">)</span> <span class="op">*</span> theta <span class="op">*</span> b <span class="op">*</span> exp_bp<span class="op">[</span>j<span class="op">]</span> <span class="op">*</span> sgn_gj<span class="op">;</span></span>
+<span id="cb3-36"><a href="#cb3-36" aria-hidden="true" tabindex="-1"></a>      dfg_ddg<span class="op">(</span>i<span class="op">,</span> j<span class="op">)</span> <span class="op">+=</span> dt <span class="op">*</span> dv <span class="op">*</span> dr <span class="op">*</span> sgn<span class="op">;</span></span>
+<span id="cb3-37"><a href="#cb3-37" aria-hidden="true" tabindex="-1"></a>    <span class="op">}</span></span>
+<span id="cb3-38"><a href="#cb3-38" aria-hidden="true" tabindex="-1"></a>  <span class="op">}</span></span>
+<span id="cb3-39"><a href="#cb3-39" aria-hidden="true" tabindex="-1"></a><span class="op">}</span></span></code></pre></div>
+<p>The <code>MFront</code> documentation suggests rejecting the Newton
+steps leading to too high values of <span
+class="math inline">\(f\)</span> with a test such as
+<code>if (f &gt; 1.1 * K) { return false; }</code>. This test is
+designed for Norton exponents between <span
+class="math inline">\(70\)</span> and <span
+class="math inline">\(100\)</span>, for which <span
+class="math inline">\(f\)</span> is almost equal to <span
+class="math inline">\(K\)</span> at the solution. According to the flow
+rule, the solution satisfies <span class="math inline">\(f =
+K\,\left|\dot{\gamma}^s\right|^{1/n}\)</span> on the active slip
+systems: with the exponent <span class="math inline">\(n=5\)</span> of
+this demo, the test also rejects the solution as soon as a slip rate
+exceeds <span class="math inline">\(1.1^{5} \approx 1.6\)</span> <span
+class="math inline">\(\mathrm{s}^{-1}\)</span>. This is the case at the
+imposed strain rate of <span class="math inline">\(1\)</span> <span
+class="math inline">\(\mathrm{s}^{-1}\)</span>: the integration of the
+behaviour fails and the <code>MFrontNonlinearProblem</code> class stops
+with an error (behaviour integration failed). With a strain rate a
+hundred times lower, the demo runs with this test. It is thus not used
+here.</p>
+<p>After the time integration, the auxiliary state variables are updated
+in the <code>@UpdateAuxiliaryStateVariables</code> block. Finally, the
+plastic dissipation and the elastic stored energy are computed in the
+<code>@DissipatedEnergy</code> and <code>@InternalEnergy</code> blocks
+respectively.</p>
+<div class="sourceCode" id="cb4"><pre
+class="sourceCode cpp"><code class="sourceCode cpp"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="er">@</span>UpdateAuxiliaryStateVariables <span class="op">{</span></span>
+<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a>  <span class="kw">using</span> <span class="dt">size_type</span> <span class="op">=</span> <span class="dt">unsigned</span> <span class="dt">short</span><span class="op">;</span></span>
+<span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a>  <span class="cf">for</span> <span class="op">(</span><span class="dt">size_type</span> i <span class="op">=</span> <span class="dv">0</span><span class="op">;</span> i <span class="op">!=</span> Nss<span class="op">;</span> <span class="op">++</span>i<span class="op">)</span> <span class="op">{</span></span>
+<span id="cb4-4"><a href="#cb4-4" aria-hidden="true" tabindex="-1"></a>    p<span class="op">[</span>i<span class="op">]</span> <span class="op">+=</span> abs<span class="op">(</span>dg<span class="op">[</span>i<span class="op">]);</span></span>
+<span id="cb4-5"><a href="#cb4-5" aria-hidden="true" tabindex="-1"></a>    <span class="at">const</span> <span class="kw">auto</span> da <span class="op">=</span>  <span class="co">//</span></span>
+<span id="cb4-6"><a href="#cb4-6" aria-hidden="true" tabindex="-1"></a>        <span class="op">(</span>dg<span class="op">[</span>i<span class="op">]</span> <span class="op">-</span> d <span class="op">*</span> a<span class="op">[</span>i<span class="op">]</span> <span class="op">*</span> abs<span class="op">(</span>dg<span class="op">[</span>i<span class="op">]))</span> <span class="op">/</span> <span class="op">(</span><span class="dv">1</span> <span class="op">+</span> theta <span class="op">*</span> d <span class="op">*</span> abs<span class="op">(</span>dg<span class="op">[</span>i<span class="op">]));</span></span>
+<span id="cb4-7"><a href="#cb4-7" aria-hidden="true" tabindex="-1"></a>    a<span class="op">[</span>i<span class="op">]</span> <span class="op">+=</span> da<span class="op">;</span></span>
+<span id="cb4-8"><a href="#cb4-8" aria-hidden="true" tabindex="-1"></a>  <span class="op">}</span></span>
+<span id="cb4-9"><a href="#cb4-9" aria-hidden="true" tabindex="-1"></a>  Fp <span class="op">=</span> invert<span class="op">(</span>Fe<span class="op">+</span>tensor<span class="op">&lt;</span><span class="dv">3</span><span class="bu">u</span><span class="op">,</span>real<span class="op">&gt;::</span>Id<span class="op">())*</span>F1<span class="op">;</span></span>
+<span id="cb4-10"><a href="#cb4-10" aria-hidden="true" tabindex="-1"></a><span class="op">}</span></span>
+<span id="cb4-11"><a href="#cb4-11" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-12"><a href="#cb4-12" aria-hidden="true" tabindex="-1"></a><span class="er">@</span>DissipatedEnergy <span class="op">{</span></span>
+<span id="cb4-13"><a href="#cb4-13" aria-hidden="true" tabindex="-1"></a>  <span class="kw">using</span> <span class="dt">size_type</span> <span class="op">=</span> <span class="dt">unsigned</span> <span class="dt">short</span><span class="op">;</span></span>
+<span id="cb4-14"><a href="#cb4-14" aria-hidden="true" tabindex="-1"></a>  <span class="cf">for</span> <span class="op">(</span><span class="dt">size_type</span> i <span class="op">=</span> <span class="dv">0</span><span class="op">;</span> i <span class="op">!=</span> Nss<span class="op">;</span> <span class="op">++</span>i<span class="op">)</span> <span class="op">{</span></span>
+<span id="cb4-15"><a href="#cb4-15" aria-hidden="true" tabindex="-1"></a>    Psi_d <span class="op">+=</span> tau<span class="op">[</span>i<span class="op">]</span> <span class="op">*</span> dg<span class="op">[</span>i<span class="op">];</span></span>
+<span id="cb4-16"><a href="#cb4-16" aria-hidden="true" tabindex="-1"></a>  <span class="op">}</span></span>
+<span id="cb4-17"><a href="#cb4-17" aria-hidden="true" tabindex="-1"></a><span class="op">}</span></span>
+<span id="cb4-18"><a href="#cb4-18" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-19"><a href="#cb4-19" aria-hidden="true" tabindex="-1"></a><span class="er">@</span>InternalEnergy <span class="op">{</span></span>
+<span id="cb4-20"><a href="#cb4-20" aria-hidden="true" tabindex="-1"></a>  Psi_s <span class="op">=</span> <span class="fl">0.5</span> <span class="op">*</span> <span class="op">(</span>convertCauchyStressToSecondPiolaKirchhoffStress<span class="op">(</span>sig<span class="op">,</span> Fe<span class="op">+</span>tensor<span class="op">&lt;</span><span class="dv">3</span><span class="bu">u</span><span class="op">,</span>real<span class="op">&gt;::</span>Id<span class="op">())</span> <span class="op">|</span> eel<span class="op">);</span></span>
+<span id="cb4-21"><a href="#cb4-21" aria-hidden="true" tabindex="-1"></a><span class="op">}</span></span></code></pre></div>
+<h1 id="fenics-implementation"><code>FEniCS</code> implementation</h1>
+<p>We first define the material parameters, the imposed constant
+displacement rate and the duration of the loading. We then load the
+finite element mesh of a polycrystal made of 20 grains generated with <a
+href="https://neper.info/"><code>Neper</code></a>.</p>
+<div class="sourceCode" id="cb5"><pre
+class="sourceCode python"><code class="sourceCode python"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> os</span>
+<span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> dolfin <span class="im">import</span> <span class="op">*</span></span>
+<span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a><span class="cf">try</span>:</span>
+<span id="cb5-4"><a href="#cb5-4" aria-hidden="true" tabindex="-1"></a>    <span class="im">import</span> ufl_legacy <span class="im">as</span> ufl</span>
+<span id="cb5-5"><a href="#cb5-5" aria-hidden="true" tabindex="-1"></a><span class="cf">except</span> <span class="pp">ImportError</span>:</span>
+<span id="cb5-6"><a href="#cb5-6" aria-hidden="true" tabindex="-1"></a>    <span class="im">import</span> ufl</span>
+<span id="cb5-7"><a href="#cb5-7" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> mgis.fenics <span class="im">as</span> mf</span>
+<span id="cb5-8"><a href="#cb5-8" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
+<span id="cb5-9"><a href="#cb5-9" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> matplotlib.pyplot <span class="im">as</span> plt</span>
+<span id="cb5-10"><a href="#cb5-10" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> scipy.spatial.transform <span class="im">import</span> Rotation</span>
+<span id="cb5-11"><a href="#cb5-11" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb5-12"><a href="#cb5-12" aria-hidden="true" tabindex="-1"></a>behaviours <span class="op">=</span> [</span>
+<span id="cb5-13"><a href="#cb5-13" aria-hidden="true" tabindex="-1"></a>              <span class="st">&quot;FCCMericCailletaudSingleCrystalViscoPlasticity&quot;</span>,</span>
+<span id="cb5-14"><a href="#cb5-14" aria-hidden="true" tabindex="-1"></a>              <span class="st">&quot;FCCMericCailletaudFiniteStrainSingleCrystalViscoPlasticity&quot;</span>,</span>
+<span id="cb5-15"><a href="#cb5-15" aria-hidden="true" tabindex="-1"></a>             ]</span>
+<span id="cb5-16"><a href="#cb5-16" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb5-17"><a href="#cb5-17" aria-hidden="true" tabindex="-1"></a><span class="co">## material parameters</span></span>
+<span id="cb5-18"><a href="#cb5-18" aria-hidden="true" tabindex="-1"></a><span class="co"># elasticity constants</span></span>
+<span id="cb5-19"><a href="#cb5-19" aria-hidden="true" tabindex="-1"></a>E  <span class="op">=</span> <span class="fl">1.</span></span>
+<span id="cb5-20"><a href="#cb5-20" aria-hidden="true" tabindex="-1"></a>nu <span class="op">=</span> <span class="fl">0.3</span></span>
+<span id="cb5-21"><a href="#cb5-21" aria-hidden="true" tabindex="-1"></a>G  <span class="op">=</span> E<span class="op">/</span>(<span class="dv">1</span><span class="op">+</span>nu)<span class="op">/</span><span class="dv">2</span></span>
+<span id="cb5-22"><a href="#cb5-22" aria-hidden="true" tabindex="-1"></a><span class="co"># initial critical resolved shear stress</span></span>
+<span id="cb5-23"><a href="#cb5-23" aria-hidden="true" tabindex="-1"></a>tau0 <span class="op">=</span> E<span class="op">/</span><span class="fl">1000.</span></span>
+<span id="cb5-24"><a href="#cb5-24" aria-hidden="true" tabindex="-1"></a><span class="co"># viscosity parameters</span></span>
+<span id="cb5-25"><a href="#cb5-25" aria-hidden="true" tabindex="-1"></a>n_visc <span class="op">=</span> <span class="fl">5.</span></span>
+<span id="cb5-26"><a href="#cb5-26" aria-hidden="true" tabindex="-1"></a>K_visc <span class="op">=</span> tau0<span class="op">/</span><span class="fl">10.</span></span>
+<span id="cb5-27"><a href="#cb5-27" aria-hidden="true" tabindex="-1"></a><span class="co"># isotropic hardening</span></span>
+<span id="cb5-28"><a href="#cb5-28" aria-hidden="true" tabindex="-1"></a>Q <span class="op">=</span> <span class="fl">1.</span><span class="op">*</span>tau0</span>
+<span id="cb5-29"><a href="#cb5-29" aria-hidden="true" tabindex="-1"></a>b <span class="op">=</span> <span class="fl">10.</span></span>
+<span id="cb5-30"><a href="#cb5-30" aria-hidden="true" tabindex="-1"></a><span class="co"># kinematic hardening</span></span>
+<span id="cb5-31"><a href="#cb5-31" aria-hidden="true" tabindex="-1"></a>C <span class="op">=</span> <span class="fl">0.</span></span>
+<span id="cb5-32"><a href="#cb5-32" aria-hidden="true" tabindex="-1"></a>d <span class="op">=</span> <span class="fl">0.</span></span>
+<span id="cb5-33"><a href="#cb5-33" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb5-34"><a href="#cb5-34" aria-hidden="true" tabindex="-1"></a><span class="co"># displacement rate v, final time T and number of loading increments Nincr</span></span>
+<span id="cb5-35"><a href="#cb5-35" aria-hidden="true" tabindex="-1"></a>v <span class="op">=</span> <span class="fl">1.</span></span>
+<span id="cb5-36"><a href="#cb5-36" aria-hidden="true" tabindex="-1"></a>T <span class="op">=</span> [<span class="fl">.25</span>,<span class="fl">.25</span>]</span>
+<span id="cb5-37"><a href="#cb5-37" aria-hidden="true" tabindex="-1"></a>Nincr <span class="op">=</span> <span class="dv">100</span></span>
+<span id="cb5-38"><a href="#cb5-38" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb5-39"><a href="#cb5-39" aria-hidden="true" tabindex="-1"></a><span class="co"># geometry - mesh</span></span>
+<span id="cb5-40"><a href="#cb5-40" aria-hidden="true" tabindex="-1"></a>xdmf_mesh_file <span class="op">=</span> XDMFFile(MPI.comm_world,<span class="st">&quot;meshes/n20-id1.xdmf&quot;</span>)</span>
+<span id="cb5-41"><a href="#cb5-41" aria-hidden="true" tabindex="-1"></a>mesh <span class="op">=</span> Mesh()</span>
+<span id="cb5-42"><a href="#cb5-42" aria-hidden="true" tabindex="-1"></a>xdmf_mesh_file.read(mesh)</span>
+<span id="cb5-43"><a href="#cb5-43" aria-hidden="true" tabindex="-1"></a>mvc <span class="op">=</span> MeshValueCollection(<span class="st">&quot;size_t&quot;</span>, mesh, <span class="dv">3</span>)</span>
+<span id="cb5-44"><a href="#cb5-44" aria-hidden="true" tabindex="-1"></a>xdmf_mesh_file.read(mvc, <span class="st">&quot;grains&quot;</span>)</span>
+<span id="cb5-45"><a href="#cb5-45" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb5-46"><a href="#cb5-46" aria-hidden="true" tabindex="-1"></a>grains <span class="op">=</span> cpp.mesh.MeshFunctionSizet(mesh, mvc)</span>
+<span id="cb5-47"><a href="#cb5-47" aria-hidden="true" tabindex="-1"></a>facets <span class="op">=</span> MeshFunction(<span class="st">&quot;size_t&quot;</span>, mesh, <span class="dv">2</span>, <span class="dv">0</span>)</span>
+<span id="cb5-48"><a href="#cb5-48" aria-hidden="true" tabindex="-1"></a>dx <span class="op">=</span> Measure(<span class="st">&#39;dx&#39;</span>, subdomain_data<span class="op">=</span>grains)</span></code></pre></div>
+<p>The facets on the left and right hand sides are respectively marked
+with the tags <code>1</code> and <code>2</code>. Tensile Dirichlet
+boundary conditions are applied by fixing the left end and displacing
+the right end. A 3D <code>CG1</code> vector function space is defined
+for the displacement field. In addition, a scalar <code>DG0</code>
+function space is defined to describe the crystallographic orientation
+of each grain.</p>
+<div class="sourceCode" id="cb6"><pre
+class="sourceCode python"><code class="sourceCode python"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="co"># create boundaries where to impose boundary conditions</span></span>
+<span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a><span class="kw">class</span> X0(SubDomain):</span>
+<span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a>    <span class="kw">def</span> inside(<span class="va">self</span>, x, on_boundary):</span>
+<span id="cb6-4"><a href="#cb6-4" aria-hidden="true" tabindex="-1"></a>        <span class="cf">return</span> near(x[<span class="dv">0</span>], <span class="fl">0.</span>) <span class="kw">and</span> on_boundary</span>
+<span id="cb6-5"><a href="#cb6-5" aria-hidden="true" tabindex="-1"></a><span class="kw">class</span> X1(SubDomain):</span>
+<span id="cb6-6"><a href="#cb6-6" aria-hidden="true" tabindex="-1"></a>    <span class="kw">def</span> inside(<span class="va">self</span>, x, on_boundary):</span>
+<span id="cb6-7"><a href="#cb6-7" aria-hidden="true" tabindex="-1"></a>        <span class="cf">return</span> near(x[<span class="dv">0</span>], <span class="fl">1.</span>) <span class="kw">and</span> on_boundary</span>
+<span id="cb6-8"><a href="#cb6-8" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb6-9"><a href="#cb6-9" aria-hidden="true" tabindex="-1"></a>X0().mark(facets, <span class="dv">1</span>)</span>
+<span id="cb6-10"><a href="#cb6-10" aria-hidden="true" tabindex="-1"></a>X1().mark(facets, <span class="dv">2</span>)</span>
+<span id="cb6-11"><a href="#cb6-11" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb6-12"><a href="#cb6-12" aria-hidden="true" tabindex="-1"></a><span class="co"># create function space</span></span>
+<span id="cb6-13"><a href="#cb6-13" aria-hidden="true" tabindex="-1"></a>Vu  <span class="op">=</span> VectorFunctionSpace(mesh, <span class="st">&quot;CG&quot;</span>, degree<span class="op">=</span><span class="dv">1</span>, dim<span class="op">=</span><span class="dv">3</span>)</span>
+<span id="cb6-14"><a href="#cb6-14" aria-hidden="true" tabindex="-1"></a>Vmf <span class="op">=</span> FunctionSpace(mesh, <span class="st">&quot;DG&quot;</span>, <span class="dv">0</span>)</span></code></pre></div>
+<p>Each grain of the polycrystal has its own crystallographic
+orientation. In general, crystallographic orientations are expressed
+with Euler angles, quaternions or rotation matrices. Here, the function
+<code>make_rotation_matrix</code> builds a rotation matrix field on a
+given function space <code>V</code>, based on Euler angles provided in a
+text file with the <code>.ori</code> extension. The user also provides a
+mesh function <code>mf</code> in which each grain is tagged with a
+different integer value. The grain with tag <code>i</code> is associated
+with the three Euler angles at line <code>i</code> of the
+<code>.ori</code> file. Alternatively, the user can provide the
+components of the first two columns of the rotation matrix. In both
+cases, the rotation matrix is defined as the matrix that brings a vector
+from the sample frame into the crystal frame. The Bunge convention (ZXZ)
+is used to define the rotation matrix from the Euler angles.</p>
+<div class="sourceCode" id="cb7"><pre
+class="sourceCode python"><code class="sourceCode python"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="co"># set the rotation matrix in each grain based on Bunge-Euler angles (ZXZ convention) or rotation matrix columns (1st and 2nd)</span></span>
+<span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> make_rotation_matrix(dim,</span>
+<span id="cb7-3"><a href="#cb7-3" aria-hidden="true" tabindex="-1"></a>                         ori_file,</span>
+<span id="cb7-4"><a href="#cb7-4" aria-hidden="true" tabindex="-1"></a>                         V,</span>
+<span id="cb7-5"><a href="#cb7-5" aria-hidden="true" tabindex="-1"></a>                         mf,</span>
+<span id="cb7-6"><a href="#cb7-6" aria-hidden="true" tabindex="-1"></a>                         convention<span class="op">=</span><span class="st">&#39;from_euler&#39;</span>):</span>
+<span id="cb7-7"><a href="#cb7-7" aria-hidden="true" tabindex="-1"></a>    <span class="co">&#39;&#39;&#39;</span></span>
+<span id="cb7-8"><a href="#cb7-8" aria-hidden="true" tabindex="-1"></a><span class="co">    Create the rotation matrix R for each grain. By convention, the rotation is done from sample frame</span></span>
+<span id="cb7-9"><a href="#cb7-9" aria-hidden="true" tabindex="-1"></a><span class="co">    to crystal frame i.e. V_crystal = R*V_sample).</span></span>
+<span id="cb7-10"><a href="#cb7-10" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-11"><a href="#cb7-11" aria-hidden="true" tabindex="-1"></a><span class="co">    Inputs:  * dim: int equal to 2 or 3. If 2, only use phi1 (first angle) to compute the rotation matrix,</span></span>
+<span id="cb7-12"><a href="#cb7-12" aria-hidden="true" tabindex="-1"></a><span class="co">                                         while Phi and phi2 are set to 0.</span></span>
+<span id="cb7-13"><a href="#cb7-13" aria-hidden="true" tabindex="-1"></a><span class="co">                                         If 3, use phi1, Phi and phi2 to compute the rotation matrix.</span></span>
+<span id="cb7-14"><a href="#cb7-14" aria-hidden="true" tabindex="-1"></a><span class="co">             * ori_file: string containing the path to the text file defining Euler angles (in degrees) or</span></span>
+<span id="cb7-15"><a href="#cb7-15" aria-hidden="true" tabindex="-1"></a><span class="co">                         1st and 2nd column vectors of the rotation matrix (the 3rd column is deduced).</span></span>
+<span id="cb7-16"><a href="#cb7-16" aria-hidden="true" tabindex="-1"></a><span class="co">                         If Euler angles are used, each line contains 3 angles phi1, Phi and phi2 separated</span></span>
+<span id="cb7-17"><a href="#cb7-17" aria-hidden="true" tabindex="-1"></a><span class="co">                         by spaces. If vectors are used, the first 3 values define the first column of R, the</span></span>
+<span id="cb7-18"><a href="#cb7-18" aria-hidden="true" tabindex="-1"></a><span class="co">                         next three values define the second column of R. Vectors need not be normalized. The</span></span>
+<span id="cb7-19"><a href="#cb7-19" aria-hidden="true" tabindex="-1"></a><span class="co">                         orientation defined on line 1 defines the rotation matrix of grain with tag 1, ...</span></span>
+<span id="cb7-20"><a href="#cb7-20" aria-hidden="true" tabindex="-1"></a><span class="co">                         orientation defined on line n defines the rotation matrix of grain with tag n. If the</span></span>
+<span id="cb7-21"><a href="#cb7-21" aria-hidden="true" tabindex="-1"></a><span class="co">                         file does not exist, it is assumed that the whole mesh has the tag 1 and the default</span></span>
+<span id="cb7-22"><a href="#cb7-22" aria-hidden="true" tabindex="-1"></a><span class="co">                         orientation will be phi1=0, Phi=0, phi2=0.</span></span>
+<span id="cb7-23"><a href="#cb7-23" aria-hidden="true" tabindex="-1"></a><span class="co">             * V: FunctionSpace on which the rotation matrix is defined.</span></span>
+<span id="cb7-24"><a href="#cb7-24" aria-hidden="true" tabindex="-1"></a><span class="co">             * mf: MeshFunction containing the grain tags.</span></span>
+<span id="cb7-25"><a href="#cb7-25" aria-hidden="true" tabindex="-1"></a><span class="co">             * convention: string equal to &#39;from_euler&#39; or &#39;from_vector&#39; defining the orientation convention used.</span></span>
+<span id="cb7-26"><a href="#cb7-26" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-27"><a href="#cb7-27" aria-hidden="true" tabindex="-1"></a><span class="co">    Outputs: * R: Function in the FunctionSpace V defining the local rotation matrix.</span></span>
+<span id="cb7-28"><a href="#cb7-28" aria-hidden="true" tabindex="-1"></a><span class="co">             * phi1: Function in the FunctionSpace V defining the local 1st Bunge-Euler angle.</span></span>
+<span id="cb7-29"><a href="#cb7-29" aria-hidden="true" tabindex="-1"></a><span class="co">             * Phi:  Function in the FunctionSpace V defining the local 2nd Bunge-Euler angle.</span></span>
+<span id="cb7-30"><a href="#cb7-30" aria-hidden="true" tabindex="-1"></a><span class="co">             * phi2: Function in the FunctionSpace V defining the local 3rd Bunge-Euler angle.</span></span>
+<span id="cb7-31"><a href="#cb7-31" aria-hidden="true" tabindex="-1"></a><span class="co">    &#39;&#39;&#39;</span></span>
+<span id="cb7-32"><a href="#cb7-32" aria-hidden="true" tabindex="-1"></a>    <span class="co"># get orientations from file</span></span>
+<span id="cb7-33"><a href="#cb7-33" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> os.path.isfile(ori_file):</span>
+<span id="cb7-34"><a href="#cb7-34" aria-hidden="true" tabindex="-1"></a>        <span class="bu">print</span>(<span class="st">&quot;Orientation file found!&quot;</span>)</span>
+<span id="cb7-35"><a href="#cb7-35" aria-hidden="true" tabindex="-1"></a>        ori <span class="op">=</span> np.loadtxt(ori_file)</span>
+<span id="cb7-36"><a href="#cb7-36" aria-hidden="true" tabindex="-1"></a>    <span class="cf">else</span>:</span>
+<span id="cb7-37"><a href="#cb7-37" aria-hidden="true" tabindex="-1"></a>        <span class="bu">print</span>(<span class="st">&quot;Orientation file not found! using phi1=0, Phi=0, phi2=0&quot;</span>)</span>
+<span id="cb7-38"><a href="#cb7-38" aria-hidden="true" tabindex="-1"></a>        ori <span class="op">=</span> np.array([<span class="fl">0.</span>, <span class="fl">0.</span>, <span class="fl">0.</span>])</span>
+<span id="cb7-39"><a href="#cb7-39" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> convention<span class="op">==</span><span class="st">&#39;from_euler&#39;</span>:</span>
+<span id="cb7-40"><a href="#cb7-40" aria-hidden="true" tabindex="-1"></a>        <span class="cf">if</span> (ori.size <span class="op">==</span> <span class="dv">3</span>): <span class="co"># degenerate case with a single grain</span></span>
+<span id="cb7-41"><a href="#cb7-41" aria-hidden="true" tabindex="-1"></a>            ori <span class="op">=</span> [ori, ori] <span class="co"># duplicate single crystal orientation in order to get a 2D list as well</span></span>
+<span id="cb7-42"><a href="#cb7-42" aria-hidden="true" tabindex="-1"></a>    <span class="cf">elif</span> convention<span class="op">==</span><span class="st">&#39;from_vector&#39;</span>:</span>
+<span id="cb7-43"><a href="#cb7-43" aria-hidden="true" tabindex="-1"></a>        <span class="cf">if</span> (ori.size <span class="op">==</span> <span class="dv">6</span>): <span class="co"># degenerate case with a single grain</span></span>
+<span id="cb7-44"><a href="#cb7-44" aria-hidden="true" tabindex="-1"></a>            ori <span class="op">=</span> [ori, ori] <span class="co"># duplicate single crystal orientation in order to get a 2D list as well</span></span>
+<span id="cb7-45"><a href="#cb7-45" aria-hidden="true" tabindex="-1"></a>        angles <span class="op">=</span> []</span>
+<span id="cb7-46"><a href="#cb7-46" aria-hidden="true" tabindex="-1"></a>        <span class="cf">for</span> o <span class="kw">in</span> ori:</span>
+<span id="cb7-47"><a href="#cb7-47" aria-hidden="true" tabindex="-1"></a>            V1 <span class="op">=</span> np.array(o[<span class="dv">0</span>:<span class="dv">3</span>])</span>
+<span id="cb7-48"><a href="#cb7-48" aria-hidden="true" tabindex="-1"></a>            V2 <span class="op">=</span> np.array(o[<span class="dv">3</span>:<span class="dv">6</span>])</span>
+<span id="cb7-49"><a href="#cb7-49" aria-hidden="true" tabindex="-1"></a>            V1 <span class="op">=</span> V1<span class="op">/</span>np.linalg.norm(V1)</span>
+<span id="cb7-50"><a href="#cb7-50" aria-hidden="true" tabindex="-1"></a>            V2 <span class="op">=</span> V2<span class="op">/</span>np.linalg.norm(V2)</span>
+<span id="cb7-51"><a href="#cb7-51" aria-hidden="true" tabindex="-1"></a>            V3 <span class="op">=</span> np.cross(V1,V2)</span>
+<span id="cb7-52"><a href="#cb7-52" aria-hidden="true" tabindex="-1"></a>            R_ <span class="op">=</span> np.column_stack((V1,V2,V3))</span>
+<span id="cb7-53"><a href="#cb7-53" aria-hidden="true" tabindex="-1"></a>            r <span class="op">=</span> Rotation.from_matrix(np.transpose(R_))</span>
+<span id="cb7-54"><a href="#cb7-54" aria-hidden="true" tabindex="-1"></a>            phi <span class="op">=</span> r.as_euler(<span class="st">&#39;ZXZ&#39;</span>, degrees<span class="op">=</span><span class="va">True</span>)</span>
+<span id="cb7-55"><a href="#cb7-55" aria-hidden="true" tabindex="-1"></a>            angles.append(phi)</span>
+<span id="cb7-56"><a href="#cb7-56" aria-hidden="true" tabindex="-1"></a>        ori <span class="op">=</span> angles</span>
+<span id="cb7-57"><a href="#cb7-57" aria-hidden="true" tabindex="-1"></a>    <span class="cf">else</span>:</span>
+<span id="cb7-58"><a href="#cb7-58" aria-hidden="true" tabindex="-1"></a>        <span class="cf">raise</span> <span class="pp">Exception</span>(<span class="st">&quot;The &#39;</span><span class="sc">%s</span><span class="st">&#39; convention is not defined.&quot;</span> <span class="op">%</span> convention)</span>
+<span id="cb7-59"><a href="#cb7-59" aria-hidden="true" tabindex="-1"></a>    <span class="kw">class</span> Angle(UserExpression):</span>
+<span id="cb7-60"><a href="#cb7-60" aria-hidden="true" tabindex="-1"></a>        <span class="kw">def</span> <span class="fu">__init__</span>(<span class="va">self</span>, mf, eulerAngleIndex, <span class="op">**</span>kwargs):</span>
+<span id="cb7-61"><a href="#cb7-61" aria-hidden="true" tabindex="-1"></a>            <span class="bu">super</span>().<span class="fu">__init__</span>(<span class="op">**</span>kwargs)</span>
+<span id="cb7-62"><a href="#cb7-62" aria-hidden="true" tabindex="-1"></a>            <span class="va">self</span>.mf <span class="op">=</span> mf</span>
+<span id="cb7-63"><a href="#cb7-63" aria-hidden="true" tabindex="-1"></a>            <span class="va">self</span>.index <span class="op">=</span> eulerAngleIndex</span>
+<span id="cb7-64"><a href="#cb7-64" aria-hidden="true" tabindex="-1"></a>        <span class="kw">def</span> eval_cell(<span class="va">self</span>, values, x, cell):</span>
+<span id="cb7-65"><a href="#cb7-65" aria-hidden="true" tabindex="-1"></a>            k <span class="op">=</span> <span class="va">self</span>.mf[cell.index]<span class="op">-</span><span class="dv">1</span></span>
+<span id="cb7-66"><a href="#cb7-66" aria-hidden="true" tabindex="-1"></a>            values[<span class="dv">0</span>] <span class="op">=</span> pi<span class="op">*</span>ori[k][<span class="va">self</span>.index]<span class="op">/</span><span class="fl">180.</span></span>
+<span id="cb7-67"><a href="#cb7-67" aria-hidden="true" tabindex="-1"></a>        <span class="kw">def</span> value_shape(<span class="va">self</span>):</span>
+<span id="cb7-68"><a href="#cb7-68" aria-hidden="true" tabindex="-1"></a>            <span class="cf">return</span> ()</span>
+<span id="cb7-69"><a href="#cb7-69" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-70"><a href="#cb7-70" aria-hidden="true" tabindex="-1"></a>    phi1_, Phi_, phi2_ <span class="op">=</span> Angle(mf,<span class="dv">0</span>), Angle(mf,<span class="dv">1</span>), Angle(mf,<span class="dv">2</span>)</span>
+<span id="cb7-71"><a href="#cb7-71" aria-hidden="true" tabindex="-1"></a>    phi1, Phi, phi2 <span class="op">=</span> Function(V, name<span class="op">=</span><span class="st">&#39;phi1&#39;</span>), Function(V, name<span class="op">=</span><span class="st">&#39;Phi&#39;</span>), Function(V, name<span class="op">=</span><span class="st">&#39;phi2&#39;</span>)</span>
+<span id="cb7-72"><a href="#cb7-72" aria-hidden="true" tabindex="-1"></a>    phi1.interpolate(phi1_)</span>
+<span id="cb7-73"><a href="#cb7-73" aria-hidden="true" tabindex="-1"></a>    Phi.interpolate(Phi_)</span>
+<span id="cb7-74"><a href="#cb7-74" aria-hidden="true" tabindex="-1"></a>    phi2.interpolate(phi2_)</span>
+<span id="cb7-75"><a href="#cb7-75" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> (dim<span class="op">==</span><span class="dv">2</span>):</span>
+<span id="cb7-76"><a href="#cb7-76" aria-hidden="true" tabindex="-1"></a>        R <span class="op">=</span> as_matrix([[ cos(phi1),  sin(phi1), <span class="fl">0.</span>],</span>
+<span id="cb7-77"><a href="#cb7-77" aria-hidden="true" tabindex="-1"></a>                       [<span class="op">-</span>sin(phi1),  cos(phi1), <span class="fl">0.</span>],</span>
+<span id="cb7-78"><a href="#cb7-78" aria-hidden="true" tabindex="-1"></a>                       [        <span class="fl">0.</span>,         <span class="fl">0.</span>, <span class="fl">1.</span>]])</span>
+<span id="cb7-79"><a href="#cb7-79" aria-hidden="true" tabindex="-1"></a>    <span class="cf">else</span>:</span>
+<span id="cb7-80"><a href="#cb7-80" aria-hidden="true" tabindex="-1"></a>        R <span class="op">=</span> as_matrix([[cos(phi1)<span class="op">*</span>cos(phi2)<span class="op">-</span>sin(phi1)<span class="op">*</span>sin(phi2)<span class="op">*</span>cos(Phi),</span>
+<span id="cb7-81"><a href="#cb7-81" aria-hidden="true" tabindex="-1"></a>                        sin(phi1)<span class="op">*</span>cos(phi2)<span class="op">+</span>cos(phi1)<span class="op">*</span>sin(phi2)<span class="op">*</span>cos(Phi),</span>
+<span id="cb7-82"><a href="#cb7-82" aria-hidden="true" tabindex="-1"></a>                        sin(phi2)<span class="op">*</span>sin(Phi)],</span>
+<span id="cb7-83"><a href="#cb7-83" aria-hidden="true" tabindex="-1"></a>                       [<span class="op">-</span>cos(phi1)<span class="op">*</span>sin(phi2)<span class="op">-</span>sin(phi1)<span class="op">*</span>cos(phi2)<span class="op">*</span>cos(Phi),</span>
+<span id="cb7-84"><a href="#cb7-84" aria-hidden="true" tabindex="-1"></a>                        <span class="op">-</span>sin(phi1)<span class="op">*</span>sin(phi2)<span class="op">+</span>cos(phi1)<span class="op">*</span>cos(phi2)<span class="op">*</span>cos(Phi),</span>
+<span id="cb7-85"><a href="#cb7-85" aria-hidden="true" tabindex="-1"></a>                        cos(phi2)<span class="op">*</span>sin(Phi)],</span>
+<span id="cb7-86"><a href="#cb7-86" aria-hidden="true" tabindex="-1"></a>                       [sin(phi1)<span class="op">*</span>sin(Phi),</span>
+<span id="cb7-87"><a href="#cb7-87" aria-hidden="true" tabindex="-1"></a>                        <span class="op">-</span>cos(phi1)<span class="op">*</span>sin(Phi),</span>
+<span id="cb7-88"><a href="#cb7-88" aria-hidden="true" tabindex="-1"></a>                        cos(Phi)]])</span>
+<span id="cb7-89"><a href="#cb7-89" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> R, phi1, Phi, phi2</span>
+<span id="cb7-90"><a href="#cb7-90" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-91"><a href="#cb7-91" aria-hidden="true" tabindex="-1"></a>R, phi1, Phi, phi2 <span class="op">=</span> make_rotation_matrix(<span class="dv">3</span>,<span class="st">&#39;meshes/n20-id1.ori&#39;</span>,Vmf,grains,convention<span class="op">=</span><span class="st">&#39;from_euler&#39;</span>)</span></code></pre></div>
+<p>Simple tension Dirichlet boundary conditions are applied. The face at
+<code>x=0</code> is fixed in the horizontal direction, while the face at
+<code>x=1</code> is displaced in the horizontal direction at a velocity
+<code>v</code>. The rigid body motions are suppressed by
+<code>pointwise</code> displacement constraints on corner nodes.</p>
+<div class="sourceCode" id="cb8"><pre
+class="sourceCode python"><code class="sourceCode python"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a><span class="co"># set boundary conditions</span></span>
+<span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a>loading <span class="op">=</span> Expression(<span class="st">&quot;q*t&quot;</span>, q<span class="op">=</span>v, t<span class="op">=</span><span class="dv">0</span>, degree<span class="op">=</span><span class="dv">2</span>)</span>
+<span id="cb8-3"><a href="#cb8-3" aria-hidden="true" tabindex="-1"></a>bcs <span class="op">=</span> [</span>
+<span id="cb8-4"><a href="#cb8-4" aria-hidden="true" tabindex="-1"></a>       DirichletBC(Vu.sub(<span class="dv">0</span>), <span class="dv">0</span>, facets, <span class="dv">1</span>),</span>
+<span id="cb8-5"><a href="#cb8-5" aria-hidden="true" tabindex="-1"></a>       DirichletBC(Vu.sub(<span class="dv">0</span>), loading, facets, <span class="dv">2</span>),</span>
+<span id="cb8-6"><a href="#cb8-6" aria-hidden="true" tabindex="-1"></a>       DirichletBC(Vu, Constant((<span class="dv">0</span>,<span class="dv">0</span>,<span class="dv">0</span>)),</span>
+<span id="cb8-7"><a href="#cb8-7" aria-hidden="true" tabindex="-1"></a>         CompiledSubDomain(<span class="st">&#39;near(x[0], 0.)*near(x[1], 0.)*near(x[2], 0.)&#39;</span>),</span>
+<span id="cb8-8"><a href="#cb8-8" aria-hidden="true" tabindex="-1"></a>         method<span class="op">=</span><span class="st">&#39;pointwise&#39;</span>),</span>
+<span id="cb8-9"><a href="#cb8-9" aria-hidden="true" tabindex="-1"></a>       DirichletBC(Vu.sub(<span class="dv">1</span>), Constant(<span class="dv">0</span>),</span>
+<span id="cb8-10"><a href="#cb8-10" aria-hidden="true" tabindex="-1"></a>         CompiledSubDomain(<span class="st">&#39;near(x[0], 1.)*near(x[1], 0.)*near(x[2], 0.)&#39;</span>),</span>
+<span id="cb8-11"><a href="#cb8-11" aria-hidden="true" tabindex="-1"></a>         method<span class="op">=</span><span class="st">&#39;pointwise&#39;</span>),</span>
+<span id="cb8-12"><a href="#cb8-12" aria-hidden="true" tabindex="-1"></a>       DirichletBC(Vu.sub(<span class="dv">2</span>), Constant(<span class="dv">0</span>),</span>
+<span id="cb8-13"><a href="#cb8-13" aria-hidden="true" tabindex="-1"></a>         CompiledSubDomain(<span class="st">&#39;near(x[0], 1.)*near(x[1], 0.)*near(x[2], 0.)&#39;</span>),</span>
+<span id="cb8-14"><a href="#cb8-14" aria-hidden="true" tabindex="-1"></a>         method<span class="op">=</span><span class="st">&#39;pointwise&#39;</span>),</span>
+<span id="cb8-15"><a href="#cb8-15" aria-hidden="true" tabindex="-1"></a>       DirichletBC(Vu.sub(<span class="dv">1</span>), Constant(<span class="dv">0</span>),</span>
+<span id="cb8-16"><a href="#cb8-16" aria-hidden="true" tabindex="-1"></a>         CompiledSubDomain(<span class="st">&#39;near(x[0], 1.)*near(x[1], 0.)*near(x[2], 1.)&#39;</span>),</span>
+<span id="cb8-17"><a href="#cb8-17" aria-hidden="true" tabindex="-1"></a>         method<span class="op">=</span><span class="st">&#39;pointwise&#39;</span>),</span>
+<span id="cb8-18"><a href="#cb8-18" aria-hidden="true" tabindex="-1"></a>      ]</span></code></pre></div>
+<p>The rotation matrix field is given to the
+<code>MFrontNonlinearMaterial</code> object. The
+<code>rotation_matrix</code> argument expects a matrix whose columns are
+the material axes expressed in the global frame, i.e. the matrix that
+transforms the components of a vector in the crystal frame to its
+components in the sample frame. The transpose of the matrix
+<code>R</code> defined previously is thus given to the
+<code>MFrontNonlinearMaterial</code> object.</p>
+<p>The problem is then solved for each time step to find the updated
+displacement field and the updated stress and internal state variables.
+At each time step, the time increment <code>dt</code> is given to the
+<code>MFrontNonlinearProblem</code> object: it is required for the
+integration of the viscoplastic behaviour. The rate dependence of the
+behaviour can easily be checked by changing the displacement rate
+<code>v</code>: a higher velocity leads to a “harder” response, because
+the “viscous stress” increases with the strain rate.</p>
+<p>The <code>get_state_variable</code>, <code>get_gradient</code> and
+<code>get_flux</code> methods are then used to retrieve the
+corresponding fields and <code>write</code> them to an output file. Some
+components of the gradients and fluxes are also assembled to compute the
+volume averages of the strain and stress quantities of interest.</p>
+<div class="sourceCode" id="cb9"><pre
+class="sourceCode python"><code class="sourceCode python"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a>hypothesis <span class="op">=</span> <span class="st">&#39;3d&#39;</span></span>
+<span id="cb9-2"><a href="#cb9-2" aria-hidden="true" tabindex="-1"></a>results <span class="op">=</span> np.zeros((<span class="dv">2</span>,Nincr<span class="op">+</span><span class="dv">1</span><span class="op">+</span><span class="dv">11</span>,<span class="dv">2</span>))</span>
+<span id="cb9-3"><a href="#cb9-3" aria-hidden="true" tabindex="-1"></a><span class="co"># solve 3D problem at small and finite strains</span></span>
+<span id="cb9-4"><a href="#cb9-4" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> (b,behaviour) <span class="kw">in</span> <span class="bu">enumerate</span>(behaviours):</span>
+<span id="cb9-5"><a href="#cb9-5" aria-hidden="true" tabindex="-1"></a>    <span class="co"># setup DOFs functions</span></span>
+<span id="cb9-6"><a href="#cb9-6" aria-hidden="true" tabindex="-1"></a>    u <span class="op">=</span> Function(Vu, name<span class="op">=</span><span class="st">&quot;Displacement&quot;</span>)</span>
+<span id="cb9-7"><a href="#cb9-7" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb9-8"><a href="#cb9-8" aria-hidden="true" tabindex="-1"></a>    <span class="co"># setup problem</span></span>
+<span id="cb9-9"><a href="#cb9-9" aria-hidden="true" tabindex="-1"></a>    mat_prop <span class="op">=</span> {</span>
+<span id="cb9-10"><a href="#cb9-10" aria-hidden="true" tabindex="-1"></a>                <span class="st">&quot;E&quot;</span>: E,</span>
+<span id="cb9-11"><a href="#cb9-11" aria-hidden="true" tabindex="-1"></a>                <span class="st">&quot;nu&quot;</span>: nu,</span>
+<span id="cb9-12"><a href="#cb9-12" aria-hidden="true" tabindex="-1"></a>                <span class="st">&quot;G&quot;</span>: G,</span>
+<span id="cb9-13"><a href="#cb9-13" aria-hidden="true" tabindex="-1"></a>                <span class="st">&quot;n&quot;</span>: n_visc,</span>
+<span id="cb9-14"><a href="#cb9-14" aria-hidden="true" tabindex="-1"></a>                <span class="st">&quot;K&quot;</span>: K_visc,</span>
+<span id="cb9-15"><a href="#cb9-15" aria-hidden="true" tabindex="-1"></a>                <span class="st">&quot;Q&quot;</span>: Q,</span>
+<span id="cb9-16"><a href="#cb9-16" aria-hidden="true" tabindex="-1"></a>                <span class="st">&quot;b&quot;</span>: b,</span>
+<span id="cb9-17"><a href="#cb9-17" aria-hidden="true" tabindex="-1"></a>                <span class="st">&quot;tau0&quot;</span>: tau0,</span>
+<span id="cb9-18"><a href="#cb9-18" aria-hidden="true" tabindex="-1"></a>                <span class="st">&quot;d&quot;</span>: d,</span>
+<span id="cb9-19"><a href="#cb9-19" aria-hidden="true" tabindex="-1"></a>                <span class="st">&quot;C&quot;</span>: C,</span>
+<span id="cb9-20"><a href="#cb9-20" aria-hidden="true" tabindex="-1"></a>               }</span>
+<span id="cb9-21"><a href="#cb9-21" aria-hidden="true" tabindex="-1"></a>    material <span class="op">=</span> mf.MFrontNonlinearMaterial(<span class="st">&quot;./src/libBehaviour.so&quot;</span>,</span>
+<span id="cb9-22"><a href="#cb9-22" aria-hidden="true" tabindex="-1"></a>                                          behaviour,</span>
+<span id="cb9-23"><a href="#cb9-23" aria-hidden="true" tabindex="-1"></a>                                          hypothesis<span class="op">=</span>hypothesis,</span>
+<span id="cb9-24"><a href="#cb9-24" aria-hidden="true" tabindex="-1"></a>                                          material_properties<span class="op">=</span>mat_prop,</span>
+<span id="cb9-25"><a href="#cb9-25" aria-hidden="true" tabindex="-1"></a>                                          rotation_matrix<span class="op">=</span>R.T)</span>
+<span id="cb9-26"><a href="#cb9-26" aria-hidden="true" tabindex="-1"></a>    problem <span class="op">=</span> mf.MFrontNonlinearProblem(u, material, quadrature_degree<span class="op">=</span><span class="dv">1</span>, bcs<span class="op">=</span>bcs)</span>
+<span id="cb9-27"><a href="#cb9-27" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb9-28"><a href="#cb9-28" aria-hidden="true" tabindex="-1"></a>    problem.solver <span class="op">=</span> PETScSNESSolver(<span class="st">&#39;newtonls&#39;</span>)</span>
+<span id="cb9-29"><a href="#cb9-29" aria-hidden="true" tabindex="-1"></a>    prm <span class="op">=</span> problem.solver.parameters</span>
+<span id="cb9-30"><a href="#cb9-30" aria-hidden="true" tabindex="-1"></a>    prm[<span class="st">&#39;line_search&#39;</span>] <span class="op">=</span>  <span class="st">&#39;nleqerr&#39;</span></span>
+<span id="cb9-31"><a href="#cb9-31" aria-hidden="true" tabindex="-1"></a>    prm[<span class="st">&#39;linear_solver&#39;</span>] <span class="op">=</span> <span class="st">&#39;cg&#39;</span></span>
+<span id="cb9-32"><a href="#cb9-32" aria-hidden="true" tabindex="-1"></a>    prm[<span class="st">&#39;preconditioner&#39;</span>] <span class="op">=</span> <span class="st">&#39;amg&#39;</span></span>
+<span id="cb9-33"><a href="#cb9-33" aria-hidden="true" tabindex="-1"></a>    prm[<span class="st">&#39;krylov_solver&#39;</span>][<span class="st">&#39;nonzero_initial_guess&#39;</span>] <span class="op">=</span> <span class="va">False</span></span>
+<span id="cb9-34"><a href="#cb9-34" aria-hidden="true" tabindex="-1"></a>    prm[<span class="st">&#39;maximum_iterations&#39;</span>] <span class="op">=</span> <span class="dv">50</span></span>
+<span id="cb9-35"><a href="#cb9-35" aria-hidden="true" tabindex="-1"></a>    tol <span class="op">=</span> <span class="fl">1e-6</span></span>
+<span id="cb9-36"><a href="#cb9-36" aria-hidden="true" tabindex="-1"></a>    prm[<span class="st">&quot;solution_tolerance&quot;</span>] <span class="op">=</span> tol</span>
+<span id="cb9-37"><a href="#cb9-37" aria-hidden="true" tabindex="-1"></a>    prm[<span class="st">&quot;relative_tolerance&quot;</span>] <span class="op">=</span> tol</span>
+<span id="cb9-38"><a href="#cb9-38" aria-hidden="true" tabindex="-1"></a>    prm[<span class="st">&#39;absolute_tolerance&#39;</span>] <span class="op">=</span> tol</span>
+<span id="cb9-39"><a href="#cb9-39" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb9-40"><a href="#cb9-40" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> behaviour<span class="op">==</span><span class="st">&quot;FCCMericCailletaudSingleCrystalViscoPlasticity&quot;</span>:</span>
+<span id="cb9-41"><a href="#cb9-41" aria-hidden="true" tabindex="-1"></a>        epsel <span class="op">=</span> problem.get_state_variable(<span class="st">&quot;ElasticStrain&quot;</span>)</span>
+<span id="cb9-42"><a href="#cb9-42" aria-hidden="true" tabindex="-1"></a>        <span class="cf">assert</span> (ufl.shape(epsel)<span class="op">==</span>(<span class="dv">6</span>, ))</span>
+<span id="cb9-43"><a href="#cb9-43" aria-hidden="true" tabindex="-1"></a>        <span class="cf">assert</span> (epsel.ufl_element().family() <span class="op">==</span> <span class="st">&quot;Quadrature&quot;</span>)</span>
+<span id="cb9-44"><a href="#cb9-44" aria-hidden="true" tabindex="-1"></a>    <span class="cf">elif</span> behaviour<span class="op">==</span><span class="st">&quot;FCCMericCailletaudFiniteStrainSingleCrystalViscoPlasticity&quot;</span>:</span>
+<span id="cb9-45"><a href="#cb9-45" aria-hidden="true" tabindex="-1"></a>        Fp <span class="op">=</span> problem.get_state_variable(<span class="st">&quot;PlasticPartOfTheDeformationGradient&quot;</span>)</span>
+<span id="cb9-46"><a href="#cb9-46" aria-hidden="true" tabindex="-1"></a>        <span class="cf">assert</span> (ufl.shape(Fp) <span class="op">==</span> (<span class="dv">9</span>,))</span>
+<span id="cb9-47"><a href="#cb9-47" aria-hidden="true" tabindex="-1"></a>        <span class="cf">assert</span> (Fp.ufl_element().family() <span class="op">==</span> <span class="st">&quot;Quadrature&quot;</span>)</span>
+<span id="cb9-48"><a href="#cb9-48" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb9-49"><a href="#cb9-49" aria-hidden="true" tabindex="-1"></a>    file_results <span class="op">=</span> XDMFFile(<span class="st">&quot;results/</span><span class="sc">{}</span><span class="st">_</span><span class="sc">{}</span><span class="st">_polycrystal_results.xdmf&quot;</span>.<span class="bu">format</span>(behaviour,hypothesis))</span>
+<span id="cb9-50"><a href="#cb9-50" aria-hidden="true" tabindex="-1"></a>    file_results.parameters[<span class="st">&quot;flush_output&quot;</span>] <span class="op">=</span> <span class="va">True</span></span>
+<span id="cb9-51"><a href="#cb9-51" aria-hidden="true" tabindex="-1"></a>    file_results.parameters[<span class="st">&quot;functions_share_mesh&quot;</span>] <span class="op">=</span> <span class="va">True</span></span>
+<span id="cb9-52"><a href="#cb9-52" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb9-53"><a href="#cb9-53" aria-hidden="true" tabindex="-1"></a>    load_steps <span class="op">=</span> np.hstack( (</span>
+<span id="cb9-54"><a href="#cb9-54" aria-hidden="true" tabindex="-1"></a>                             np.linspace(<span class="fl">0.</span>, <span class="fl">0.005</span>, <span class="dv">11</span>),</span>
+<span id="cb9-55"><a href="#cb9-55" aria-hidden="true" tabindex="-1"></a>                             np.linspace(<span class="fl">0.006</span>, T[b]<span class="op">+</span><span class="fl">0.006</span>, Nincr<span class="op">+</span><span class="dv">1</span>),</span>
+<span id="cb9-56"><a href="#cb9-56" aria-hidden="true" tabindex="-1"></a>                            )</span>
+<span id="cb9-57"><a href="#cb9-57" aria-hidden="true" tabindex="-1"></a>                          )</span>
+<span id="cb9-58"><a href="#cb9-58" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb9-59"><a href="#cb9-59" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> (i, t) <span class="kw">in</span> <span class="bu">enumerate</span>(load_steps):</span>
+<span id="cb9-60"><a href="#cb9-60" aria-hidden="true" tabindex="-1"></a>        <span class="cf">if</span> i<span class="op">==</span><span class="dv">0</span>:</span>
+<span id="cb9-61"><a href="#cb9-61" aria-hidden="true" tabindex="-1"></a>            dt <span class="op">=</span> <span class="dv">0</span></span>
+<span id="cb9-62"><a href="#cb9-62" aria-hidden="true" tabindex="-1"></a>        <span class="cf">else</span>:</span>
+<span id="cb9-63"><a href="#cb9-63" aria-hidden="true" tabindex="-1"></a>            dt <span class="op">=</span> load_steps[i] <span class="op">-</span> load_steps[i<span class="op">-</span><span class="dv">1</span>]</span>
+<span id="cb9-64"><a href="#cb9-64" aria-hidden="true" tabindex="-1"></a>        <span class="bu">print</span>(<span class="st">&quot;Increment: </span><span class="sc">{}</span><span class="st">, Time = </span><span class="sc">{:6.5f}</span><span class="st">, dt = </span><span class="sc">{:6.5f}</span><span class="st">&quot;</span>.<span class="bu">format</span>(i,t,dt))</span>
+<span id="cb9-65"><a href="#cb9-65" aria-hidden="true" tabindex="-1"></a>        loading.t <span class="op">=</span> t</span>
+<span id="cb9-66"><a href="#cb9-66" aria-hidden="true" tabindex="-1"></a>        problem.dt <span class="op">=</span> dt</span>
+<span id="cb9-67"><a href="#cb9-67" aria-hidden="true" tabindex="-1"></a>        problem.solve(u.vector())</span>
+<span id="cb9-68"><a href="#cb9-68" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb9-69"><a href="#cb9-69" aria-hidden="true" tabindex="-1"></a>        <span class="co"># save fields for post-processing</span></span>
+<span id="cb9-70"><a href="#cb9-70" aria-hidden="true" tabindex="-1"></a>        file_results.write(u, t)</span>
+<span id="cb9-71"><a href="#cb9-71" aria-hidden="true" tabindex="-1"></a>        file_results.write(phi1, t)</span>
+<span id="cb9-72"><a href="#cb9-72" aria-hidden="true" tabindex="-1"></a>        file_results.write(Phi, t)</span>
+<span id="cb9-73"><a href="#cb9-73" aria-hidden="true" tabindex="-1"></a>        file_results.write(phi2, t)</span>
+<span id="cb9-74"><a href="#cb9-74" aria-hidden="true" tabindex="-1"></a>        <span class="cf">if</span> behaviour<span class="op">==</span><span class="st">&quot;FCCMericCailletaudSingleCrystalViscoPlasticity&quot;</span>:</span>
+<span id="cb9-75"><a href="#cb9-75" aria-hidden="true" tabindex="-1"></a>            epsel  <span class="op">=</span> problem.get_state_variable(<span class="st">&quot;ElasticStrain&quot;</span>, project_on<span class="op">=</span>(<span class="st">&quot;DG&quot;</span>, <span class="dv">0</span>), as_tensor<span class="op">=</span><span class="va">True</span>)</span>
+<span id="cb9-76"><a href="#cb9-76" aria-hidden="true" tabindex="-1"></a>            epspl  <span class="op">=</span> problem.get_state_variable(<span class="st">&quot;PlasticStrain&quot;</span>, project_on<span class="op">=</span>(<span class="st">&quot;DG&quot;</span>, <span class="dv">0</span>), as_tensor<span class="op">=</span><span class="va">True</span>)</span>
+<span id="cb9-77"><a href="#cb9-77" aria-hidden="true" tabindex="-1"></a>            strain <span class="op">=</span> problem.get_gradient(<span class="st">&quot;Strain&quot;</span>, project_on<span class="op">=</span>(<span class="st">&quot;DG&quot;</span>, <span class="dv">0</span>), as_tensor<span class="op">=</span><span class="va">True</span>)</span>
+<span id="cb9-78"><a href="#cb9-78" aria-hidden="true" tabindex="-1"></a>            cauchy <span class="op">=</span> problem.get_flux(<span class="st">&quot;Stress&quot;</span>, project_on<span class="op">=</span>(<span class="st">&quot;DG&quot;</span>, <span class="dv">0</span>), as_tensor<span class="op">=</span><span class="va">True</span>)</span>
+<span id="cb9-79"><a href="#cb9-79" aria-hidden="true" tabindex="-1"></a>            file_results.write(epsel, t)</span>
+<span id="cb9-80"><a href="#cb9-80" aria-hidden="true" tabindex="-1"></a>            file_results.write(epspl, t)</span>
+<span id="cb9-81"><a href="#cb9-81" aria-hidden="true" tabindex="-1"></a>            file_results.write(strain, t)</span>
+<span id="cb9-82"><a href="#cb9-82" aria-hidden="true" tabindex="-1"></a>            file_results.write(cauchy, t)</span>
+<span id="cb9-83"><a href="#cb9-83" aria-hidden="true" tabindex="-1"></a>            eps_11 <span class="op">=</span> assemble(strain[<span class="dv">0</span>,<span class="dv">0</span>]<span class="op">*</span>dx)</span>
+<span id="cb9-84"><a href="#cb9-84" aria-hidden="true" tabindex="-1"></a>            sig_11 <span class="op">=</span> assemble(cauchy[<span class="dv">0</span>,<span class="dv">0</span>]<span class="op">*</span>dx)</span>
+<span id="cb9-85"><a href="#cb9-85" aria-hidden="true" tabindex="-1"></a>            results[b,i,:] <span class="op">=</span> (eps_11,sig_11)</span>
+<span id="cb9-86"><a href="#cb9-86" aria-hidden="true" tabindex="-1"></a>        <span class="cf">elif</span> behaviour<span class="op">==</span><span class="st">&quot;FCCMericCailletaudFiniteStrainSingleCrystalViscoPlasticity&quot;</span>:</span>
+<span id="cb9-87"><a href="#cb9-87" aria-hidden="true" tabindex="-1"></a>            Fp  <span class="op">=</span> problem.get_state_variable(<span class="st">&quot;PlasticPartOfTheDeformationGradient&quot;</span>, project_on<span class="op">=</span>(<span class="st">&quot;DG&quot;</span>, <span class="dv">0</span>), as_tensor<span class="op">=</span><span class="va">True</span>)</span>
+<span id="cb9-88"><a href="#cb9-88" aria-hidden="true" tabindex="-1"></a>            Fe  <span class="op">=</span> problem.get_state_variable(<span class="st">&quot;ShiftedElasticPartOfTheDeformationGradient&quot;</span>, project_on<span class="op">=</span>(<span class="st">&quot;DG&quot;</span>, <span class="dv">0</span>), as_tensor<span class="op">=</span><span class="va">True</span>)</span>
+<span id="cb9-89"><a href="#cb9-89" aria-hidden="true" tabindex="-1"></a>            F   <span class="op">=</span> problem.get_gradient(<span class="st">&quot;DeformationGradient&quot;</span>, project_on<span class="op">=</span>(<span class="st">&quot;DG&quot;</span>, <span class="dv">0</span>), as_tensor<span class="op">=</span><span class="va">True</span>)</span>
+<span id="cb9-90"><a href="#cb9-90" aria-hidden="true" tabindex="-1"></a>            PK1 <span class="op">=</span> problem.get_flux(<span class="st">&quot;FirstPiolaKirchhoffStress&quot;</span>, project_on<span class="op">=</span>(<span class="st">&quot;DG&quot;</span>, <span class="dv">0</span>), as_tensor<span class="op">=</span><span class="va">True</span>)</span>
+<span id="cb9-91"><a href="#cb9-91" aria-hidden="true" tabindex="-1"></a>            file_results.write(Fp, t)</span>
+<span id="cb9-92"><a href="#cb9-92" aria-hidden="true" tabindex="-1"></a>            file_results.write(Fe, t)</span>
+<span id="cb9-93"><a href="#cb9-93" aria-hidden="true" tabindex="-1"></a>            file_results.write(F, t)</span>
+<span id="cb9-94"><a href="#cb9-94" aria-hidden="true" tabindex="-1"></a>            file_results.write(PK1, t)</span>
+<span id="cb9-95"><a href="#cb9-95" aria-hidden="true" tabindex="-1"></a>            F_11   <span class="op">=</span> assemble(F[<span class="dv">0</span>,<span class="dv">0</span>]<span class="op">*</span>dx) <span class="op">-</span> <span class="dv">1</span></span>
+<span id="cb9-96"><a href="#cb9-96" aria-hidden="true" tabindex="-1"></a>            PK1_11 <span class="op">=</span> assemble(PK1[<span class="dv">0</span>,<span class="dv">0</span>]<span class="op">*</span>dx)</span>
+<span id="cb9-97"><a href="#cb9-97" aria-hidden="true" tabindex="-1"></a>            results[b,i,:] <span class="op">=</span> (F_11,PK1_11)</span>
+<span id="cb9-98"><a href="#cb9-98" aria-hidden="true" tabindex="-1"></a>        <span class="cf">for</span> s <span class="kw">in</span> <span class="bu">range</span>(<span class="dv">12</span>):</span>
+<span id="cb9-99"><a href="#cb9-99" aria-hidden="true" tabindex="-1"></a>            PlasticSlip <span class="op">=</span> problem.get_state_variable(<span class="st">&quot;PlasticSlip[</span><span class="sc">%s</span><span class="st">]&quot;</span><span class="op">%</span>s, project_on<span class="op">=</span>(<span class="st">&quot;DG&quot;</span>, <span class="dv">0</span>))</span>
+<span id="cb9-100"><a href="#cb9-100" aria-hidden="true" tabindex="-1"></a>            EquivalentViscoplasticSlip <span class="op">=</span> problem.get_state_variable(<span class="st">&quot;EquivalentViscoplasticSlip[</span><span class="sc">%s</span><span class="st">]&quot;</span><span class="op">%</span>s, project_on<span class="op">=</span>(<span class="st">&quot;DG&quot;</span>, <span class="dv">0</span>))</span>
+<span id="cb9-101"><a href="#cb9-101" aria-hidden="true" tabindex="-1"></a>            BackStrain <span class="op">=</span> problem.get_state_variable(<span class="st">&quot;BackStrain[</span><span class="sc">%s</span><span class="st">]&quot;</span><span class="op">%</span>s, project_on<span class="op">=</span>(<span class="st">&quot;DG&quot;</span>, <span class="dv">0</span>))</span>
+<span id="cb9-102"><a href="#cb9-102" aria-hidden="true" tabindex="-1"></a>            ResolvedShearStress <span class="op">=</span> problem.get_state_variable(<span class="st">&quot;ResolvedShearStress[</span><span class="sc">%s</span><span class="st">]&quot;</span><span class="op">%</span>s, project_on<span class="op">=</span>(<span class="st">&quot;DG&quot;</span>, <span class="dv">0</span>))</span>
+<span id="cb9-103"><a href="#cb9-103" aria-hidden="true" tabindex="-1"></a>            file_results.write(PlasticSlip, t)</span>
+<span id="cb9-104"><a href="#cb9-104" aria-hidden="true" tabindex="-1"></a>            file_results.write(EquivalentViscoplasticSlip, t)</span>
+<span id="cb9-105"><a href="#cb9-105" aria-hidden="true" tabindex="-1"></a>            file_results.write(BackStrain, t)</span>
+<span id="cb9-106"><a href="#cb9-106" aria-hidden="true" tabindex="-1"></a>            file_results.write(ResolvedShearStress, t)</span>
+<span id="cb9-107"><a href="#cb9-107" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb9-108"><a href="#cb9-108" aria-hidden="true" tabindex="-1"></a>        <span class="bu">print</span>(<span class="st">&quot;</span><span class="ch">\n</span><span class="st">&quot;</span>)</span></code></pre></div>
+<p>The stress-strain curves exhibit an elasto-viscoplastic behaviour
+with isotropic strain hardening. The ratio between the macroscopic yield
+stress and the critical resolved shear stress <span
+class="math inline">\(\tau_0\)</span> is close to the Taylor factor of
+FCC polycrystals (about 3).</p>
+<div class="sourceCode" id="cb10"><pre
+class="sourceCode python"><code class="sourceCode python"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a>xlabel <span class="op">=</span> <span class="vs">r&quot;$\bar{\varepsilon}_</span><span class="sc">{11}</span><span class="vs">$ or $\bar</span><span class="sc">{F}</span><span class="vs">_</span><span class="sc">{11}</span><span class="vs">-1$&quot;</span></span>
+<span id="cb10-2"><a href="#cb10-2" aria-hidden="true" tabindex="-1"></a>ylabel <span class="op">=</span> <span class="vs">r&quot;$\bar{\sigma}_</span><span class="sc">{11}</span><span class="vs">/\tau_0$ or $\bar</span><span class="sc">{P}</span><span class="vs">_</span><span class="sc">{11}</span><span class="vs">/\tau_0$&quot;</span></span>
+<span id="cb10-3"><a href="#cb10-3" aria-hidden="true" tabindex="-1"></a>plt.figure()</span>
+<span id="cb10-4"><a href="#cb10-4" aria-hidden="true" tabindex="-1"></a>plt.title(<span class="vs">r&quot;Polycrystal simple tension&quot;</span>)</span>
+<span id="cb10-5"><a href="#cb10-5" aria-hidden="true" tabindex="-1"></a>plt.plot(results[<span class="dv">0</span>,:, <span class="dv">0</span>], results[<span class="dv">0</span>,:, <span class="dv">1</span>]<span class="op">/</span>tau0, <span class="st">&quot;-o&quot;</span>, markevery<span class="op">=</span><span class="dv">3</span>, label<span class="op">=</span><span class="st">&quot;Small strains&quot;</span>)</span>
+<span id="cb10-6"><a href="#cb10-6" aria-hidden="true" tabindex="-1"></a>plt.plot(results[<span class="dv">1</span>,:, <span class="dv">0</span>], results[<span class="dv">1</span>,:, <span class="dv">1</span>]<span class="op">/</span>tau0, <span class="st">&quot;-s&quot;</span>, markevery<span class="op">=</span><span class="dv">3</span>, label<span class="op">=</span><span class="st">&quot;Finite strains&quot;</span>)</span>
+<span id="cb10-7"><a href="#cb10-7" aria-hidden="true" tabindex="-1"></a>plt.xlabel(xlabel)</span>
+<span id="cb10-8"><a href="#cb10-8" aria-hidden="true" tabindex="-1"></a>plt.ylabel(ylabel)</span>
+<span id="cb10-9"><a href="#cb10-9" aria-hidden="true" tabindex="-1"></a>plt.xlim([<span class="fl">0.</span>,<span class="fl">0.25</span>])</span>
+<span id="cb10-10"><a href="#cb10-10" aria-hidden="true" tabindex="-1"></a>plt.ylim([<span class="fl">0.</span>,<span class="fl">4.0</span>])</span>
+<span id="cb10-11"><a href="#cb10-11" aria-hidden="true" tabindex="-1"></a>plt.legend()</span>
+<span id="cb10-12"><a href="#cb10-12" aria-hidden="true" tabindex="-1"></a>plt.savefig(<span class="st">&quot;mgis_fenics_polycrystal.png&quot;</span>)</span>
+<span id="cb10-13"><a href="#cb10-13" aria-hidden="true" tabindex="-1"></a>plt.show()</span></code></pre></div>
+<figure>
+<img src="img/mgis_fenics_polycrystal.png" style="width:75.0%"
+alt="Macroscopic stress-strain curves of the polycrystal in simple tension, at small and finite strains" />
+<figcaption aria-hidden="true">Macroscopic stress-strain curves of the
+polycrystal in simple tension, at small and finite strains</figcaption>
+</figure>
+<h1 class="unnumbered" id="bibliography">References</h1>
+<div id="refs" class="references csl-bib-body hanging-indent"
+role="list">
+<div id="ref-meric_single_1991" class="csl-entry" role="listitem">
+Méric, L., P. Poubanne, and G. Cailletaud. 1991. <span>“Single Crystal
+Modeling for Structural Calculations: Part 1 - Model
+Presentation.”</span> <em>Journal of Engineering Materials and
+Technology</em> 113 (1): 162–70. <a
+href="https://doi.org/10.1115/1.2903374">https://doi.org/10.1115/1.2903374</a>.
+</div>
+</div>
+</body>
+</html>

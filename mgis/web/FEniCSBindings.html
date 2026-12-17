@@ -148,6 +148,7 @@
 		  <ul>
 		    <li><a href="release-notes-2.0.html">Version 2.0</a></li>
 		    <li><a href="release-notes-2.0.1.html">Version 2.0.1</a></li>
+		    <li><a href="release-notes-2.0.2.html">Version 2.0.2</a></li>
 		  </ul>
 		<li><a>Version 2.1.x</a>
 		  <ul>
@@ -160,6 +161,7 @@
 		    <li><a href="release-notes-2.2.html">Version 2.2</a></li>
 		    <li><a href="release-notes-2.2.1.html">Version 2.2.1</a></li>
    		    <li><a href="release-notes-2.2.2.html">Version 2.2.2</a></li>
+   		    <li><a href="release-notes-2.2.3.html">Version 2.2.3</a></li>
 		  </ul>
 		</li>
 		<li><a>Version 3.0.x</a>
@@ -190,8 +192,6 @@
 		<li><a href="profiling.html">Profiling</a></li>
 	      </ul>
 	    </li>
-	    <li><a href="faq.html">FAQ</a></li>
-	    <li><a href="about.html">About</a></li>
 	  </ul>
 	</li>
 	<li><a>Contributing</a>
@@ -405,9 +405,10 @@ class="sourceCode python"><code class="sourceCode python"><span id="cb2-1"><a hr
 <span id="cb2-27"><a href="#cb2-27" aria-hidden="true" tabindex="-1"></a>        nRes <span class="op">=</span> Res.norm(<span class="st">&quot;l2&quot;</span>)</span>
 <span id="cb2-28"><a href="#cb2-28" aria-hidden="true" tabindex="-1"></a>        <span class="bu">print</span>(<span class="st">&quot;    Residual:&quot;</span>, nRes)</span>
 <span id="cb2-29"><a href="#cb2-29" aria-hidden="true" tabindex="-1"></a>        niter <span class="op">+=</span> <span class="dv">1</span></span>
-<span id="cb2-30"><a href="#cb2-30" aria-hidden="true" tabindex="-1"></a>    <span class="co"># update for new increment</span></span>
-<span id="cb2-31"><a href="#cb2-31" aria-hidden="true" tabindex="-1"></a>    u.assign(u1)</span>
-<span id="cb2-32"><a href="#cb2-32" aria-hidden="true" tabindex="-1"></a>    mgis_bv.update(m)</span></code></pre></div>
+<span id="cb2-30"><a href="#cb2-30" aria-hidden="true" tabindex="-1"></a>    <span class="cf">assert</span> nRes<span class="op">/</span>nRes0 <span class="op">&lt;=</span> tol, <span class="st">&quot;Newton method did not converge within maximum number of iterations.&quot;</span></span>
+<span id="cb2-31"><a href="#cb2-31" aria-hidden="true" tabindex="-1"></a>    <span class="co"># update for new increment</span></span>
+<span id="cb2-32"><a href="#cb2-32" aria-hidden="true" tabindex="-1"></a>    u.assign(u1)</span>
+<span id="cb2-33"><a href="#cb2-33" aria-hidden="true" tabindex="-1"></a>    mgis_bv.update(m)</span></code></pre></div>
 <p><code>m</code> is an instance of the <code>MaterialDataManger</code>
 class. The key function here is <code>local_project</code> which
 computes the current estimate of the strain at the end of the time step

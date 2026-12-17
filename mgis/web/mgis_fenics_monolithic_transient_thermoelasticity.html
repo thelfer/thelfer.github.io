@@ -150,6 +150,7 @@
 		  <ul>
 		    <li><a href="release-notes-2.0.html">Version 2.0</a></li>
 		    <li><a href="release-notes-2.0.1.html">Version 2.0.1</a></li>
+		    <li><a href="release-notes-2.0.2.html">Version 2.0.2</a></li>
 		  </ul>
 		<li><a>Version 2.1.x</a>
 		  <ul>
@@ -162,6 +163,7 @@
 		    <li><a href="release-notes-2.2.html">Version 2.2</a></li>
 		    <li><a href="release-notes-2.2.1.html">Version 2.2.1</a></li>
    		    <li><a href="release-notes-2.2.2.html">Version 2.2.2</a></li>
+   		    <li><a href="release-notes-2.2.3.html">Version 2.2.3</a></li>
 		  </ul>
 		</li>
 		<li><a>Version 3.0.x</a>
@@ -192,8 +194,6 @@
 		<li><a href="profiling.html">Profiling</a></li>
 	      </ul>
 	    </li>
-	    <li><a href="faq.html">FAQ</a></li>
-	    <li><a href="about.html">About</a></li>
 	  </ul>
 	</li>
 	<li><a>Contributing</a>
@@ -239,16 +239,16 @@ href="https://gitlab.enpc.fr/navier-fenics/mgis-fenics-demos/raw/master/demos/tr
 </blockquote>
 <h1 id="constitutive-equations">Constitutive equations</h1>
 <p>The constitutive equations are derived from the following expression
-of the Gibbs free energy:</p>
+of the Helmholtz free energy:</p>
 <p><span class="math display">\[
 \begin{aligned}
-\rho\,\Phi{\left(\boldsymbol{\varepsilon}^{\mathrm{to}},T\right)}&amp;={{\displaystyle
+\rho\,\psi{\left(\boldsymbol{\varepsilon}^{\mathrm{to}},T\right)}&amp;={{\displaystyle
 \frac{\displaystyle \lambda}{\displaystyle
 2}}}\,{\left({\mathrm{tr}{\left(\boldsymbol{\varepsilon}^{\mathrm{to}}\right)}}-3\,\alpha\,{\left(T-T^{\mathrm{ref}}\right)}\right)}^2+
 \mu\,{\left(\boldsymbol{\varepsilon}^{\mathrm{to}}-\alpha\,{\left(T-T^{\mathrm{ref}}\right)}\,\mathbf{I}\right)}\,\colon\,{\left(\boldsymbol{\varepsilon}^{\mathrm{to}}-\alpha\,{\left(T-T^{\mathrm{ref}}\right)}\,\mathbf{I}\right)}\\
-&amp;+{{\displaystyle \frac{\displaystyle
+&amp;-{{\displaystyle \frac{\displaystyle
 \rho\,C_{\varepsilon}}{\displaystyle
-2\,T^{\mathrm{ref}}}}}\,{\left(T-T^{\mathrm{ref}}\right)}^2+s_{0}\,{\left(T-T^{\mathrm{ref}}\right)}
+2\,T^{\mathrm{ref}}}}}\,{\left(T-T^{\mathrm{ref}}\right)}^2
 \end{aligned}
 \]</span></p>
 <p>where:</p>
@@ -266,10 +266,10 @@ tensor <span class="math inline">\(\boldsymbol{\sigma}\)</span> and
 entropy per unit of mass <span class="math inline">\(s\)</span>:</p>
 <p><span id="eq:constitutive_equations"><span class="math display">\[
 \begin{aligned}
-\boldsymbol{\sigma}&amp;=\rho \dfrac{\partial \Phi}{\partial
+\boldsymbol{\sigma}&amp;=\rho \dfrac{\partial \psi}{\partial
 \boldsymbol{\varepsilon}^{\mathrm{to}}}=\lambda\,{\mathrm{tr}{\left(\boldsymbol{\varepsilon}^{\mathrm{to}}\right)}}\,\mathbf{I}+2\,\mu\,\boldsymbol{\varepsilon}^{\mathrm{to}}-\kappa\,{\left(T-T^{\mathrm{ref}}\right)}\,\mathbf{I}\\
-s&amp;={\displaystyle \frac{\displaystyle \partial \Phi}{\displaystyle
-\partial T}}={{\displaystyle \frac{\displaystyle
+s&amp;=-{\displaystyle \frac{\displaystyle \partial \psi}{\displaystyle
+\partial T}}\approx{{\displaystyle \frac{\displaystyle
 C_{\varepsilon}}{\displaystyle
 T^{\mathrm{ref}}}}}\,{\left(T-T^{\mathrm{ref}}\right)}+{{\displaystyle
 \frac{\displaystyle \kappa}{\displaystyle
@@ -277,7 +277,14 @@ T^{\mathrm{ref}}}}}\,{\left(T-T^{\mathrm{ref}}\right)}+{{\displaystyle
 \end{aligned}
 \qquad{(1)}\]</span></span></p>
 <p>where <span
-class="math inline">\(\kappa=\alpha\,{\left(3\,\lambda+2\,\mu\right)}\)</span>.</p>
+class="math inline">\(\kappa=\alpha\,{\left(3\,\lambda+2\,\mu\right)}\)</span>.
+In the expression of the entropy, the term <span
+class="math inline">\(-{{\displaystyle \frac{\displaystyle
+3\,\alpha\,\kappa}{\displaystyle
+\rho}}}\,{\left(T-T^{\mathrm{ref}}\right)}\)</span> of <span
+class="math inline">\(-{\displaystyle \frac{\displaystyle \partial
+\psi}{\displaystyle \partial T}}\)</span>, which is of second order in
+<span class="math inline">\(\alpha\)</span>, is neglected.</p>
 <p>The heat flux <span class="math inline">\(\mathbf{j}\)</span> is
 related to the temperature gradient <span class="math inline">\(\nabla\,
 T\)</span> by the linear Fourier law:</p>
@@ -368,7 +375,7 @@ class="math inline">\({\displaystyle \frac{\displaystyle \partial
 \boldsymbol{\sigma}}{\displaystyle \partial \Delta\,\nabla\,T}}\)</span>
 and <span class="math inline">\({\displaystyle \frac{\displaystyle
 \partial \mathbf{j}}{\displaystyle \partial
-\Delta\,\boldsymbol{\varepsilon}^{\mathrm{to}}}}\)</span>.</li>
+\Delta\,\boldsymbol{\varepsilon}^{\mathrm{to}}}}\)</span> [1].</li>
 <li>the derivative <span class="math inline">\({\displaystyle
 \frac{\displaystyle \partial s}{\displaystyle \partial
 \Delta\,\boldsymbol{\varepsilon}^{\mathrm{to}}}}\)</span> of the entropy
@@ -378,9 +385,15 @@ s}{\displaystyle \partial \Delta\,T}}\)</span> of the entropy with
 respect to the temperature are also required.</li>
 </ul>
 <p>The required tangent operator blocks are therefore explicitly
-requested:</p>
+requested. Since those blocks are computed in the
+<code>@Integrator</code> code block (see below), the
+<code>@ProvidesTangentOperator</code> keyword states that the behaviour
+computes the tangent operator. Without it, every integration requesting
+a tangent operator fails with the message “tangent operator is not
+implemented”:</p>
 <div class="sourceCode" id="cb6"><pre
-class="sourceCode cxx"><code class="sourceCode cpp"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="er">@</span>TangentOperatorBlocks<span class="op">{</span>∂σ∕∂Δεᵗᵒ<span class="op">,</span> ∂σ∕∂ΔT<span class="op">,</span> ∂s∕∂ΔT<span class="op">,</span> ∂s∕∂Δεᵗᵒ<span class="op">,</span> ∂j∕∂Δ∇T<span class="op">};</span></span></code></pre></div>
+class="sourceCode cxx"><code class="sourceCode cpp"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="er">@</span>ProvidesTangentOperator<span class="op">;</span></span>
+<span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a><span class="er">@</span>TangentOperatorBlocks<span class="op">{</span>∂σ∕∂Δεᵗᵒ<span class="op">,</span> ∂σ∕∂ΔT<span class="op">,</span> ∂s∕∂ΔT<span class="op">,</span> ∂s∕∂Δεᵗᵒ<span class="op">,</span> ∂j∕∂Δ∇T<span class="op">};</span></span></code></pre></div>
 <h2 id="declaration-of-the-reference-temperature">Declaration of the
 reference temperature</h2>
 <p>The reference temperature is declared using the
@@ -399,7 +412,7 @@ class="sourceCode cxx"><code class="sourceCode cpp"><span id="cb8-1"><a href="#c
 <span id="cb8-4"><a href="#cb8-4" aria-hidden="true" tabindex="-1"></a>ν<span class="op">.</span>setGlossaryName<span class="op">(</span><span class="st">&quot;PoissonRatio&quot;</span><span class="op">);</span></span>
 <span id="cb8-5"><a href="#cb8-5" aria-hidden="true" tabindex="-1"></a><span class="er">@</span>Parameter massdensity ρ <span class="op">=</span> <span class="fl">2700.</span><span class="op">;</span></span>
 <span id="cb8-6"><a href="#cb8-6" aria-hidden="true" tabindex="-1"></a>ρ<span class="op">.</span>setGlossaryName<span class="op">(</span><span class="st">&quot;MassDensity&quot;</span><span class="op">);</span></span>
-<span id="cb8-7"><a href="#cb8-7" aria-hidden="true" tabindex="-1"></a><span class="er">@</span>Parameter thermalconductivity α <span class="op">=</span> <span class="fl">2.31e-5</span> <span class="op">;</span></span>
+<span id="cb8-7"><a href="#cb8-7" aria-hidden="true" tabindex="-1"></a><span class="er">@</span>Parameter thermalexpansion α <span class="op">=</span> <span class="fl">2.31e-5</span> <span class="op">;</span></span>
 <span id="cb8-8"><a href="#cb8-8" aria-hidden="true" tabindex="-1"></a>α<span class="op">.</span>setGlossaryName<span class="op">(</span><span class="st">&quot;ThermalExpansion&quot;</span><span class="op">);</span></span>
 <span id="cb8-9"><a href="#cb8-9" aria-hidden="true" tabindex="-1"></a><span class="er">@</span>Parameter real Cₑ <span class="op">=</span> <span class="fl">910e-6</span><span class="op">;</span></span>
 <span id="cb8-10"><a href="#cb8-10" aria-hidden="true" tabindex="-1"></a>Cₑ<span class="op">.</span>setEntryName<span class="op">(</span><span class="st">&quot;SpecificHeatAtConstantStrainPerUnitOfMass&quot;</span><span class="op">);</span></span>
@@ -438,7 +451,7 @@ class="sourceCode cxx"><code class="sourceCode cpp"><span id="cb13-1"><a href="#
 <span id="cb13-2"><a href="#cb13-2" aria-hidden="true" tabindex="-1"></a>    ∂σ∕∂Δεᵗᵒ <span class="op">=</span> λ ⋅ <span class="op">(</span>I₂ ⊗ I₂<span class="op">)</span> <span class="op">+</span> <span class="dv">2</span> ⋅ μ ⋅ I₄<span class="op">;</span></span>
 <span id="cb13-3"><a href="#cb13-3" aria-hidden="true" tabindex="-1"></a>    ∂σ∕∂ΔT <span class="op">=</span> <span class="op">-</span>κ ⋅ I₂<span class="op">;</span></span>
 <span id="cb13-4"><a href="#cb13-4" aria-hidden="true" tabindex="-1"></a>    ∂s∕∂ΔT <span class="op">=</span> Cₑ <span class="op">/</span> Tʳᵉᶠ<span class="op">;</span></span>
-<span id="cb13-5"><a href="#cb13-5" aria-hidden="true" tabindex="-1"></a>    ∂s∕∂Δεᵗᵒ <span class="op">=</span> κ ⋅ Cₑ <span class="op">/</span> Tʳᵉᶠ ⋅ I₂<span class="op">;</span></span>
+<span id="cb13-5"><a href="#cb13-5" aria-hidden="true" tabindex="-1"></a>    ∂s∕∂Δεᵗᵒ <span class="op">=</span> <span class="op">(</span>κ <span class="op">/</span> ρ<span class="op">)</span> ⋅ I₂<span class="op">;</span></span>
 <span id="cb13-6"><a href="#cb13-6" aria-hidden="true" tabindex="-1"></a>    ∂j∕∂Δ∇T <span class="op">=</span> <span class="op">-</span>k ⋅ tmatrix<span class="op">&lt;</span>N<span class="op">,</span> N<span class="op">,</span> real<span class="op">&gt;::</span>Id<span class="op">();</span></span>
 <span id="cb13-7"><a href="#cb13-7" aria-hidden="true" tabindex="-1"></a>  <span class="op">}</span></span></code></pre></div>
 <p>A final curly bracket then ends the <code>@Integrator</code> code

@@ -147,6 +147,7 @@
 		  <ul>
 		    <li><a href="release-notes-2.0.html">Version 2.0</a></li>
 		    <li><a href="release-notes-2.0.1.html">Version 2.0.1</a></li>
+		    <li><a href="release-notes-2.0.2.html">Version 2.0.2</a></li>
 		  </ul>
 		<li><a>Version 2.1.x</a>
 		  <ul>
@@ -159,6 +160,7 @@
 		    <li><a href="release-notes-2.2.html">Version 2.2</a></li>
 		    <li><a href="release-notes-2.2.1.html">Version 2.2.1</a></li>
    		    <li><a href="release-notes-2.2.2.html">Version 2.2.2</a></li>
+   		    <li><a href="release-notes-2.2.3.html">Version 2.2.3</a></li>
 		  </ul>
 		</li>
 		<li><a>Version 3.0.x</a>
@@ -189,8 +191,6 @@
 		<li><a href="profiling.html">Profiling</a></li>
 	      </ul>
 	    </li>
-	    <li><a href="faq.html">FAQ</a></li>
-	    <li><a href="about.html">About</a></li>
 	  </ul>
 	</li>
 	<li><a>Contributing</a>
@@ -366,8 +366,8 @@ class="sourceCode cpp"><code class="sourceCode cpp"><span id="cb4-1"><a href="#c
 <p>In the following code blocks, <code>j</code> will be the heat flux at
 the end of the time step.</p>
 <h2 id="tangent-operator-blocks">Tangent operator blocks</h2>
-<p>By default, the derivatives of the gradients with respect to the
-fluxes are declared. Thus the variable <code>∂j∕∂Δ∇T</code> is
+<p>By default, the derivatives of the fluxes with respect to the
+gradients are declared. Thus the variable <code>∂j∕∂Δ∇T</code> is
 automatically declared.</p>
 <p>However, as discussed in the next section, the consistent
 linearisation of the thermal equilibrium requires to return the derivate
@@ -503,9 +503,18 @@ other (<code>dolfin.Constant</code>, <code>float</code> or
 <p>In the <code>FEniCS</code> interface, we instantiate the main
 mechanical unknown, here the temperature field <code>T</code> which has
 to be named <code>"Temperature"</code> in order to match
-<code>MFront</code>’s predefined name. Using another name than this will
-later result in an error saying:</p>
-<pre><code>ValueError: &#39;Temperature&#39; could not be associated with a registered gradient or a known state variable.</code></pre>
+<code>MFront</code>’s predefined name. Using another name than this does
+not result in an error: the external state variable
+<code>"Temperature"</code> is then automatically registered as the
+constant value <span class="math inline">\(293.15 \text{ K}\)</span>,
+and the following message is printed:</p>
+<pre><code>Automatic registration of &#39;Temperature&#39; as a Constant value = 293.15.</code></pre>
+<p>The behaviour is then evaluated at <span class="math inline">\(293.15
+\text{ K}\)</span> at every point and the tangent block with respect to
+the temperature vanishes, so that another problem is solved. A
+temperature field with another name must therefore be registered
+explicitly, using
+<code>problem.register_external_state_variable("Temperature", T)</code>.</p>
 <p>Finally, we need to associate to <code>MFront</code> gradient object
 the corresponding UFL expression as a function of the unknown field
 <code>T</code>. To do so, we use the <code>register_gradient</code>

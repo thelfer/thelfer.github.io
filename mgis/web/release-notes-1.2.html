@@ -149,6 +149,7 @@
 		  <ul>
 		    <li><a href="release-notes-2.0.html">Version 2.0</a></li>
 		    <li><a href="release-notes-2.0.1.html">Version 2.0.1</a></li>
+		    <li><a href="release-notes-2.0.2.html">Version 2.0.2</a></li>
 		  </ul>
 		<li><a>Version 2.1.x</a>
 		  <ul>
@@ -161,6 +162,7 @@
 		    <li><a href="release-notes-2.2.html">Version 2.2</a></li>
 		    <li><a href="release-notes-2.2.1.html">Version 2.2.1</a></li>
    		    <li><a href="release-notes-2.2.2.html">Version 2.2.2</a></li>
+   		    <li><a href="release-notes-2.2.3.html">Version 2.2.3</a></li>
 		  </ul>
 		</li>
 		<li><a>Version 3.0.x</a>
@@ -191,8 +193,6 @@
 		<li><a href="profiling.html">Profiling</a></li>
 	      </ul>
 	    </li>
-	    <li><a href="faq.html">FAQ</a></li>
-	    <li><a href="about.html">About</a></li>
 	  </ul>
 	</li>
 	<li><a>Contributing</a>
@@ -316,13 +316,14 @@ place transformations is allowed, i.e. those pointers can be equal.</p>
 to the material frame as last argument. If required, i.e. for
 thermodynamic forces and tangent operator blocks, this matrix is
 transposed internally to have the inverse transformation.</p>
-<p>The rotation matrix is given as a <span
+<p>The rotation matrix is the matrix of the <code>@RotationMatrix</code>
+keyword of <code>MTest</code>, whose columns are the material axes
+expressed in the global frame. It is given as a <span
 class="math inline">\(3\times3\)</span> matrix, packed in an <span
 class="math inline">\(9\)</span> continuous array in <code>C</code>-like
-column-major storage. The rows of this matrix are the material axes
-expressed in the global frame, so the array contains the first
-components of the three material axes, then their second components,
-then their third components.</p>
+row-major storage, so the array contains the first components of the
+three material axes, then their second components, then their third
+components.</p>
 <p>No checks are made to ensure that the columns of the matrix makes and
 orthonormal basis of <span
 class="math inline">\(\mathcal{R}^{3}\)</span>. In <span

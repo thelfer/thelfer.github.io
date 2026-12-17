@@ -149,6 +149,7 @@
 		  <ul>
 		    <li><a href="release-notes-2.0.html">Version 2.0</a></li>
 		    <li><a href="release-notes-2.0.1.html">Version 2.0.1</a></li>
+		    <li><a href="release-notes-2.0.2.html">Version 2.0.2</a></li>
 		  </ul>
 		<li><a>Version 2.1.x</a>
 		  <ul>
@@ -161,6 +162,7 @@
 		    <li><a href="release-notes-2.2.html">Version 2.2</a></li>
 		    <li><a href="release-notes-2.2.1.html">Version 2.2.1</a></li>
    		    <li><a href="release-notes-2.2.2.html">Version 2.2.2</a></li>
+   		    <li><a href="release-notes-2.2.3.html">Version 2.2.3</a></li>
 		  </ul>
 		</li>
 		<li><a>Version 3.0.x</a>
@@ -191,8 +193,6 @@
 		<li><a href="profiling.html">Profiling</a></li>
 	      </ul>
 	    </li>
-	    <li><a href="faq.html">FAQ</a></li>
-	    <li><a href="about.html">About</a></li>
 	  </ul>
 	</li>
 	<li><a>Contributing</a>
@@ -250,9 +250,11 @@ functions</a></li>
 id="toc-support-for-quantities">Support for quantities</a></li>
 <li><a href="#tensorial-functions"
 id="toc-tensorial-functions">Tensorial functions</a></li>
-<li><a href="#the-coalescedmemoryaccesstensorview-class"
-id="toc-the-coalescedmemoryaccesstensorview-class">The
-<code>CoalescedMemoryAccessTensorView</code> class</a></li>
+<li><a
+href="#the-scatteredmemoryaccesstensorview-and-stridedmemoryaccesstensorview-classes"
+id="toc-the-scatteredmemoryaccesstensorview-and-stridedmemoryaccesstensorview-classes">The
+<code>ScatteredMemoryAccessTensorView</code> and
+<code>StridedMemoryAccessTensorView</code> classes</a></li>
 </ul></li>
 </ul></li>
 <li><a href="#bibliography" id="toc-bibliography">References</a></li>
@@ -276,12 +278,16 @@ class="sourceCode cxx"><code class="sourceCode cpp"><span id="cb1-1"><a href="#c
 material frame, <code>R</code> is the rotation matrix from the global
 frame to the material frame, i.e. the matrix whose columns are the
 material axes expressed in the global frame (a function returning a
-different rotation matrix for each element can also be used).
-<code>R</code> is thus the transpose of the rotation matrix described in
-the page about <a href="orthotropic-behaviours.html">orthotropic
-behaviours</a>, whose rows are the material axes: stored row by row,
-<code>R</code> has the same 9 components as this matrix stored in
-column-major format.</p>
+different rotation matrix for each element can also be used). This is
+the matrix of the <code>@RotationMatrix</code> keyword of
+<code>MTest</code> and of the rotation functions described in the page
+about <a href="orthotropic-behaviours.html">orthotropic behaviours</a>:
+<code>rotate(R)</code> computes <span
+class="math inline">\(R^{T}\,.\,t\,.\,R\)</span>, i.e. the components of
+<code>t</code> in the material frame, and
+<code>rotate_backwards(R)</code> computes <span
+class="math inline">\(R\,.\,t\,.\,R^{T}\)</span>, i.e. the components of
+<code>t</code> in the global frame.</p>
 <p>This evaluator, named <code>sig_ev</code>, only describes the
 operations to be performed to calculate the Cauchy stress and does not
 make any calculation at this stage. <code>as_tensor&lt;3&gt;</code>,
@@ -313,7 +319,12 @@ the global frame.</p>
 provides algorithms, such as the <code>assign</code> algorithm which
 allows to assign the values of an evaluator to a function. Let
 <code>sig</code> be a function, the following code assigns the values
-calculated by <code>sig_ev</code></p>
+calculated by <code>sig_ev</code> to <code>sig</code>:</p>
+<div class="sourceCode" id="cb2"><pre
+class="sourceCode cxx"><code class="sourceCode cpp"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="at">const</span> <span class="kw">auto</span> ok <span class="op">=</span> assign<span class="op">(</span>ctx<span class="op">,</span> sig <span class="op">|</span> as_stensor<span class="op">&lt;</span><span class="dv">3</span><span class="op">&gt;,</span> sig_ev<span class="op">);</span></span></code></pre></div>
+<p>where <code>ctx</code> is an execution context, i.e. an object of the
+<code>Context</code> class, which collects the error messages (see <a
+href="error_handling.html">this page</a>).</p>
 <p>Those concepts now being defined, <code>MGIS/Function</code> can now
 be defined as set of algorithms, evaluators and modifiers used to
 operate and calculate values on functions. <code>MGIS/Function</code>
@@ -352,62 +363,108 @@ defined <code>MGIS/Function</code></h2>
 possible, spaces in <code>mgis</code> are defined using a set of
 <code>C++</code> concepts: <code>SpaceConcept</code>,
 <code>ElementSpaceConcept</code>, <code>QuadratureSpaceConcept</code>,
-<code>FunctionalSpace</code>, <code>LinearElementSpaceConcept</code> and
+<code>FunctionalSpaceConcept</code>,
+<code>LinearElementSpaceConcept</code> and
 <code>LinearQuadratureSpaceConcept</code>.</p>
-<p>Let <code>SpaceType</code> be a type.</p>
+<p>The types and the indexing properties of a space are not read from
+the space itself but from a specialisation of the
+<code>mgis::function::SpaceTraits</code> class template. The other
+requirements are free functions taking the space as first argument. For
+instance, the <code>BasicLinearSpace</code> class
+(<code>MGIS/Function/BasicLinearSpace.hxx</code>) defines:</p>
+<div class="sourceCode" id="cb3"><pre
+class="sourceCode cxx"><code class="sourceCode cpp"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="kw">template</span> <span class="op">&lt;&gt;</span></span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a><span class="kw">struct</span> SpaceTraits<span class="op">&lt;</span>BasicLinearSpace<span class="op">&gt;</span> <span class="op">{</span></span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a>  <span class="at">static</span> <span class="kw">constexpr</span> <span class="dt">bool</span> linear_element_indexing <span class="op">=</span> <span class="kw">true</span><span class="op">;</span></span>
+<span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a>  <span class="kw">using</span> <span class="dt">size_type</span> <span class="op">=</span> mgis<span class="op">::</span><span class="dt">size_type</span><span class="op">;</span></span>
+<span id="cb3-5"><a href="#cb3-5" aria-hidden="true" tabindex="-1"></a>  <span class="kw">using</span> <span class="dt">element_index_type</span> <span class="op">=</span> mgis<span class="op">::</span><span class="dt">size_type</span><span class="op">;</span></span>
+<span id="cb3-6"><a href="#cb3-6" aria-hidden="true" tabindex="-1"></a><span class="op">};</span></span>
+<span id="cb3-7"><a href="#cb3-7" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb3-8"><a href="#cb3-8" aria-hidden="true" tabindex="-1"></a><span class="kw">constexpr</span> <span class="dt">size_type</span> getSpaceSize<span class="op">(</span><span class="at">const</span> BasicLinearSpace<span class="op">&amp;)</span> <span class="kw">noexcept</span><span class="op">;</span></span>
+<span id="cb3-9"><a href="#cb3-9" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb3-10"><a href="#cb3-10" aria-hidden="true" tabindex="-1"></a><span class="kw">constexpr</span> <span class="dt">bool</span> areEquivalent<span class="op">(</span><span class="at">const</span> BasicLinearSpace<span class="op">&amp;,</span></span>
+<span id="cb3-11"><a href="#cb3-11" aria-hidden="true" tabindex="-1"></a>                             <span class="at">const</span> BasicLinearSpace<span class="op">&amp;)</span> <span class="kw">noexcept</span><span class="op">;</span></span></code></pre></div>
+<p>The <code>BasicLinearQuadratureSpace</code> class
+(<code>MGIS/Function/BasicLinearQuadratureSpace.hxx</code>) is an
+example of a linear quadrature space.</p>
+<p>Let <code>SpaceType</code> be a type, <code>s</code> and
+<code>s2</code> two spaces of this type, <code>c</code> a cell index and
+<code>q</code> a quadrature point index.</p>
 <ul>
 <li><code>SpaceType</code> satisfies the <code>SpaceConcept</code>
 concept if:
 <ul>
-<li>it exposes an integral type named <code>size_type</code> and a
-<code>size</code> method (returning a <code>size_type</code>). This
-method shall return the total number of elements in the discretization
-space.</li>
+<li>it is move constructible,</li>
+<li><code>SpaceTraits&lt;SpaceType&gt;</code> exposes an integral type
+named <code>size_type</code>,</li>
+<li><code>getSpaceSize(s)</code> returns a <code>size_type</code>. This
+function shall return the total number of elements in the discretization
+space,</li>
+<li><code>areEquivalent(s, s2)</code> returns a boolean stating if the
+two spaces are equivalent.</li>
 </ul></li>
 <li><code>SpaceType</code> satisfies the
 <code>ElementSpaceConcept</code> concept if:
 <ul>
-<li>it exposes an <code>element_index_type</code> type.</li>
+<li>it satisfies the <code>SpaceConcept</code>,</li>
+<li><code>SpaceTraits&lt;SpaceType&gt;</code> exposes an
+<code>element_index_type</code> type.</li>
 </ul></li>
 <li><code>SpaceType</code> satisfies the
 <code>LinearElementSpaceConcept</code> concept if:
 <ul>
 <li>it satisfies the <code>ElementSpaceConcept</code>,</li>
-<li>it exposes a boolean value named
+<li><code>SpaceTraits&lt;SpaceType&gt;</code> exposes a
+<code>static constexpr</code> boolean data member named
 <code>linear_element_indexing</code> which must be
 <code>true</code>,</li>
-<li>elements of the space are indexed by integers ranging from from 0 to
-<code>size()-1</code>. The <code>element_index_type</code> must be
-identical to <code>size_type</code>.</li>
+<li>elements of the space are indexed by integers ranging from 0 to
+<code>getSpaceSize(s)-1</code>. The <code>element_index_type</code> must
+be identical to <code>size_type</code>.</li>
 </ul></li>
 <li><code>SpaceType</code> satisfies the
 <code>QuadratureSpaceConcept</code> concept if:
 <ul>
 <li>it satisfies the <code>SpaceConcept</code>,</li>
-<li>it exposes a method named <code>getNumberOfCells</code> which
-returns a <code>size_type</code>,</li>
-<li>it exposes an <code>cell_index_type</code> type,</li>
-<li>it exposes an <code>quadrature_point_index_type</code> type. In
+<li><code>SpaceTraits&lt;SpaceType&gt;</code> exposes a
+<code>cell_index_type</code> type,</li>
+<li><code>SpaceTraits&lt;SpaceType&gt;</code> exposes a
+<code>quadrature_point_index_type</code> type. In
 <code>MGIS/Function</code>, this type must be an integer type,</li>
-<li>it exposes a method named <code>getNumberOfQuadraturePoints</code>
-which returns the number of quadrature points of a given cell.</li>
+<li><code>getNumberOfCells(s)</code> returns the number of cells as a
+<code>size_type</code>,</li>
+<li><code>getNumberOfQuadraturePoints(s, c)</code> returns the number of
+quadrature points of the cell <code>c</code> as a
+<code>quadrature_point_index_type</code>.</li>
 </ul></li>
 <li><code>SpaceType</code> satisfies the
 <code>LinearQuadratureSpaceConcept</code> concept if:
 <ul>
 <li>it satisfies the <code>QuadratureSpaceConcept</code>,</li>
-<li>it exposes a boolean value named <code>cell_element_indexing</code>
-which must be <code>true</code>,</li>
-<li>cells of the space are indexed by integers ranging from from 0 to
-<code>getNumberOfCells()-1</code>. The <code>cell_index_type</code> must
-be identical to <code>size_type</code>,</li>
-<li>it exposes a method <code>getQuadraturePointOffset</code> which must
-be a bijection between all valid cell and quadrature points indices and
-the range <code>[0:size()-1]</code>.</li>
+<li><code>SpaceTraits&lt;SpaceType&gt;</code> exposes a
+<code>static constexpr</code> boolean data member named
+<code>linear_cell_indexing</code> which must be <code>true</code>,</li>
+<li>cells of the space are indexed by integers ranging from 0 to
+<code>getNumberOfCells(s)-1</code>. The <code>cell_index_type</code>
+must be an integer type,</li>
+<li><code>getQuadraturePointOffset(s, c, q)</code> returns a
+<code>size_type</code> and must be a bijection between all valid cell
+and quadrature points indices and the range
+<code>[0:getSpaceSize(s)-1]</code>.</li>
 </ul></li>
 </ul>
 <p>A functional space is either an element space and/or a quadrature
 space.</p>
+<blockquote>
+<p><strong>Note</strong></p>
+<p>The algorithms provided by <code>MGIS/Function</code>
+(<code>assign</code> and <code>scalar_reduce</code>) require a space
+satisfying the <code>LinearElementSpaceConcept</code> concept.
+Functions, evaluators and modifiers can be defined on a linear
+quadrature space which is not an element space, but the loops over its
+cells and their quadrature points must then be written by the
+solver.</p>
+</blockquote>
 <h1 id="functions">Functions</h1>
 <h2 id="c-concepts-defined-mgisfunction-1"><code>C++</code> Concepts
 defined <code>MGIS/Function</code></h2>
@@ -519,6 +576,19 @@ be given at runtime.</li>
 <code>FunctionEvaluator</code> concept (See Section 1 and <a
 href="evaluators.html">this page</a> for details).</p>
 <h2 id="views">Views</h2>
+<p>The views described in this section, and the modifiers of the same
+name applied to evaluators, map the values returned by the underlying
+function or evaluator. The address of these values is obtained by the
+free function <code>getDataPointer</code>, which is provided for objects
+having a <code>data</code> method (such as <code>std::span</code>,
+<code>std::array</code> or the tensorial objects of
+<code>TFEL/Math</code>) and for scalar values (<code>real</code>,
+<code>real&amp;</code> or <code>const real&amp;</code>). Hence, a
+function returning a scalar, such as
+<code>Function&lt;Space, 1&gt;</code>, or a scalar evaluator, such as
+the von Mises stress, can be viewed as a quantity or as a scalar.
+<code>getDataPointer</code> can be overloaded to support other result
+types.</p>
 <h3 id="fixed-size-array-functions">Fixed-size Array functions</h3>
 <p>The <code>view</code> function has a template overload taking the a
 size as argument. This overload transforms a general function into a
@@ -551,29 +621,67 @@ details).</p>
 <p>~~<del>{.c++} // make a view of the function return a symmetric
 tensor in 2D whose values are stress auto s = f | as_stensor&lt;2u,
 stress&gt;;</del>~~</p>
-<h3 id="the-coalescedmemoryaccesstensorview-class">The
-<code>CoalescedMemoryAccessTensorView</code> class</h3>
-<p>Coalescent memory access refers to an access pattern where each
-components of a function is accessed through its dedicated memory
-location (see the non-interleaved storage pattern described
-previously).</p>
-<p>The <code>CoalescedMemoryAccessTensorView</code> class allows to make
+<h3
+id="the-scatteredmemoryaccesstensorview-and-stridedmemoryaccesstensorview-classes">The
+<code>ScatteredMemoryAccessTensorView</code> and
+<code>StridedMemoryAccessTensorView</code> classes</h3>
+<p>Those classes are tensorial function views whose components are not
+interleaved (see the non-interleaved storage pattern described
+previously). They are named after the way they access the memory:</p>
+<ul>
+<li>scattered memory access refers to an access pattern where each
+component of a function is accessed through its own memory
+location,</li>
+<li>strided memory access refers to an access pattern where the
+components of a function are accessed through the memory location of the
+first one and the stride between two successive components.</li>
+</ul>
+<p>The <code>ScatteredMemoryAccessTensorView</code> class allows to make
 a tensorial function view from scalar function view on each components,
 as follows:</p>
-<div class="sourceCode" id="cb7"><pre
-class="sourceCode cxx"><code class="sourceCode cpp"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a>real values<span class="op">[</span><span class="dv">8</span><span class="op">]</span> <span class="op">=</span> <span class="op">{</span><span class="dv">1</span><span class="op">,</span> <span class="dv">10</span><span class="op">,</span>  <span class="co">// components XX</span></span>
-<span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a>                  <span class="dv">2</span><span class="op">,</span> <span class="dv">20</span><span class="op">,</span>  <span class="co">// components YY</span></span>
-<span id="cb7-3"><a href="#cb7-3" aria-hidden="true" tabindex="-1"></a>                  <span class="dv">3</span><span class="op">,</span> <span class="dv">30</span><span class="op">,</span>  <span class="co">// components ZZ</span></span>
-<span id="cb7-4"><a href="#cb7-4" aria-hidden="true" tabindex="-1"></a>                  <span class="dv">4</span><span class="op">,</span> <span class="dv">40</span><span class="op">};</span> <span class="co">// components XY</span></span>
-<span id="cb7-5"><a href="#cb7-5" aria-hidden="true" tabindex="-1"></a><span class="at">const</span> <span class="kw">auto</span> ne <span class="op">=</span> <span class="dt">size_type</span> <span class="op">{</span> <span class="dv">2</span> <span class="op">};</span></span>
-<span id="cb7-6"><a href="#cb7-6" aria-hidden="true" tabindex="-1"></a><span class="kw">auto</span> space <span class="op">=</span> BasicLinearSpace<span class="op">{</span>ne<span class="op">};</span></span>
-<span id="cb7-7"><a href="#cb7-7" aria-hidden="true" tabindex="-1"></a><span class="kw">auto</span> c_xx <span class="op">=</span> ScalarFunctionView<span class="op">{</span>space<span class="op">,</span> <span class="bu">std::</span>span<span class="op">{</span>values<span class="op">,</span> ne<span class="op">}};</span></span>
-<span id="cb7-8"><a href="#cb7-8" aria-hidden="true" tabindex="-1"></a><span class="kw">auto</span> c_yy <span class="op">=</span> ScalarFunctionView<span class="op">{</span>space<span class="op">,</span> <span class="bu">std::</span>span<span class="op">{</span>values <span class="op">+</span> ne<span class="op">,</span> ne<span class="op">}};</span></span>
-<span id="cb7-9"><a href="#cb7-9" aria-hidden="true" tabindex="-1"></a><span class="kw">auto</span> c_zz <span class="op">=</span> ScalarFunctionView<span class="op">{</span>space<span class="op">,</span> <span class="bu">std::</span>span<span class="op">{</span>values <span class="op">+</span> <span class="dv">2</span> <span class="op">*</span> ne<span class="op">,</span> ne<span class="op">}};</span></span>
-<span id="cb7-10"><a href="#cb7-10" aria-hidden="true" tabindex="-1"></a><span class="kw">auto</span> c_xy <span class="op">=</span> ScalarFunctionView<span class="op">{</span>space<span class="op">,</span> <span class="bu">std::</span>span<span class="op">{</span>values <span class="op">+</span> <span class="dv">3</span> <span class="op">*</span> ne<span class="op">,</span> ne<span class="op">}};</span></span>
-<span id="cb7-11"><a href="#cb7-11" aria-hidden="true" tabindex="-1"></a><span class="kw">auto</span> f <span class="op">=</span> CoalescedMemoryAccessTensorView<span class="op">&lt;</span>BasicLinearSpace<span class="op">,</span></span>
-<span id="cb7-12"><a href="#cb7-12" aria-hidden="true" tabindex="-1"></a>                                         tfel<span class="op">::</span>math<span class="op">::</span>stensor<span class="op">&lt;</span><span class="dv">2</span><span class="op">,</span> real<span class="op">&gt;&gt;{</span></span>
-<span id="cb7-13"><a href="#cb7-13" aria-hidden="true" tabindex="-1"></a>            <span class="bu">std::</span>array<span class="op">{</span>c_xx<span class="op">,</span> c_yy<span class="op">,</span> c_zz<span class="op">,</span> c_xy<span class="op">}};</span></span></code></pre></div>
+<div class="sourceCode" id="cb9"><pre
+class="sourceCode cxx"><code class="sourceCode cpp"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a>real values<span class="op">[</span><span class="dv">8</span><span class="op">]</span> <span class="op">=</span> <span class="op">{</span><span class="dv">1</span><span class="op">,</span> <span class="dv">10</span><span class="op">,</span>  <span class="co">// components XX</span></span>
+<span id="cb9-2"><a href="#cb9-2" aria-hidden="true" tabindex="-1"></a>                  <span class="dv">2</span><span class="op">,</span> <span class="dv">20</span><span class="op">,</span>  <span class="co">// components YY</span></span>
+<span id="cb9-3"><a href="#cb9-3" aria-hidden="true" tabindex="-1"></a>                  <span class="dv">3</span><span class="op">,</span> <span class="dv">30</span><span class="op">,</span>  <span class="co">// components ZZ</span></span>
+<span id="cb9-4"><a href="#cb9-4" aria-hidden="true" tabindex="-1"></a>                  <span class="dv">4</span><span class="op">,</span> <span class="dv">40</span><span class="op">};</span> <span class="co">// components XY</span></span>
+<span id="cb9-5"><a href="#cb9-5" aria-hidden="true" tabindex="-1"></a><span class="at">const</span> <span class="kw">auto</span> ne <span class="op">=</span> <span class="dt">size_type</span> <span class="op">{</span> <span class="dv">2</span> <span class="op">};</span></span>
+<span id="cb9-6"><a href="#cb9-6" aria-hidden="true" tabindex="-1"></a><span class="kw">auto</span> space <span class="op">=</span> BasicLinearSpace<span class="op">{</span>ne<span class="op">};</span></span>
+<span id="cb9-7"><a href="#cb9-7" aria-hidden="true" tabindex="-1"></a><span class="kw">using</span> ScalarFunctionView <span class="op">=</span></span>
+<span id="cb9-8"><a href="#cb9-8" aria-hidden="true" tabindex="-1"></a>    FunctionView<span class="op">&lt;</span>BasicLinearSpace<span class="op">,</span></span>
+<span id="cb9-9"><a href="#cb9-9" aria-hidden="true" tabindex="-1"></a>                 FunctionDataLayoutDescription<span class="op">{.</span>data_size <span class="op">=</span> <span class="dv">1</span><span class="op">,</span> <span class="op">.</span>data_stride <span class="op">=</span> <span class="dv">1</span><span class="op">}&gt;;</span></span>
+<span id="cb9-10"><a href="#cb9-10" aria-hidden="true" tabindex="-1"></a><span class="kw">auto</span> c_xx <span class="op">=</span> ScalarFunctionView<span class="op">{</span>space<span class="op">,</span> <span class="bu">std::</span>span<span class="op">{</span>values<span class="op">,</span> ne<span class="op">}};</span></span>
+<span id="cb9-11"><a href="#cb9-11" aria-hidden="true" tabindex="-1"></a><span class="kw">auto</span> c_yy <span class="op">=</span> ScalarFunctionView<span class="op">{</span>space<span class="op">,</span> <span class="bu">std::</span>span<span class="op">{</span>values <span class="op">+</span> ne<span class="op">,</span> ne<span class="op">}};</span></span>
+<span id="cb9-12"><a href="#cb9-12" aria-hidden="true" tabindex="-1"></a><span class="kw">auto</span> c_zz <span class="op">=</span> ScalarFunctionView<span class="op">{</span>space<span class="op">,</span> <span class="bu">std::</span>span<span class="op">{</span>values <span class="op">+</span> <span class="dv">2</span> <span class="op">*</span> ne<span class="op">,</span> ne<span class="op">}};</span></span>
+<span id="cb9-13"><a href="#cb9-13" aria-hidden="true" tabindex="-1"></a><span class="kw">auto</span> c_xy <span class="op">=</span> ScalarFunctionView<span class="op">{</span>space<span class="op">,</span> <span class="bu">std::</span>span<span class="op">{</span>values <span class="op">+</span> <span class="dv">3</span> <span class="op">*</span> ne<span class="op">,</span> ne<span class="op">}};</span></span>
+<span id="cb9-14"><a href="#cb9-14" aria-hidden="true" tabindex="-1"></a><span class="kw">auto</span> f <span class="op">=</span> ScatteredMemoryAccessTensorView<span class="op">&lt;</span>BasicLinearSpace<span class="op">,</span></span>
+<span id="cb9-15"><a href="#cb9-15" aria-hidden="true" tabindex="-1"></a>                                         tfel<span class="op">::</span>math<span class="op">::</span>stensor<span class="op">&lt;</span><span class="dv">2</span><span class="op">,</span> real<span class="op">&gt;&gt;{</span></span>
+<span id="cb9-16"><a href="#cb9-16" aria-hidden="true" tabindex="-1"></a>            <span class="bu">std::</span>array<span class="op">{</span>c_xx<span class="op">,</span> c_yy<span class="op">,</span> c_zz<span class="op">,</span> c_xy<span class="op">}};</span></span></code></pre></div>
+<p>The <code>StridedMemoryAccessTensorView</code> class provides the
+same view directly from the space and the values: the stride between two
+successive components is the size of the space.</p>
+<div class="sourceCode" id="cb10"><pre
+class="sourceCode cxx"><code class="sourceCode cpp"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a><span class="kw">auto</span> f2 <span class="op">=</span> StridedMemoryAccessTensorView<span class="op">&lt;</span></span>
+<span id="cb10-2"><a href="#cb10-2" aria-hidden="true" tabindex="-1"></a>    BasicLinearSpace<span class="op">,</span> tfel<span class="op">::</span>math<span class="op">::</span>stensor<span class="op">&lt;</span><span class="dv">2</span><span class="op">,</span> real<span class="op">&gt;&gt;{</span>space<span class="op">,</span> values<span class="op">};</span></span></code></pre></div>
+<p>Both classes are functions (when mutable) and evaluators: they can be
+assigned with <code>assign</code> and combined with the modifiers
+working on tensorial values, as follows:</p>
+<div class="sourceCode" id="cb11"><pre
+class="sourceCode cxx"><code class="sourceCode cpp"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a><span class="kw">auto</span> <span class="fu">tr</span> <span class="op">=</span> Function<span class="op">&lt;</span>BasicLinearSpace<span class="op">,</span> <span class="dv">1</span><span class="op">&gt;{</span>space<span class="op">};</span></span>
+<span id="cb11-2"><a href="#cb11-2" aria-hidden="true" tabindex="-1"></a><span class="at">const</span> <span class="kw">auto</span> ok <span class="op">=</span> assign<span class="op">(</span>ctx<span class="op">,</span> <span class="fu">tr</span><span class="op">,</span> f <span class="op">|</span> trace<span class="op">);</span></span></code></pre></div>
+<p>Since the components are not contiguous in memory, the views and
+modifiers mapping the values of a function or an evaluator, such as
+<code>as_stensor</code>, <code>as_fsarray</code>, <code>as_qt</code> or
+<code>view&lt;N&gt;</code>, can not be applied to them.</p>
+<blockquote>
+<p><strong>Note</strong></p>
+<p>In Version 3.1, the <code>ScatteredMemoryAccessTensorView</code>
+class was named <code>CoalescedMemoryAccessTensorView</code>, after the
+coalescence of the memory accesses that a non-interleaved storage allows
+on GPUs. Whether the memory accesses are coalesced depends on the layout
+of the data and on the mapping of the threads to the data, not on the
+views. The former name is deprecated (see the release notes of Version
+3.2).</p>
+</blockquote>
 <h1 class="unnumbered" id="bibliography">References</h1>
 <div id="refs" class="references csl-bib-body hanging-indent"
 role="list">

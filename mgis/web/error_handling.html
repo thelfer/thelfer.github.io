@@ -149,6 +149,7 @@
 		  <ul>
 		    <li><a href="release-notes-2.0.html">Version 2.0</a></li>
 		    <li><a href="release-notes-2.0.1.html">Version 2.0.1</a></li>
+		    <li><a href="release-notes-2.0.2.html">Version 2.0.2</a></li>
 		  </ul>
 		<li><a>Version 2.1.x</a>
 		  <ul>
@@ -161,6 +162,7 @@
 		    <li><a href="release-notes-2.2.html">Version 2.2</a></li>
 		    <li><a href="release-notes-2.2.1.html">Version 2.2.1</a></li>
    		    <li><a href="release-notes-2.2.2.html">Version 2.2.2</a></li>
+   		    <li><a href="release-notes-2.2.3.html">Version 2.2.3</a></li>
 		  </ul>
 		</li>
 		<li><a>Version 3.0.x</a>
@@ -191,8 +193,6 @@
 		<li><a href="profiling.html">Profiling</a></li>
 	      </ul>
 	    </li>
-	    <li><a href="faq.html">FAQ</a></li>
-	    <li><a href="about.html">About</a></li>
 	  </ul>
 	</li>
 	<li><a>Contributing</a>
@@ -342,7 +342,9 @@ should be interpreted according to the rule below.</li>
 <li>It returns a value that can be invalid. The most common return type
 is a boolean which indicates success (<code>true</code>) or failure
 (<code>false</code>).</li>
-<li>It must be declared <code>noexcept</code>.</li>
+<li>It must be declared <code>MGIS_NOEXCEPT</code>, which is equal to
+<code>noexcept</code> unless <code>MGIS</code> is compiled with the flag
+<code>-Denable-exceptions=ON</code>.</li>
 </ul>
 <h1 id="returned-value-of-functions-or-methods-that-may-fail">Returned
 value of functions (or methods) that may fail</h1>
@@ -398,7 +400,7 @@ true. If not, <code>Context::terminate</code> is called.</p>
 <p><code>Context::terminate</code> allows to terminate the program. This
 shall only be used when an internal error is detected, for instance when
 an invariant of the code is not respected. This method calls the
-terminal handler registred by <code>Context::setTerminateHandler</code>.
+terminal handler registred by <code>mgis::setTerminateHandler</code>.
 The default terminate handler prints the current error stack on
 <code>std::cerr</code> and calls <code>std::terminate</code>.</p>
 <h3 id="reporting-error-to-end-user-1">Reporting error to end-user</h3>
@@ -436,7 +438,16 @@ be retrieved by the <code>getErrorMessage</code> method (or
 <code>getRawErrorMessage</code>, see below). However, if
 <code>MGIS</code> is compiled with the flag
 <code>-Denable-exceptions=ON</code>, an exception is thrown instead
-using <code>mgis::raise</code>.</p>
+using <code>mgis::raise</code>. The <code>MGIS_NOEXCEPT</code> macro is
+then empty, so that this exception reaches the caller. An exception
+escaping an element access of a parallel algorithm of the standard
+library still calls <code>std::terminate</code>.</p>
+<p>The <code>CMake</code> targets of <code>MGIS</code> export the
+associated definition,
+<code>MGIS_USE_EXCEPTIONS_FOR_ERROR_REPORTING</code>. Code which does
+not use these targets must define it when compiling against such a build
+of <code>MGIS</code>: otherwise it sees <code>noexcept</code> functions
+that throw, which is undefined behaviour.</p>
 <h3 id="source-location">Source location</h3>
 <p>In debug mode, the source location, as returned by the
 <code>std::source_location::current</code> method, is automatically

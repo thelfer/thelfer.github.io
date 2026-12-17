@@ -150,6 +150,7 @@
 		  <ul>
 		    <li><a href="release-notes-2.0.html">Version 2.0</a></li>
 		    <li><a href="release-notes-2.0.1.html">Version 2.0.1</a></li>
+		    <li><a href="release-notes-2.0.2.html">Version 2.0.2</a></li>
 		  </ul>
 		<li><a>Version 2.1.x</a>
 		  <ul>
@@ -162,6 +163,7 @@
 		    <li><a href="release-notes-2.2.html">Version 2.2</a></li>
 		    <li><a href="release-notes-2.2.1.html">Version 2.2.1</a></li>
    		    <li><a href="release-notes-2.2.2.html">Version 2.2.2</a></li>
+   		    <li><a href="release-notes-2.2.3.html">Version 2.2.3</a></li>
 		  </ul>
 		</li>
 		<li><a>Version 3.0.x</a>
@@ -192,8 +194,6 @@
 		<li><a href="profiling.html">Profiling</a></li>
 	      </ul>
 	    </li>
-	    <li><a href="faq.html">FAQ</a></li>
-	    <li><a href="about.html">About</a></li>
 	  </ul>
 	</li>
 	<li><a>Contributing</a>
@@ -419,7 +419,7 @@ class="sourceCode cpp"><code class="sourceCode cpp"><span id="cb4-1"><a href="#c
 <span id="cb4-16"><a href="#cb4-16" aria-hidden="true" tabindex="-1"></a>    k <span class="op">=</span> kₛ <span class="op">+</span> <span class="op">(</span>kₗ<span class="op">-</span>kₛ<span class="op">)*(</span>T_<span class="op">-</span>Tₛ<span class="op">)/</span>Tₛₘₒₒₜₕ<span class="op">;</span></span>
 <span id="cb4-17"><a href="#cb4-17" aria-hidden="true" tabindex="-1"></a>    h <span class="op">=</span> cₛ<span class="op">*</span>Tₛ<span class="op">+((</span>cₛ<span class="op">+</span>cₗ<span class="op">)/</span><span class="dv">2</span><span class="op">+</span>Δhₛₗ<span class="op">/</span>Tₛₘₒₒₜₕ<span class="op">)*(</span>T_<span class="op">-</span>Tₛ<span class="op">);</span></span>
 <span id="cb4-18"><a href="#cb4-18" aria-hidden="true" tabindex="-1"></a>    c <span class="op">=</span> Δhₛₗ<span class="op">/(</span>Tₗ<span class="op">-</span>Tₛ<span class="op">);</span></span>
-<span id="cb4-19"><a href="#cb4-19" aria-hidden="true" tabindex="-1"></a>    ∂k∕∂T <span class="op">=</span> <span class="op">-(</span>kₗ<span class="op">-</span>kₛ<span class="op">)/</span>Tₛₘₒₒₜₕ<span class="op">;</span></span>
+<span id="cb4-19"><a href="#cb4-19" aria-hidden="true" tabindex="-1"></a>    ∂k∕∂T <span class="op">=</span> <span class="op">(</span>kₗ<span class="op">-</span>kₛ<span class="op">)/</span>Tₛₘₒₒₜₕ<span class="op">;</span></span>
 <span id="cb4-20"><a href="#cb4-20" aria-hidden="true" tabindex="-1"></a>  <span class="op">}</span></span>
 <span id="cb4-21"><a href="#cb4-21" aria-hidden="true" tabindex="-1"></a>  <span class="co">// heat flux</span></span>
 <span id="cb4-22"><a href="#cb4-22" aria-hidden="true" tabindex="-1"></a>  j <span class="op">=</span> <span class="op">-</span>k ⋅ <span class="op">(</span>∇T <span class="op">+</span> Δ∇T<span class="op">);</span></span>
@@ -430,7 +430,7 @@ straightforward:</p>
 <div class="sourceCode" id="cb5"><pre
 class="sourceCode cpp"><code class="sourceCode cpp"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="er">@</span>TangentOperator <span class="op">{</span></span>
 <span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a>  ∂j∕∂Δ∇T <span class="op">=</span> <span class="op">-</span>k <span class="op">*</span> tmatrix<span class="op">&lt;</span>N<span class="op">,</span> N<span class="op">,</span> real<span class="op">&gt;::</span>Id<span class="op">();</span></span>
-<span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a>  ∂j∕∂ΔT <span class="op">=</span> ∂k∕∂T <span class="op">*</span> <span class="op">(</span>∇T <span class="op">+</span> Δ∇T<span class="op">);</span></span>
+<span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a>  ∂j∕∂ΔT <span class="op">=</span> <span class="op">-</span>∂k∕∂T <span class="op">*</span> <span class="op">(</span>∇T <span class="op">+</span> Δ∇T<span class="op">);</span></span>
 <span id="cb5-4"><a href="#cb5-4" aria-hidden="true" tabindex="-1"></a>  ∂h∕∂ΔT <span class="op">=</span> c<span class="op">;</span></span>
 <span id="cb5-5"><a href="#cb5-5" aria-hidden="true" tabindex="-1"></a><span class="op">}</span>  <span class="co">// end of @TangentOperator</span></span></code></pre></div>
 <h1 id="fenics-implementation">FEniCS implementation</h1>

@@ -1,5 +1,9 @@
 var NAVTREEINDEX14 =
 {
+"structabaqus_1_1_u_m_a_t_import_thermodynamic_forces.html":[5,0,0,31],
+"structabaqus_1_1_u_m_a_t_import_thermodynamic_forces.html":[7,0,0,31],
+"structabaqus_1_1_u_m_a_t_import_thermodynamic_forces_3_01tfel_1_1material_1_1_modelling_hypothesb14952b19adfa99e3e9c378289a73568.html":[5,0,0,32],
+"structabaqus_1_1_u_m_a_t_import_thermodynamic_forces_3_01tfel_1_1material_1_1_modelling_hypothesb14952b19adfa99e3e9c378289a73568.html":[7,0,0,32],
 "structansys_1_1_ansys_compute_stiffness_tensor.html":[5,0,1,1],
 "structansys_1_1_ansys_compute_stiffness_tensor.html":[7,0,1,1],
 "structansys_1_1_ansys_compute_stiffness_tensor_3_01ansys_1_1_s_t_a_n_d_a_r_d_f_i_n_i_t_e_s_t_r_ae8df2b8ea2f499c05e9beff86fe9f2bf.html":[5,0,1,14],
@@ -245,9 +249,5 @@ var NAVTREEINDEX14 =
 "structaster_1_1_aster_compute_thermal_expansion_coefficient_tensor_3_01aster_1_1_s_t_a_n_d_a_r_d9af30d8cf963c39efc9b8aded6f78977.html":[5,0,2,15],
 "structaster_1_1_aster_compute_thermal_expansion_coefficient_tensor_3_01aster_1_1_s_t_a_n_d_a_r_d9af30d8cf963c39efc9b8aded6f78977.html":[7,0,2,15],
 "structaster_1_1_aster_compute_thermal_expansion_coefficient_tensor_3_01aster_1_1_s_t_a_n_d_a_r_d9eba0fce70a5ae1cda434be4ff46c492.html":[5,0,2,22],
-"structaster_1_1_aster_compute_thermal_expansion_coefficient_tensor_3_01aster_1_1_s_t_a_n_d_a_r_d9eba0fce70a5ae1cda434be4ff46c492.html":[7,0,2,22],
-"structaster_1_1_aster_compute_thermal_expansion_coefficient_tensor_3_01aster_1_1_s_t_a_n_d_a_r_da9e6cbffcba82ae7dec0cedcc4812e44.html":[5,0,2,24],
-"structaster_1_1_aster_compute_thermal_expansion_coefficient_tensor_3_01aster_1_1_s_t_a_n_d_a_r_da9e6cbffcba82ae7dec0cedcc4812e44.html":[7,0,2,24],
-"structaster_1_1_aster_compute_thermal_expansion_coefficient_tensor_3_01aster_1_1_s_t_a_n_d_a_r_dae2888b97ffcaccf8beda43a17658ea3.html":[5,0,2,26],
-"structaster_1_1_aster_compute_thermal_expansion_coefficient_tensor_3_01aster_1_1_s_t_a_n_d_a_r_dae2888b97ffcaccf8beda43a17658ea3.html":[7,0,2,26]
+"structaster_1_1_aster_compute_thermal_expansion_coefficient_tensor_3_01aster_1_1_s_t_a_n_d_a_r_d9eba0fce70a5ae1cda434be4ff46c492.html":[7,0,2,22]
 };

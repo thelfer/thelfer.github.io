@@ -1,5 +1,9 @@
 var NAVTREEINDEX61 =
 {
+"structtfel_1_1material_1_1_chu_needleman1980_stress_based_nucleation_model_parameters.html#a4c8c6d6aba68d4c549a3984a72e370c3":[5,0,9,0,10,0],
+"structtfel_1_1material_1_1_chu_needleman1980_stress_based_nucleation_model_parameters.html#a4c8c6d6aba68d4c549a3984a72e370c3":[7,0,14,4,9,0],
+"structtfel_1_1material_1_1_chu_needleman1980_stress_based_nucleation_model_parameters.html#aa5bb39297fa2377c05640f307379e522":[5,0,9,0,10,1],
+"structtfel_1_1material_1_1_chu_needleman1980_stress_based_nucleation_model_parameters.html#aa5bb39297fa2377c05640f307379e522":[7,0,14,4,9,1],
 "structtfel_1_1material_1_1_chu_needleman1980_stress_based_nucleation_model_parameters.html#ac52ba2b556faa5d7adf06dcf3b496744":[5,0,9,0,10,2],
 "structtfel_1_1material_1_1_chu_needleman1980_stress_based_nucleation_model_parameters.html#ac52ba2b556faa5d7adf06dcf3b496744":[7,0,14,4,9,2],
 "structtfel_1_1material_1_1_compute_altered_elastic_stiffness_base.html":[5,0,9,0,43],
@@ -245,9 +249,5 @@ var NAVTREEINDEX61 =
 "structtfel_1_1material_1_1_logarithmic_strain_handler_3_012u_00_01_stress_type_01_4.html#a23366a4633300632e7e23e48a0f1bcc3":[5,0,9,0,50,16],
 "structtfel_1_1material_1_1_logarithmic_strain_handler_3_012u_00_01_stress_type_01_4.html#a23366a4633300632e7e23e48a0f1bcc3":[7,0,14,4,49,16],
 "structtfel_1_1material_1_1_logarithmic_strain_handler_3_012u_00_01_stress_type_01_4.html#a2455bd9351777cacbb780f7d8fc93bfd":[5,0,9,0,50,12],
-"structtfel_1_1material_1_1_logarithmic_strain_handler_3_012u_00_01_stress_type_01_4.html#a2455bd9351777cacbb780f7d8fc93bfd":[7,0,14,4,49,12],
-"structtfel_1_1material_1_1_logarithmic_strain_handler_3_012u_00_01_stress_type_01_4.html#a2b08d1c7be97ada06cbf94cb926d7e4d":[5,0,9,0,50,2],
-"structtfel_1_1material_1_1_logarithmic_strain_handler_3_012u_00_01_stress_type_01_4.html#a2b08d1c7be97ada06cbf94cb926d7e4d":[7,0,14,4,49,2],
-"structtfel_1_1material_1_1_logarithmic_strain_handler_3_012u_00_01_stress_type_01_4.html#a31251a0d8da19328c1ee2f465f21d04d":[5,0,9,0,50,22],
-"structtfel_1_1material_1_1_logarithmic_strain_handler_3_012u_00_01_stress_type_01_4.html#a31251a0d8da19328c1ee2f465f21d04d":[7,0,14,4,49,22]
+"structtfel_1_1material_1_1_logarithmic_strain_handler_3_012u_00_01_stress_type_01_4.html#a2455bd9351777cacbb780f7d8fc93bfd":[7,0,14,4,49,12]
 };

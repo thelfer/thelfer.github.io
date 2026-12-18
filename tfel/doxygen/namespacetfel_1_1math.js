@@ -858,6 +858,8 @@ var namespacetfel_1_1math =
     [ "convertCorotationnalCauchyStressToSecondPiolaKirchhoffStress", "namespacetfel_1_1math.html#a0852ac4da76c7341fe5c0702db70a01d", null ],
     [ "convertCorotationnalCauchyStressToSecondPiolaKirchhoffStress", "namespacetfel_1_1math.html#acc4ca821b9b7c3348aa391dff77b1be8", null ],
     [ "convertFirstPiolaKirchhoffStressToCauchyStress", "namespacetfel_1_1math.html#a0e9ca3b85b6facfcbfd9235ebd8caa47", null ],
+    [ "convertKirchhoffStressDerivativeToFirstPiolaKirchhoffStressDerivative", "namespacetfel_1_1math.html#ac038164f2cf3ce341d1a219b681f7641", null ],
+    [ "convertKirchhoffStressDerivativeToFirstPiolaKirchhoffStressDerivative", "namespacetfel_1_1math.html#af38c60dc08ae111b23faac54cfa67ee5", null ],
     [ "convertSecondPiolaKirchhoffStressDerivativeToFirstPiolaKirchhoffStressDerivative", "namespacetfel_1_1math.html#add50915271190bf05460f24e96071600", null ],
     [ "convertSecondPiolaKirchhoffStressDerivativeToFirstPiolaKirchhoffStressDerivative", "namespacetfel_1_1math.html#aadf79d9fe0a6f40cd6108ab0a9dc4bed", null ],
     [ "convertSecondPiolaKirchhoffStressDerivativeToFirstPiolaKirchoffStressDerivative", "namespacetfel_1_1math.html#a2f35fa49c7a169a4b99d444dded17463", null ],

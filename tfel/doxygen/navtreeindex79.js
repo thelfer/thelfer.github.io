@@ -1,5 +1,17 @@
 var NAVTREEINDEX79 =
 {
+"structtfel_1_1math_1_1_stensor_tag.html":[5,0,9,1,445],
+"structtfel_1_1math_1_1_stensor_tag.html":[7,0,14,5,451],
+"structtfel_1_1math_1_1_strided_access_policy.html":[5,0,9,1,71],
+"structtfel_1_1math_1_1_strided_access_policy.html":[7,0,14,5,77],
+"structtfel_1_1math_1_1_strided_access_policy.html#a31d5a7f4db3a20926c0662c81e93bfa6":[5,0,9,1,71,3],
+"structtfel_1_1math_1_1_strided_access_policy.html#a31d5a7f4db3a20926c0662c81e93bfa6":[7,0,14,5,77,3],
+"structtfel_1_1math_1_1_strided_access_policy.html#a3d5c2e5d7830884ff1917d6ce0cd1465":[5,0,9,1,71,1],
+"structtfel_1_1math_1_1_strided_access_policy.html#a3d5c2e5d7830884ff1917d6ce0cd1465":[7,0,14,5,77,1],
+"structtfel_1_1math_1_1_strided_access_policy.html#a60281263e945b60aee7649f1d827603f":[5,0,9,1,71,2],
+"structtfel_1_1math_1_1_strided_access_policy.html#a60281263e945b60aee7649f1d827603f":[7,0,14,5,77,2],
+"structtfel_1_1math_1_1_strided_access_policy.html#a78f62cbfdf9130d60ceabdeb91c505a4":[5,0,9,1,71,4],
+"structtfel_1_1math_1_1_strided_access_policy.html#a78f62cbfdf9130d60ceabdeb91c505a4":[7,0,14,5,77,4],
 "structtfel_1_1math_1_1_strided_access_policy.html#a9176bfa7e75c31c2c956acf50e22ff70":[5,0,9,1,71,6],
 "structtfel_1_1math_1_1_strided_access_policy.html#a9176bfa7e75c31c2c956acf50e22ff70":[7,0,14,5,77,6],
 "structtfel_1_1math_1_1_strided_access_policy.html#a920c01ded8423a60cf9d713828f1e2bd":[5,0,9,1,71,5],
@@ -237,17 +249,5 @@ var NAVTREEINDEX79 =
 "structtfel_1_1math_1_1_tiny_matrix_solve_3_011u_00_01_t_00_01use__exceptions_00_01perform__runtime__checks_01_4.html":[5,0,9,1,608],
 "structtfel_1_1math_1_1_tiny_matrix_solve_3_011u_00_01_t_00_01use__exceptions_00_01perform__runtime__checks_01_4.html":[7,0,14,5,614],
 "structtfel_1_1math_1_1_tiny_matrix_solve_3_012u_00_01_t_00_01use__exceptions_00_01perform__runtime__checks_01_4.html":[5,0,9,1,609],
-"structtfel_1_1math_1_1_tiny_matrix_solve_3_012u_00_01_t_00_01use__exceptions_00_01perform__runtime__checks_01_4.html":[7,0,14,5,615],
-"structtfel_1_1math_1_1_tiny_matrix_solve_3_013u_00_01_t_00_01use__exceptions_00_01perform__runtime__checks_01_4.html":[5,0,9,1,610],
-"structtfel_1_1math_1_1_tiny_matrix_solve_3_013u_00_01_t_00_01use__exceptions_00_01perform__runtime__checks_01_4.html":[7,0,14,5,616],
-"structtfel_1_1math_1_1_tiny_matrix_solve_base.html":[5,0,9,1,606],
-"structtfel_1_1math_1_1_tiny_matrix_solve_base.html":[7,0,14,5,612],
-"structtfel_1_1math_1_1_tiny_newton_raphson_solver.html":[5,0,9,1,612],
-"structtfel_1_1math_1_1_tiny_newton_raphson_solver.html":[7,0,14,5,618],
-"structtfel_1_1math_1_1_tiny_newton_raphson_solver.html#a0b762eea18c136f1741b653f9e561de7":[5,0,9,1,612,1],
-"structtfel_1_1math_1_1_tiny_newton_raphson_solver.html#a0b762eea18c136f1741b653f9e561de7":[7,0,14,5,618,1],
-"structtfel_1_1math_1_1_tiny_newton_raphson_solver.html#a1d8dba256b88474b5260fa1ea3c06dbc":[5,0,9,1,612,6],
-"structtfel_1_1math_1_1_tiny_newton_raphson_solver.html#a1d8dba256b88474b5260fa1ea3c06dbc":[7,0,14,5,618,6],
-"structtfel_1_1math_1_1_tiny_newton_raphson_solver.html#a2261b8c0385ef5185b6e4a2a6deaadc1":[5,0,9,1,612,4],
-"structtfel_1_1math_1_1_tiny_newton_raphson_solver.html#a2261b8c0385ef5185b6e4a2a6deaadc1":[7,0,14,5,618,4]
+"structtfel_1_1math_1_1_tiny_matrix_solve_3_012u_00_01_t_00_01use__exceptions_00_01perform__runtime__checks_01_4.html":[7,0,14,5,615]
 };

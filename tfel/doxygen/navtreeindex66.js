@@ -1,5 +1,17 @@
 var NAVTREEINDEX66 =
 {
+"structtfel_1_1math_1_1_cubic_roots.html":[5,0,9,1,195],
+"structtfel_1_1math_1_1_cubic_roots.html":[7,0,14,5,201],
+"structtfel_1_1math_1_1_cubic_spline.html":[5,0,9,1,92],
+"structtfel_1_1math_1_1_cubic_spline.html":[7,0,14,5,98],
+"structtfel_1_1math_1_1_cubic_spline.html#a0d6bbd3ca14346d8ac7fed0cefaed6d4":[5,0,9,1,92,4],
+"structtfel_1_1math_1_1_cubic_spline.html#a0d6bbd3ca14346d8ac7fed0cefaed6d4":[7,0,14,5,98,4],
+"structtfel_1_1math_1_1_cubic_spline.html#a2f9607cb13cf2c486c8ab4a48b996b3f":[5,0,9,1,92,12],
+"structtfel_1_1math_1_1_cubic_spline.html#a2f9607cb13cf2c486c8ab4a48b996b3f":[7,0,14,5,98,12],
+"structtfel_1_1math_1_1_cubic_spline.html#a3099c23abca70a102d1f94c25e19966d":[5,0,9,1,92,3],
+"structtfel_1_1math_1_1_cubic_spline.html#a3099c23abca70a102d1f94c25e19966d":[7,0,14,5,98,3],
+"structtfel_1_1math_1_1_cubic_spline.html#a4f216273f7348524aca3290873293aae":[5,0,9,1,92,6],
+"structtfel_1_1math_1_1_cubic_spline.html#a4f216273f7348524aca3290873293aae":[7,0,14,5,98,6],
 "structtfel_1_1math_1_1_cubic_spline.html#a522367badf7375f72b4d0deb7accc082":[5,0,9,1,92,9],
 "structtfel_1_1math_1_1_cubic_spline.html#a522367badf7375f72b4d0deb7accc082":[7,0,14,5,98,9],
 "structtfel_1_1math_1_1_cubic_spline.html#a5dd2234f327e37b85fbeefff6f54045e":[5,0,9,1,92,13],
@@ -237,17 +249,5 @@ var NAVTREEINDEX66 =
 "structtfel_1_1math_1_1_derivative_type_dispatcher_3_01_tensor_tag_00_01_stensor_tag_00_01_tensor_type1_00_01_stensor_type2_01_4.html#a4c50ef6fdf7e77d9c3678b53912d65c5":[5,0,9,1,387,1],
 "structtfel_1_1math_1_1_derivative_type_dispatcher_3_01_tensor_tag_00_01_stensor_tag_00_01_tensor_type1_00_01_stensor_type2_01_4.html#a4c50ef6fdf7e77d9c3678b53912d65c5":[7,0,14,5,393,1],
 "structtfel_1_1math_1_1_derivative_type_dispatcher_3_01_tensor_tag_00_01_tensor_tag_00_01_tensor_type1_00_01_tensor_type2_01_4.html":[5,0,9,1,520],
-"structtfel_1_1math_1_1_derivative_type_dispatcher_3_01_tensor_tag_00_01_tensor_tag_00_01_tensor_type1_00_01_tensor_type2_01_4.html":[7,0,14,5,526],
-"structtfel_1_1math_1_1_derivative_type_dispatcher_3_01_tensor_tag_00_01_tensor_tag_00_01_tensor_type1_00_01_tensor_type2_01_4.html#a234d2979edfc7428adb38ddfbcf0e05c":[5,0,9,1,520,1],
-"structtfel_1_1math_1_1_derivative_type_dispatcher_3_01_tensor_tag_00_01_tensor_tag_00_01_tensor_type1_00_01_tensor_type2_01_4.html#a234d2979edfc7428adb38ddfbcf0e05c":[7,0,14,5,526,1],
-"structtfel_1_1math_1_1_derivative_type_dispatcher_3_01_vector_tag_00_01_scalar_tag_00_01tvector_f1b11acc8c2ecf9e815ed7393824e387.html":[5,0,9,1,617],
-"structtfel_1_1math_1_1_derivative_type_dispatcher_3_01_vector_tag_00_01_scalar_tag_00_01tvector_f1b11acc8c2ecf9e815ed7393824e387.html":[7,0,14,5,623],
-"structtfel_1_1math_1_1_derivative_type_dispatcher_3_01_vector_tag_00_01_scalar_tag_00_01tvector_f1b11acc8c2ecf9e815ed7393824e387.html#a3516fcc896a68e223fb57b1017f33cb4":[5,0,9,1,617,1],
-"structtfel_1_1math_1_1_derivative_type_dispatcher_3_01_vector_tag_00_01_scalar_tag_00_01tvector_f1b11acc8c2ecf9e815ed7393824e387.html#a3516fcc896a68e223fb57b1017f33cb4":[7,0,14,5,623,1],
-"structtfel_1_1math_1_1_derivative_type_dispatcher_3_01_vector_tag_00_01_vector_tag_00_01tvector_c6da30a2eb349e2b8f7044ab4352d283.html":[5,0,9,1,615],
-"structtfel_1_1math_1_1_derivative_type_dispatcher_3_01_vector_tag_00_01_vector_tag_00_01tvector_c6da30a2eb349e2b8f7044ab4352d283.html":[7,0,14,5,621],
-"structtfel_1_1math_1_1_derivative_type_dispatcher_3_01_vector_tag_00_01_vector_tag_00_01tvector_c6da30a2eb349e2b8f7044ab4352d283.html#a95862bf4b45bdc06884362e2769c4943":[5,0,9,1,615,1],
-"structtfel_1_1math_1_1_derivative_type_dispatcher_3_01_vector_tag_00_01_vector_tag_00_01tvector_c6da30a2eb349e2b8f7044ab4352d283.html#a95862bf4b45bdc06884362e2769c4943":[7,0,14,5,621,1],
-"structtfel_1_1math_1_1_derivative_type_dispatcher_3_01tfel_1_1meta_1_1_invalid_type_00_01_variab35c051a88e68001c455c37a5f5218d91.html":[5,0,9,1,197],
-"structtfel_1_1math_1_1_derivative_type_dispatcher_3_01tfel_1_1meta_1_1_invalid_type_00_01_variab35c051a88e68001c455c37a5f5218d91.html":[7,0,14,5,203]
+"structtfel_1_1math_1_1_derivative_type_dispatcher_3_01_tensor_tag_00_01_tensor_tag_00_01_tensor_type1_00_01_tensor_type2_01_4.html":[7,0,14,5,526]
 };

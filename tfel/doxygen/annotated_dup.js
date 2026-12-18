@@ -1028,6 +1028,10 @@ var annotated_dup =
           ] ]
         ] ],
         [ "internals", "namespacetfel_1_1material_1_1internals.html", [
+          [ "DTAU_DDF_to_DPK1_DF_Converter", "structtfel_1_1material_1_1internals_1_1_d_t_a_u___d_d_f__to___d_p_k1___d_f___converter.html", null ],
+          [ "DTAU_DDF_to_DPK1_DF_Converter&lt; 1u &gt;", "structtfel_1_1material_1_1internals_1_1_d_t_a_u___d_d_f__to___d_p_k1___d_f___converter_3_011u_01_4.html", null ],
+          [ "DTAU_DDF_to_DPK1_DF_Converter&lt; 2u &gt;", "structtfel_1_1material_1_1internals_1_1_d_t_a_u___d_d_f__to___d_p_k1___d_f___converter_3_012u_01_4.html", null ],
+          [ "DTAU_DDF_to_DPK1_DF_Converter&lt; 3u &gt;", "structtfel_1_1material_1_1internals_1_1_d_t_a_u___d_d_f__to___d_p_k1___d_f___converter_3_013u_01_4.html", null ],
           [ "ComputeHillTensorBase", "structtfel_1_1material_1_1internals_1_1_compute_hill_tensor_base.html", null ],
           [ "ComputeHillTensorBase&lt; 1u, real &gt;", "structtfel_1_1material_1_1internals_1_1_compute_hill_tensor_base_3_011u_00_01real_01_4.html", null ],
           [ "ComputeHillTensorBase&lt; 2u, real &gt;", "structtfel_1_1material_1_1internals_1_1_compute_hill_tensor_base_3_012u_00_01real_01_4.html", null ],
@@ -1290,6 +1294,10 @@ var annotated_dup =
           [ "DSIG_DF_to_DPK1_DF_Converter&lt; 1u &gt;", "structtfel_1_1math_1_1internals_1_1_d_s_i_g___d_f__to___d_p_k1___d_f___converter_3_011u_01_4.html", null ],
           [ "DSIG_DF_to_DPK1_DF_Converter&lt; 2u &gt;", "structtfel_1_1math_1_1internals_1_1_d_s_i_g___d_f__to___d_p_k1___d_f___converter_3_012u_01_4.html", null ],
           [ "DSIG_DF_to_DPK1_DF_Converter&lt; 3u &gt;", "structtfel_1_1math_1_1internals_1_1_d_s_i_g___d_f__to___d_p_k1___d_f___converter_3_013u_01_4.html", null ],
+          [ "DTAU_DF_to_DPK1_DF_Converter", "structtfel_1_1math_1_1internals_1_1_d_t_a_u___d_f__to___d_p_k1___d_f___converter.html", null ],
+          [ "DTAU_DF_to_DPK1_DF_Converter&lt; 1u &gt;", "structtfel_1_1math_1_1internals_1_1_d_t_a_u___d_f__to___d_p_k1___d_f___converter_3_011u_01_4.html", null ],
+          [ "DTAU_DF_to_DPK1_DF_Converter&lt; 2u &gt;", "structtfel_1_1math_1_1internals_1_1_d_t_a_u___d_f__to___d_p_k1___d_f___converter_3_012u_01_4.html", null ],
+          [ "DTAU_DF_to_DPK1_DF_Converter&lt; 3u &gt;", "structtfel_1_1math_1_1internals_1_1_d_t_a_u___d_f__to___d_p_k1___d_f___converter_3_013u_01_4.html", null ],
           [ "TensorConceptMatrixAccessOperator", "structtfel_1_1math_1_1internals_1_1_tensor_concept_matrix_access_operator.html", null ],
           [ "TensorConceptMatrixAccessOperator&lt; 1u &gt;", "structtfel_1_1math_1_1internals_1_1_tensor_concept_matrix_access_operator_3_011u_01_4.html", null ],
           [ "TensorConceptMatrixAccessOperator&lt; 2u &gt;", "structtfel_1_1math_1_1internals_1_1_tensor_concept_matrix_access_operator_3_012u_01_4.html", null ],

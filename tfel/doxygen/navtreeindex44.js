@@ -1,5 +1,9 @@
 var NAVTREEINDEX44 =
 {
+"structmfront_1_1bbrick_1_1_hooke_stress_potential_base.html#a24fedfc2698f80719b5f9c0b5499fd76":[7,0,10,0,20,23],
+"structmfront_1_1bbrick_1_1_hooke_stress_potential_base.html#a35c6d1b23e704f2657727f1f213de763":[7,0,10,0,20,10],
+"structmfront_1_1bbrick_1_1_hooke_stress_potential_base.html#a37b46970be841ad9c290461762be8950":[7,0,10,0,20,16],
+"structmfront_1_1bbrick_1_1_hooke_stress_potential_base.html#a40c3fde0bc04c06f5cfc18d21d568a7c":[7,0,10,0,20,18],
 "structmfront_1_1bbrick_1_1_hooke_stress_potential_base.html#a41e48928f04a544f1911a77d0d29bf5e":[7,0,10,0,20,4],
 "structmfront_1_1bbrick_1_1_hooke_stress_potential_base.html#a4569d4a6ed881abd5dd56602d009f0d1":[7,0,10,0,20,20],
 "structmfront_1_1bbrick_1_1_hooke_stress_potential_base.html#a478ac2a2485e1d146d65b62a1c80bb3a":[7,0,10,0,20,8],
@@ -245,9 +249,5 @@ var NAVTREEINDEX44 =
 "structmfront_1_1bbrick_1_1_porosity_nucleation_model.html":[7,0,10,0,39],
 "structmfront_1_1bbrick_1_1_porosity_nucleation_model.html#a131b281938d8c2333ebaacf7fc644e5f":[7,0,10,0,39,1],
 "structmfront_1_1bbrick_1_1_porosity_nucleation_model.html#a1b785c9931bbf66a371aa270655db2ed":[7,0,10,0,39,4],
-"structmfront_1_1bbrick_1_1_porosity_nucleation_model.html#a1bc047fc26653b218944131c90e10806":[7,0,10,0,39,6],
-"structmfront_1_1bbrick_1_1_porosity_nucleation_model.html#a514fc3e4e9f53f7332b9a9d9fd89edb4":[7,0,10,0,39,2],
-"structmfront_1_1bbrick_1_1_porosity_nucleation_model.html#a5c4bd31aaeec4765fa12053322cce3f5":[7,0,10,0,39,5],
-"structmfront_1_1bbrick_1_1_porosity_nucleation_model.html#a648f780fcd203e9af9da01072dbccb5e":[7,0,10,0,39,8],
-"structmfront_1_1bbrick_1_1_porosity_nucleation_model.html#a798f18269a88b9c2b029cf11ed73fc97":[7,0,10,0,39,3]
+"structmfront_1_1bbrick_1_1_porosity_nucleation_model.html#a1bc047fc26653b218944131c90e10806":[7,0,10,0,39,6]
 };

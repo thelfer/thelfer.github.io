@@ -2420,6 +2420,14 @@ requires (<a class="el" href="#ab65eacd2f18018292bf97d8332b25efa">checkThatAllSp
 requires (<a class="el" href="#ab65eacd2f18018292bf97d8332b25efa">checkThatAllSpaceDimensionsAreEqual</a>&lt;PK1StressDerivativeType, CauchyStressDerivativeType, DeformationGradientType, CauchyStressType&gt;())</td></tr>
 <tr class="memitem:a16222b70b2aa46d3f2a90623eb6edba7 template"><td class="memItemLeft" align="right" valign="top">TFEL_HOST_DEVICE constexpr <a class="el" href="include_2_cyrano_2_behaviour_8hxx.html#a1f775cf4fa3cbc5f015abdd0796e276c">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a16222b70b2aa46d3f2a90623eb6edba7">convertCauchyStressDerivativeToFirstPiolaKirchhoffStressDerivative</a> (PK1StressDerivativeType &amp;dP, const CauchyStressDerivativeType &amp;ds, const DeformationGradientType &amp;F, const CauchyStressType &amp;s) noexcept</td></tr>
 <tr class="memdesc:a16222b70b2aa46d3f2a90623eb6edba7"><td class="mdescLeft">&#160;</td><td class="mdescRight">convert the derivative of the Cauchy stress with respect to the deformation gradient to the derivative of the first Piola-Kirchhoff stress with respect to the deformation gradient.  <br /></td></tr>
+<tr class="memitem:ac038164f2cf3ce341d1a219b681f7641" id="r_ac038164f2cf3ce341d1a219b681f7641"><td class="memTemplParams" colspan="2">template&lt;StressT2toST2Concept KirchhoffStressDerivativeType, NoUnitTensorConcept DeformationGradientType, StressStensorConcept CauchyStressType&gt; <br />
+requires (<a class="el" href="#ab65eacd2f18018292bf97d8332b25efa">checkThatAllSpaceDimensionsAreEqual</a>&lt;KirchhoffStressDerivativeType, DeformationGradientType, CauchyStressType&gt;())</td></tr>
+<tr class="memitem:ac038164f2cf3ce341d1a219b681f7641 template"><td class="memItemLeft" align="right" valign="top">TFEL_HOST_DEVICE constexpr <a class="el" href="structtfel_1_1math_1_1t2tot2.html">t2tot2</a>&lt; <a class="el" href="#a7b000194c618b8f38c3184f7845918eb">space_dimension</a>&lt; KirchhoffStressDerivativeType &gt;, <a class="el" href="#a709eb5b335cdba556bd7a3eee391f2c4">numeric_type</a>&lt; KirchhoffStressDerivativeType &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac038164f2cf3ce341d1a219b681f7641">convertKirchhoffStressDerivativeToFirstPiolaKirchhoffStressDerivative</a> (const KirchhoffStressDerivativeType &amp;, const DeformationGradientType &amp;, const CauchyStressType &amp;) noexcept</td></tr>
+<tr class="memdesc:ac038164f2cf3ce341d1a219b681f7641"><td class="mdescLeft">&#160;</td><td class="mdescRight">convert the derivative of the Kirchhoff stress with respect to the deformation gradient to the derivative of the first Piola-Kirchhoff stress with respect to the deformation gradient.  <br /></td></tr>
+<tr class="memitem:af38c60dc08ae111b23faac54cfa67ee5" id="r_af38c60dc08ae111b23faac54cfa67ee5"><td class="memTemplParams" colspan="2">template&lt;StressT2toT2Concept PK1StressDerivativeType, StressT2toST2Concept KirchhoffStressDerivativeType, NoUnitTensorConcept DeformationGradientType, StressStensorConcept CauchyStressType&gt; <br />
+requires (<a class="el" href="#ab65eacd2f18018292bf97d8332b25efa">checkThatAllSpaceDimensionsAreEqual</a>&lt;PK1StressDerivativeType, KirchhoffStressDerivativeType, DeformationGradientType, CauchyStressType&gt;())</td></tr>
+<tr class="memitem:af38c60dc08ae111b23faac54cfa67ee5 template"><td class="memItemLeft" align="right" valign="top">TFEL_HOST_DEVICE constexpr <a class="el" href="include_2_cyrano_2_behaviour_8hxx.html#a1f775cf4fa3cbc5f015abdd0796e276c">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af38c60dc08ae111b23faac54cfa67ee5">convertKirchhoffStressDerivativeToFirstPiolaKirchhoffStressDerivative</a> (PK1StressDerivativeType &amp;, const KirchhoffStressDerivativeType &amp;, const DeformationGradientType &amp;, const CauchyStressType &amp;) noexcept</td></tr>
+<tr class="memdesc:af38c60dc08ae111b23faac54cfa67ee5"><td class="mdescLeft">&#160;</td><td class="mdescRight">convert the derivative of the Kirchhoff stress with respect to the deformation gradient to the derivative of the first Piola-Kirchhoff stress with respect to the deformation gradient.  <br /></td></tr>
 <tr class="memitem:add50915271190bf05460f24e96071600" id="r_add50915271190bf05460f24e96071600"><td class="memTemplParams" colspan="2">template&lt;StressST2toST2Concept PK2StressDerivativeType, NoUnitTensorConcept DeformationGradientType, StressStensorConcept CauchyStressType&gt; <br />
 requires (<a class="el" href="#ab65eacd2f18018292bf97d8332b25efa">checkThatAllSpaceDimensionsAreEqual</a>&lt;PK2StressDerivativeType, DeformationGradientType, CauchyStressType&gt;())</td></tr>
 <tr class="memitem:add50915271190bf05460f24e96071600 template"><td class="memItemLeft" align="right" valign="top">TFEL_HOST_DEVICE constexpr <a class="el" href="structtfel_1_1math_1_1t2tot2.html">t2tot2</a>&lt; <a class="el" href="#a7b000194c618b8f38c3184f7845918eb">space_dimension</a>&lt; PK2StressDerivativeType &gt;, <a class="el" href="#a709eb5b335cdba556bd7a3eee391f2c4">numeric_type</a>&lt; PK2StressDerivativeType &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#add50915271190bf05460f24e96071600">convertSecondPiolaKirchhoffStressDerivativeToFirstPiolaKirchhoffStressDerivative</a> (const PK2StressDerivativeType &amp;, const DeformationGradientType &amp;, const CauchyStressType &amp;) noexcept</td></tr>
@@ -8234,6 +8242,107 @@ J\,\underline{U}^{-1}\,.\,\underline{\sigma}\,.\,\underline{U}^{-1}
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>the Cauchy stress </dd></dl>
+
+</div>
+</div>
+<a id="ac038164f2cf3ce341d1a219b681f7641" name="ac038164f2cf3ce341d1a219b681f7641"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac038164f2cf3ce341d1a219b681f7641">&#9670;&#160;</a></span>convertKirchhoffStressDerivativeToFirstPiolaKirchhoffStressDerivative() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;StressT2toST2Concept KirchhoffStressDerivativeType, NoUnitTensorConcept DeformationGradientType, StressStensorConcept CauchyStressType&gt; <br />
+requires (<a class="el" href="#ab65eacd2f18018292bf97d8332b25efa">checkThatAllSpaceDimensionsAreEqual</a>&lt;KirchhoffStressDerivativeType, DeformationGradientType, CauchyStressType&gt;())</div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">TFEL_HOST_DEVICE constexpr <a class="el" href="structtfel_1_1math_1_1t2tot2.html">t2tot2</a>&lt; <a class="el" href="#a7b000194c618b8f38c3184f7845918eb">space_dimension</a>&lt; KirchhoffStressDerivativeType &gt;, <a class="el" href="#a709eb5b335cdba556bd7a3eee391f2c4">numeric_type</a>&lt; KirchhoffStressDerivativeType &gt; &gt; tfel::math::convertKirchhoffStressDerivativeToFirstPiolaKirchhoffStressDerivative </td>
+          <td>(</td>
+          <td class="paramtype">const KirchhoffStressDerivativeType &amp;</td>          <td class="paramname"><span class="paramname"><em>dtau</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const DeformationGradientType &amp;</td>          <td class="paramname"><span class="paramname"><em>F</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const CauchyStressType &amp;</td>          <td class="paramname"><span class="paramname"><em>s</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel constexpr">constexpr</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>convert the derivative of the Kirchhoff stress with respect to the deformation gradient to the derivative of the first Piola-Kirchhoff stress with respect to the deformation gradient. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">dtau</td><td>derivative of the Kirchhoff stress with respect to the deformation gradient </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">F</td><td>deformation gradient </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">s</td><td>Cauchy stress</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>the derivative of the first Piola-Kirchhoff stress with respect to the deformation gradient. </dd></dl>
+
+</div>
+</div>
+<a id="af38c60dc08ae111b23faac54cfa67ee5" name="af38c60dc08ae111b23faac54cfa67ee5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af38c60dc08ae111b23faac54cfa67ee5">&#9670;&#160;</a></span>convertKirchhoffStressDerivativeToFirstPiolaKirchhoffStressDerivative() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;StressT2toT2Concept PK1StressDerivativeType, StressT2toST2Concept KirchhoffStressDerivativeType, NoUnitTensorConcept DeformationGradientType, StressStensorConcept CauchyStressType&gt; <br />
+requires (<a class="el" href="#ab65eacd2f18018292bf97d8332b25efa">checkThatAllSpaceDimensionsAreEqual</a>&lt;PK1StressDerivativeType, KirchhoffStressDerivativeType, DeformationGradientType, CauchyStressType&gt;())</div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">TFEL_HOST_DEVICE constexpr <a class="el" href="include_2_cyrano_2_behaviour_8hxx.html#a1f775cf4fa3cbc5f015abdd0796e276c">void</a> tfel::math::convertKirchhoffStressDerivativeToFirstPiolaKirchhoffStressDerivative </td>
+          <td>(</td>
+          <td class="paramtype">PK1StressDerivativeType &amp;</td>          <td class="paramname"><span class="paramname"><em>dP</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const KirchhoffStressDerivativeType &amp;</td>          <td class="paramname"><span class="paramname"><em>dtau</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const DeformationGradientType &amp;</td>          <td class="paramname"><span class="paramname"><em>F</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const CauchyStressType &amp;</td>          <td class="paramname"><span class="paramname"><em>s</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel constexpr">constexpr</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>convert the derivative of the Kirchhoff stress with respect to the deformation gradient to the derivative of the first Piola-Kirchhoff stress with respect to the deformation gradient. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[out]</td><td class="paramname">dP</td><td>derivative of the first Piola-Kirchhoff stress with respect to the deformation gradient </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">dtau</td><td>derivative of the Kirchhoff stress with respect to the deformation gradient </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">F</td><td>deformation gradient </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">s</td><td>Cauchy stress </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>

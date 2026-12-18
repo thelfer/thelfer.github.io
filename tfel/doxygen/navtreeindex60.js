@@ -1,5 +1,9 @@
 var NAVTREEINDEX60 =
 {
+"structtfel_1_1check_1_1_linearization.html#ac87a71104d3f9c0bd001d3b9284a831c":[7,0,14,15,10,0],
+"structtfel_1_1check_1_1_mixed_comparison.html":[7,0,14,15,11],
+"structtfel_1_1check_1_1_mixed_comparison.html#a3ff6507b2c727c0ccb47f3df3e17e84e":[7,0,14,15,11,1],
+"structtfel_1_1check_1_1_mixed_comparison.html#a48bef96d506bfa2ce37cc70e7cb65ee5":[7,0,14,15,11,0],
 "structtfel_1_1check_1_1_mixed_comparison.html#ac08a5e19cbedec991a1e34283eb0d62c":[7,0,14,15,11,2],
 "structtfel_1_1check_1_1_no_interpolation.html":[7,0,14,15,12],
 "structtfel_1_1check_1_1_no_interpolation.html#a13a402f950c24e6ed42fb74acdffc0d5":[7,0,14,15,12,0],
@@ -245,9 +249,5 @@ var NAVTREEINDEX60 =
 "structtfel_1_1material_1_1_chu_needleman1980_strain_based_nucleation_model_parameters.html#a509eb8fc10e975d4df142bb711cebe95":[5,0,9,0,9,1],
 "structtfel_1_1material_1_1_chu_needleman1980_strain_based_nucleation_model_parameters.html#a509eb8fc10e975d4df142bb711cebe95":[7,0,14,4,8,1],
 "structtfel_1_1material_1_1_chu_needleman1980_stress_based_nucleation_model_parameters.html":[5,0,9,0,10],
-"structtfel_1_1material_1_1_chu_needleman1980_stress_based_nucleation_model_parameters.html":[7,0,14,4,9],
-"structtfel_1_1material_1_1_chu_needleman1980_stress_based_nucleation_model_parameters.html#a4c8c6d6aba68d4c549a3984a72e370c3":[5,0,9,0,10,0],
-"structtfel_1_1material_1_1_chu_needleman1980_stress_based_nucleation_model_parameters.html#a4c8c6d6aba68d4c549a3984a72e370c3":[7,0,14,4,9,0],
-"structtfel_1_1material_1_1_chu_needleman1980_stress_based_nucleation_model_parameters.html#aa5bb39297fa2377c05640f307379e522":[5,0,9,0,10,1],
-"structtfel_1_1material_1_1_chu_needleman1980_stress_based_nucleation_model_parameters.html#aa5bb39297fa2377c05640f307379e522":[7,0,14,4,9,1]
+"structtfel_1_1material_1_1_chu_needleman1980_stress_based_nucleation_model_parameters.html":[7,0,14,4,9]
 };

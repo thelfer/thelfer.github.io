@@ -1,5 +1,8 @@
 var _finite_strain_behaviour_tangent_operator_8ixx =
 [
+    [ "tfel::material::internals::DTAU_DDF_to_DPK1_DF_Converter&lt; 1u &gt;", "structtfel_1_1material_1_1internals_1_1_d_t_a_u___d_d_f__to___d_p_k1___d_f___converter_3_011u_01_4.html", null ],
+    [ "tfel::material::internals::DTAU_DDF_to_DPK1_DF_Converter&lt; 2u &gt;", "structtfel_1_1material_1_1internals_1_1_d_t_a_u___d_d_f__to___d_p_k1___d_f___converter_3_012u_01_4.html", null ],
+    [ "tfel::material::internals::DTAU_DDF_to_DPK1_DF_Converter&lt; 3u &gt;", "structtfel_1_1material_1_1internals_1_1_d_t_a_u___d_d_f__to___d_p_k1___d_f___converter_3_013u_01_4.html", null ],
     [ "tfel::material::FiniteStrainBehaviourTangentOperatorConverterBase&lt; ResultFlag, SourceFlag &gt;", "structtfel_1_1material_1_1_finite_strain_behaviour_tangent_operator_converter_base.html", "structtfel_1_1material_1_1_finite_strain_behaviour_tangent_operator_converter_base" ],
     [ "TFEL_MATERIAL_FINITESTRAINBEHAVIOURTANGENTOPERATORCONVERTER", "_finite_strain_behaviour_tangent_operator_8ixx.html#ada68d1bd6284d121fa16688bd1587e0e", null ],
     [ "tfel::material::convert", "namespacetfel_1_1material.html#aaac7b96f03239a63ba6e3e7cb28c0ef0", null ],
@@ -17,6 +20,8 @@ var _finite_strain_behaviour_tangent_operator_8ixx =
     [ "tfel::material::TFEL_MATERIAL_FINITESTRAINBEHAVIOURTANGENTOPERATORCONVERTER", "namespacetfel_1_1material.html#addcbae6c6436cb3f35b01c80c3de60fc", null ],
     [ "tfel::material::TFEL_MATERIAL_FINITESTRAINBEHAVIOURTANGENTOPERATORCONVERTER", "namespacetfel_1_1material.html#a808500f592c1c32480fb75e2c9966e7b", null ],
     [ "tfel::material::TFEL_MATERIAL_FINITESTRAINBEHAVIOURTANGENTOPERATORCONVERTER", "namespacetfel_1_1material.html#a0e3f7a9caa92cfa84ac0c6805a889778", null ],
+    [ "tfel::material::TFEL_MATERIAL_FINITESTRAINBEHAVIOURTANGENTOPERATORCONVERTER", "namespacetfel_1_1material.html#a87c030ba9b5ec625137bf99644994e7a", null ],
+    [ "tfel::material::TFEL_MATERIAL_FINITESTRAINBEHAVIOURTANGENTOPERATORCONVERTER", "namespacetfel_1_1material.html#a0cb69d4daabf122746ef600d9d7ac1e1", null ],
     [ "tfel::material::TFEL_MATERIAL_FINITESTRAINBEHAVIOURTANGENTOPERATORCONVERTER", "namespacetfel_1_1material.html#a741528ab5b8085cd500d8e67319b7ce3", null ],
     [ "tfel::material::TFEL_MATERIAL_FINITESTRAINBEHAVIOURTANGENTOPERATORCONVERTER", "namespacetfel_1_1material.html#a13bef4987a6e006510953b590e83bbd2", null ],
     [ "tfel::material::TFEL_MATERIAL_FINITESTRAINBEHAVIOURTANGENTOPERATORCONVERTER", "namespacetfel_1_1material.html#a7b0c96e2100eeb78b3836e6aeaba2d0e", null ],

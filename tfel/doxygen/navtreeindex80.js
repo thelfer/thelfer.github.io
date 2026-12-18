@@ -1,5 +1,17 @@
 var NAVTREEINDEX80 =
 {
+"structtfel_1_1math_1_1_tiny_matrix_solve_3_013u_00_01_t_00_01use__exceptions_00_01perform__runtime__checks_01_4.html":[5,0,9,1,610],
+"structtfel_1_1math_1_1_tiny_matrix_solve_3_013u_00_01_t_00_01use__exceptions_00_01perform__runtime__checks_01_4.html":[7,0,14,5,616],
+"structtfel_1_1math_1_1_tiny_matrix_solve_base.html":[5,0,9,1,606],
+"structtfel_1_1math_1_1_tiny_matrix_solve_base.html":[7,0,14,5,612],
+"structtfel_1_1math_1_1_tiny_newton_raphson_solver.html":[5,0,9,1,612],
+"structtfel_1_1math_1_1_tiny_newton_raphson_solver.html":[7,0,14,5,618],
+"structtfel_1_1math_1_1_tiny_newton_raphson_solver.html#a0b762eea18c136f1741b653f9e561de7":[5,0,9,1,612,1],
+"structtfel_1_1math_1_1_tiny_newton_raphson_solver.html#a0b762eea18c136f1741b653f9e561de7":[7,0,14,5,618,1],
+"structtfel_1_1math_1_1_tiny_newton_raphson_solver.html#a1d8dba256b88474b5260fa1ea3c06dbc":[5,0,9,1,612,6],
+"structtfel_1_1math_1_1_tiny_newton_raphson_solver.html#a1d8dba256b88474b5260fa1ea3c06dbc":[7,0,14,5,618,6],
+"structtfel_1_1math_1_1_tiny_newton_raphson_solver.html#a2261b8c0385ef5185b6e4a2a6deaadc1":[5,0,9,1,612,4],
+"structtfel_1_1math_1_1_tiny_newton_raphson_solver.html#a2261b8c0385ef5185b6e4a2a6deaadc1":[7,0,14,5,618,4],
 "structtfel_1_1math_1_1_tiny_newton_raphson_solver.html#a2f70e768e3c3939e3d8d8d8d3a384445":[5,0,9,1,612,5],
 "structtfel_1_1math_1_1_tiny_newton_raphson_solver.html#a2f70e768e3c3939e3d8d8d8d3a384445":[7,0,14,5,618,5],
 "structtfel_1_1math_1_1_tiny_newton_raphson_solver.html#a45722a0efa5f4e56bdbccffb7150a5d5":[5,0,9,1,612,3],
@@ -237,17 +249,5 @@ var NAVTREEINDEX80 =
 "structtfel_1_1math_1_1anderson_1_1_covariance_matrix.html#a0621688466690a09eb0f9228a608ef5e":[7,0,14,5,0,0,5],
 "structtfel_1_1math_1_1anderson_1_1_covariance_matrix.html#a14efb5b4ac85e23a9ec715ccd7bc2c64":[7,0,14,5,0,0,4],
 "structtfel_1_1math_1_1anderson_1_1_covariance_matrix.html#a17c5c946895f4d4f5168fd9f481c76cd":[7,0,14,5,0,0,6],
-"structtfel_1_1math_1_1anderson_1_1_covariance_matrix.html#a1cb59764a5becb883308b573a42c9ea8":[7,0,14,5,0,0,0],
-"structtfel_1_1math_1_1anderson_1_1_covariance_matrix.html#a1d2e83c2b3afb71634c6fd1cad83d26a":[7,0,14,5,0,0,7],
-"structtfel_1_1math_1_1anderson_1_1_covariance_matrix.html#a238ec14adc9423ffb1a46535a2e96b74":[7,0,14,5,0,0,12],
-"structtfel_1_1math_1_1anderson_1_1_covariance_matrix.html#a37c7a1ee2bd5a48146259e5f0ebabbf3":[7,0,14,5,0,0,8],
-"structtfel_1_1math_1_1anderson_1_1_covariance_matrix.html#a59394fb4f6b797baf81226f01291343c":[7,0,14,5,0,0,15],
-"structtfel_1_1math_1_1anderson_1_1_covariance_matrix.html#a7116f4bc0de3cf75efc09ff3823f3df4":[7,0,14,5,0,0,16],
-"structtfel_1_1math_1_1anderson_1_1_covariance_matrix.html#a75902cbe69571b48e7961f6f6025a09d":[7,0,14,5,0,0,10],
-"structtfel_1_1math_1_1anderson_1_1_covariance_matrix.html#a7da773706789820b49e168ba510de982":[7,0,14,5,0,0,11],
-"structtfel_1_1math_1_1anderson_1_1_covariance_matrix.html#a864607d8974dd1aa7088e9ea4fef1762":[7,0,14,5,0,0,1],
-"structtfel_1_1math_1_1anderson_1_1_covariance_matrix.html#ab0871dbf5ea4e2528757074601b3d87f":[7,0,14,5,0,0,13],
-"structtfel_1_1math_1_1anderson_1_1_covariance_matrix.html#ab66acb27d39c6a8a2c86c6e97aa78ba3":[7,0,14,5,0,0,3],
-"structtfel_1_1math_1_1anderson_1_1_covariance_matrix.html#aec9af203cce176cb1b4e6caada6228bc":[7,0,14,5,0,0,14],
-"structtfel_1_1math_1_1anderson_1_1_covariance_matrix.html#afaa1fc1dda83303dbd5e11cb0fd4b1bc":[7,0,14,5,0,0,2]
+"structtfel_1_1math_1_1anderson_1_1_covariance_matrix.html#a1cb59764a5becb883308b573a42c9ea8":[7,0,14,5,0,0,0]
 };

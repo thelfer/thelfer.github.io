@@ -1,5 +1,17 @@
 var NAVTREEINDEX65 =
 {
+"structtfel_1_1math_1_1_bissection_algorithm_data.html":[5,0,9,1,294],
+"structtfel_1_1math_1_1_bissection_algorithm_data.html":[7,0,14,5,300],
+"structtfel_1_1math_1_1_bissection_algorithm_data.html#a01fd45700d65fd8f53e9fa18ae74c58f":[5,0,9,1,294,3],
+"structtfel_1_1math_1_1_bissection_algorithm_data.html#a01fd45700d65fd8f53e9fa18ae74c58f":[7,0,14,5,300,3],
+"structtfel_1_1math_1_1_bissection_algorithm_data.html#a19d2425667584dc356d49ec086d1546d":[5,0,9,1,294,0],
+"structtfel_1_1math_1_1_bissection_algorithm_data.html#a19d2425667584dc356d49ec086d1546d":[7,0,14,5,300,0],
+"structtfel_1_1math_1_1_bissection_algorithm_data.html#a681036cabbc40d1b8bb26a7b2e51701f":[5,0,9,1,294,1],
+"structtfel_1_1math_1_1_bissection_algorithm_data.html#a681036cabbc40d1b8bb26a7b2e51701f":[7,0,14,5,300,1],
+"structtfel_1_1math_1_1_bissection_algorithm_data.html#ad7983fcb42b50323cc660683620329c0":[5,0,9,1,294,2],
+"structtfel_1_1math_1_1_bissection_algorithm_data.html#ad7983fcb42b50323cc660683620329c0":[7,0,14,5,300,2],
+"structtfel_1_1math_1_1_check_unit_compatibility.html":[5,0,9,1,621],
+"structtfel_1_1math_1_1_check_unit_compatibility.html":[7,0,14,5,627],
 "structtfel_1_1math_1_1_compute_binary_operation_handler.html":[5,0,9,1,172],
 "structtfel_1_1math_1_1_compute_binary_operation_handler.html":[7,0,14,5,178],
 "structtfel_1_1math_1_1_compute_binary_operation_handler.html#a031149d741e12ce0f54bcfbf758628ce":[5,0,9,1,172,0],
@@ -237,17 +249,5 @@ var NAVTREEINDEX65 =
 "structtfel_1_1math_1_1_cste.html":[5,0,9,1,218],
 "structtfel_1_1math_1_1_cste.html":[7,0,14,5,224],
 "structtfel_1_1math_1_1_cste_base.html":[5,0,9,1,217],
-"structtfel_1_1math_1_1_cste_base.html":[7,0,14,5,223],
-"structtfel_1_1math_1_1_cubic_roots.html":[5,0,9,1,195],
-"structtfel_1_1math_1_1_cubic_roots.html":[7,0,14,5,201],
-"structtfel_1_1math_1_1_cubic_spline.html":[5,0,9,1,92],
-"structtfel_1_1math_1_1_cubic_spline.html":[7,0,14,5,98],
-"structtfel_1_1math_1_1_cubic_spline.html#a0d6bbd3ca14346d8ac7fed0cefaed6d4":[5,0,9,1,92,4],
-"structtfel_1_1math_1_1_cubic_spline.html#a0d6bbd3ca14346d8ac7fed0cefaed6d4":[7,0,14,5,98,4],
-"structtfel_1_1math_1_1_cubic_spline.html#a2f9607cb13cf2c486c8ab4a48b996b3f":[5,0,9,1,92,12],
-"structtfel_1_1math_1_1_cubic_spline.html#a2f9607cb13cf2c486c8ab4a48b996b3f":[7,0,14,5,98,12],
-"structtfel_1_1math_1_1_cubic_spline.html#a3099c23abca70a102d1f94c25e19966d":[5,0,9,1,92,3],
-"structtfel_1_1math_1_1_cubic_spline.html#a3099c23abca70a102d1f94c25e19966d":[7,0,14,5,98,3],
-"structtfel_1_1math_1_1_cubic_spline.html#a4f216273f7348524aca3290873293aae":[5,0,9,1,92,6],
-"structtfel_1_1math_1_1_cubic_spline.html#a4f216273f7348524aca3290873293aae":[7,0,14,5,98,6]
+"structtfel_1_1math_1_1_cste_base.html":[7,0,14,5,223]
 };

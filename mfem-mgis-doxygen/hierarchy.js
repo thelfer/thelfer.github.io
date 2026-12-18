@@ -82,6 +82,14 @@ var hierarchy =
       [ "mfem_mgis::UniformHeatSourceBoundaryCondition", "structmfem__mgis_1_1_uniform_heat_source_boundary_condition.html", null ],
       [ "mfem_mgis::UniformImposedPressureBoundaryCondition", "structmfem__mgis_1_1_uniform_imposed_pressure_boundary_condition.html", null ]
     ] ],
+    [ "mfem_mgis::AbstractConstraint", "structmfem__mgis_1_1_abstract_constraint.html", [
+      [ "mfem_mgis::ConstraintBase", "structmfem__mgis_1_1_constraint_base.html", [
+        [ "mfem_mgis::ImposedNormalDisplacementConstraint", "structmfem__mgis_1_1_imposed_normal_displacement_constraint.html", null ]
+      ] ]
+    ] ],
+    [ "mfem_mgis::AbstractConstraintGenerator", "structmfem__mgis_1_1_abstract_constraint_generator.html", [
+      [ "mfem_mgis::StandardConstraintGenerator< ConstraintType >", "structmfem__mgis_1_1_standard_constraint_generator.html", null ]
+    ] ],
     [ "mfem_mgis::AbstractConvergenceFailureHandler", "structmfem__mgis_1_1_abstract_convergence_failure_handler.html", [
       [ "mfem_mgis::ConvergenceFailureHandlerBase", "structmfem__mgis_1_1_convergence_failure_handler_base.html", [
         [ "mfem_mgis::DefaultConvergenceFailureHandler", "structmfem__mgis_1_1_default_convergence_failure_handler.html", null ]
@@ -210,6 +218,7 @@ var hierarchy =
       [ "mfem_mgis::ComputeResultantForceOnBoundary< false >", "structmfem__mgis_1_1_compute_resultant_force_on_boundary_3_01false_01_4.html", null ],
       [ "mfem_mgis::ComputeResultantForceOnBoundary< true >", "structmfem__mgis_1_1_compute_resultant_force_on_boundary_3_01true_01_4.html", null ]
     ] ],
+    [ "mfem_mgis::ConstraintFactory", "structmfem__mgis_1_1_constraint_factory.html", null ],
     [ "mfem_mgis::CouplingSchemeBase::ContextState", "structmfem__mgis_1_1_coupling_scheme_base_1_1_context_state.html", null ],
     [ "mfem_mgis::CurvesWriter", "structmfem__mgis_1_1_curves_writer.html", null ],
     [ "mfem_mgis::DependenciesManager::DependenciesAnalysisOutput", "structmfem__mgis_1_1_dependencies_manager_1_1_dependencies_analysis_output.html", null ],
@@ -237,7 +246,9 @@ var hierarchy =
     [ "mfem::IterativeSolver", null, [
       [ "mfem_mgis::AbstractNonLinearSolver", "structmfem__mgis_1_1_abstract_non_linear_solver.html", [
         [ "mfem_mgis::NonLinearSolverBase", "structmfem__mgis_1_1_non_linear_solver_base.html", [
-          [ "mfem_mgis::NewtonSolver", "structmfem__mgis_1_1_newton_solver.html", null ]
+          [ "mfem_mgis::NewtonSolver", "structmfem__mgis_1_1_newton_solver.html", [
+            [ "mfem_mgis::ConstrainedNewtonSolver", "structmfem__mgis_1_1_constrained_newton_solver.html", null ]
+          ] ]
         ] ]
       ] ]
     ] ],

@@ -17,6 +17,8 @@ var structmfem__mgis_1_1_non_linear_evolution_problem_implementation_3_01false_0
     [ "getMesh", "structmfem__mgis_1_1_non_linear_evolution_problem_implementation_3_01false_01_4.html#a4e296cabe96d8b5cffe01ec35d767a16", null ],
     [ "integrate", "structmfem__mgis_1_1_non_linear_evolution_problem_implementation_3_01false_01_4.html#ad83756e8d6ffe6b8e706e5379d89c11d", null ],
     [ "markDegreesOfFreedomHandledByDirichletBoundaryConditions", "structmfem__mgis_1_1_non_linear_evolution_problem_implementation_3_01false_01_4.html#a45761696db73b093006d297b3e8787d3", null ],
+    [ "setEliminationLinearSolver", "structmfem__mgis_1_1_non_linear_evolution_problem_implementation_3_01false_01_4.html#a41bc558ae24c43d0a0ecb00003911655", null ],
+    [ "setEliminationLinearSolver", "structmfem__mgis_1_1_non_linear_evolution_problem_implementation_3_01false_01_4.html#af8462d0b4d0b4fe1687d5a6e4c236675", null ],
     [ "setLinearSolver", "structmfem__mgis_1_1_non_linear_evolution_problem_implementation_3_01false_01_4.html#af78f8591e4388508c06344d0a5e5f940", null ],
     [ "setLinearSolver", "structmfem__mgis_1_1_non_linear_evolution_problem_implementation_3_01false_01_4.html#a1e48364a5c026845990182dba522726c", null ],
     [ "postprocessings", "structmfem__mgis_1_1_non_linear_evolution_problem_implementation_3_01false_01_4.html#a19f161ca2b99d5e46865c010ec995965", null ]

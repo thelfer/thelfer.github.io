@@ -2,6 +2,7 @@ var structmfem__mgis_1_1unit__tests_1_1_test_parameters =
 [
     [ "behaviour", "structmfem__mgis_1_1unit__tests_1_1_test_parameters.html#a231b0074b1cc0db4a0ca7123427d57eb", null ],
     [ "isv_name", "structmfem__mgis_1_1unit__tests_1_1_test_parameters.html#a8da510d5bbb832dec7a1971feb4169c8", null ],
+    [ "lambda_reference_file", "structmfem__mgis_1_1unit__tests_1_1_test_parameters.html#a2d418b8287c6821065f58c56b06b5417", null ],
     [ "library", "structmfem__mgis_1_1unit__tests_1_1_test_parameters.html#abe8a80f582f0e4ab98219cfa40123bd2", null ],
     [ "linearsolver", "structmfem__mgis_1_1unit__tests_1_1_test_parameters.html#a4a2bdd239c5ec1a40d17b25c7711ae6f", null ],
     [ "mesh_file", "structmfem__mgis_1_1unit__tests_1_1_test_parameters.html#adba97fe21832cfdf65dbceb1de22e258", null ],

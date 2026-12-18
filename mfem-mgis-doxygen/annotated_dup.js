@@ -42,6 +42,7 @@ var annotated_dup =
       [ "StandardConstraintGenerator", "structmfem__mgis_1_1_standard_constraint_generator.html", "structmfem__mgis_1_1_standard_constraint_generator" ],
       [ "ConstraintFactory", "structmfem__mgis_1_1_constraint_factory.html", "structmfem__mgis_1_1_constraint_factory" ],
       [ "ImposedNormalDisplacementConstraint", "structmfem__mgis_1_1_imposed_normal_displacement_constraint.html", "structmfem__mgis_1_1_imposed_normal_displacement_constraint" ],
+      [ "UniformNormalDisplacementConstraint", "structmfem__mgis_1_1_uniform_normal_displacement_constraint.html", "structmfem__mgis_1_1_uniform_normal_displacement_constraint" ],
       [ "ConvergenceFailureHandlerBase", "structmfem__mgis_1_1_convergence_failure_handler_base.html", "structmfem__mgis_1_1_convergence_failure_handler_base" ],
       [ "CouplingSchemeBase", "structmfem__mgis_1_1_coupling_scheme_base.html", "structmfem__mgis_1_1_coupling_scheme_base" ],
       [ "CouplingSchemeConvergenceCriterionBase", "structmfem__mgis_1_1_coupling_scheme_convergence_criterion_base.html", "structmfem__mgis_1_1_coupling_scheme_convergence_criterion_base" ],

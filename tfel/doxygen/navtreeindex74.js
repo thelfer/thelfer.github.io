@@ -1,5 +1,7 @@
 var NAVTREEINDEX74 =
 {
+"structtfel_1_1math_1_1_integer_evaluator_1_1_t_binary_operation_1_1_integer_op_plus.html":[5,0,9,1,234,2,0],
+"structtfel_1_1math_1_1_integer_evaluator_1_1_t_binary_operation_1_1_integer_op_plus.html":[7,0,14,5,240,2,0],
 "structtfel_1_1math_1_1_integer_evaluator_1_1_t_expr.html":[5,0,9,1,234,0],
 "structtfel_1_1math_1_1_integer_evaluator_1_1_t_expr.html":[7,0,14,5,240,0],
 "structtfel_1_1math_1_1_integer_evaluator_1_1_t_group.html":[5,0,9,1,234,5],
@@ -247,7 +249,5 @@ var NAVTREEINDEX74 =
 "structtfel_1_1math_1_1_mutable_array_with_contiguous_data_s_t_l_compatibility_layer.html#a263aec1a097b363234639cfe29de7377":[5,0,9,1,68,7],
 "structtfel_1_1math_1_1_mutable_array_with_contiguous_data_s_t_l_compatibility_layer.html#a263aec1a097b363234639cfe29de7377":[7,0,14,5,74,7],
 "structtfel_1_1math_1_1_mutable_array_with_contiguous_data_s_t_l_compatibility_layer.html#a58c66474df265b4a02eeea97a1b4d16d":[5,0,9,1,68,0],
-"structtfel_1_1math_1_1_mutable_array_with_contiguous_data_s_t_l_compatibility_layer.html#a58c66474df265b4a02eeea97a1b4d16d":[7,0,14,5,74,0],
-"structtfel_1_1math_1_1_mutable_array_with_contiguous_data_s_t_l_compatibility_layer.html#a85e5eb509a3d8ade8a33f4716c69fb3f":[5,0,9,1,68,6],
-"structtfel_1_1math_1_1_mutable_array_with_contiguous_data_s_t_l_compatibility_layer.html#a85e5eb509a3d8ade8a33f4716c69fb3f":[7,0,14,5,74,6]
+"structtfel_1_1math_1_1_mutable_array_with_contiguous_data_s_t_l_compatibility_layer.html#a58c66474df265b4a02eeea97a1b4d16d":[7,0,14,5,74,0]
 };

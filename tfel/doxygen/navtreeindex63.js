@@ -1,5 +1,7 @@
 var NAVTREEINDEX63 =
 {
+"structtfel_1_1material_1_1_mohr_coulomb_parameters.html#a2addda629d504413a79e684453cc4c33":[5,0,9,0,88,16],
+"structtfel_1_1material_1_1_mohr_coulomb_parameters.html#a2addda629d504413a79e684453cc4c33":[7,0,14,4,87,16],
 "structtfel_1_1material_1_1_mohr_coulomb_parameters.html#a2f3965e245176b9f34928dc55f2138d3":[5,0,9,0,88,11],
 "structtfel_1_1material_1_1_mohr_coulomb_parameters.html#a2f3965e245176b9f34928dc55f2138d3":[7,0,14,4,87,11],
 "structtfel_1_1material_1_1_mohr_coulomb_parameters.html#a32136192ded8fcc4822a48e84be57622":[5,0,9,0,88,17],
@@ -247,7 +249,5 @@ var NAVTREEINDEX63 =
 "structtfel_1_1material_1_1homogenization_1_1elasticity_1_1_spheroid.html":[5,0,9,0,0,0,15],
 "structtfel_1_1material_1_1homogenization_1_1elasticity_1_1_spheroid.html":[7,0,14,4,0,0,14],
 "structtfel_1_1material_1_1homogenization_1_1elasticity_1_1_transverse_isotropic_distribution.html":[5,0,9,0,0,0,23],
-"structtfel_1_1material_1_1homogenization_1_1elasticity_1_1_transverse_isotropic_distribution.html":[7,0,14,4,0,0,22],
-"structtfel_1_1material_1_1homogenization_1_1elasticity_1_1_user_defined_distribution_of_spheroids.html":[5,0,9,0,0,0,25],
-"structtfel_1_1material_1_1homogenization_1_1elasticity_1_1_user_defined_distribution_of_spheroids.html":[7,0,14,4,0,0,24]
+"structtfel_1_1material_1_1homogenization_1_1elasticity_1_1_transverse_isotropic_distribution.html":[7,0,14,4,0,0,22]
 };

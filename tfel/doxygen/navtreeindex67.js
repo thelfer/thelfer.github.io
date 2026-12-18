@@ -1,5 +1,7 @@
 var NAVTREEINDEX67 =
 {
+"structtfel_1_1math_1_1_derivative_type_dispatcher_3_01_tensor_tag_00_01_tensor_tag_00_01_tensor_type1_00_01_tensor_type2_01_4.html":[5,0,9,1,520],
+"structtfel_1_1math_1_1_derivative_type_dispatcher_3_01_tensor_tag_00_01_tensor_tag_00_01_tensor_type1_00_01_tensor_type2_01_4.html":[7,0,14,5,526],
 "structtfel_1_1math_1_1_derivative_type_dispatcher_3_01_tensor_tag_00_01_tensor_tag_00_01_tensor_type1_00_01_tensor_type2_01_4.html#a234d2979edfc7428adb38ddfbcf0e05c":[5,0,9,1,520,1],
 "structtfel_1_1math_1_1_derivative_type_dispatcher_3_01_tensor_tag_00_01_tensor_tag_00_01_tensor_type1_00_01_tensor_type2_01_4.html#a234d2979edfc7428adb38ddfbcf0e05c":[7,0,14,5,526,1],
 "structtfel_1_1math_1_1_derivative_type_dispatcher_3_01_vector_tag_00_01_scalar_tag_00_01tvector_f1b11acc8c2ecf9e815ed7393824e387.html":[5,0,9,1,617],
@@ -247,7 +249,5 @@ var NAVTREEINDEX67 =
 "structtfel_1_1math_1_1_expr.html#a61a4d4c416bfffd39595081fb097c93b":[5,0,9,1,552,1],
 "structtfel_1_1math_1_1_expr.html#a61a4d4c416bfffd39595081fb097c93b":[5,0,9,1,553,1],
 "structtfel_1_1math_1_1_expr.html#a61a4d4c416bfffd39595081fb097c93b":[5,0,9,1,554,1],
-"structtfel_1_1math_1_1_expr.html#a61a4d4c416bfffd39595081fb097c93b":[5,0,9,1,558,0],
-"structtfel_1_1math_1_1_expr.html#a61a4d4c416bfffd39595081fb097c93b":[5,0,9,1,597,0],
-"structtfel_1_1math_1_1_expr.html#a61a4d4c416bfffd39595081fb097c93b":[7,0,14,5,104,0]
+"structtfel_1_1math_1_1_expr.html#a61a4d4c416bfffd39595081fb097c93b":[5,0,9,1,558,0]
 };

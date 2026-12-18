@@ -1,5 +1,7 @@
 var NAVTREEINDEX84 =
 {
+"structtfel_1_1math_1_1stensor.html#ab64caec567598337694a9bfb62f437a8":[7,0,14,5,143,15],
+"structtfel_1_1math_1_1stensor.html#ad6cc225d3ec30fbfd8423d1618e923e6":[5,0,9,1,137,14],
 "structtfel_1_1math_1_1stensor.html#ad6cc225d3ec30fbfd8423d1618e923e6":[7,0,14,5,143,14],
 "structtfel_1_1math_1_1stensor.html#ad7b5b4e7d2bc4b55ee28107bc30e62c6":[5,0,9,1,137,3],
 "structtfel_1_1math_1_1stensor.html#ad7b5b4e7d2bc4b55ee28107bc30e62c6":[7,0,14,5,143,3],
@@ -247,7 +249,5 @@ var NAVTREEINDEX84 =
 "structtfel_1_1math_1_1vector.html#a9bb8003d321789c6c78184ea4e4781b3":[5,0,9,1,154,5],
 "structtfel_1_1math_1_1vector.html#a9bb8003d321789c6c78184ea4e4781b3":[7,0,14,5,160,5],
 "structtfel_1_1math_1_1vector.html#ab40a0fd4b9a6e054d96efb39b546a2d5":[5,0,9,1,154,3],
-"structtfel_1_1math_1_1vector.html#ab40a0fd4b9a6e054d96efb39b546a2d5":[7,0,14,5,160,3],
-"structtfel_1_1math_1_1vector.html#abc0b4963988156941f17bf03f3bc0b07":[5,0,9,1,154,6],
-"structtfel_1_1math_1_1vector.html#abc0b4963988156941f17bf03f3bc0b07":[7,0,14,5,160,6]
+"structtfel_1_1math_1_1vector.html#ab40a0fd4b9a6e054d96efb39b546a2d5":[7,0,14,5,160,3]
 };

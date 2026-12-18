@@ -1,5 +1,7 @@
 var NAVTREEINDEX80 =
 {
+"structtfel_1_1math_1_1_tiny_matrix_solve_3_012u_00_01_t_00_01use__exceptions_00_01perform__runtime__checks_01_4.html":[5,0,9,1,609],
+"structtfel_1_1math_1_1_tiny_matrix_solve_3_012u_00_01_t_00_01use__exceptions_00_01perform__runtime__checks_01_4.html":[7,0,14,5,615],
 "structtfel_1_1math_1_1_tiny_matrix_solve_3_013u_00_01_t_00_01use__exceptions_00_01perform__runtime__checks_01_4.html":[5,0,9,1,610],
 "structtfel_1_1math_1_1_tiny_matrix_solve_3_013u_00_01_t_00_01use__exceptions_00_01perform__runtime__checks_01_4.html":[7,0,14,5,616],
 "structtfel_1_1math_1_1_tiny_matrix_solve_base.html":[5,0,9,1,606],
@@ -247,7 +249,5 @@ var NAVTREEINDEX80 =
 "structtfel_1_1math_1_1anderson_1_1_covariance_matrix.html":[7,0,14,5,0,0],
 "structtfel_1_1math_1_1anderson_1_1_covariance_matrix.html#a0041aa60c673dbe1a591ca0af69d41d8":[7,0,14,5,0,0,9],
 "structtfel_1_1math_1_1anderson_1_1_covariance_matrix.html#a0621688466690a09eb0f9228a608ef5e":[7,0,14,5,0,0,5],
-"structtfel_1_1math_1_1anderson_1_1_covariance_matrix.html#a14efb5b4ac85e23a9ec715ccd7bc2c64":[7,0,14,5,0,0,4],
-"structtfel_1_1math_1_1anderson_1_1_covariance_matrix.html#a17c5c946895f4d4f5168fd9f481c76cd":[7,0,14,5,0,0,6],
-"structtfel_1_1math_1_1anderson_1_1_covariance_matrix.html#a1cb59764a5becb883308b573a42c9ea8":[7,0,14,5,0,0,0]
+"structtfel_1_1math_1_1anderson_1_1_covariance_matrix.html#a14efb5b4ac85e23a9ec715ccd7bc2c64":[7,0,14,5,0,0,4]
 };

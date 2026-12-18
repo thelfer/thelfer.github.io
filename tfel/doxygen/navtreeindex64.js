@@ -1,5 +1,7 @@
 var NAVTREEINDEX64 =
 {
+"structtfel_1_1material_1_1homogenization_1_1elasticity_1_1_user_defined_distribution_of_spheroids.html":[5,0,9,0,0,0,25],
+"structtfel_1_1material_1_1homogenization_1_1elasticity_1_1_user_defined_distribution_of_spheroids.html":[7,0,14,4,0,0,24],
 "structtfel_1_1material_1_1internals_1_1_compute_hill_tensor.html":[5,0,9,0,1,8],
 "structtfel_1_1material_1_1internals_1_1_compute_hill_tensor.html":[7,0,14,4,1,8],
 "structtfel_1_1material_1_1internals_1_1_compute_hill_tensor_3_01_h_00_01tfel_1_1material_1_1_ort86d5362ae77229748dc6ad300ef07328.html":[5,0,9,0,1,10],
@@ -247,7 +249,5 @@ var NAVTREEINDEX64 =
 "structtfel_1_1math_1_1_bissection_algorithm_base.html#a81c5692c5afd8f4a049a02e09bb7d660":[5,0,9,1,295,1],
 "structtfel_1_1math_1_1_bissection_algorithm_base.html#a81c5692c5afd8f4a049a02e09bb7d660":[7,0,14,5,301,1],
 "structtfel_1_1math_1_1_bissection_algorithm_base.html#a87843549911fd2c85fd26dd72fb3424d":[5,0,9,1,295,0],
-"structtfel_1_1math_1_1_bissection_algorithm_base.html#a87843549911fd2c85fd26dd72fb3424d":[7,0,14,5,301,0],
-"structtfel_1_1math_1_1_bissection_algorithm_base.html#a94703f95d3c680ed1941bc651c00d0f3":[5,0,9,1,295,2],
-"structtfel_1_1math_1_1_bissection_algorithm_base.html#a94703f95d3c680ed1941bc651c00d0f3":[7,0,14,5,301,2]
+"structtfel_1_1math_1_1_bissection_algorithm_base.html#a87843549911fd2c85fd26dd72fb3424d":[7,0,14,5,301,0]
 };

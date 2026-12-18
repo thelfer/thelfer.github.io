@@ -84,6 +84,7 @@ var hierarchy =
     ] ],
     [ "mfem_mgis::AbstractConstraint", "structmfem__mgis_1_1_abstract_constraint.html", [
       [ "mfem_mgis::ConstraintBase", "structmfem__mgis_1_1_constraint_base.html", [
+        [ "mfem_mgis::FractureSurfaceConstraint", "structmfem__mgis_1_1_fracture_surface_constraint.html", null ],
         [ "mfem_mgis::ImposedNormalDisplacementConstraint", "structmfem__mgis_1_1_imposed_normal_displacement_constraint.html", null ],
         [ "mfem_mgis::UniformNormalDisplacementConstraint", "structmfem__mgis_1_1_uniform_normal_displacement_constraint.html", null ]
       ] ]

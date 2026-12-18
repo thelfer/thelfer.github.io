@@ -8,6 +8,7 @@ var _m_p_i_8hxx =
     [ "mfem_mgis::isMPIMainProcess", "namespacemfem__mgis.html#a74d687cd95ab3d97f546e1f974c74046", null ],
     [ "mfem_mgis::isTrueOnAllProcesses", "namespacemfem__mgis.html#abfb3b0dbec02eb82408cd24bae96f38c", null ],
     [ "mfem_mgis::isTrueOnAllProcesses", "namespacemfem__mgis.html#aeab6c53d9e0a34941684af0f9ef671c0", null ],
+    [ "mfem_mgis::isTrueOnAnyProcess", "namespacemfem__mgis.html#ae0e4dc85a9de7c62f4d0906199734396", null ],
     [ "mfem_mgis::isValidOnAllProcesses", "namespacemfem__mgis.html#a44a66afecc54cfe94fa4bfea86ec06e8", null ],
     [ "mfem_mgis::mpi_type", "namespacemfem__mgis.html#aa10db6b6c5e6d7ed0863c26bbbbd7ed3", null ]
 ];

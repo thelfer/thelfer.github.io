@@ -119,9 +119,10 @@ Inheritance diagram for mfem_mgis::ConstraintBase:</div>
  <div class="center">
   <img src="structmfem__mgis_1_1_constraint_base.png" usemap="#mfem_5Fmgis_3A_3AConstraintBase_map" alt=""/>
   <map id="mfem_5Fmgis_3A_3AConstraintBase_map" name="mfem_5Fmgis_3A_3AConstraintBase_map">
-<area href="structmfem__mgis_1_1_abstract_constraint.html" title="abstract base class for multi-point constraints" alt="mfem_mgis::AbstractConstraint" shape="rect" coords="153,0,450,24"/>
-<area href="structmfem__mgis_1_1_imposed_normal_displacement_constraint.html" title="a multi-point constraint constraining the normal displacement on a set of boundaries,..." alt="mfem_mgis::ImposedNormalDisplacementConstraint" shape="rect" coords="0,112,297,136"/>
-<area href="structmfem__mgis_1_1_uniform_normal_displacement_constraint.html" title="a multi-point constraint imposing a uniform normal displacement on a set of boundaries,..." alt="mfem_mgis::UniformNormalDisplacementConstraint" shape="rect" coords="307,112,604,136"/>
+<area href="structmfem__mgis_1_1_abstract_constraint.html" title="abstract base class for multi-point constraints" alt="mfem_mgis::AbstractConstraint" shape="rect" coords="307,0,604,24"/>
+<area href="structmfem__mgis_1_1_fracture_surface_constraint.html" title="a unilateral multi-point constraint forbidding the interpenetration of a fracture surface" alt="mfem_mgis::FractureSurfaceConstraint" shape="rect" coords="0,112,297,136"/>
+<area href="structmfem__mgis_1_1_imposed_normal_displacement_constraint.html" title="a multi-point constraint constraining the normal displacement on a set of boundaries,..." alt="mfem_mgis::ImposedNormalDisplacementConstraint" shape="rect" coords="307,112,604,136"/>
+<area href="structmfem__mgis_1_1_uniform_normal_displacement_constraint.html" title="a multi-point constraint imposing a uniform normal displacement on a set of boundaries,..." alt="mfem_mgis::UniformNormalDisplacementConstraint" shape="rect" coords="614,112,911,136"/>
   </map>
 </div></div>
 <table class="memberdecls">
@@ -131,6 +132,14 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a096ef4089a7da06651ddd8e963fef0ff"><td class="mdescLeft">&#160;</td><td class="mdescRight">update the value of the constraints  <br /></td></tr>
 <tr class="memitem:a3730440dba4ec3b3f62ee11cd54ffd0b" id="r_a3730440dba4ec3b3f62ee11cd54ffd0b"><td class="memItemLeft" align="right" valign="top">const mfem::SparseMatrix *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3730440dba4ec3b3f62ee11cd54ffd0b">getCoarseRow</a> () const noexcept override</td></tr>
 <tr class="memdesc:a3730440dba4ec3b3f62ee11cd54ffd0b"><td class="mdescLeft">&#160;</td><td class="mdescRight">get the local row defining the coarse coupling of the constraint  <br /></td></tr>
+<tr class="memitem:abf2e97216619c6ae628e1c668eeaeafe" id="r_abf2e97216619c6ae628e1c668eeaeafe"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abf2e97216619c6ae628e1c668eeaeafe">isUnilateral</a> () const noexcept override</td></tr>
+<tr class="memdesc:abf2e97216619c6ae628e1c668eeaeafe"><td class="mdescLeft">&#160;</td><td class="mdescRight">returns true if the constraint is unilateral, i.e. if it reads <span class="tt">C u &lt;= d</span>  <br /></td></tr>
+<tr class="memitem:a456e28e079a0a90fa318f1dfa1423a2c" id="r_a456e28e079a0a90fa318f1dfa1423a2c"><td class="memItemLeft" align="right" valign="top">const mfem::SparseMatrix *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a456e28e079a0a90fa318f1dfa1423a2c">getCandidateConstraintMatrix</a> () const noexcept override</td></tr>
+<tr class="memdesc:a456e28e079a0a90fa318f1dfa1423a2c"><td class="mdescLeft">&#160;</td><td class="mdescRight">get the candidate rows of a unilateral constraint  <br /></td></tr>
+<tr class="memitem:ad8e7a22642a58f5fa5a0b79fbacb87c9" id="r_ad8e7a22642a58f5fa5a0b79fbacb87c9"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad8e7a22642a58f5fa5a0b79fbacb87c9">updateActiveSet</a> (Context &amp;ctx, const mfem::Vector &amp;u) noexcept override</td></tr>
+<tr class="memdesc:ad8e7a22642a58f5fa5a0b79fbacb87c9"><td class="mdescLeft">&#160;</td><td class="mdescRight">update the active set of a unilateral constraint  <br /></td></tr>
+<tr class="memitem:a3e17b507cbb1470013b6328090fafe81" id="r_a3e17b507cbb1470013b6328090fafe81"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3e17b507cbb1470013b6328090fafe81">releaseTensileRows</a> (Context &amp;ctx, const mfem::Vector &amp;row_multipliers, const <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a> tolerance) noexcept override</td></tr>
+<tr class="memdesc:a3e17b507cbb1470013b6328090fafe81"><td class="mdescLeft">&#160;</td><td class="mdescRight">release the active rows of a unilateral constraint which are in traction  <br /></td></tr>
 <tr class="memitem:a702af232246dfe0d14e20410c57bcf17" id="r_a702af232246dfe0d14e20410c57bcf17"><td class="memItemLeft" align="right" valign="top"><a id="a702af232246dfe0d14e20410c57bcf17" name="a702af232246dfe0d14e20410c57bcf17"></a>
 &#160;</td><td class="memItemRight" valign="bottom"><b>~ConstraintBase</b> () override</td></tr>
 <tr class="memdesc:a702af232246dfe0d14e20410c57bcf17"><td class="mdescLeft">&#160;</td><td class="mdescRight">destructor <br /></td></tr>
@@ -147,10 +156,42 @@ virtual&#160;</td><td class="memItemRight" valign="bottom"><b>~AbstractConstrain
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>base class for multi-point constraints </p>
-<p>This class provides the default implementations of the optional features declared by <span class="tt"><a class="el" href="structmfem__mgis_1_1_abstract_constraint.html" title="abstract base class for multi-point constraints">AbstractConstraint</a></span>: the constraint values are fixed, i.e. <span class="tt"><a class="el" href="#a096ef4089a7da06651ddd8e963fef0ff" title="update the value of the constraints">updateConstraintValue</a></span> does nothing, and the constraint has no coarse coupling, i.e. <span class="tt"><a class="el" href="#a3730440dba4ec3b3f62ee11cd54ffd0b" title="get the local row defining the coarse coupling of the constraint">getCoarseRow</a></span> returns <span class="tt">nullptr</span>. Constraints whose value depends on the time shall override <span class="tt"><a class="el" href="#a096ef4089a7da06651ddd8e963fef0ff" title="update the value of the constraints">updateConstraintValue</a></span>.</p>
+<p>This class provides the default implementations of the optional features declared by <span class="tt"><a class="el" href="structmfem__mgis_1_1_abstract_constraint.html" title="abstract base class for multi-point constraints">AbstractConstraint</a></span>: the constraint values are fixed, i.e. <span class="tt"><a class="el" href="#a096ef4089a7da06651ddd8e963fef0ff" title="update the value of the constraints">updateConstraintValue</a></span> does nothing, the constraint has no coarse coupling, i.e. <span class="tt"><a class="el" href="#a3730440dba4ec3b3f62ee11cd54ffd0b" title="get the local row defining the coarse coupling of the constraint">getCoarseRow</a></span> returns <span class="tt">nullptr</span>, and the constraint is not unilateral, i.e. <span class="tt"><a class="el" href="#abf2e97216619c6ae628e1c668eeaeafe" title="returns true if the constraint is unilateral, i.e. if it reads C u &lt;= d">isUnilateral</a></span> returns false, <span class="tt"><a class="el" href="#a456e28e079a0a90fa318f1dfa1423a2c" title="get the candidate rows of a unilateral constraint">getCandidateConstraintMatrix</a></span> returns <span class="tt">nullptr</span>, <span class="tt"><a class="el" href="#ad8e7a22642a58f5fa5a0b79fbacb87c9" title="update the active set of a unilateral constraint">updateActiveSet</a></span> and <span class="tt"><a class="el" href="#a3e17b507cbb1470013b6328090fafe81" title="release the active rows of a unilateral constraint which are in traction">releaseTensileRows</a></span> return false. Constraints whose value depends on the time shall override <span class="tt"><a class="el" href="#a096ef4089a7da06651ddd8e963fef0ff" title="update the value of the constraints">updateConstraintValue</a></span>.</p>
 <p>The constraint matrix, its row starts and its right-hand side remain pure virtual: a concrete constraint shall provide them.</p>
 <dl class="section see"><dt>See also</dt><dd><a class="el" href="structmfem__mgis_1_1_abstract_constraint.html" title="abstract base class for multi-point constraints">AbstractConstraint</a> </dd></dl>
 </div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
+<a id="a456e28e079a0a90fa318f1dfa1423a2c" name="a456e28e079a0a90fa318f1dfa1423a2c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a456e28e079a0a90fa318f1dfa1423a2c">&#9670;&#160;</a></span>getCandidateConstraintMatrix()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const mfem::SparseMatrix * mfem_mgis::ConstraintBase::getCandidateConstraintMatrix </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel nodiscard">nodiscard</span><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>get the candidate rows of a unilateral constraint </p>
+<dl class="section return"><dt>Returns</dt><dd><span class="tt">nullptr</span>, the constraint not being unilateral </dd></dl>
+
+<p>Implements <a class="el" href="structmfem__mgis_1_1_abstract_constraint.html#aed9dee9f6a0f158adfaea09d2789b657">mfem_mgis::AbstractConstraint</a>.</p>
+
+<p>Reimplemented in <a class="el" href="structmfem__mgis_1_1_fracture_surface_constraint.html#a1bd3c6e213df7c02b22eef29bf95d591">mfem_mgis::FractureSurfaceConstraint</a>.</p>
+
+</div>
+</div>
 <a id="a3730440dba4ec3b3f62ee11cd54ffd0b" name="a3730440dba4ec3b3f62ee11cd54ffd0b"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a3730440dba4ec3b3f62ee11cd54ffd0b">&#9670;&#160;</a></span>getCoarseRow()</h2>
 
@@ -180,6 +221,130 @@ virtual&#160;</td><td class="memItemRight" valign="bottom"><b>~AbstractConstrain
 <p>Implements <a class="el" href="structmfem__mgis_1_1_abstract_constraint.html#a99ed62967e1aebe2c54c9cb6b8fe8258">mfem_mgis::AbstractConstraint</a>.</p>
 
 <p>Reimplemented in <a class="el" href="structmfem__mgis_1_1_uniform_normal_displacement_constraint.html#a90b0e1d069f614640b69d66d7c427aed">mfem_mgis::UniformNormalDisplacementConstraint</a>.</p>
+
+</div>
+</div>
+<a id="abf2e97216619c6ae628e1c668eeaeafe" name="abf2e97216619c6ae628e1c668eeaeafe"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abf2e97216619c6ae628e1c668eeaeafe">&#9670;&#160;</a></span>isUnilateral()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool mfem_mgis::ConstraintBase::isUnilateral </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel nodiscard">nodiscard</span><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>returns true if the constraint is unilateral, i.e. if it reads <span class="tt">C u &lt;= d</span> </p>
+<dl class="section return"><dt>Returns</dt><dd>false, the constraint reading <span class="tt">C u = d</span> </dd></dl>
+
+<p>Implements <a class="el" href="structmfem__mgis_1_1_abstract_constraint.html#a0afe82d23955cdde6a33d022eaeaae9e">mfem_mgis::AbstractConstraint</a>.</p>
+
+<p>Reimplemented in <a class="el" href="structmfem__mgis_1_1_fracture_surface_constraint.html#a9c58662e36f01a37fcd000d8d97b4e0f">mfem_mgis::FractureSurfaceConstraint</a>.</p>
+
+</div>
+</div>
+<a id="a3e17b507cbb1470013b6328090fafe81" name="a3e17b507cbb1470013b6328090fafe81"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3e17b507cbb1470013b6328090fafe81">&#9670;&#160;</a></span>releaseTensileRows()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool mfem_mgis::ConstraintBase::releaseTensileRows </td>
+          <td>(</td>
+          <td class="paramtype">Context &amp;</td>          <td class="paramname"><span class="paramname"><em>ctx</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const mfem::Vector &amp;</td>          <td class="paramname"><span class="paramname"><em>row_multipliers</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a></td>          <td class="paramname"><span class="paramname"><em>tolerance</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel nodiscard">nodiscard</span><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>release the active rows of a unilateral constraint which are in traction </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">ctx</td><td>execution context </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">row_multipliers</td><td>Lagrange multipliers of the exposed rows </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">tolerance</td><td>tolerance on the traction forces </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>false, the exposed constraint data being left unchanged </dd></dl>
+
+<p>Implements <a class="el" href="structmfem__mgis_1_1_abstract_constraint.html#aa6398d4181ea7d56e88c9080fa742b19">mfem_mgis::AbstractConstraint</a>.</p>
+
+<p>Reimplemented in <a class="el" href="structmfem__mgis_1_1_fracture_surface_constraint.html#a2e65d0809da793e5fd3d348f816fe89b">mfem_mgis::FractureSurfaceConstraint</a>.</p>
+
+</div>
+</div>
+<a id="ad8e7a22642a58f5fa5a0b79fbacb87c9" name="ad8e7a22642a58f5fa5a0b79fbacb87c9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad8e7a22642a58f5fa5a0b79fbacb87c9">&#9670;&#160;</a></span>updateActiveSet()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool mfem_mgis::ConstraintBase::updateActiveSet </td>
+          <td>(</td>
+          <td class="paramtype">Context &amp;</td>          <td class="paramname"><span class="paramname"><em>ctx</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const mfem::Vector &amp;</td>          <td class="paramname"><span class="paramname"><em>u</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel nodiscard">nodiscard</span><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>update the active set of a unilateral constraint </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">ctx</td><td>execution context </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">u</td><td>current estimate of the solution </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>false, the constraint not being unilateral and the exposed constraint data being left unchanged </dd></dl>
+
+<p>Implements <a class="el" href="structmfem__mgis_1_1_abstract_constraint.html#ac7d6102d082247fcf3a480d16ec25e6c">mfem_mgis::AbstractConstraint</a>.</p>
+
+<p>Reimplemented in <a class="el" href="structmfem__mgis_1_1_fracture_surface_constraint.html#a784cca0f318de8b935fe9ec2413b6e47">mfem_mgis::FractureSurfaceConstraint</a>.</p>
 
 </div>
 </div>
@@ -223,7 +388,7 @@ virtual&#160;</td><td class="memItemRight" valign="bottom"><b>~AbstractConstrain
 
 <p>Implements <a class="el" href="structmfem__mgis_1_1_abstract_constraint.html#a7a8fbc29b435f00b5c93473df013753d">mfem_mgis::AbstractConstraint</a>.</p>
 
-<p>Reimplemented in <a class="el" href="structmfem__mgis_1_1_imposed_normal_displacement_constraint.html#ac7ffbc9980b0d21b37922aebfa184a33">mfem_mgis::ImposedNormalDisplacementConstraint</a>.</p>
+<p>Reimplemented in <a class="el" href="structmfem__mgis_1_1_fracture_surface_constraint.html#acc44c0ed5c6b160582e87a66c8fa8d7a">mfem_mgis::FractureSurfaceConstraint</a>, and <a class="el" href="structmfem__mgis_1_1_imposed_normal_displacement_constraint.html#ac7ffbc9980b0d21b37922aebfa184a33">mfem_mgis::ImposedNormalDisplacementConstraint</a>.</p>
 
 </div>
 </div>

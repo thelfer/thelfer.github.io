@@ -45,7 +45,7 @@ var NAVTREEINDEX8 =
 "mfront_2include_2_m_front_2_generic_behaviour_2_behaviour_data_8hxx.html":[8,0,2,0,0,8,0],
 "mfront_2include_2_m_front_2_generic_behaviour_2_types_8hxx.html":[8,0,2,0,0,8,10],
 "mfront_2include_2_m_front_2_generic_material_property_2_types_8hxx.html":[8,0,2,0,0,9,0],
-"mfront_2include_2_m_front_2_generic_parallel_2_batch_8hxx.html":[8,0,2,0,0,10,9],
+"mfront_2include_2_m_front_2_generic_parallel_2batch_8hxx.html":[8,0,2,0,0,10,9],
 "mfront_8doxygen.html":[8,0,2,0,0,157],
 "min__element_8hxx.html":[8,0,0,3,2,11],
 "mtest.html":[3],

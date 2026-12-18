@@ -1,4 +1,4 @@
-var mfront_2include_2_m_front_2_generic_parallel_2_batch_8hxx =
+var mfront_2include_2_m_front_2_generic_parallel_2batch_8hxx =
 [
     [ "mfront::generic_parallel::BatchStatistics&lt; real &gt;", "structmfront_1_1generic__parallel_1_1_batch_statistics.html", "structmfront_1_1generic__parallel_1_1_batch_statistics" ],
     [ "mfront::generic_parallel::CombineStatistics", "structmfront_1_1generic__parallel_1_1_combine_statistics.html", "structmfront_1_1generic__parallel_1_1_combine_statistics" ],

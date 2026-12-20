@@ -147,6 +147,10 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a9388f86489b120454f3dba92062fb6e7"><td class="mdescLeft">&#160;</td><td class="mdescRight">update the active set of a unilateral constraint  <br /></td></tr>
 <tr class="memitem:aa6398d4181ea7d56e88c9080fa742b19" id="r_aa6398d4181ea7d56e88c9080fa742b19"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa6398d4181ea7d56e88c9080fa742b19">releaseTensileRows</a> (Context &amp;ctx, const mfem::Vector &amp;row_multipliers, const <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a> tolerance) noexcept=0</td></tr>
 <tr class="memdesc:aa6398d4181ea7d56e88c9080fa742b19"><td class="mdescLeft">&#160;</td><td class="mdescRight">release the active rows of a unilateral constraint which are in traction  <br /></td></tr>
+<tr class="memitem:ad6481b6e98efbc1b1de1d70296dd2d1a" id="r_ad6481b6e98efbc1b1de1d70296dd2d1a"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="namespacemfem__mgis.html#ad1f75ddda887a0649dfb4423867dc559">Strategy</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad6481b6e98efbc1b1de1d70296dd2d1a">getStrategy</a> () const noexcept=0</td></tr>
+<tr class="memdesc:ad6481b6e98efbc1b1de1d70296dd2d1a"><td class="mdescLeft">&#160;</td><td class="mdescRight">get the strategy used to enforce the constraint  <br /></td></tr>
+<tr class="memitem:ac319015ec3356ee0048379f8ef8207a6" id="r_ac319015ec3356ee0048379f8ef8207a6"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac319015ec3356ee0048379f8ef8207a6">setStrategy</a> (const <a class="el" href="namespacemfem__mgis.html#ad1f75ddda887a0649dfb4423867dc559">Strategy</a> s) noexcept=0</td></tr>
+<tr class="memdesc:ac319015ec3356ee0048379f8ef8207a6"><td class="mdescLeft">&#160;</td><td class="mdescRight">set the strategy used to enforce the constraint  <br /></td></tr>
 <tr class="memitem:a7ff979a720add66ab06041b523c3da74" id="r_a7ff979a720add66ab06041b523c3da74"><td class="memItemLeft" align="right" valign="top"><a id="a7ff979a720add66ab06041b523c3da74" name="a7ff979a720add66ab06041b523c3da74"></a>
 virtual&#160;</td><td class="memItemRight" valign="bottom"><b>~AbstractConstraint</b> () noexcept</td></tr>
 <tr class="memdesc:a7ff979a720add66ab06041b523c3da74"><td class="mdescLeft">&#160;</td><td class="mdescRight">destructor <br /></td></tr>
@@ -311,6 +315,37 @@ virtual&#160;</td><td class="memItemRight" valign="bottom"><b>~AbstractConstrain
 
 </div>
 </div>
+<a id="ad6481b6e98efbc1b1de1d70296dd2d1a" name="ad6481b6e98efbc1b1de1d70296dd2d1a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad6481b6e98efbc1b1de1d70296dd2d1a">&#9670;&#160;</a></span>getStrategy()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="namespacemfem__mgis.html#ad1f75ddda887a0649dfb4423867dc559">Strategy</a> mfem_mgis::AbstractConstraint::getStrategy </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel pure-virtual">pure virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>get the strategy used to enforce the constraint </p>
+<dl class="section return"><dt>Returns</dt><dd>the strategy </dd></dl>
+<dl class="section note"><dt>Note</dt><dd>the default strategy is <span class="tt"><a class="el" href="namespacemfem__mgis.html#ad1f75ddda887a0649dfb4423867dc559a37ce2a99728857da54756961009fe633" title="the constraint is enforced by elimination">Strategy::Elimination</a></span>, see <span class="tt"><a class="el" href="structmfem__mgis_1_1_constraint_base.html" title="base class for multi-point constraints">ConstraintBase</a></span>. The strategy is read from the <span class="tt"><a class="el" href="namespacemfem__mgis.html#ad1f75ddda887a0649dfb4423867dc559" title="strategy used to enforce a multi-point constraint">Strategy</a></span> parameter of the parameters constructor of the constraints, see <span class="tt"><a class="el" href="structmfem__mgis_1_1_constraint_factory.html" title="abstract factory for multi-point constraints">ConstraintFactory</a></span>, and can be changed with the <span class="tt"><a class="el" href="#ac319015ec3356ee0048379f8ef8207a6" title="set the strategy used to enforce the constraint">setStrategy</a></span> method. The unique constrained Newton solver of the library enforces the constraints whose strategy is <span class="tt"><a class="el" href="namespacemfem__mgis.html#ad1f75ddda887a0649dfb4423867dc559a37ce2a99728857da54756961009fe633" title="the constraint is enforced by elimination">Strategy::Elimination</a></span> by elimination and the constraints whose strategy is <span class="tt"><a class="el" href="namespacemfem__mgis.html#ad1f75ddda887a0649dfb4423867dc559acb5626cb15690f625c2181d7b8ad03e7" title="the constraint is enforced by Lagrange multipliers">Strategy::LagrangeMultipliers</a></span> by Lagrange multipliers. </dd></dl>
+
+<p>Implemented in <a class="el" href="structmfem__mgis_1_1_constraint_base.html#a303497a5058ceb8e0635921448a22a8f">mfem_mgis::ConstraintBase</a>.</p>
+
+</div>
+</div>
 <a id="a0afe82d23955cdde6a33d022eaeaae9e" name="a0afe82d23955cdde6a33d022eaeaae9e"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a0afe82d23955cdde6a33d022eaeaae9e">&#9670;&#160;</a></span>isUnilateral()</h2>
 
@@ -387,6 +422,41 @@ virtual&#160;</td><td class="memItemRight" valign="bottom"><b>~AbstractConstrain
 <dl class="section note"><dt>Note</dt><dd>this method is called by <span class="tt"><a class="el" href="structmfem__mgis_1_1_constrained_newton_solver.html" title="implementation of the Newton solver accounting for multi-point constraints">ConstrainedNewtonSolver</a></span> after each non linear solve, before <span class="tt"><a class="el" href="#a9388f86489b120454f3dba92062fb6e7" title="update the active set of a unilateral constraint">updateActiveSet</a></span>. The default implementation provided by <span class="tt"><a class="el" href="structmfem__mgis_1_1_constraint_base.html" title="base class for multi-point constraints">ConstraintBase</a></span> does nothing and returns false. </dd></dl>
 
 <p>Implemented in <a class="el" href="structmfem__mgis_1_1_constraint_base.html#a3e17b507cbb1470013b6328090fafe81">mfem_mgis::ConstraintBase</a>, <a class="el" href="structmfem__mgis_1_1_fracture_surface_constraint.html#a2e65d0809da793e5fd3d348f816fe89b">mfem_mgis::FractureSurfaceConstraint</a>, and <a class="el" href="structmfem__mgis_1_1_rigid_body_unilateral_contact.html#a57cf7ad0f37a0eb3bc7d92c4f103232b">mfem_mgis::RigidBodyUnilateralContact</a>.</p>
+
+</div>
+</div>
+<a id="ac319015ec3356ee0048379f8ef8207a6" name="ac319015ec3356ee0048379f8ef8207a6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac319015ec3356ee0048379f8ef8207a6">&#9670;&#160;</a></span>setStrategy()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void mfem_mgis::AbstractConstraint::setStrategy </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="namespacemfem__mgis.html#ad1f75ddda887a0649dfb4423867dc559">Strategy</a></td>          <td class="paramname"><span class="paramname"><em>s</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel pure-virtual">pure virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>set the strategy used to enforce the constraint </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">s</td><td>strategy </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p>Implemented in <a class="el" href="structmfem__mgis_1_1_constraint_base.html#a492f5fa6635e6790b6b7050b396ce187">mfem_mgis::ConstraintBase</a>.</p>
 
 </div>
 </div>

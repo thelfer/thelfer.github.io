@@ -166,6 +166,10 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:ad6912479cf09ce227ceee0ae0c39af47 inherit pub_methods_structmfem__mgis_1_1_constraint_base"><td class="mdescLeft">&#160;</td><td class="mdescRight">update the active set of a unilateral constraint  <br /></td></tr>
 <tr class="memitem:a3e17b507cbb1470013b6328090fafe81 inherit pub_methods_structmfem__mgis_1_1_constraint_base" id="r_a3e17b507cbb1470013b6328090fafe81"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structmfem__mgis_1_1_constraint_base.html#a3e17b507cbb1470013b6328090fafe81">releaseTensileRows</a> (Context &amp;ctx, const mfem::Vector &amp;row_multipliers, const <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a> tolerance) noexcept override</td></tr>
 <tr class="memdesc:a3e17b507cbb1470013b6328090fafe81 inherit pub_methods_structmfem__mgis_1_1_constraint_base"><td class="mdescLeft">&#160;</td><td class="mdescRight">release the active rows of a unilateral constraint which are in traction  <br /></td></tr>
+<tr class="memitem:a303497a5058ceb8e0635921448a22a8f inherit pub_methods_structmfem__mgis_1_1_constraint_base" id="r_a303497a5058ceb8e0635921448a22a8f"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespacemfem__mgis.html#ad1f75ddda887a0649dfb4423867dc559">Strategy</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structmfem__mgis_1_1_constraint_base.html#a303497a5058ceb8e0635921448a22a8f">getStrategy</a> () const noexcept override</td></tr>
+<tr class="memdesc:a303497a5058ceb8e0635921448a22a8f inherit pub_methods_structmfem__mgis_1_1_constraint_base"><td class="mdescLeft">&#160;</td><td class="mdescRight">get the strategy used to enforce the constraint  <br /></td></tr>
+<tr class="memitem:a492f5fa6635e6790b6b7050b396ce187 inherit pub_methods_structmfem__mgis_1_1_constraint_base" id="r_a492f5fa6635e6790b6b7050b396ce187"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structmfem__mgis_1_1_constraint_base.html#a492f5fa6635e6790b6b7050b396ce187">setStrategy</a> (const <a class="el" href="namespacemfem__mgis.html#ad1f75ddda887a0649dfb4423867dc559">Strategy</a> s) noexcept override</td></tr>
+<tr class="memdesc:a492f5fa6635e6790b6b7050b396ce187 inherit pub_methods_structmfem__mgis_1_1_constraint_base"><td class="mdescLeft">&#160;</td><td class="mdescRight">set the strategy used to enforce the constraint  <br /></td></tr>
 <tr class="memitem:a702af232246dfe0d14e20410c57bcf17 inherit pub_methods_structmfem__mgis_1_1_constraint_base" id="r_a702af232246dfe0d14e20410c57bcf17"><td class="memItemLeft" align="right" valign="top">
 &#160;</td><td class="memItemRight" valign="bottom"><b>~ConstraintBase</b> () override</td></tr>
 <tr class="memdesc:a702af232246dfe0d14e20410c57bcf17 inherit pub_methods_structmfem__mgis_1_1_constraint_base"><td class="mdescLeft">&#160;</td><td class="mdescRight">destructor <br /></td></tr>
@@ -173,6 +177,13 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a7ff979a720add66ab06041b523c3da74 inherit pub_methods_structmfem__mgis_1_1_abstract_constraint" id="r_a7ff979a720add66ab06041b523c3da74"><td class="memItemLeft" align="right" valign="top">
 virtual&#160;</td><td class="memItemRight" valign="bottom"><b>~AbstractConstraint</b> () noexcept</td></tr>
 <tr class="memdesc:a7ff979a720add66ab06041b523c3da74 inherit pub_methods_structmfem__mgis_1_1_abstract_constraint"><td class="mdescLeft">&#160;</td><td class="mdescRight">destructor <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-inherited" class="groupheader"><a id="inherited" name="inherited"></a>
+Additional Inherited Members</h2></td></tr>
+<tr class="inherit_header pro_attribs_structmfem__mgis_1_1_constraint_base"><td colspan="2" onclick="javascript:dynsection.toggleInherit('pro_attribs_structmfem__mgis_1_1_constraint_base')"><span class="dynarrow"><span class="arrowhead closed"></span></span>Protected Attributes inherited from <a class="el" href="structmfem__mgis_1_1_constraint_base.html">mfem_mgis::ConstraintBase</a></td></tr>
+<tr class="memitem:a64c84e800859644fb83c4e700b91133d inherit pro_attribs_structmfem__mgis_1_1_constraint_base" id="r_a64c84e800859644fb83c4e700b91133d"><td class="memItemLeft" align="right" valign="top">
+<a class="el" href="namespacemfem__mgis.html#ad1f75ddda887a0649dfb4423867dc559">Strategy</a>&#160;</td><td class="memItemRight" valign="bottom"><b>strategy</b> = <a class="el" href="namespacemfem__mgis.html#ad1f75ddda887a0649dfb4423867dc559a37ce2a99728857da54756961009fe633">Strategy::Elimination</a></td></tr>
+<tr class="memdesc:a64c84e800859644fb83c4e700b91133d inherit pro_attribs_structmfem__mgis_1_1_constraint_base"><td class="mdescLeft">&#160;</td><td class="mdescRight">strategy used to enforce the constraint <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>a multi-point constraint imposing a uniform normal displacement on a set of boundaries, the common value being unknown </p>
@@ -244,7 +255,8 @@ the vector dimension of the finite element space must be equal to the spatial di
   <table class="params">
     <tr><td class="paramdir">[in]</td><td class="paramname">fed</td><td>finite element discretization </td></tr>
     <tr><td class="paramdir">[in]</td><td class="paramname">params</td><td>parameters of the constraint. The following parameters are accepted:<ul>
-<li><span class="tt">Boundary</span> or <span class="tt">Boundaries</span>: identifiers or names of the boundaries on which the normal displacement is uniform. Integers are interpreted as boundary identifiers and strings as regular expressions selecting boundaries by names. Both parameters are mutually exclusive; </li>
+<li><span class="tt">Boundary</span> or <span class="tt">Boundaries</span>: identifiers or names of the boundaries on which the normal displacement is uniform. Integers are interpreted as boundary identifiers and strings as regular expressions selecting boundaries by names. Both parameters are mutually exclusive;</li>
+<li><span class="tt"><a class="el" href="namespacemfem__mgis.html#ad1f75ddda887a0649dfb4423867dc559" title="strategy used to enforce a multi-point constraint">Strategy</a></span>: enforcement strategy, <span class="tt">Elimination</span> (the default) or <span class="tt">LagrangeMultipliers</span>, see <span class="tt"><a class="el" href="structmfem__mgis_1_1_abstract_constraint.html#ad6481b6e98efbc1b1de1d70296dd2d1a" title="get the strategy used to enforce the constraint">AbstractConstraint::getStrategy</a></span>. </li>
 </ul>
 </td></tr>
   </table>

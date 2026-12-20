@@ -8,5 +8,6 @@ var structmfem__mgis_1_1_constrained_newton_solver =
     [ "getCorrectionLinearSolver", "structmfem__mgis_1_1_constrained_newton_solver.html#a8257462912158d5df1d4446620fca64b", null ],
     [ "getJacobian", "structmfem__mgis_1_1_constrained_newton_solver.html#a4a8e9f908a29f0a19b8099e7ad4b5618", null ],
     [ "getLagrangeMultipliers", "structmfem__mgis_1_1_constrained_newton_solver.html#a696754499f079c731aa507104d033ebd", null ],
-    [ "Mult", "structmfem__mgis_1_1_constrained_newton_solver.html#a5405d0871926a7d54c23c461676c5f9e", null ]
+    [ "Mult", "structmfem__mgis_1_1_constrained_newton_solver.html#a5405d0871926a7d54c23c461676c5f9e", null ],
+    [ "setSolverParameters", "structmfem__mgis_1_1_constrained_newton_solver.html#afe0d9d8bb48748924d2abc76b88ab31e", null ]
 ];

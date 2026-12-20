@@ -135,6 +135,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a5405d0871926a7d54c23c461676c5f9e"><td class="mdescLeft">&#160;</td><td class="mdescRight">solve the non linear problem  <br /></td></tr>
 <tr class="memitem:a696754499f079c731aa507104d033ebd" id="r_a696754499f079c731aa507104d033ebd"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a696754499f079c731aa507104d033ebd">getLagrangeMultipliers</a> (Context &amp;ctx, mfem::Vector &amp;lambda) const noexcept</td></tr>
 <tr class="memdesc:a696754499f079c731aa507104d033ebd"><td class="mdescLeft">&#160;</td><td class="mdescRight">get the Lagrange multipliers associated with the multi-point constraints  <br /></td></tr>
+<tr class="memitem:afe0d9d8bb48748924d2abc76b88ab31e" id="r_afe0d9d8bb48748924d2abc76b88ab31e"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afe0d9d8bb48748924d2abc76b88ab31e">setSolverParameters</a> (Context &amp;ctx, const <a class="el" href="structmfem__mgis_1_1_parameters.html">Parameters</a> &amp;params) noexcept override</td></tr>
+<tr class="memdesc:afe0d9d8bb48748924d2abc76b88ab31e"><td class="mdescLeft">&#160;</td><td class="mdescRight">set the solver parameters  <br /></td></tr>
 <tr class="memitem:a1a86386afc015a3928fd99670ac28690" id="r_a1a86386afc015a3928fd99670ac28690"><td class="memItemLeft" align="right" valign="top"><a id="a1a86386afc015a3928fd99670ac28690" name="a1a86386afc015a3928fd99670ac28690"></a>
 &#160;</td><td class="memItemRight" valign="bottom"><b>~ConstrainedNewtonSolver</b> () override</td></tr>
 <tr class="memdesc:a1a86386afc015a3928fd99670ac28690"><td class="mdescLeft">&#160;</td><td class="mdescRight">destructor <br /></td></tr>
@@ -239,9 +241,18 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>discardLinearSolverFa
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>implementation of the Newton solver accounting for multi-point constraints </p>
-<p>The multi-point constraints registered in the problem, i.e. constraints reading <span class="tt">C u = d</span>, where <span class="tt">C</span> is a sparse matrix whose columns are numbered in the true degrees of freedom of the finite element space, are enforced by elimination. The degrees of freedom are split into primary (free) degrees of freedom and secondary (slaved) degrees of freedom, one per constraint row, such that each block of constraints defined by the row starts of the constraint matrix can be solved independently: <span class="tt">u_s = B_s^{-1} (d - B_p u_p)</span>.</p>
-<p>In sequential computations, the solution is parameterized as <span class="tt">u = g + T u_p</span>, where <span class="tt">g</span> is a particular solution of <span class="tt">C g = d</span> and <span class="tt">T</span> is a lifting map such that <span class="tt">C T = 0</span>. At each Newton iteration, the residual is projected onto the null space of the constraints, <span class="tt">r_c = T^T r</span>, and the jacobian is reduced, <span class="tt">J_c = T^T J T</span>. The linear system <span class="tt">J_c c_p = r_c</span> is solved with the linear solver set in the problem and the correction is lifted back to the full space, <span class="tt">c = T c_p</span>, so that the constraints are satisfied exactly at each iteration.</p>
-<p>In parallel computations, the same strategy is applied using the projection operator <span class="tt">P</span> associated with the elimination: the residual is projected onto the null space of the constraints, <span class="tt">r_c = P^T r</span>, and the jacobian is reduced, <span class="tt">J_c = P^T J P</span>, the zero rows introduced by the slaved degrees of freedom being replaced by identity rows. The correction is finally lifted back to the full space, <span class="tt">c = P c_c</span>. Each block of constraints must be processor-local, i.e. the degrees of freedom involved in a block must be owned by the same process, and a slaved degree of freedom must not be involved in another block. This is ensured by <span class="tt"><a class="el" href="structmfem__mgis_1_1_imposed_normal_displacement_constraint.html" title="a multi-point constraint constraining the normal displacement on a set of boundaries,...">ImposedNormalDisplacementConstraint</a></span>, where blocks are grouped per boundary node. The constraints which tie degrees of freedom of several processes provide a row defining a quantity which must be the same on all the processes, see <span class="tt"><a class="el" href="structmfem__mgis_1_1_abstract_constraint.html#a99ed62967e1aebe2c54c9cb6b8fe8258" title="get the local row defining the coarse coupling of the constraint">AbstractConstraint::getCoarseRow</a></span>: a degree of freedom is also slaved on each of these processes, except one.</p>
+<p>This is the unique nonlinear solver enforcing the multi-point constraints registered in the problem, i.e. constraints reading <span class="tt">C u = d</span>, where <span class="tt">C</span> is a sparse matrix whose columns are numbered in the true degrees of freedom of the finite element space. Each constraint chooses its enforcement strategy, see <span class="tt"><a class="el" href="structmfem__mgis_1_1_abstract_constraint.html#ad6481b6e98efbc1b1de1d70296dd2d1a" title="get the strategy used to enforce the constraint">AbstractConstraint::getStrategy</a></span>:</p>
+<ul>
+<li>the constraints whose strategy is <span class="tt"><a class="el" href="namespacemfem__mgis.html#ad1f75ddda887a0649dfb4423867dc559a37ce2a99728857da54756961009fe633" title="the constraint is enforced by elimination">Strategy::Elimination</a></span> are enforced by elimination. The degrees of freedom are split into primary (free) degrees of freedom and secondary (slaved) degrees of freedom, one per constraint row, such that each block of constraints defined by the row starts of the constraint matrix can be solved independently: <span class="tt">u_s = B_s^{-1} (d - B_p u_p)</span>;</li>
+<li>the constraints whose strategy is <span class="tt"><a class="el" href="namespacemfem__mgis.html#ad1f75ddda887a0649dfb4423867dc559acb5626cb15690f625c2181d7b8ad03e7" title="the constraint is enforced by Lagrange multipliers">Strategy::LagrangeMultipliers</a></span> are enforced by Lagrange multipliers through the coupled KKT system described below.</li>
+</ul>
+<p>In sequential computations, the solution is parameterized as <span class="tt">u = g + T u_p</span>, where <span class="tt">g</span> is a particular solution of <span class="tt">C g = d</span> for the elimination constraints and <span class="tt">T</span> is a lifting map such that <span class="tt">C T = 0</span> (<span class="tt">T</span> is the identity when no constraint is enforced by elimination). Let <span class="tt">M u = d_M</span> be the multiplier constraints and <span class="tt">B = M T</span>, <span class="tt">d = d_M − M g</span> their expression in the primary unknowns. At each Newton iteration, the coupled system</p>
+<div class="fragment"><div class="line">[ T^T J T + B^T W B    B^T ] [ du_p ]   [ -T^T ( R(u) + M^T lambda</div>
+<div class="line">[ B                    0   ] [ dlambda ]   + M^T W (M u - d_M) ) ]</div>
+<div class="line">                                    = [ d - B u_p                ]</div>
+</div><!-- fragment --><p>is solved, where <span class="tt">J</span> is the jacobian of the problem, <span class="tt">R(u)</span> its residual and <span class="tt">lambda</span> the Lagrange multipliers, which are updated at each iteration. The residual monitored by the Newton iterations is the projected augmented residual <span class="tt">T^T ( R(u) + M^T lambda + M^T W (M u -
+     d_M) )</span>, which vanishes only at a solution satisfying both the equilibrium equations and the multiplier constraints. <span class="tt">W</span> is a diagonal matrix built from the diagonal terms of <span class="tt">J</span> associated with each row of <span class="tt">M</span> and from the norms of these rows: the residual of the constraints is then a force, which can be compared to <span class="tt">R(u)</span> whatever the units. The rows <span class="tt">B</span> of the coupled system are scaled likewise, for the iterative linear solvers. When no multiplier constraint is present, the system reduces to the reduced system <span class="tt">T^T J T</span> and the residual to <span class="tt">T^T R(u)</span>. The unilateral constraints are handled by the same active-set method for both strategies, the exposed rows being eliminated or multiplied according to the strategy of the constraint.</p>
+<p>In parallel computations, only the elimination strategy is supported: the same strategy as above is applied using the projection operator <span class="tt">P</span> associated with the elimination: the residual is projected onto the null space of the constraints, <span class="tt">r_c = P^T r</span>, and the jacobian is reduced, <span class="tt">J_c = P^T J P</span>, the zero rows introduced by the slaved degrees of freedom being replaced by identity rows. The correction is finally lifted back to the full space, <span class="tt">c = P c_c</span>. Each block of constraints must be processor-local, i.e. the degrees of freedom involved in a block must be owned by the same process, and a slaved degree of freedom must not be involved in another block. This is ensured by <span class="tt"><a class="el" href="structmfem__mgis_1_1_imposed_normal_displacement_constraint.html" title="a multi-point constraint constraining the normal displacement on a set of boundaries,...">ImposedNormalDisplacementConstraint</a></span>, where blocks are grouped per boundary node. The constraints which tie degrees of freedom of several processes provide a row defining a quantity which must be the same on all the processes, see <span class="tt"><a class="el" href="structmfem__mgis_1_1_abstract_constraint.html#a99ed62967e1aebe2c54c9cb6b8fe8258" title="get the local row defining the coarse coupling of the constraint">AbstractConstraint::getCoarseRow</a></span>: a degree of freedom is also slaved on each of these processes, except one. An error is registered when a constraint enforced by Lagrange multipliers is present in a parallel computation, the rows of the coupled system mixing the degrees of freedom of the finite element space with the constraint rows not fitting into the row and column structure of <span class="tt">mfem::HypreParMatrix</span>.</p>
 <dl class="section warning"><dt>Warning</dt><dd>the right-hand side <span class="tt">d</span> of the constraints may depend on the time at the end of the time step, through the <span class="tt">updateConstraintValue</span> method, but must not depend on the solution; the exception is made for unilateral constraints, whose active-set rows are refreshed by <span class="tt">updateActiveSet</span> between the active-set iterations </dd>
 <dd>
 the constrained degrees of freedom must not be handled by Dirichlet boundary conditions </dd></dl>
@@ -485,7 +496,7 @@ the constrained degrees of freedom must not be handled by Dirichlet boundary con
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>true on success </dd></dl>
-<dl class="section note"><dt>Note</dt><dd>the multipliers are recovered from the solution provided by the last call to <span class="tt"><a class="el" href="#a5405d0871926a7d54c23c461676c5f9e" title="solve the non linear problem">Mult</a></span>. In parallel computations, the multipliers are stored on the processes owning the associated constraint rows. </dd></dl>
+<dl class="section note"><dt>Note</dt><dd>the multipliers of the constraints enforced by Lagrange multipliers are the unknowns of the coupled system, they are returned as stored in the solver. The multipliers of the constraints enforced by elimination are recovered from the solution provided by the last call to <span class="tt"><a class="el" href="#a5405d0871926a7d54c23c461676c5f9e" title="solve the non linear problem">Mult</a></span>. In parallel computations, only the elimination strategy is supported and the multipliers are stored on the processes owning the associated constraint rows. </dd></dl>
 
 </div>
 </div>
@@ -525,6 +536,51 @@ the constrained degrees of freedom must not be handled by Dirichlet boundary con
   </dd>
 </dl>
 <dl class="section note"><dt>Note</dt><dd>the initial guess is projected onto the feasible set defined by the constraints before running the Newton iterations </dd></dl>
+
+</div>
+</div>
+<a id="afe0d9d8bb48748924d2abc76b88ab31e" name="afe0d9d8bb48748924d2abc76b88ab31e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afe0d9d8bb48748924d2abc76b88ab31e">&#9670;&#160;</a></span>setSolverParameters()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool mfem_mgis::ConstrainedNewtonSolver::setSolverParameters </td>
+          <td>(</td>
+          <td class="paramtype">Context &amp;</td>          <td class="paramname"><span class="paramname"><em>ctx</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structmfem__mgis_1_1_parameters.html">Parameters</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>params</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>set the solver parameters </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">ctx</td><td>execution context </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">params</td><td>parameters </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>true on success </dd></dl>
+<dl class="section note"><dt>Note</dt><dd>in addition to the parameters supported by <span class="tt"><a class="el" href="structmfem__mgis_1_1_non_linear_solver_base.html#a9b7ccc944d4fafa55683b8c307069b74" title="set the solver parameters">NonLinearSolverBase::setSolverParameters</a></span>, the following parameter is supported:<ul>
+<li><span class="tt">MaximumActiveSetIterations</span>: the maximum number of active-set iterations performed for unilateral constraints. This parameter is optional, defaults to 100 and must be a strictly positive integer </li>
+</ul>
+</dd></dl>
+
+<p>Implements <a class="el" href="structmfem__mgis_1_1_abstract_non_linear_solver.html#aaf336d77152622b98eb05b80bb5afdd1">mfem_mgis::AbstractNonLinearSolver</a>.</p>
 
 </div>
 </div>

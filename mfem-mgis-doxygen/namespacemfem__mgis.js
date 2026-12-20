@@ -299,6 +299,10 @@ var namespacemfem__mgis =
       [ "BEGINNING_OF_TIME_STEP_PREDICTION", "namespacemfem__mgis.html#a639f12cd43aca880d50f6aaa96f46812a66fe44a6e0479252a71548176e9af3e9", null ],
       [ "CONSTANT_GRADIENTS_INTEGRATION_PREDICTION", "namespacemfem__mgis.html#a639f12cd43aca880d50f6aaa96f46812ad4124ca7c6746018083289561edd68c3", null ]
     ] ],
+    [ "Strategy", "namespacemfem__mgis.html#ad1f75ddda887a0649dfb4423867dc559", [
+      [ "Elimination", "namespacemfem__mgis.html#ad1f75ddda887a0649dfb4423867dc559a37ce2a99728857da54756961009fe633", null ],
+      [ "LagrangeMultipliers", "namespacemfem__mgis.html#ad1f75ddda887a0649dfb4423867dc559acb5626cb15690f625c2181d7b8ad03e7", null ]
+    ] ],
     [ "abort", "namespacemfem__mgis.html#a13efa9dc8f10f74dcdb03a31964dfbe9", null ],
     [ "abort", "namespacemfem__mgis.html#a22581878f41434d60164552d41dc6a91", null ],
     [ "addPartialQuadratureFunctions", "namespacemfem__mgis.html#a95814188c7e98ad8ded0e55b8bf12da0", null ],
@@ -369,6 +373,8 @@ var namespacemfem__mgis =
     [ "extract", "namespacemfem__mgis.html#a8c8c83752723c6b8a66838281099b0d7", null ],
     [ "extractFactoryArgument", "namespacemfem__mgis.html#a3b1ca8f10b240fe11cfa56dea8a9961e", null ],
     [ "extractFactoryArgument", "namespacemfem__mgis.html#a865417012a32d75b70ab09b457ad56d6", null ],
+    [ "extractStrategy", "namespacemfem__mgis.html#a84b95d2546edcf70616ddc9020263f99", null ],
+    [ "extractStrategy", "namespacemfem__mgis.html#ac7c188323b85141440da398cf41c8fe5", null ],
     [ "finalize", "namespacemfem__mgis.html#a7fd884c34e542f7251c673674524761b", null ],
     [ "generatePlaneStrainFaltus2026RegularizedMechanicalBehaviourIntegrators", "namespacemfem__mgis.html#af749b8ee3028cd7b6a975247897f978a", null ],
     [ "generatePlaneStrainFBarBehaviourIntegrators", "namespacemfem__mgis.html#a272ee9ee1f3b4345acc9a1a3221e00f0", null ],

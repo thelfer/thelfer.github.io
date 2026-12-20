@@ -273,6 +273,8 @@ static const char *const&#160;</td><td class="memItemRight" valign="bottom"><b>S
 Protected Member Functions</h2></td></tr>
 <tr class="memitem:a339d1d5b217fec287afc3d31da21029f" id="r_a339d1d5b217fec287afc3d31da21029f"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a339d1d5b217fec287afc3d31da21029f">markDegreesOfFreedomHandledByDirichletBoundaryConditions</a> (std::vector&lt; <a class="el" href="namespacemfem__mgis.html#affd82860eb5258cfcec20de1083b1495">size_type</a> &gt; dofs)=0</td></tr>
 <tr class="memdesc:a339d1d5b217fec287afc3d31da21029f"><td class="mdescLeft">&#160;</td><td class="mdescRight">declare the degrees of freedom handled by Dirichlet boundary conditions.  <br /></td></tr>
+<tr class="memitem:a4b0c2779a529e51f7a2fa95b5277883e" id="r_a4b0c2779a529e51f7a2fa95b5277883e"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4b0c2779a529e51f7a2fa95b5277883e">checkDofsAreNotShared</a> (Context &amp;ctx, const std::vector&lt; <a class="el" href="namespacemfem__mgis.html#affd82860eb5258cfcec20de1083b1495">size_type</a> &gt; &amp;dofs, const <a class="el" href="structmfem__mgis_1_1_abstract_constraint.html">AbstractConstraint</a> *const new_constraint) const noexcept</td></tr>
+<tr class="memdesc:a4b0c2779a529e51f7a2fa95b5277883e"><td class="mdescLeft">&#160;</td><td class="mdescRight">check that the given degrees of freedom are handled by no multi-point constraint and, optionally, by no essential boundary condition already registered in the problem  <br /></td></tr>
 <tr class="memitem:a2aaca9c03d93fe7c90b36fc85c2777ea" id="r_a2aaca9c03d93fe7c90b36fc85c2777ea"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2aaca9c03d93fe7c90b36fc85c2777ea">setTimeIncrement</a> (const <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a> dt)</td></tr>
 <tr class="memdesc:a2aaca9c03d93fe7c90b36fc85c2777ea"><td class="mdescLeft">&#160;</td><td class="mdescRight">set the time increment  <br /></td></tr>
 <tr class="memitem:a1391bf85bcd33c3a46f06d4e80734a65" id="r_a1391bf85bcd33c3a46f06d4e80734a65"><td class="memItemLeft" align="right" valign="top">virtual std::optional&lt; <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1391bf85bcd33c3a46f06d4e80734a65">computePrediction</a> (Context &amp;ctx, const <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a> t, const <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a> dt) noexcept=0</td></tr>
@@ -651,7 +653,9 @@ const <a class="el" href="#a3340e66635c2af62480ac09453bf6ebc">Hypothesis</a>&#16
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>true on success </dd></dl>
-<dl class="section note"><dt>Note</dt><dd>multi-point constraints are boundary conditions from the user point of view, although their internal treatment is totally different </dd></dl>
+<dl class="section note"><dt>Note</dt><dd>multi-point constraints are boundary conditions from the user point of view, although their internal treatment is totally different </dd>
+<dd>
+the degrees of freedom involved in a multi-point constraint must not be handled by another multi-point constraint or by an essential boundary condition, else an error is registered. For a unilateral constraint, the essential boundary conditions are only checked by the non linear solver, for the active rows </dd></dl>
 
 <p>Reimplemented from <a class="el" href="structmfem__mgis_1_1_abstract_non_linear_evolution_problem.html#a2b522ffd073436867d83361ac54ac02f">mfem_mgis::AbstractNonLinearEvolutionProblem</a>.</p>
 
@@ -715,6 +719,54 @@ const <a class="el" href="#a3340e66635c2af62480ac09453bf6ebc">Hypothesis</a>&#16
 <dl class="section return"><dt>Returns</dt><dd>if the stiffness operators from the last iteration are available </dd></dl>
 
 <p>Implements <a class="el" href="structmfem__mgis_1_1_abstract_non_linear_evolution_problem.html#ad2d33aa8bdfc48e04301ffcf6a9b6ce9">mfem_mgis::AbstractNonLinearEvolutionProblem</a>.</p>
+
+</div>
+</div>
+<a id="a4b0c2779a529e51f7a2fa95b5277883e" name="a4b0c2779a529e51f7a2fa95b5277883e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4b0c2779a529e51f7a2fa95b5277883e">&#9670;&#160;</a></span>checkDofsAreNotShared()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool mfem_mgis::NonLinearEvolutionProblemImplementationBase::checkDofsAreNotShared </td>
+          <td>(</td>
+          <td class="paramtype">Context &amp;</td>          <td class="paramname"><span class="paramname"><em>ctx</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::vector&lt; <a class="el" href="namespacemfem__mgis.html#affd82860eb5258cfcec20de1083b1495">size_type</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>dofs</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structmfem__mgis_1_1_abstract_constraint.html">AbstractConstraint</a> *const</td>          <td class="paramname"><span class="paramname"><em>new_constraint</em></span>&#160;) const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel protected">protected</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>check that the given degrees of freedom are handled by no multi-point constraint and, optionally, by no essential boundary condition already registered in the problem </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">ctx</td><td>execution context </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">dofs</td><td>degrees of freedom handled by the essential boundary condition or by the multi-point constraint being added </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">new_constraint</td><td>multi-point constraint being added. This shall be null when an essential boundary condition is added: two essential boundary conditions may share degrees of freedom, e.g. at the corner of two adjacent boundaries </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>true on success</dd></dl>
+<dl class="section note"><dt>Note</dt><dd>the essential boundary conditions and the unilateral constraints are not checked against each other, so that a contact boundary may share nodes with a clamped boundary. If such a node comes into contact, the conflict is reported by <span class="tt"><a class="el" href="structmfem__mgis_1_1_constrained_newton_solver.html" title="implementation of the Newton solver accounting for multi-point constraints">ConstrainedNewtonSolver</a></span> </dd>
+<dd>
+the elimination strategy used by <span class="tt"><a class="el" href="structmfem__mgis_1_1_constrained_newton_solver.html" title="implementation of the Newton solver accounting for multi-point constraints">ConstrainedNewtonSolver</a></span> requires that the blocks of constraints do not share degrees of freedom, and a degree of freedom handled by an essential boundary condition cannot be slaved by a multi-point constraint. In parallel computations, the result of the check must be the same on all the processes, else the computation would be desynchronized </dd></dl>
 
 </div>
 </div>

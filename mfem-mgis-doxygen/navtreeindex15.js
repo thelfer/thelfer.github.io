@@ -1,5 +1,7 @@
 var NAVTREEINDEX15 =
 {
+"structmfem__mgis_1_1_non_linear_solver_base.html#ac1a8f17254378f06a8df893765299190":[1,0,0,131,30],
+"structmfem__mgis_1_1_non_linear_solver_base.html#ac1a8f17254378f06a8df893765299190":[3,0,0,133,30],
 "structmfem__mgis_1_1_non_linear_solver_base.html#ad36737bb1c622e6e64e6452124a19bf0":[1,0,0,131,27],
 "structmfem__mgis_1_1_non_linear_solver_base.html#ad36737bb1c622e6e64e6452124a19bf0":[3,0,0,133,27],
 "structmfem__mgis_1_1_non_linear_solver_base.html#ad5dc6c72526708937ee694e580450cb2":[1,0,0,131,13],
@@ -247,7 +249,5 @@ var NAVTREEINDEX15 =
 "structmfem__mgis_1_1_orthotropic_plane_stress_stationary_non_linear_heat_transfer_behaviour_integrator.html#a30ebd746b3258367994000f7aed43296":[1,0,0,150,18],
 "structmfem__mgis_1_1_orthotropic_plane_stress_stationary_non_linear_heat_transfer_behaviour_integrator.html#a30ebd746b3258367994000f7aed43296":[3,0,0,152,18],
 "structmfem__mgis_1_1_orthotropic_plane_stress_stationary_non_linear_heat_transfer_behaviour_integrator.html#a409a84773bfc2df8067675ba4d51790c":[1,0,0,150,2],
-"structmfem__mgis_1_1_orthotropic_plane_stress_stationary_non_linear_heat_transfer_behaviour_integrator.html#a409a84773bfc2df8067675ba4d51790c":[3,0,0,152,2],
-"structmfem__mgis_1_1_orthotropic_plane_stress_stationary_non_linear_heat_transfer_behaviour_integrator.html#a468cf1fc97edf806d6ae66f8f92e77a8":[1,0,0,150,12],
-"structmfem__mgis_1_1_orthotropic_plane_stress_stationary_non_linear_heat_transfer_behaviour_integrator.html#a468cf1fc97edf806d6ae66f8f92e77a8":[3,0,0,152,12]
+"structmfem__mgis_1_1_orthotropic_plane_stress_stationary_non_linear_heat_transfer_behaviour_integrator.html#a409a84773bfc2df8067675ba4d51790c":[3,0,0,152,2]
 };

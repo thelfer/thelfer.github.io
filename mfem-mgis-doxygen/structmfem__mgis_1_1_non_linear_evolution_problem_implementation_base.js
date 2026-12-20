@@ -11,6 +11,7 @@ var structmfem__mgis_1_1_non_linear_evolution_problem_implementation_base =
     [ "addBoundaryCondition", "structmfem__mgis_1_1_non_linear_evolution_problem_implementation_base.html#a2560839e6d1aca7e1c5fcd25e82707ad", null ],
     [ "addBoundaryCondition", "structmfem__mgis_1_1_non_linear_evolution_problem_implementation_base.html#a4221c2cfcdcab3874bfe69c30e75c427", null ],
     [ "areStiffnessOperatorsFromLastIterationAvailable", "structmfem__mgis_1_1_non_linear_evolution_problem_implementation_base.html#ad79b15cc862ecf92a20cbd80b5e9f925", null ],
+    [ "checkDofsAreNotShared", "structmfem__mgis_1_1_non_linear_evolution_problem_implementation_base.html#a4b0c2779a529e51f7a2fa95b5277883e", null ],
     [ "computePrediction", "structmfem__mgis_1_1_non_linear_evolution_problem_implementation_base.html#a1391bf85bcd33c3a46f06d4e80734a65", null ],
     [ "getAssignedMaterialsIdentifiers", "structmfem__mgis_1_1_non_linear_evolution_problem_implementation_base.html#a24a878a28f95dd4b045ebcfd9d7affc1", null ],
     [ "getBehaviourIntegrator", "structmfem__mgis_1_1_non_linear_evolution_problem_implementation_base.html#ac72ae90d728a4a17c8e62d7335b898e4", null ],

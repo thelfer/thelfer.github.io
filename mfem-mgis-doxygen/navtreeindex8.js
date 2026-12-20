@@ -1,5 +1,7 @@
 var NAVTREEINDEX8 =
 {
+"structmfem__mgis_1_1_f_bar_isotropic_tridimensional_behaviour_integrator_1_1_rotation_matrix.html":[3,0,0,78,0],
+"structmfem__mgis_1_1_f_bar_orthotropic_plane_strain_behaviour_integrator.html":[1,0,0,78],
 "structmfem__mgis_1_1_f_bar_orthotropic_plane_strain_behaviour_integrator.html":[3,0,0,80],
 "structmfem__mgis_1_1_f_bar_orthotropic_plane_strain_behaviour_integrator.html#a0dc90d441ccdfca09e00893ee1235263":[1,0,0,78,0],
 "structmfem__mgis_1_1_f_bar_orthotropic_plane_strain_behaviour_integrator.html#a0dc90d441ccdfca09e00893ee1235263":[3,0,0,80,0],
@@ -247,7 +249,5 @@ var NAVTREEINDEX8 =
 "structmfem__mgis_1_1_general_rigid_body2_d.html#a8068f1e9cd180ceb8913c4a421f4c793":[3,0,0,42,3],
 "structmfem__mgis_1_1_general_rigid_body2_d.html#aa1efd1c5d521af6bfd3eb30c0004091a":[1,0,0,40,8],
 "structmfem__mgis_1_1_general_rigid_body2_d.html#aa1efd1c5d521af6bfd3eb30c0004091a":[3,0,0,42,8],
-"structmfem__mgis_1_1_general_rigid_body2_d.html#ae22d2a777cd5d3a5909f15a116613df3":[1,0,0,40,5],
-"structmfem__mgis_1_1_general_rigid_body2_d.html#ae22d2a777cd5d3a5909f15a116613df3":[3,0,0,42,5],
-"structmfem__mgis_1_1_general_rigid_body2_d.html#ae776d42e270363da9ea605ce94976e2d":[1,0,0,40,1]
+"structmfem__mgis_1_1_general_rigid_body2_d.html#ae22d2a777cd5d3a5909f15a116613df3":[1,0,0,40,5]
 };

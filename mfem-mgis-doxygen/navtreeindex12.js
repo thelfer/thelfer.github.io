@@ -1,5 +1,7 @@
 var NAVTREEINDEX12 =
 {
+"structmfem__mgis_1_1_mesh_discretization.html#a7b1c261f83b75f0ac177eb0f7af3144b":[3,0,0,118,68],
+"structmfem__mgis_1_1_mesh_discretization.html#a7bbda446336b6edc6da3295b01f32a50":[1,0,0,116,34],
 "structmfem__mgis_1_1_mesh_discretization.html#a7bbda446336b6edc6da3295b01f32a50":[3,0,0,118,34],
 "structmfem__mgis_1_1_mesh_discretization.html#a7d324d7c3a3ce20a9cab81e6099d8d4e":[1,0,0,116,19],
 "structmfem__mgis_1_1_mesh_discretization.html#a7d324d7c3a3ce20a9cab81e6099d8d4e":[3,0,0,118,19],
@@ -247,7 +249,5 @@ var NAVTREEINDEX12 =
 "structmfem__mgis_1_1_newton_solver.html#a330c7eb16bf14a134f6017789d127b39":[3,0,0,132,0],
 "structmfem__mgis_1_1_newton_solver.html#a664feec83b674379adae28bfa22cd091":[1,0,0,130,2],
 "structmfem__mgis_1_1_newton_solver.html#a664feec83b674379adae28bfa22cd091":[3,0,0,132,2],
-"structmfem__mgis_1_1_newton_solver.html#a9cea657c14d5b7b30e2753f03ec6f2ea":[1,0,0,130,1],
-"structmfem__mgis_1_1_newton_solver.html#a9cea657c14d5b7b30e2753f03ec6f2ea":[3,0,0,132,1],
-"structmfem__mgis_1_1_newton_solver.html#aae51e9f5b0d3361c740b631978c143f7":[1,0,0,130,3]
+"structmfem__mgis_1_1_newton_solver.html#a9cea657c14d5b7b30e2753f03ec6f2ea":[1,0,0,130,1]
 };

@@ -1,5 +1,7 @@
 var NAVTREEINDEX7 =
 {
+"structmfem__mgis_1_1_dependency_base.html#ada87fce4b5df4fe6b2bdf6b36fcfab17":[3,0,0,62,8],
+"structmfem__mgis_1_1_dependency_base.html#ae1dd1128b4e97ac14d1a511c72c94ba9":[1,0,0,60,17],
 "structmfem__mgis_1_1_dependency_base.html#ae1dd1128b4e97ac14d1a511c72c94ba9":[3,0,0,62,17],
 "structmfem__mgis_1_1_dependency_base.html#ae5153715bfc255b006be32e2b2f74e16":[1,0,0,60,22],
 "structmfem__mgis_1_1_dependency_base.html#ae5153715bfc255b006be32e2b2f74e16":[3,0,0,62,22],
@@ -247,7 +249,5 @@ var NAVTREEINDEX7 =
 "structmfem__mgis_1_1_f_bar_isotropic_tridimensional_behaviour_integrator.html#aeb386c55d05485c453d308a6f238197d":[3,0,0,78,12],
 "structmfem__mgis_1_1_f_bar_isotropic_tridimensional_behaviour_integrator.html#aed991794ca2f192ed72a4480c4c7511c":[1,0,0,76,6],
 "structmfem__mgis_1_1_f_bar_isotropic_tridimensional_behaviour_integrator.html#aed991794ca2f192ed72a4480c4c7511c":[3,0,0,78,6],
-"structmfem__mgis_1_1_f_bar_isotropic_tridimensional_behaviour_integrator_1_1_rotation_matrix.html":[1,0,0,76,0],
-"structmfem__mgis_1_1_f_bar_isotropic_tridimensional_behaviour_integrator_1_1_rotation_matrix.html":[3,0,0,78,0],
-"structmfem__mgis_1_1_f_bar_orthotropic_plane_strain_behaviour_integrator.html":[1,0,0,78]
+"structmfem__mgis_1_1_f_bar_isotropic_tridimensional_behaviour_integrator_1_1_rotation_matrix.html":[1,0,0,76,0]
 };

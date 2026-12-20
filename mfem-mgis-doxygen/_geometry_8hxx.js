@@ -3,6 +3,8 @@ var _geometry_8hxx =
     [ "mfem_mgis::Point", "namespacemfem__mgis.html#a52a05d9998193eb43ca05316424fd74d", null ],
     [ "mfem_mgis::computeCurvilinearAbscissae", "namespacemfem__mgis.html#adbfca3881f97ddc00d98df57fcf39896", null ],
     [ "mfem_mgis::computeCurvilinearAbscissae", "namespacemfem__mgis.html#a21d854d9fa475412fb59705a9b0cdbee", null ],
+    [ "mfem_mgis::makePoint", "namespacemfem__mgis.html#a629c5f7d3d367312a03483c55a0c7080", null ],
+    [ "mfem_mgis::makePoint", "namespacemfem__mgis.html#a950c97fd621081b6a84d5f25174e79f3", null ],
     [ "mfem_mgis::makePoint", "namespacemfem__mgis.html#af18e7b83c0b899b02f409971d3b354a1", null ],
     [ "mfem_mgis::makePoint", "namespacemfem__mgis.html#a540b8557e17b2069a0d8f358dac2c16e", null ],
     [ "mfem_mgis::makePoint< 2 >", "namespacemfem__mgis.html#a1874d329f4446ba4c715f4a7d7dd013b", null ],
@@ -21,6 +23,9 @@ var _geometry_8hxx =
     [ "mfem_mgis::makePointsSet< 2 >", "namespacemfem__mgis.html#a28137c8e7a51d554331715194f909bec", null ],
     [ "mfem_mgis::makePointsSet< 3 >", "namespacemfem__mgis.html#a3d6ca02fb9722109875da4abc15ffecf", null ],
     [ "mfem_mgis::makePointsSet< 3 >", "namespacemfem__mgis.html#aec45ad28e4cdd3d3f5995fc59e2163ab", null ],
+    [ "mfem_mgis::makeVector", "namespacemfem__mgis.html#a47f4bd39c151bd621c04cab992b635bd", null ],
+    [ "mfem_mgis::makeVector", "namespacemfem__mgis.html#a04f24261fa65064716dff15d992ef012", null ],
+    [ "mfem_mgis::makeVector", "namespacemfem__mgis.html#a42d1802d6fdeb75c234621c5be75d2e0", null ],
     [ "mfem_mgis::toString", "namespacemfem__mgis.html#a54df1bf79d9a2c606ee7aef0fa5e9b75", null ],
     [ "mfem_mgis::toString< 2 >", "namespacemfem__mgis.html#afdf4e74637244885d18c786d11eed571", null ],
     [ "mfem_mgis::toString< 3 >", "namespacemfem__mgis.html#ae1ed89d7c6955bd5ba6e1837f57dbe5f", null ]

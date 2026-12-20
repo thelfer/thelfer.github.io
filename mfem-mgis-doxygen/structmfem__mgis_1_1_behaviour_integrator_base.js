@@ -28,7 +28,7 @@ var structmfem__mgis_1_1_behaviour_integrator_base =
     [ "throwInvalidBehaviourSymmetry", "structmfem__mgis_1_1_behaviour_integrator_base.html#acd3730de6a1eaf6dd37a7f873a8c7046", null ],
     [ "throwInvalidBehaviourType", "structmfem__mgis_1_1_behaviour_integrator_base.html#a1ca87d4e5d480ecc1dad0a08dc52475e", null ],
     [ "update", "structmfem__mgis_1_1_behaviour_integrator_base.html#a284031885170707cf2b80b43ee9e7a3d", null ],
-    [ "setReferenceThermodynamicForceAmplitudes", "structmfem__mgis_1_1_behaviour_integrator_base.html#a08d0f22f270102538019e8e10631d765", null ],
+    [ "setReferenceThermodynamicForceAmplitudes", "structmfem__mgis_1_1_behaviour_integrator_base.html#a901b215c3e9fc362109862fce499a3e6", null ],
     [ "esvs0", "structmfem__mgis_1_1_behaviour_integrator_base.html#a583e6c891ea9ee43d3cc277e808e4c16", null ],
     [ "esvs0_evaluators", "structmfem__mgis_1_1_behaviour_integrator_base.html#a14f6bb04ac87d7b923e7be8786484541", null ],
     [ "esvs1", "structmfem__mgis_1_1_behaviour_integrator_base.html#a65c8c7cc1ef89c589970ebede53a556d", null ],

@@ -15,6 +15,6 @@ var structmfem__mgis_1_1_fracture_surface_constraint =
     [ "operator=", "structmfem__mgis_1_1_fracture_surface_constraint.html#a8cd2ff9aac577789e451bfd500e93cc1", null ],
     [ "operator=", "structmfem__mgis_1_1_fracture_surface_constraint.html#a82377ba9e1e8d78ce18772ea84e399ea", null ],
     [ "releaseTensileRows", "structmfem__mgis_1_1_fracture_surface_constraint.html#a2e65d0809da793e5fd3d348f816fe89b", null ],
-    [ "updateActiveSet", "structmfem__mgis_1_1_fracture_surface_constraint.html#a784cca0f318de8b935fe9ec2413b6e47", null ],
+    [ "updateActiveSet", "structmfem__mgis_1_1_fracture_surface_constraint.html#a2eb30e3b0a7d94250bff9e9b2e04d561", null ],
     [ "updateConstraintValue", "structmfem__mgis_1_1_fracture_surface_constraint.html#acc44c0ed5c6b160582e87a66c8fa8d7a", null ]
 ];

@@ -158,8 +158,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a1bd3c6e213df7c02b22eef29bf95d591"><td class="mdescLeft">&#160;</td><td class="mdescRight">get the candidate rows of a unilateral constraint  <br /></td></tr>
 <tr class="memitem:acc44c0ed5c6b160582e87a66c8fa8d7a" id="r_acc44c0ed5c6b160582e87a66c8fa8d7a"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acc44c0ed5c6b160582e87a66c8fa8d7a">updateConstraintValue</a> (Context &amp;ctx, const <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a> t) noexcept override</td></tr>
 <tr class="memdesc:acc44c0ed5c6b160582e87a66c8fa8d7a"><td class="mdescLeft">&#160;</td><td class="mdescRight">update the value of the constraints  <br /></td></tr>
-<tr class="memitem:a784cca0f318de8b935fe9ec2413b6e47" id="r_a784cca0f318de8b935fe9ec2413b6e47"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a784cca0f318de8b935fe9ec2413b6e47">updateActiveSet</a> (Context &amp;ctx, const mfem::Vector &amp;u) noexcept override</td></tr>
-<tr class="memdesc:a784cca0f318de8b935fe9ec2413b6e47"><td class="mdescLeft">&#160;</td><td class="mdescRight">update the active set of a unilateral constraint  <br /></td></tr>
+<tr class="memitem:a2eb30e3b0a7d94250bff9e9b2e04d561" id="r_a2eb30e3b0a7d94250bff9e9b2e04d561"><td class="memItemLeft" align="right" valign="top">std::optional&lt; bool &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2eb30e3b0a7d94250bff9e9b2e04d561">updateActiveSet</a> (Context &amp;ctx, const mfem::Vector &amp;u) noexcept override</td></tr>
+<tr class="memdesc:a2eb30e3b0a7d94250bff9e9b2e04d561"><td class="mdescLeft">&#160;</td><td class="mdescRight">update the active set of a unilateral constraint  <br /></td></tr>
 <tr class="memitem:a2e65d0809da793e5fd3d348f816fe89b" id="r_a2e65d0809da793e5fd3d348f816fe89b"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2e65d0809da793e5fd3d348f816fe89b">releaseTensileRows</a> (Context &amp;ctx, const mfem::Vector &amp;row_multipliers, const <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a> tolerance) noexcept override</td></tr>
 <tr class="memdesc:a2e65d0809da793e5fd3d348f816fe89b"><td class="mdescLeft">&#160;</td><td class="mdescRight">release the active rows of a unilateral constraint which are in traction  <br /></td></tr>
 <tr class="memitem:a28901e230e4da1f0514f94f8372e5c8e" id="r_a28901e230e4da1f0514f94f8372e5c8e"><td class="memItemLeft" align="right" valign="top"><a id="a28901e230e4da1f0514f94f8372e5c8e" name="a28901e230e4da1f0514f94f8372e5c8e"></a>
@@ -181,7 +181,7 @@ virtual&#160;</td><td class="memItemRight" valign="bottom"><b>~AbstractConstrain
 <p>This constraint is the unilateral counterpart of <span class="tt"><a class="el" href="structmfem__mgis_1_1_imposed_normal_displacement_constraint.html" title="a multi-point constraint constraining the normal displacement on a set of boundaries,...">ImposedNormalDisplacementConstraint</a></span>: whereas the latter prescribes the normal displacement (<span class="tt">n . u = g</span>), this constraint imposes the inequality</p>
 <div class="fragment"><div class="line">n_i . u_i &lt;= gap(x_i, y_i, [z_i,] t)</div>
 </div><!-- fragment --><p>for each constrained node <span class="tt">i</span>, where <span class="tt">n_i</span> is the outward normal, <span class="tt">(x_i, y_i, [z_i,])</span> are the coordinates of the node and <span class="tt">t</span> the time. The admissible maximal normal displacement is zero unless it is set with the <span class="tt"><a class="el" href="#a26f6c06caec905e4b18db1ad873ff2b4" title="set the admissible maximal normal displacement in 2D">addGap</a></span> method. Physically, it models a fracture surface that cannot interpenetrate: with the normals oriented into the crack, a face moving along its normal (<span class="tt">n . u</span> greater than the admissible gap) would interpenetrate the opposite face and is forbidden, while motion against the normal opens the crack and is free.</p>
-<p>The constraint is handled by an active-set method implemented in <span class="tt"><a class="el" href="structmfem__mgis_1_1_constrained_newton_solver.html" title="implementation of the Newton solver accounting for multi-point constraints">ConstrainedNewtonSolver</a></span>: the candidate rows (one per constrained node, built as in <span class="tt"><a class="el" href="structmfem__mgis_1_1_imposed_normal_displacement_constraint.html" title="a multi-point constraint constraining the normal displacement on a set of boundaries,...">ImposedNormalDisplacementConstraint</a></span>) are stored internally, and the rows of the active set are exposed to the solver as equalities <span class="tt">n_i . u_i = gap_i</span>. After each non linear solve, the nodes which interpenetrate (<span class="tt">n_i . u_i &gt; gap_i</span>) are added to the active set and the nodes in traction are removed from it, until it stabilises. The Lagrange multipliers returned by <span class="tt"><a class="el" href="structmfem__mgis_1_1_non_linear_evolution_problem_implementation_base.html#a5af90253bbd3d686765edb215423d47f" title="get the Lagrange multipliers associated with the multi-point constraints">NonLinearEvolutionProblemImplementationBase::getConstraintMultipliers</a></span> are the contact pressures on the active rows.</p>
+<p>The constraint is handled by an active-set method implemented in <span class="tt"><a class="el" href="structmfem__mgis_1_1_constrained_newton_solver.html" title="implementation of the Newton solver accounting for multi-point constraints">ConstrainedNewtonSolver</a></span>: the candidate rows (one per constrained node, built as in <span class="tt"><a class="el" href="structmfem__mgis_1_1_imposed_normal_displacement_constraint.html" title="a multi-point constraint constraining the normal displacement on a set of boundaries,...">ImposedNormalDisplacementConstraint</a></span>) are stored internally, and the rows of the active set are exposed to the solver as equalities <span class="tt">n_i . u_i = gap_i</span>. After each non linear solve, the nodes which interpenetrate (<span class="tt">n_i . u_i &gt; gap_i</span>) are added to the active set and the nodes in traction are removed from it, until it stabilises. The Lagrange multipliers returned by <span class="tt"><a class="el" href="structmfem__mgis_1_1_non_linear_evolution_problem_implementation_base.html#a5af90253bbd3d686765edb215423d47f" title="get the Lagrange multipliers associated with the multi-point constraints">NonLinearEvolutionProblemImplementationBase::getConstraintMultipliers</a></span> are the nodal contact forces divided by the scale factors <span class="tt">h_i</span> of the active rows.</p>
 <dl class="section warning"><dt>Warning</dt><dd>the constrained boundary shall be a true boundary whose normals point outward, as the direction of the inequality presumes that the normals are oriented outward; an exception is thrown otherwise, as in <span class="tt"><a class="el" href="structmfem__mgis_1_1_imposed_normal_displacement_constraint.html" title="a multi-point constraint constraining the normal displacement on a set of boundaries,...">ImposedNormalDisplacementConstraint</a></span> when a non zero normal displacement is imposed. </dd></dl>
 <dl class="section note"><dt>Note</dt><dd>the vector dimension of the finite element space must be equal to the spatial dimension of the mesh, as required by buildNormalConstraints, which computes the normals with mfem::CalcOrtho; an exception is thrown otherwise </dd>
 <dd>
@@ -519,8 +519,8 @@ the admissible maximal normal displacement can only be set with the <span class=
 
 </div>
 </div>
-<a id="a784cca0f318de8b935fe9ec2413b6e47" name="a784cca0f318de8b935fe9ec2413b6e47"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a784cca0f318de8b935fe9ec2413b6e47">&#9670;&#160;</a></span>updateActiveSet()</h2>
+<a id="a2eb30e3b0a7d94250bff9e9b2e04d561" name="a2eb30e3b0a7d94250bff9e9b2e04d561"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2eb30e3b0a7d94250bff9e9b2e04d561">&#9670;&#160;</a></span>updateActiveSet()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -529,7 +529,7 @@ the admissible maximal normal displacement can only be set with the <span class=
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">bool mfem_mgis::FractureSurfaceConstraint::updateActiveSet </td>
+          <td class="memname">std::optional&lt; bool &gt; mfem_mgis::FractureSurfaceConstraint::updateActiveSet </td>
           <td>(</td>
           <td class="paramtype">Context &amp;</td>          <td class="paramname"><span class="paramname"><em>ctx</em></span>, </td>
         </tr>
@@ -556,7 +556,7 @@ the admissible maximal normal displacement can only be set with the <span class=
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>false, the constraint not being unilateral and the exposed constraint data being left unchanged </dd></dl>
 
-<p>Reimplemented from <a class="el" href="structmfem__mgis_1_1_constraint_base.html#ad8e7a22642a58f5fa5a0b79fbacb87c9">mfem_mgis::ConstraintBase</a>.</p>
+<p>Reimplemented from <a class="el" href="structmfem__mgis_1_1_constraint_base.html#ad6912479cf09ce227ceee0ae0c39af47">mfem_mgis::ConstraintBase</a>.</p>
 
 </div>
 </div>

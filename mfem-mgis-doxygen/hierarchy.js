@@ -86,6 +86,7 @@ var hierarchy =
       [ "mfem_mgis::ConstraintBase", "structmfem__mgis_1_1_constraint_base.html", [
         [ "mfem_mgis::FractureSurfaceConstraint", "structmfem__mgis_1_1_fracture_surface_constraint.html", null ],
         [ "mfem_mgis::ImposedNormalDisplacementConstraint", "structmfem__mgis_1_1_imposed_normal_displacement_constraint.html", null ],
+        [ "mfem_mgis::RigidBodyUnilateralContact", "structmfem__mgis_1_1_rigid_body_unilateral_contact.html", null ],
         [ "mfem_mgis::UniformNormalDisplacementConstraint", "structmfem__mgis_1_1_uniform_normal_displacement_constraint.html", null ]
       ] ]
     ] ],
@@ -174,6 +175,21 @@ var hierarchy =
       ] ]
     ] ],
     [ "mfem_mgis::AbstractQPEvaluatorGenerator", "structmfem__mgis_1_1_abstract_q_p_evaluator_generator.html", null ],
+    [ "mfem_mgis::AbstractRigidBody2D", "structmfem__mgis_1_1_abstract_rigid_body2_d.html", [
+      [ "mfem_mgis::CircleRigidBody2D", "structmfem__mgis_1_1_circle_rigid_body2_d.html", null ],
+      [ "mfem_mgis::EllipseRigidBody2D", "structmfem__mgis_1_1_ellipse_rigid_body2_d.html", null ],
+      [ "mfem_mgis::GeneralRigidBody2D", "structmfem__mgis_1_1_general_rigid_body2_d.html", null ],
+      [ "mfem_mgis::LineRigidBody2D", "structmfem__mgis_1_1_line_rigid_body2_d.html", null ]
+    ] ],
+    [ "mfem_mgis::AbstractRigidBody3D", "structmfem__mgis_1_1_abstract_rigid_body3_d.html", [
+      [ "mfem_mgis::EllipsoidRigidBody3D", "structmfem__mgis_1_1_ellipsoid_rigid_body3_d.html", null ],
+      [ "mfem_mgis::GeneralRigidBody3D", "structmfem__mgis_1_1_general_rigid_body3_d.html", null ],
+      [ "mfem_mgis::PlaneRigidBody3D", "structmfem__mgis_1_1_plane_rigid_body3_d.html", null ],
+      [ "mfem_mgis::SphereRigidBody3D", "structmfem__mgis_1_1_sphere_rigid_body3_d.html", null ]
+    ] ],
+    [ "mfem_mgis::AbstractRigidBodyGenerator", "structmfem__mgis_1_1_abstract_rigid_body_generator.html", [
+      [ "mfem_mgis::RigidBodyGenerator< BodyType >", "structmfem__mgis_1_1_rigid_body_generator.html", null ]
+    ] ],
     [ "mfem_mgis::AbstractSimulationMonitor", "structmfem__mgis_1_1_abstract_simulation_monitor.html", null ],
     [ "mfem_mgis::AbstractTimeIncrementComputer", "structmfem__mgis_1_1_abstract_time_increment_computer.html", [
       [ "mfem_mgis::TimeIncrementComputerBase", "structmfem__mgis_1_1_time_increment_computer_base.html", [
@@ -186,6 +202,14 @@ var hierarchy =
       ] ]
     ] ],
     [ "mfem_mgis::ParametersValidator::AddArguments", "structmfem__mgis_1_1_parameters_validator_1_1_add_arguments.html", null ],
+    [ "mfem_mgis::CircleRigidBody2D::Arguments", "structmfem__mgis_1_1_circle_rigid_body2_d_1_1_arguments.html", null ],
+    [ "mfem_mgis::EllipseRigidBody2D::Arguments", "structmfem__mgis_1_1_ellipse_rigid_body2_d_1_1_arguments.html", null ],
+    [ "mfem_mgis::EllipsoidRigidBody3D::Arguments", "structmfem__mgis_1_1_ellipsoid_rigid_body3_d_1_1_arguments.html", null ],
+    [ "mfem_mgis::LineRigidBody2D::Arguments", "structmfem__mgis_1_1_line_rigid_body2_d_1_1_arguments.html", null ],
+    [ "mfem_mgis::PlaneRigidBody3D::Arguments", "structmfem__mgis_1_1_plane_rigid_body3_d_1_1_arguments.html", null ],
+    [ "mfem_mgis::RigidBodyMotion2D::Arguments", "structmfem__mgis_1_1_rigid_body_motion2_d_1_1_arguments.html", null ],
+    [ "mfem_mgis::RigidBodyMotion3D::Arguments", "structmfem__mgis_1_1_rigid_body_motion3_d_1_1_arguments.html", null ],
+    [ "mfem_mgis::SphereRigidBody3D::Arguments", "structmfem__mgis_1_1_sphere_rigid_body3_d_1_1_arguments.html", null ],
     [ "mfem_mgis::MeshDiscretization::AttributesList", "structmfem__mgis_1_1_mesh_discretization_1_1_attributes_list.html", null ],
     [ "mfem_mgis::BehaviourIntegratorFactory", "structmfem__mgis_1_1_behaviour_integrator_factory.html", null ],
     [ "mfem_mgis::BehaviourIntegratorsSelection", "structmfem__mgis_1_1_behaviour_integrators_selection.html", null ],
@@ -341,6 +365,10 @@ var hierarchy =
     [ "mfem_mgis::QPEvaluatorsFactory", "structmfem__mgis_1_1_q_p_evaluators_factory.html", null ],
     [ "mfem_mgis::MeshDiscretization::RawLocationIdentifier&lt; Location &gt;", "structmfem__mgis_1_1_mesh_discretization_1_1_raw_location_identifier.html", null ],
     [ "mfem_mgis::AbstractTimeStepValidator::Result", "structmfem__mgis_1_1_abstract_time_step_validator_1_1_result.html", null ],
+    [ "mfem_mgis::RigidBodyFactory", "structmfem__mgis_1_1_rigid_body_factory.html", null ],
+    [ "mfem_mgis::RigidBodyHandle", "structmfem__mgis_1_1_rigid_body_handle.html", null ],
+    [ "mfem_mgis::RigidBodyMotion2D", "structmfem__mgis_1_1_rigid_body_motion2_d.html", null ],
+    [ "mfem_mgis::RigidBodyMotion3D", "structmfem__mgis_1_1_rigid_body_motion3_d.html", null ],
     [ "mfem_mgis::RotatedGradientsMatrixQPEvaluator&lt; GradientsSize &gt;", "structmfem__mgis_1_1_rotated_gradients_matrix_q_p_evaluator.html", null ],
     [ "mfem_mgis::RotatedThermodynamicForcesMatrixQPEvaluator&lt; ThermodynamicForcesSize &gt;", "structmfem__mgis_1_1_rotated_thermodynamic_forces_matrix_q_p_evaluator.html", null ],
     [ "mfem_mgis::FBarIsotropicPlaneStrainBehaviourIntegrator::RotationMatrix", "structmfem__mgis_1_1_f_bar_isotropic_plane_strain_behaviour_integrator_1_1_rotation_matrix.html", null ],

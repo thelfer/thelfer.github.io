@@ -6,6 +6,7 @@ var structmfem__mgis_1_1_non_linear_evolution_problem_implementation_base =
     [ "addAdditionalConvergenceCriterion", "structmfem__mgis_1_1_non_linear_evolution_problem_implementation_base.html#a68e522d34820c34fb7f2cc98c6fe7324", null ],
     [ "addBehaviourIntegrator", "structmfem__mgis_1_1_non_linear_evolution_problem_implementation_base.html#a0fd9f80c54bfc5199f118e3e8787a632", null ],
     [ "addBehaviourIntegrator", "structmfem__mgis_1_1_non_linear_evolution_problem_implementation_base.html#ab52c2c7b1b59f87a3a2f788cf0eecb33", null ],
+    [ "addConstraint", "structmfem__mgis_1_1_non_linear_evolution_problem_implementation_base.html#a3234868e9a6737e4ed9bdd80d09c9695", null ],
     [ "addConstraint", "structmfem__mgis_1_1_non_linear_evolution_problem_implementation_base.html#a28904afa14b4c18d8bf99f9a7b6cea88", null ],
     [ "areStiffnessOperatorsFromLastIterationAvailable", "structmfem__mgis_1_1_non_linear_evolution_problem_implementation_base.html#ad79b15cc862ecf92a20cbd80b5e9f925", null ],
     [ "computePrediction", "structmfem__mgis_1_1_non_linear_evolution_problem_implementation_base.html#a1391bf85bcd33c3a46f06d4e80734a65", null ],

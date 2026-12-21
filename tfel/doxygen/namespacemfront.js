@@ -370,6 +370,7 @@ var namespacemfront =
     [ "readVariableBounds", "namespacemfront.html#a85ba7eef47a7c00a14f75611514ae2f8", null ],
     [ "reportWarning", "namespacemfront.html#affb1d153b106172d47b2f79feeb612ab", null ],
     [ "reportWarning", "namespacemfront.html#a3aa50041d175378db84338ae456e194e", null ],
+    [ "selectPhysicalConstants", "namespacemfront.html#ae43e2623c9c3f820ba3a58c75a404aef", null ],
     [ "setDebugMode", "namespacemfront.html#a777635dcafa05755620e3bf934b8c2e3", null ],
     [ "setDefaultCompatibilityMode", "namespacemfront.html#a1b621098dc31391449a3efc0d7084ed5", null ],
     [ "setDefaultCompatibilityMode", "namespacemfront.html#add32bcd97a258966f4d0ff353c4e9cf0", null ],

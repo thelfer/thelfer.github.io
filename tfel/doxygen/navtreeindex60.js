@@ -1,5 +1,7 @@
 var NAVTREEINDEX60 =
 {
+"structtfel_1_1check_1_1_interpolation.html#a9fa3bc14cb5a42f6935139067021a061":[7,0,14,15,7,1],
+"structtfel_1_1check_1_1_l2_comparison.html":[7,0,14,15,8],
 "structtfel_1_1check_1_1_linear_interpolation.html":[7,0,14,15,9],
 "structtfel_1_1check_1_1_linear_interpolation.html#a2007b7d98bc495bd8d76defd4c79bd94":[7,0,14,15,9,3],
 "structtfel_1_1check_1_1_linear_interpolation.html#a2e7195b449b374600f2dc7c001b74984":[7,0,14,15,9,1],
@@ -247,7 +249,5 @@ var NAVTREEINDEX60 =
 "structtfel_1_1material_1_1_bounds_check.html":[5,0,9,0,5],
 "structtfel_1_1material_1_1_bounds_check.html":[7,0,14,4,4],
 "structtfel_1_1material_1_1_bounds_check_3_011u_01_4.html":[5,0,9,0,6],
-"structtfel_1_1material_1_1_bounds_check_3_011u_01_4.html":[7,0,14,4,5],
-"structtfel_1_1material_1_1_bounds_check_3_012u_01_4.html":[5,0,9,0,7],
-"structtfel_1_1material_1_1_bounds_check_3_012u_01_4.html":[7,0,14,4,6]
+"structtfel_1_1material_1_1_bounds_check_3_011u_01_4.html":[7,0,14,4,5]
 };

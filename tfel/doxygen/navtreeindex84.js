@@ -1,5 +1,15 @@
 var NAVTREEINDEX84 =
 {
+"structtfel_1_1math_1_1stensor.html#a0e5d6b507d059e04c1c442ab13b780f3":[7,0,14,5,143,0],
+"structtfel_1_1math_1_1stensor.html#a14d7760a992b05a88dc439dc475cc07c":[5,0,9,1,137,13],
+"structtfel_1_1math_1_1stensor.html#a14d7760a992b05a88dc439dc475cc07c":[7,0,14,5,143,13],
+"structtfel_1_1math_1_1stensor.html#a224b4bbbd5922ef65356768eeb1a1af2":[5,0,9,1,137,6],
+"structtfel_1_1math_1_1stensor.html#a224b4bbbd5922ef65356768eeb1a1af2":[7,0,14,5,143,6],
+"structtfel_1_1math_1_1stensor.html#a2bd91d0cc22c49852d0b3808665fa440":[5,0,9,1,137,17],
+"structtfel_1_1math_1_1stensor.html#a2bd91d0cc22c49852d0b3808665fa440":[7,0,14,5,143,17],
+"structtfel_1_1math_1_1stensor.html#a613e59fb895d2082c2b28dd2feb03092":[5,0,9,1,137,16],
+"structtfel_1_1math_1_1stensor.html#a613e59fb895d2082c2b28dd2feb03092":[7,0,14,5,143,16],
+"structtfel_1_1math_1_1stensor.html#a634f30ededf2f8fdddc267ca2d67e74f":[5,0,9,1,137,9],
 "structtfel_1_1math_1_1stensor.html#a634f30ededf2f8fdddc267ca2d67e74f":[7,0,14,5,143,9],
 "structtfel_1_1math_1_1stensor.html#a80aa526d7e73ca0b245b724a4311c627":[5,0,9,1,137,7],
 "structtfel_1_1math_1_1stensor.html#a80aa526d7e73ca0b245b724a4311c627":[7,0,14,5,143,7],
@@ -239,15 +249,5 @@ var NAVTREEINDEX84 =
 "structtfel_1_1math_1_1v6__0__0_1_1_tiny_powell_dog_leg_broyden_solver.html#a6f1a8a0048b8cca82959d1a8cf1a4336":[7,0,14,5,5,1,8],
 "structtfel_1_1math_1_1v6__0__0_1_1_tiny_powell_dog_leg_broyden_solver.html#a7cef7a9d6e834eaefebd2876e92ae2c7":[7,0,14,5,5,1,2],
 "structtfel_1_1math_1_1v6__0__0_1_1_tiny_powell_dog_leg_broyden_solver.html#a843eea7ae89d118c09b2615707fe6976":[7,0,14,5,5,1,3],
-"structtfel_1_1math_1_1v6__0__0_1_1_tiny_powell_dog_leg_broyden_solver.html#ab26f40733b15b47a0617ce417b96b5cd":[7,0,14,5,5,1,1],
-"structtfel_1_1math_1_1v6__0__0_1_1_tiny_powell_dog_leg_broyden_solver.html#ad441ff8fc338bc0ec46b1874c560d9b3":[7,0,14,5,5,1,6],
-"structtfel_1_1math_1_1v6__0__0_1_1_tiny_powell_dog_leg_newton_raphson_solver.html":[7,0,14,5,5,3],
-"structtfel_1_1math_1_1v6__0__0_1_1_tiny_powell_dog_leg_newton_raphson_solver.html#a01b540fcfd72e71e2452d67604bddc03":[7,0,14,5,5,3,9],
-"structtfel_1_1math_1_1v6__0__0_1_1_tiny_powell_dog_leg_newton_raphson_solver.html#a35ea93429562774ac09a0113cb3e1afb":[7,0,14,5,5,3,2],
-"structtfel_1_1math_1_1v6__0__0_1_1_tiny_powell_dog_leg_newton_raphson_solver.html#a3c901d32c2fbfaa084caebe93e1e0c52":[7,0,14,5,5,3,7],
-"structtfel_1_1math_1_1v6__0__0_1_1_tiny_powell_dog_leg_newton_raphson_solver.html#a5aaf6891eb2a227ef38a8a700a329880":[7,0,14,5,5,3,4],
-"structtfel_1_1math_1_1v6__0__0_1_1_tiny_powell_dog_leg_newton_raphson_solver.html#a5c0568a5cf0564aa8453b7711e41a65d":[7,0,14,5,5,3,0],
-"structtfel_1_1math_1_1v6__0__0_1_1_tiny_powell_dog_leg_newton_raphson_solver.html#a89fb6ba45e7f076a981c65d02ff9f0e2":[7,0,14,5,5,3,3],
-"structtfel_1_1math_1_1v6__0__0_1_1_tiny_powell_dog_leg_newton_raphson_solver.html#ad3be434c18a9efbd8ce01824da808cb5":[7,0,14,5,5,3,8],
-"structtfel_1_1math_1_1v6__0__0_1_1_tiny_powell_dog_leg_newton_raphson_solver.html#ad44b80ac73e578b40cd1938f762ce39f":[7,0,14,5,5,3,6]
+"structtfel_1_1math_1_1v6__0__0_1_1_tiny_powell_dog_leg_broyden_solver.html#ab26f40733b15b47a0617ce417b96b5cd":[7,0,14,5,5,1,1]
 };

@@ -1,5 +1,7 @@
 var NAVTREEINDEX17 =
 {
+"structlsdyna_1_1_l_s_d_y_n_a_compute_thermal_expansion_coefficient_tensor_3_01lsdyna_1_1_s_t_a_n8c465e0ebafe15c2949dacaafdacba86.html":[7,0,8,23],
+"structlsdyna_1_1_l_s_d_y_n_a_compute_thermal_expansion_coefficient_tensor_3_01lsdyna_1_1_s_t_a_n90fe52ca32b95198ad6de076b2ade594.html":[7,0,8,20],
 "structlsdyna_1_1_l_s_d_y_n_a_compute_thermal_expansion_coefficient_tensor_3_01lsdyna_1_1_s_t_a_nb14f16a0e48ddb944d48e1831534c235.html":[7,0,8,16],
 "structlsdyna_1_1_l_s_d_y_n_a_compute_thermal_expansion_coefficient_tensor_3_01lsdyna_1_1_s_t_a_nbd9f645fc618f26f07f6293babb814a9.html":[7,0,8,24],
 "structlsdyna_1_1_l_s_d_y_n_a_compute_thermal_expansion_coefficient_tensor_3_01lsdyna_1_1_s_t_a_nd5d0c18d6cdb3dc836d65ca55199e440.html":[7,0,8,28],
@@ -247,7 +249,5 @@ var NAVTREEINDEX17 =
 "structmfront_1_1_abaqus_interface.html#ae86fc4dc2f3d07ff29abc40fede5efff":[5,0,7,10,15],
 "structmfront_1_1_abaqus_interface.html#ae86fc4dc2f3d07ff29abc40fede5efff":[7,0,10,13,15],
 "structmfront_1_1_abaqus_interface.html#af426c3eb3267ddcad2b456f1ad7b8079":[5,0,7,10,7],
-"structmfront_1_1_abaqus_interface.html#af426c3eb3267ddcad2b456f1ad7b8079":[7,0,10,13,7],
-"structmfront_1_1_abaqus_interface.html#afd88092bf5ac5630ab36505a2a8c3f20":[5,0,7,10,20],
-"structmfront_1_1_abaqus_interface.html#afd88092bf5ac5630ab36505a2a8c3f20":[7,0,10,13,20]
+"structmfront_1_1_abaqus_interface.html#af426c3eb3267ddcad2b456f1ad7b8079":[7,0,10,13,7]
 };

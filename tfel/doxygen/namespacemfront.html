@@ -629,6 +629,7 @@ MFRONT_VISIBILITY_EXPORT <a class="el" href="include_2_cyrano_2_behaviour_8hxx.h
 <tr class="memdesc:a2881b222fcc9a44ff6f12125c039d869"><td class="mdescLeft">&#160;</td><td class="mdescRight">print a <span class="tt">#line</span> pragma indicating a line number and a file name  <br /></td></tr>
 <tr class="memitem:ae6d4579c0c213430f0136e0d845cccc1" id="r_ae6d4579c0c213430f0136e0d845cccc1"><td class="memItemLeft" align="right" valign="top">MFRONT_VISIBILITY_EXPORT <a class="el" href="include_2_cyrano_2_behaviour_8hxx.html#a1f775cf4fa3cbc5f015abdd0796e276c">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae6d4579c0c213430f0136e0d845cccc1">writePhysicalConstantsAlias</a> (std::ostream &amp;, const <a class="el" href="structmfront_1_1_material_knowledge_description.html">MaterialKnowledgeDescription</a> &amp;, std::string_view, const bool)</td></tr>
 <tr class="memdesc:ae6d4579c0c213430f0136e0d845cccc1"><td class="mdescLeft">&#160;</td><td class="mdescRight">declare an alias to the PhysicalConstant class  <br /></td></tr>
+<tr class="memitem:ae43e2623c9c3f820ba3a58c75a404aef" id="r_ae43e2623c9c3f820ba3a58c75a404aef"><td class="memItemLeft" align="right" valign="top">MFRONT_VISIBILITY_EXPORT std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae43e2623c9c3f820ba3a58c75a404aef">selectPhysicalConstants</a> (const <a class="el" href="structmfront_1_1_material_knowledge_description.html">MaterialKnowledgeDescription</a> &amp;, const std::string &amp;)</td></tr>
 <tr class="memitem:a81b7f9b3d69aef140cbc4551f129cf45" id="r_a81b7f9b3d69aef140cbc4551f129cf45"><td class="memItemLeft" align="right" valign="top">MFRONT_VISIBILITY_EXPORT bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a81b7f9b3d69aef140cbc4551f129cf45">writeIfDifferentFromExistingFileContent</a> (const std::string &amp;f, const std::string &amp;contents)</td></tr>
 <tr class="memdesc:a81b7f9b3d69aef140cbc4551f129cf45"><td class="mdescLeft">&#160;</td><td class="mdescRight">write the contents of a generated file only if the file does not exist or if its contents differ from the given contents.  <br /></td></tr>
 <tr class="memitem:a1b621098dc31391449a3efc0d7084ed5" id="r_a1b621098dc31391449a3efc0d7084ed5"><td class="memItemLeft" align="right" valign="top">MFRONT_VISIBILITY_EXPORT <a class="el" href="include_2_cyrano_2_behaviour_8hxx.html#a1f775cf4fa3cbc5f015abdd0796e276c">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1b621098dc31391449a3efc0d7084ed5">setDefaultCompatibilityMode</a> (const <a class="el" href="structmfront_1_1_compatibility_mode_1_1_version.html">CompatibilityMode::Version</a> &amp;)</td></tr>
@@ -5202,6 +5203,35 @@ template&lt;&gt; </div>
   </dd>
 </dl>
 <dl class="section note"><dt>Note</dt><dd>if the warning error mode is enabled, reporting a warning throws an exception. Otherwise, the warning is displayed on the standard log stream </dd></dl>
+
+</div>
+</div>
+<a id="ae43e2623c9c3f820ba3a58c75a404aef" name="ae43e2623c9c3f820ba3a58c75a404aef"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae43e2623c9c3f820ba3a58c75a404aef">&#9670;&#160;</a></span>selectPhysicalConstants()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">MFRONT_VISIBILITY_EXPORT std::string mfront::selectPhysicalConstants </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structmfront_1_1_material_knowledge_description.html">MaterialKnowledgeDescription</a> &amp;</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em></em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<dl class="section return"><dt>Returns</dt><dd>the given formula, in which the physical constants, such as <span class="tt">Cste::R</span>, are those of the compatibility mode of the material knowledge description. </dd></dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">d</td><td>material knowledge description </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">f</td><td>formula </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>

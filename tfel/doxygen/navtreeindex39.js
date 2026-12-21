@@ -1,5 +1,7 @@
 var NAVTREEINDEX39 =
 {
+"structmfront_1_1_non_linear_system_solver_base.html#abc315feabf0e0da196e35ce3b7667094":[5,0,7,165,0],
+"structmfront_1_1_non_linear_system_solver_base.html#abc315feabf0e0da196e35ce3b7667094":[7,0,10,168,0],
 "structmfront_1_1_non_linear_system_solver_factory.html":[5,0,7,166],
 "structmfront_1_1_non_linear_system_solver_factory.html":[7,0,10,169],
 "structmfront_1_1_non_linear_system_solver_factory.html#a0fb73adf4886181fe1d653027edfa4cf":[5,0,7,166,2],
@@ -247,7 +249,5 @@ var NAVTREEINDEX39 =
 "structmfront_1_1_runge_kutta_d_s_l.html#a45f011b8feb5a54df29bbdb243159869":[5,0,7,175,0],
 "structmfront_1_1_runge_kutta_d_s_l.html#a45f011b8feb5a54df29bbdb243159869":[7,0,10,178,0],
 "structmfront_1_1_runge_kutta_d_s_l.html#a728e1885e00929513dc493260057e9c7":[5,0,7,175,2],
-"structmfront_1_1_runge_kutta_d_s_l.html#a728e1885e00929513dc493260057e9c7":[7,0,10,178,2],
-"structmfront_1_1_runge_kutta_d_s_l.html#a8d583fbb2c3a2a3e88d0e0e747cb1b6d":[5,0,7,175,3],
-"structmfront_1_1_runge_kutta_d_s_l.html#a8d583fbb2c3a2a3e88d0e0e747cb1b6d":[7,0,10,178,3]
+"structmfront_1_1_runge_kutta_d_s_l.html#a728e1885e00929513dc493260057e9c7":[7,0,10,178,2]
 };

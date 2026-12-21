@@ -1,5 +1,7 @@
 var NAVTREEINDEX45 =
 {
+"structmfront_1_1bbrick_1_1_option_description.html#a9b9a479c8337b58e78dc36fde62823fe":[7,0,10,0,37,4],
+"structmfront_1_1bbrick_1_1_option_description.html#abcf86a8975fd58bbe48d02c336b60245":[7,0,10,0,37,1],
 "structmfront_1_1bbrick_1_1_option_description.html#abe8531a5f665830eebc97ce385dc8b6e":[7,0,10,0,37,11],
 "structmfront_1_1bbrick_1_1_option_description.html#ada627cc437cb0f75a7977870bba72c7f":[7,0,10,0,37,15],
 "structmfront_1_1bbrick_1_1_option_description.html#af36d50ec11f267dfb295400db96ca353":[7,0,10,0,37,6],
@@ -247,7 +249,5 @@ var NAVTREEINDEX45 =
 "structmfront_1_1bbrick_1_1_user_defined_isotropic_hardening_rule.html#ae3e967aa3c1b6e0245f64897baec3fc8":[7,0,10,0,63,2],
 "structmfront_1_1bbrick_1_1_user_defined_isotropic_hardening_rule.html#af9b9abd605f40dbbe59845782d75b933":[7,0,10,0,63,9],
 "structmfront_1_1bbrick_1_1_user_defined_viscoplastic_flow.html":[7,0,10,0,64],
-"structmfront_1_1bbrick_1_1_user_defined_viscoplastic_flow.html#a172e18ca52fb7a3d04c91c9ed8901a0f":[7,0,10,0,64,1],
-"structmfront_1_1bbrick_1_1_user_defined_viscoplastic_flow.html#a1c5d71c940d8aece0c7f6f3d6f288ca1":[7,0,10,0,64,8],
-"structmfront_1_1bbrick_1_1_user_defined_viscoplastic_flow.html#a3464e69c575ed44cbe5b662e9233c21a":[7,0,10,0,64,10]
+"structmfront_1_1bbrick_1_1_user_defined_viscoplastic_flow.html#a172e18ca52fb7a3d04c91c9ed8901a0f":[7,0,10,0,64,1]
 };

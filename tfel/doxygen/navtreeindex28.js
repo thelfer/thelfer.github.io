@@ -1,5 +1,7 @@
 var NAVTREEINDEX28 =
 {
+"structmfront_1_1_castem_model_interface.html#aab389de6927afedcf99e3112eca60117":[5,0,7,54,6],
+"structmfront_1_1_castem_model_interface.html#aab389de6927afedcf99e3112eca60117":[7,0,10,57,6],
 "structmfront_1_1_castem_model_interface.html#ab0600a953f9145f46ac75fa51237c5ff":[5,0,7,54,3],
 "structmfront_1_1_castem_model_interface.html#ab0600a953f9145f46ac75fa51237c5ff":[7,0,10,57,3],
 "structmfront_1_1_castem_model_interface.html#ab5450380e0a91e4021ce566d4913b223":[5,0,7,54,2],
@@ -247,7 +249,5 @@ var NAVTREEINDEX28 =
 "structmfront_1_1_cyrano_symbols_generator.html#af31da6d9d09486f8db378570b3993c77":[5,0,7,67,3],
 "structmfront_1_1_cyrano_symbols_generator.html#af31da6d9d09486f8db378570b3993c77":[7,0,10,70,3],
 "structmfront_1_1_d_d_i_f2_brick.html":[5,0,7,69],
-"structmfront_1_1_d_d_i_f2_brick.html":[7,0,10,72],
-"structmfront_1_1_d_d_i_f2_brick.html#a0afd51df196f29fb70b8ef3d7c5cdc41":[5,0,7,69,6],
-"structmfront_1_1_d_d_i_f2_brick.html#a0afd51df196f29fb70b8ef3d7c5cdc41":[7,0,10,72,6]
+"structmfront_1_1_d_d_i_f2_brick.html":[7,0,10,72]
 };

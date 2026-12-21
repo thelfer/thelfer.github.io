@@ -1,5 +1,7 @@
 var NAVTREEINDEX62 =
 {
+"structtfel_1_1material_1_1_logarithmic_strain_handler_3_011u_00_01_stress_type_01_4.html#ac3c975fe78fae66cbb578990dd5ef0d2":[5,0,9,0,49,22],
+"structtfel_1_1material_1_1_logarithmic_strain_handler_3_011u_00_01_stress_type_01_4.html#ac3c975fe78fae66cbb578990dd5ef0d2":[7,0,14,4,48,22],
 "structtfel_1_1material_1_1_logarithmic_strain_handler_3_011u_00_01_stress_type_01_4.html#ac801fe3902b1f383a546f91916e33c8d":[5,0,9,0,49,14],
 "structtfel_1_1material_1_1_logarithmic_strain_handler_3_011u_00_01_stress_type_01_4.html#ac801fe3902b1f383a546f91916e33c8d":[7,0,14,4,48,14],
 "structtfel_1_1material_1_1_logarithmic_strain_handler_3_011u_00_01_stress_type_01_4.html#ad75fb0c16720f4a21606dc55c3ce3f24":[5,0,9,0,49,15],
@@ -247,7 +249,5 @@ var NAVTREEINDEX62 =
 "structtfel_1_1material_1_1_modelling_hypothesis_to_tensor_size_3_01_modelling_hypothesis_1_1_a_x_i_s_y_m_m_e_t_r_i_c_a_l_01_4.html":[5,0,9,0,83],
 "structtfel_1_1material_1_1_modelling_hypothesis_to_tensor_size_3_01_modelling_hypothesis_1_1_a_x_i_s_y_m_m_e_t_r_i_c_a_l_01_4.html":[7,0,14,4,82],
 "structtfel_1_1material_1_1_modelling_hypothesis_to_tensor_size_3_01_modelling_hypothesis_1_1_a_xfdb1a4223046cfc158a96a06fcceb0c8.html":[5,0,9,0,82],
-"structtfel_1_1material_1_1_modelling_hypothesis_to_tensor_size_3_01_modelling_hypothesis_1_1_a_xfdb1a4223046cfc158a96a06fcceb0c8.html":[7,0,14,4,81],
-"structtfel_1_1material_1_1_modelling_hypothesis_to_tensor_size_3_01_modelling_hypothesis_1_1_g_ed2535001cd815bc1ce2f99cc25de47b0.html":[5,0,9,0,86],
-"structtfel_1_1material_1_1_modelling_hypothesis_to_tensor_size_3_01_modelling_hypothesis_1_1_g_ed2535001cd815bc1ce2f99cc25de47b0.html":[7,0,14,4,85]
+"structtfel_1_1material_1_1_modelling_hypothesis_to_tensor_size_3_01_modelling_hypothesis_1_1_a_xfdb1a4223046cfc158a96a06fcceb0c8.html":[7,0,14,4,81]
 };

@@ -1155,9 +1155,9 @@ Classes</h2></td></tr>
 <tr class="memitem:VectorVectorDotProduct" id="r_VectorVectorDotProduct"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structtfel_1_1math_1_1_vector_vector_dot_product.html">VectorVectorDotProduct</a></td></tr>
 <tr class="memitem:IndexingPolicyType" id="r_IndexingPolicyType"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classtfel_1_1math_1_1_indexing_policy_type.html">IndexingPolicyType</a></td></tr>
 <tr class="memitem:TinyPowellDogLegBroydenSolver" id="r_TinyPowellDogLegBroydenSolver"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structtfel_1_1math_1_1_tiny_powell_dog_leg_broyden_solver.html">TinyPowellDogLegBroydenSolver</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">A class based on the curiously recurring template pattern (CRTP) to solve system of non linear equations using the Newton-Raphson algorithm coupled with the Powell' dog leg algorithm.  <a href="structtfel_1_1math_1_1_tiny_powell_dog_leg_broyden_solver.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">A class based on the curiously recurring template pattern (CRTP) to solve system of non linear equations using the Broyden algorithm coupled with the Powell' dog leg algorithm and the classical trust region method.  <a href="structtfel_1_1math_1_1_tiny_powell_dog_leg_broyden_solver.html#details">More...</a><br /></td></tr>
 <tr class="memitem:TinyPowellDogLegNewtonRaphsonSolver" id="r_TinyPowellDogLegNewtonRaphsonSolver"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structtfel_1_1math_1_1_tiny_powell_dog_leg_newton_raphson_solver.html">TinyPowellDogLegNewtonRaphsonSolver</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">A class based on the curiously recurring template pattern (CRTP) to solve system of non linear equations using the Newton-Raphson algorithm coupled with the Powell' dog leg algorithm.  <a href="structtfel_1_1math_1_1_tiny_powell_dog_leg_newton_raphson_solver.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">A class based on the curiously recurring template pattern (CRTP) to solve system of non linear equations using the Newton-Raphson algorithm coupled with the Powell' dog leg algorithm and the classical trust region method.  <a href="structtfel_1_1math_1_1_tiny_powell_dog_leg_newton_raphson_solver.html#details">More...</a><br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-concepts" class="groupheader"><a id="concepts" name="concepts"></a>
 Concepts</h2></td></tr>
@@ -2703,9 +2703,12 @@ requires ( !<a class="el" href="#a6c9156ac8d742a281779507ea5533f3e">isInvalid</a
 requires ( !<a class="el" href="#a6c9156ac8d742a281779507ea5533f3e">isInvalid</a>&lt;<a class="el" href="#a6bce1b1d390002b0569de31a789f3552">BinaryOperationResult</a>&lt;T1, T1, OpDotProduct&gt;&gt;())</td></tr>
 <tr class="memitem:a22e9790d5aaad9b641e346fc841037dd template"><td class="memItemLeft" align="right" valign="top">TFEL_HOST_DEVICE auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a22e9790d5aaad9b641e346fc841037dd">norm</a> (const T1 &amp;v)</td></tr>
 <tr class="memdesc:a22e9790d5aaad9b641e346fc841037dd"><td class="mdescLeft">&#160;</td><td class="mdescRight">return the euclidian norm of a tvector  <br /></td></tr>
-<tr class="memitem:a104d586aee2bce4404ec40d51435e5d8" id="r_a104d586aee2bce4404ec40d51435e5d8"><td class="memTemplParams" colspan="2">template&lt;unsigned short N, typename NumericType&gt; </td></tr>
-<tr class="memitem:a104d586aee2bce4404ec40d51435e5d8 template"><td class="memItemLeft" align="right" valign="top">TFEL_HOST_DEVICE <a class="el" href="include_2_cyrano_2_behaviour_8hxx.html#a1f775cf4fa3cbc5f015abdd0796e276c">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a104d586aee2bce4404ec40d51435e5d8">applyPowellDogLegAlgorithm</a> (<a class="el" href="structtfel_1_1math_1_1tvector.html">tvector</a>&lt; N, NumericType &gt; &amp;delta_zeros, const <a class="el" href="structtfel_1_1math_1_1tmatrix.html">tmatrix</a>&lt; N, N, NumericType &gt; &amp;jacobian, const <a class="el" href="structtfel_1_1math_1_1tvector.html">tvector</a>&lt; N, NumericType &gt; &amp;fzeros, const NumericType radius) noexcept</td></tr>
-<tr class="memdesc:a104d586aee2bce4404ec40d51435e5d8"><td class="mdescLeft">&#160;</td><td class="mdescRight">apply Powell' dog leg algorithm  <br /></td></tr>
+<tr class="memitem:aa2100e33dc552c595dd1976a865ec65b" id="r_aa2100e33dc552c595dd1976a865ec65b"><td class="memTemplParams" colspan="2">template&lt;unsigned short N, typename NumericType&gt; </td></tr>
+<tr class="memitem:aa2100e33dc552c595dd1976a865ec65b template"><td class="memItemLeft" align="right" valign="top">TFEL_HOST_DEVICE <a class="el" href="include_2_cyrano_2_behaviour_8hxx.html#a1f775cf4fa3cbc5f015abdd0796e276c">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa2100e33dc552c595dd1976a865ec65b">applyPowellDogLegAlgorithm</a> (<a class="el" href="structtfel_1_1math_1_1tvector.html">tvector</a>&lt; N, NumericType &gt; &amp;delta_zeros, const <a class="el" href="structtfel_1_1math_1_1tmatrix.html">tmatrix</a>&lt; N, N, NumericType &gt; &amp;jacobian, const <a class="el" href="structtfel_1_1math_1_1tvector.html">tvector</a>&lt; N, NumericType &gt; &amp;fzeros, const NumericType radius) noexcept</td></tr>
+<tr class="memdesc:aa2100e33dc552c595dd1976a865ec65b"><td class="mdescLeft">&#160;</td><td class="mdescRight">apply Powell' dog leg algorithm: the correction is unchanged if it lies in the trust region. Otherwise, it is replaced by the intersection of the dog leg path and the boundary of the trust region.  <br /></td></tr>
+<tr class="memitem:ab9485a6666ec556b8373377b4c904a50" id="r_ab9485a6666ec556b8373377b4c904a50"><td class="memTemplParams" colspan="2">template&lt;unsigned short N, typename NumericType&gt; </td></tr>
+<tr class="memitem:ab9485a6666ec556b8373377b4c904a50 template"><td class="memItemLeft" align="right" valign="top">TFEL_HOST_DEVICE bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab9485a6666ec556b8373377b4c904a50">updatePowellDogLegTrustRegionRadius</a> (NumericType &amp;radius, const <a class="el" href="structtfel_1_1math_1_1tvector.html">tvector</a>&lt; N, NumericType &gt; &amp;delta_zeros, const <a class="el" href="structtfel_1_1math_1_1tmatrix.html">tmatrix</a>&lt; N, N, NumericType &gt; &amp;jacobian, const <a class="el" href="structtfel_1_1math_1_1tvector.html">tvector</a>&lt; N, NumericType &gt; &amp;fzeros_1, const <a class="el" href="structtfel_1_1math_1_1tvector.html">tvector</a>&lt; N, NumericType &gt; &amp;fzeros) noexcept</td></tr>
+<tr class="memdesc:ab9485a6666ec556b8373377b4c904a50"><td class="mdescLeft">&#160;</td><td class="mdescRight">update the trust region radius from the ratio of the actual and predicted reductions of the squared norm of the residual, see Algorithm 4.1 of Nocedal and Wright, Numerical Optimization.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
 Variables</h2></td></tr>
@@ -4439,8 +4442,8 @@ requires ( <a class="el" href="structtfel_1_1typetraits_1_1_is_fundamental_numer
 
 </div>
 </div>
-<a id="a104d586aee2bce4404ec40d51435e5d8" name="a104d586aee2bce4404ec40d51435e5d8"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a104d586aee2bce4404ec40d51435e5d8">&#9670;&#160;</a></span>applyPowellDogLegAlgorithm()</h2>
+<a id="aa2100e33dc552c595dd1976a865ec65b" name="aa2100e33dc552c595dd1976a865ec65b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa2100e33dc552c595dd1976a865ec65b">&#9670;&#160;</a></span>applyPowellDogLegAlgorithm()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -4451,7 +4454,7 @@ template&lt;unsigned short N, typename NumericType&gt; </div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">TFEL_HOST_DEVICE <a class="el" href="include_2_cyrano_2_behaviour_8hxx.html#a1f775cf4fa3cbc5f015abdd0796e276c">void</a> <a class="el" href="_tiny_powell_dog_leg_algorithm_base-5_82_80_8hxx.html#a104d586aee2bce4404ec40d51435e5d8">tfel::math::v5_2_0::applyPowellDogLegAlgorithm</a> </td>
+          <td class="memname">TFEL_HOST_DEVICE <a class="el" href="include_2_cyrano_2_behaviour_8hxx.html#a1f775cf4fa3cbc5f015abdd0796e276c">void</a> <a class="el" href="_tiny_powell_dog_leg_algorithm_base-6_80_80_8hxx.html#aa2100e33dc552c595dd1976a865ec65b">tfel::math::v6_0_0::applyPowellDogLegAlgorithm</a> </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="structtfel_1_1math_1_1tvector.html">tvector</a>&lt; N, NumericType &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>delta_zeros</em></span>, </td>
         </tr>
@@ -4478,7 +4481,7 @@ template&lt;unsigned short N, typename NumericType&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p>apply Powell' dog leg algorithm </p>
+<p>apply Powell' dog leg algorithm: the correction is unchanged if it lies in the trust region. Otherwise, it is replaced by the intersection of the dog leg path and the boundary of the trust region. </p>
 <dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
     <tr><td class="paramname">N</td><td>size of the system of non linear equations </td></tr>
@@ -4491,7 +4494,7 @@ template&lt;unsigned short N, typename NumericType&gt; </div>
     <tr><td class="paramdir">[in,out]</td><td class="paramname">delta_zeros</td><td>current correction to the solution </td></tr>
     <tr><td class="paramdir">[in]</td><td class="paramname">jacobian</td><td>current estimate of the jacobian matrix </td></tr>
     <tr><td class="paramdir">[in]</td><td class="paramname">fzeros</td><td>current residual </td></tr>
-    <tr><td class="paramdir">[in]</td><td class="paramname">radius</td><td>trust region size </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">radius</td><td>trust region radius </td></tr>
   </table>
   </dd>
 </dl>
@@ -14841,6 +14844,73 @@ template&lt;unsigned short N, typename T&gt; </div>
 <p>This method can be used to compute the jacobian or part of the jacobian numerically. If the jacobian was computed in <span class="tt">computeResidual</span>, this method can be used to compare it to a numerical approximation.</p>
 <p>This method is not used directly used by the <span class="tt"><a class="el" href="#a999f29a4f542df9a7e0af140d6b2cc8f" title="A base class for algorithms dedicated to solve finite sized system of non linear equations.">TinyNonLinearSolverBase</a></span>. It is only defined to name an appropriate method which shall be used in derived class if required, through the <span class="tt"><a class="el" href="#a3c68d4204f25ca7bde67f7590bc0b6d2" title="call the updateOrCheckJacobian method of the derived class.">callUpdateOrCheckJacobian</a></span> method.</p>
 <p>The derived class may define this method so that it returns a boolean: <span class="tt">false</span> reports that the jacobian could not be computed. </p>
+
+</div>
+</div>
+<a id="ab9485a6666ec556b8373377b4c904a50" name="ab9485a6666ec556b8373377b4c904a50"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab9485a6666ec556b8373377b4c904a50">&#9670;&#160;</a></span>updatePowellDogLegTrustRegionRadius()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;unsigned short N, typename NumericType&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">TFEL_HOST_DEVICE bool <a class="el" href="_tiny_powell_dog_leg_algorithm_base-6_80_80_8hxx.html#ab9485a6666ec556b8373377b4c904a50">tfel::math::v6_0_0::updatePowellDogLegTrustRegionRadius</a> </td>
+          <td>(</td>
+          <td class="paramtype">NumericType &amp;</td>          <td class="paramname"><span class="paramname"><em>radius</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structtfel_1_1math_1_1tvector.html">tvector</a>&lt; N, NumericType &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>delta_zeros</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structtfel_1_1math_1_1tmatrix.html">tmatrix</a>&lt; N, N, NumericType &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>jacobian</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structtfel_1_1math_1_1tvector.html">tvector</a>&lt; N, NumericType &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>fzeros_1</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structtfel_1_1math_1_1tvector.html">tvector</a>&lt; N, NumericType &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>fzeros</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>update the trust region radius from the ratio of the actual and predicted reductions of the squared norm of the residual, see Algorithm 4.1 of Nocedal and Wright, Numerical Optimization. </p>
+<p>The upper bound of the radius of this algorithm is not used, as in the <span class="tt">hybrd</span> routine of MINPACK: the radius only grows when the correction reaches about the boundary of the trust region, and an upper bound would limit the progress per iteration, whatever the magnitude of the unknowns.</p>
+<dl class="section return"><dt>Returns</dt><dd>true if the correction is accepted, false if it must be rejected </dd></dl>
+<dl class="tparams"><dt>Template Parameters</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">N</td><td>size of the system of non linear equations </td></tr>
+    <tr><td class="paramname">NumericType</td><td>numeric type </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">radius</td><td>trust region radius </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">delta_zeros</td><td>last correction </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">jacobian</td><td>jacobian matrix used to compute the last correction </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">fzeros_1</td><td>residual before the last correction </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">fzeros</td><td>residual after the last correction </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>

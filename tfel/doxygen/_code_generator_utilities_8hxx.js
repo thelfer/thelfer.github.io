@@ -7,6 +7,7 @@ var _code_generator_utilities_8hxx =
     [ "mfront::exportUnsignedShortSymbol", "namespacemfront.html#a48aace90b197d783f8c755a54efe1054", null ],
     [ "mfront::printLinePragma", "namespacemfront.html#a2881b222fcc9a44ff6f12125c039d869", null ],
     [ "mfront::printLinePragma", "namespacemfront.html#a1435f9cb8e319be21fd819448334c8cd", null ],
+    [ "mfront::selectPhysicalConstants", "namespacemfront.html#ae43e2623c9c3f820ba3a58c75a404aef", null ],
     [ "mfront::writeBoundsChecks", "namespacemfront.html#a2d6168ac178387ab365a0bdb4de6c4d7", null ],
     [ "mfront::writeBoundsChecks", "namespacemfront.html#a650eb99e6a0828fe8018fb654558d6f9", null ],
     [ "mfront::writeBoundsSymbol", "namespacemfront.html#a10f6d2f0ea6ac2cb0c07e77c382cb540", null ],

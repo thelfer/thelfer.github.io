@@ -1,5 +1,15 @@
 var NAVTREEINDEX85 =
 {
+"structtfel_1_1math_1_1v6__0__0_1_1_tiny_powell_dog_leg_broyden_solver.html#ad441ff8fc338bc0ec46b1874c560d9b3":[7,0,14,5,5,1,6],
+"structtfel_1_1math_1_1v6__0__0_1_1_tiny_powell_dog_leg_newton_raphson_solver.html":[7,0,14,5,5,3],
+"structtfel_1_1math_1_1v6__0__0_1_1_tiny_powell_dog_leg_newton_raphson_solver.html#a01b540fcfd72e71e2452d67604bddc03":[7,0,14,5,5,3,9],
+"structtfel_1_1math_1_1v6__0__0_1_1_tiny_powell_dog_leg_newton_raphson_solver.html#a35ea93429562774ac09a0113cb3e1afb":[7,0,14,5,5,3,2],
+"structtfel_1_1math_1_1v6__0__0_1_1_tiny_powell_dog_leg_newton_raphson_solver.html#a3c901d32c2fbfaa084caebe93e1e0c52":[7,0,14,5,5,3,7],
+"structtfel_1_1math_1_1v6__0__0_1_1_tiny_powell_dog_leg_newton_raphson_solver.html#a5aaf6891eb2a227ef38a8a700a329880":[7,0,14,5,5,3,4],
+"structtfel_1_1math_1_1v6__0__0_1_1_tiny_powell_dog_leg_newton_raphson_solver.html#a5c0568a5cf0564aa8453b7711e41a65d":[7,0,14,5,5,3,0],
+"structtfel_1_1math_1_1v6__0__0_1_1_tiny_powell_dog_leg_newton_raphson_solver.html#a89fb6ba45e7f076a981c65d02ff9f0e2":[7,0,14,5,5,3,3],
+"structtfel_1_1math_1_1v6__0__0_1_1_tiny_powell_dog_leg_newton_raphson_solver.html#ad3be434c18a9efbd8ce01824da808cb5":[7,0,14,5,5,3,8],
+"structtfel_1_1math_1_1v6__0__0_1_1_tiny_powell_dog_leg_newton_raphson_solver.html#ad44b80ac73e578b40cd1938f762ce39f":[7,0,14,5,5,3,6],
 "structtfel_1_1math_1_1v6__0__0_1_1_tiny_powell_dog_leg_newton_raphson_solver.html#ad7009cc1f2c4b54d03ace249da728bda":[7,0,14,5,5,3,1],
 "structtfel_1_1math_1_1v6__0__0_1_1_tiny_powell_dog_leg_newton_raphson_solver.html#aeaf56f65098e7a032069479246f0705b":[7,0,14,5,5,3,5],
 "structtfel_1_1math_1_1vector.html":[5,0,9,1,154],
@@ -239,15 +249,5 @@ var NAVTREEINDEX85 =
 "structtfel_1_1system_1_1_external_library_manager.html#a7250a7fabad8b242203ffe247ffafa4a":[7,0,14,11,22,81],
 "structtfel_1_1system_1_1_external_library_manager.html#a7793fae9d96ecf7592d47482a119f3b6":[7,0,14,11,22,113],
 "structtfel_1_1system_1_1_external_library_manager.html#a78c14c5fac26fee2c98eb6060120fa97":[7,0,14,11,22,45],
-"structtfel_1_1system_1_1_external_library_manager.html#a79bcd1e579f00d3ff496b10ae6f5746b":[7,0,14,11,22,118],
-"structtfel_1_1system_1_1_external_library_manager.html#a7b073eb81ca545d156184a9f0bdfaf37":[7,0,14,11,22,60],
-"structtfel_1_1system_1_1_external_library_manager.html#a7b6973eac276036030b08cf6251c0c91":[7,0,14,11,22,14],
-"structtfel_1_1system_1_1_external_library_manager.html#a7cdb74624bd8690b8c42db1917d99676":[7,0,14,11,22,112],
-"structtfel_1_1system_1_1_external_library_manager.html#a7d04496a58928cc5cba8264bbb93c31a":[7,0,14,11,22,131],
-"structtfel_1_1system_1_1_external_library_manager.html#a7d642e0cdb6f290bf46774b13310095e":[7,0,14,11,22,134],
-"structtfel_1_1system_1_1_external_library_manager.html#a7e413054c54be7e56ba0ce0411438965":[7,0,14,11,22,108],
-"structtfel_1_1system_1_1_external_library_manager.html#a7ee1bd929a2a9e02abc5a9a091dc9d2d":[7,0,14,11,22,9],
-"structtfel_1_1system_1_1_external_library_manager.html#a81f343fd228248d49dc5b3d0182177a3":[7,0,14,11,22,42],
-"structtfel_1_1system_1_1_external_library_manager.html#a83e30d36a63151ecf734054b88c46775":[7,0,14,11,22,55],
-"structtfel_1_1system_1_1_external_library_manager.html#a8844ab4ae66c9cdac33e5b4fbd420f12":[7,0,14,11,22,122]
+"structtfel_1_1system_1_1_external_library_manager.html#a79bcd1e579f00d3ff496b10ae6f5746b":[7,0,14,11,22,118]
 };

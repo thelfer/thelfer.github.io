@@ -1,5 +1,7 @@
 var NAVTREEINDEX64 =
 {
+"structtfel_1_1material_1_1homogenization_1_1elasticity_1_1_oriented_distribution.html#a499dfa89b255587406a5a13e1e456869":[5,0,9,0,0,0,24,0],
+"structtfel_1_1material_1_1homogenization_1_1elasticity_1_1_oriented_distribution.html#a499dfa89b255587406a5a13e1e456869":[7,0,14,4,0,0,23,0],
 "structtfel_1_1material_1_1homogenization_1_1elasticity_1_1_particulate_microstructure.html":[5,0,9,0,0,0,9],
 "structtfel_1_1material_1_1homogenization_1_1elasticity_1_1_particulate_microstructure.html":[7,0,14,4,0,0,8],
 "structtfel_1_1material_1_1homogenization_1_1elasticity_1_1_phase.html":[5,0,9,0,0,0,19],
@@ -247,7 +249,5 @@ var NAVTREEINDEX64 =
 "structtfel_1_1math_1_1_array_tag.html":[5,0,9,1,8],
 "structtfel_1_1math_1_1_array_tag.html":[7,0,14,5,14],
 "structtfel_1_1math_1_1_base_type.html":[5,0,9,1,119],
-"structtfel_1_1math_1_1_base_type.html":[7,0,14,5,125],
-"structtfel_1_1math_1_1_base_type.html#a8d5436d5a9d06ff002108589bc637cb2":[5,0,9,1,119,0],
-"structtfel_1_1math_1_1_base_type.html#a8d5436d5a9d06ff002108589bc637cb2":[7,0,14,5,125,0]
+"structtfel_1_1math_1_1_base_type.html":[7,0,14,5,125]
 };

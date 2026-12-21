@@ -1,5 +1,7 @@
 var NAVTREEINDEX47 =
 {
+"structmfront_1_1generic__parallel_1_1_kokkos_backend.html#ab57d6397fab655178471b8718633149a":[7,0,10,2,25,6],
+"structmfront_1_1generic__parallel_1_1_kokkos_backend.html#acc687b1a467399c4e6e7d7c07219b42d":[5,0,7,0,21,3],
 "structmfront_1_1generic__parallel_1_1_kokkos_backend.html#acc687b1a467399c4e6e7d7c07219b42d":[7,0,10,2,25,3],
 "structmfront_1_1generic__parallel_1_1_kokkos_backend.html#acd442210294f2ce73800b8be50512a91":[5,0,7,0,21,5],
 "structmfront_1_1generic__parallel_1_1_kokkos_backend.html#acd442210294f2ce73800b8be50512a91":[7,0,10,2,25,5],
@@ -247,7 +249,5 @@ var NAVTREEINDEX47 =
 "structmtest_1_1_alternate2_delta_acceleration_algorithm.html":[7,0,11,6],
 "structmtest_1_1_alternate2_delta_acceleration_algorithm.html#a1f711d2b4e0cb41507fec3baee06459a":[5,0,8,6,1],
 "structmtest_1_1_alternate2_delta_acceleration_algorithm.html#a1f711d2b4e0cb41507fec3baee06459a":[7,0,11,6,1],
-"structmtest_1_1_alternate2_delta_acceleration_algorithm.html#a4201d09fb30b2cef61ba347677c584be":[5,0,8,6,6],
-"structmtest_1_1_alternate2_delta_acceleration_algorithm.html#a4201d09fb30b2cef61ba347677c584be":[7,0,11,6,6],
-"structmtest_1_1_alternate2_delta_acceleration_algorithm.html#a579f8163dde958d460a4c6471cce9ee7":[5,0,8,6,3]
+"structmtest_1_1_alternate2_delta_acceleration_algorithm.html#a4201d09fb30b2cef61ba347677c584be":[5,0,8,6,6]
 };

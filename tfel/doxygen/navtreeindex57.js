@@ -1,5 +1,7 @@
 var NAVTREEINDEX57 =
 {
+"structmtest_1_1_secant_acceleration_algorithm.html#a10dc57879edcbd07b299ed61de66f927":[7,0,11,91,4],
+"structmtest_1_1_secant_acceleration_algorithm.html#a25bc9969ee43007207c20de178c16c3c":[5,0,8,91,8],
 "structmtest_1_1_secant_acceleration_algorithm.html#a25bc9969ee43007207c20de178c16c3c":[7,0,11,91,8],
 "structmtest_1_1_secant_acceleration_algorithm.html#a7e31a3e36e32c88c6f9e289656bf45a7":[5,0,8,91,6],
 "structmtest_1_1_secant_acceleration_algorithm.html#a7e31a3e36e32c88c6f9e289656bf45a7":[7,0,11,91,6],
@@ -247,7 +249,5 @@ var NAVTREEINDEX57 =
 "structmtest_1_1_standard_behaviour_base.html#a2f39a8d1cea97b0b145f4e841dc1b10b":[7,0,11,99,48],
 "structmtest_1_1_standard_behaviour_base.html#a33ee3c897eab1d26a4551b59c0a55178":[5,0,8,99,51],
 "structmtest_1_1_standard_behaviour_base.html#a33ee3c897eab1d26a4551b59c0a55178":[7,0,11,99,51],
-"structmtest_1_1_standard_behaviour_base.html#a341e2917b02afbb5f9b8d341019cc277":[5,0,8,99,47],
-"structmtest_1_1_standard_behaviour_base.html#a341e2917b02afbb5f9b8d341019cc277":[7,0,11,99,47],
-"structmtest_1_1_standard_behaviour_base.html#a37b846d8e33aa8bb338f2a800b628a49":[5,0,8,99,50]
+"structmtest_1_1_standard_behaviour_base.html#a341e2917b02afbb5f9b8d341019cc277":[5,0,8,99,47]
 };

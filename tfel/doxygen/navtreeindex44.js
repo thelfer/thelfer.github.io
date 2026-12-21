@@ -1,5 +1,7 @@
 var NAVTREEINDEX44 =
 {
+"structmfront_1_1bbrick_1_1_hill1948_stress_criterion.html#abedb0a440107f232678658e80428e0aa":[7,0,10,0,18,8],
+"structmfront_1_1bbrick_1_1_hill1948_stress_criterion.html#ac51422c7d1cb427df31be67ec3186a5c":[7,0,10,0,18,9],
 "structmfront_1_1bbrick_1_1_hill1948_stress_criterion.html#adc0142d1a800dfb05108ff0b67e3e335":[7,0,10,0,18,2],
 "structmfront_1_1bbrick_1_1_hooke_stress_potential.html":[7,0,10,0,19],
 "structmfront_1_1bbrick_1_1_hooke_stress_potential.html#a201d17794d0f39b4960915e3288095a1":[7,0,10,0,19,5],
@@ -247,7 +249,5 @@ var NAVTREEINDEX44 =
 "structmfront_1_1bbrick_1_1_option_description.html#a4dc218404194230bfe335b846852481b":[7,0,10,0,37,2],
 "structmfront_1_1bbrick_1_1_option_description.html#a6876fa219843ef7a8d46ef3f40cb6957":[7,0,10,0,37,13],
 "structmfront_1_1bbrick_1_1_option_description.html#a776da9b88ab0e94555c695ed2d974f7a":[7,0,10,0,37,5],
-"structmfront_1_1bbrick_1_1_option_description.html#a7c51024b7da245f4bcbdaf21a6c8ad14":[7,0,10,0,37,7],
-"structmfront_1_1bbrick_1_1_option_description.html#a9b9a479c8337b58e78dc36fde62823fe":[7,0,10,0,37,4],
-"structmfront_1_1bbrick_1_1_option_description.html#abcf86a8975fd58bbe48d02c336b60245":[7,0,10,0,37,1]
+"structmfront_1_1bbrick_1_1_option_description.html#a7c51024b7da245f4bcbdaf21a6c8ad14":[7,0,10,0,37,7]
 };

@@ -112,7 +112,7 @@ $(function(){initNavTree('structmfem__mgis_1_1_uniform_dirichlet_boundary_condit
 <p>class used to simplify the definition of Dirichlet boundary conditions.  
  <a href="#details">More...</a></p>
 
-<p><code>#include &lt;/home/runner/work/mfem-mgis/mfem-mgis/include/MFEMMGIS/UniformDirichletBoundaryCondition.hxx&gt;</code></p>
+<p><code>#include &lt;/home/runner/work/mfem-mgis/mfem-mgis/include/MFEMMGIS/BoundaryConditions/UniformDirichletBoundaryCondition.hxx&gt;</code></p>
 <div class="dynheader">
 Inheritance diagram for mfem_mgis::UniformDirichletBoundaryCondition:</div>
 <div class="dyncontent">
@@ -132,14 +132,20 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:ad658900bd885574cd10e4156a3c2ed3d"><td class="mdescLeft">&#160;</td><td class="mdescRight">constructor  <br /></td></tr>
 <tr class="memitem:a5c74607aded4a7317f15eada417c39b6" id="r_a5c74607aded4a7317f15eada417c39b6"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5c74607aded4a7317f15eada417c39b6">UniformDirichletBoundaryCondition</a> (const <a class="el" href="structmfem__mgis_1_1_finite_element_discretization.html">FiniteElementDiscretization</a> &amp;fed, const <a class="el" href="namespacemfem__mgis.html#affd82860eb5258cfcec20de1083b1495">size_type</a> bid, const <a class="el" href="namespacemfem__mgis.html#affd82860eb5258cfcec20de1083b1495">size_type</a> c, std::function&lt; <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a>(const <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a>)&gt; uvalues)</td></tr>
 <tr class="memdesc:a5c74607aded4a7317f15eada417c39b6"><td class="mdescLeft">&#160;</td><td class="mdescRight">constructor  <br /></td></tr>
+<tr class="memitem:ace853b07ea8e612990ed232d90131787" id="r_ace853b07ea8e612990ed232d90131787"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ace853b07ea8e612990ed232d90131787">UniformDirichletBoundaryCondition</a> (const <a class="el" href="structmfem__mgis_1_1_finite_element_discretization.html">FiniteElementDiscretization</a> &amp;fed, const <a class="el" href="namespacemfem__mgis.html#affd82860eb5258cfcec20de1083b1495">size_type</a> bid, const <a class="el" href="namespacemfem__mgis.html#affd82860eb5258cfcec20de1083b1495">size_type</a> c, std::shared_ptr&lt; <a class="el" href="structmfem__mgis_1_1_abstract_loading_evolution.html">AbstractLoadingEvolution</a> &gt; loading)</td></tr>
+<tr class="memdesc:ace853b07ea8e612990ed232d90131787"><td class="mdescLeft">&#160;</td><td class="mdescRight">constructor  <br /></td></tr>
 <tr class="memitem:a7e8348e000998f8e43329394c2ee9b7d" id="r_a7e8348e000998f8e43329394c2ee9b7d"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7e8348e000998f8e43329394c2ee9b7d">UniformDirichletBoundaryCondition</a> (const <a class="el" href="structmfem__mgis_1_1_finite_element_discretization.html">FiniteElementDiscretization</a> &amp;fed, const std::string_view bid, const <a class="el" href="namespacemfem__mgis.html#affd82860eb5258cfcec20de1083b1495">size_type</a> c)</td></tr>
 <tr class="memdesc:a7e8348e000998f8e43329394c2ee9b7d"><td class="mdescLeft">&#160;</td><td class="mdescRight">constructor  <br /></td></tr>
 <tr class="memitem:a5a25e6c7a061772f424b827981bd24da" id="r_a5a25e6c7a061772f424b827981bd24da"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5a25e6c7a061772f424b827981bd24da">UniformDirichletBoundaryCondition</a> (const <a class="el" href="structmfem__mgis_1_1_finite_element_discretization.html">FiniteElementDiscretization</a> &amp;fed, const std::string_view bid, const <a class="el" href="namespacemfem__mgis.html#affd82860eb5258cfcec20de1083b1495">size_type</a> c, std::function&lt; <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a>(const <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a>)&gt; uvalues)</td></tr>
 <tr class="memdesc:a5a25e6c7a061772f424b827981bd24da"><td class="mdescLeft">&#160;</td><td class="mdescRight">constructor  <br /></td></tr>
-<tr class="memitem:aab6f502b4873c30654c5736c113f8182" id="r_aab6f502b4873c30654c5736c113f8182"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aab6f502b4873c30654c5736c113f8182">updateImposedValues</a> (mfem::Vector &amp;u, const <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a> t) const override</td></tr>
-<tr class="memdesc:aab6f502b4873c30654c5736c113f8182"><td class="mdescLeft">&#160;</td><td class="mdescRight">update the values of the imposed degrees of freedom  <br /></td></tr>
-<tr class="memitem:ae13a1aa3110774c638d4cd415ede27f3" id="r_ae13a1aa3110774c638d4cd415ede27f3"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae13a1aa3110774c638d4cd415ede27f3">setImposedValuesIncrements</a> (mfem::Vector &amp;du, const <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a> ti, const <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a> te, const <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a> f) const override</td></tr>
-<tr class="memdesc:ae13a1aa3110774c638d4cd415ede27f3"><td class="mdescLeft">&#160;</td><td class="mdescRight">set the increments of the imposed degrees of freedom between the two given times, multiplied by the given factor  <br /></td></tr>
+<tr class="memitem:a73ab114543f3310d4198dce4e724f73f" id="r_a73ab114543f3310d4198dce4e724f73f"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a73ab114543f3310d4198dce4e724f73f">UniformDirichletBoundaryCondition</a> (const <a class="el" href="structmfem__mgis_1_1_finite_element_discretization.html">FiniteElementDiscretization</a> &amp;fed, const std::string_view bid, const <a class="el" href="namespacemfem__mgis.html#affd82860eb5258cfcec20de1083b1495">size_type</a> c, std::shared_ptr&lt; <a class="el" href="structmfem__mgis_1_1_abstract_loading_evolution.html">AbstractLoadingEvolution</a> &gt; loading)</td></tr>
+<tr class="memdesc:a73ab114543f3310d4198dce4e724f73f"><td class="mdescLeft">&#160;</td><td class="mdescRight">constructor  <br /></td></tr>
+<tr class="memitem:a80c7ed02e7b2fd74f331b79150911788" id="r_a80c7ed02e7b2fd74f331b79150911788"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a80c7ed02e7b2fd74f331b79150911788">updateImposedValues</a> (Context &amp;ctx, mfem::Vector &amp;u, const <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a> t) const noexcept override</td></tr>
+<tr class="memdesc:a80c7ed02e7b2fd74f331b79150911788"><td class="mdescLeft">&#160;</td><td class="mdescRight">update the values of the imposed degrees of freedom  <br /></td></tr>
+<tr class="memitem:a762cd4af7fcbdc61f8a5f2f1ab6da465" id="r_a762cd4af7fcbdc61f8a5f2f1ab6da465"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a762cd4af7fcbdc61f8a5f2f1ab6da465">setImposedValuesIncrements</a> (Context &amp;ctx, mfem::Vector &amp;du, const <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a> ti, const <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a> te, const <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a> f) const noexcept override</td></tr>
+<tr class="memdesc:a762cd4af7fcbdc61f8a5f2f1ab6da465"><td class="mdescLeft">&#160;</td><td class="mdescRight">set the increments of the imposed degrees of freedom between the two given times, multiplied by the given factor  <br /></td></tr>
+<tr class="memitem:a0f5790ba9b6f25f0fd2257c6edee2ae7" id="r_a0f5790ba9b6f25f0fd2257c6edee2ae7"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="structmfem__mgis_1_1_loading_evolution_manager.html">LoadingEvolutionManager</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0f5790ba9b6f25f0fd2257c6edee2ae7">getLoadingEvolutionManager</a> () const noexcept override</td></tr>
+<tr class="memdesc:a0f5790ba9b6f25f0fd2257c6edee2ae7"><td class="mdescLeft">&#160;</td><td class="mdescRight">return the loading evolution manager the boundary condition is bound to  <br /></td></tr>
 <tr class="memitem:a40b17ccf2c9a8d4dc093247ff555721a" id="r_a40b17ccf2c9a8d4dc093247ff555721a"><td class="memItemLeft" align="right" valign="top"><a id="a40b17ccf2c9a8d4dc093247ff555721a" name="a40b17ccf2c9a8d4dc093247ff555721a"></a>
 &#160;</td><td class="memItemRight" valign="bottom"><b>~UniformDirichletBoundaryCondition</b> () override</td></tr>
 <tr class="memdesc:a40b17ccf2c9a8d4dc093247ff555721a"><td class="mdescLeft">&#160;</td><td class="mdescRight">destructor <br /></td></tr>
@@ -157,9 +163,9 @@ virtual&#160;</td><td class="memItemRight" valign="bottom"><b>~AbstractDirichlet
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pro-attribs" class="groupheader"><a id="pro-attribs" name="pro-attribs"></a>
 Protected Attributes</h2></td></tr>
-<tr class="memitem:ae4e9244b28fe376a5a87177fccf430a0" id="r_ae4e9244b28fe376a5a87177fccf430a0"><td class="memItemLeft" align="right" valign="top"><a id="ae4e9244b28fe376a5a87177fccf430a0" name="ae4e9244b28fe376a5a87177fccf430a0"></a>
-std::function&lt; <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a>(const <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a>)&gt;&#160;</td><td class="memItemRight" valign="bottom"><b>ufct</b></td></tr>
-<tr class="memdesc:ae4e9244b28fe376a5a87177fccf430a0"><td class="mdescLeft">&#160;</td><td class="mdescRight">function returning the value of the imposed displacement <br /></td></tr>
+<tr class="memitem:a767396aeefaf1288c5e427b4408d7210" id="r_a767396aeefaf1288c5e427b4408d7210"><td class="memItemLeft" align="right" valign="top"><a id="a767396aeefaf1288c5e427b4408d7210" name="a767396aeefaf1288c5e427b4408d7210"></a>
+<a class="el" href="structmfem__mgis_1_1_loading_evolution_handle.html">LoadingEvolutionHandle</a>&#160;</td><td class="memItemRight" valign="bottom"><b>loading_evolution</b></td></tr>
+<tr class="memdesc:a767396aeefaf1288c5e427b4408d7210"><td class="mdescLeft">&#160;</td><td class="mdescRight">handle to the loading evolution describing the evolution of the imposed values <br /></td></tr>
 <tr class="inherit_header pro_attribs_structmfem__mgis_1_1_dirichlet_boundary_condition_base"><td colspan="2" onclick="javascript:dynsection.toggleInherit('pro_attribs_structmfem__mgis_1_1_dirichlet_boundary_condition_base')"><span class="dynarrow"><span class="arrowhead closed"></span></span>Protected Attributes inherited from <a class="el" href="structmfem__mgis_1_1_dirichlet_boundary_condition_base.html">mfem_mgis::DirichletBoundaryConditionBase</a></td></tr>
 <tr class="memitem:ab2673671951fef0b503dec9f705a94e9 inherit pro_attribs_structmfem__mgis_1_1_dirichlet_boundary_condition_base" id="r_ab2673671951fef0b503dec9f705a94e9"><td class="memItemLeft" align="right" valign="top">
 std::vector&lt; <a class="el" href="namespacemfem__mgis.html#affd82860eb5258cfcec20de1083b1495">size_type</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>dofs</b></td></tr>
@@ -169,7 +175,7 @@ std::vector&lt; <a class="el" href="namespacemfem__mgis.html#affd82860eb5258cfce
 <div class="textblock"><p>class used to simplify the definition of Dirichlet boundary conditions. </p>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="afe7492addabf203e152ff8ec70ed6768" name="afe7492addabf203e152ff8ec70ed6768"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#afe7492addabf203e152ff8ec70ed6768">&#9670;&#160;</a></span>UniformDirichletBoundaryCondition() <span class="overload">[1/5]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#afe7492addabf203e152ff8ec70ed6768">&#9670;&#160;</a></span>UniformDirichletBoundaryCondition() <span class="overload">[1/7]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -191,7 +197,7 @@ std::vector&lt; <a class="el" href="namespacemfem__mgis.html#affd82860eb5258cfce
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[in]</td><td class="paramname">p</td><td>non linear evolution problem </td></tr>
-    <tr><td class="paramdir">[in]</td><td class="paramname">params</td><td>parameters defining the boundary condition: <span class="tt">Boundary</span> or <span class="tt">Boundaries</span>, <span class="tt">Component</span> and, optionally, <span class="tt">LoadingEvolution</span> </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">params</td><td>parameters defining the boundary condition: <span class="tt">Boundary</span> or <span class="tt">Boundaries</span>, <span class="tt">Component</span> and, optionally, <span class="tt">LoadingEvolution</span>, which is either a string naming a loading evolution registered in <span class="tt">p</span> or a function returning the imposed values. The default value is zero </td></tr>
   </table>
   </dd>
 </dl>
@@ -199,7 +205,7 @@ std::vector&lt; <a class="el" href="namespacemfem__mgis.html#affd82860eb5258cfce
 </div>
 </div>
 <a id="ad658900bd885574cd10e4156a3c2ed3d" name="ad658900bd885574cd10e4156a3c2ed3d"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ad658900bd885574cd10e4156a3c2ed3d">&#9670;&#160;</a></span>UniformDirichletBoundaryCondition() <span class="overload">[2/5]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ad658900bd885574cd10e4156a3c2ed3d">&#9670;&#160;</a></span>UniformDirichletBoundaryCondition() <span class="overload">[2/7]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -236,7 +242,7 @@ std::vector&lt; <a class="el" href="namespacemfem__mgis.html#affd82860eb5258cfce
 </div>
 </div>
 <a id="a5c74607aded4a7317f15eada417c39b6" name="a5c74607aded4a7317f15eada417c39b6"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a5c74607aded4a7317f15eada417c39b6">&#9670;&#160;</a></span>UniformDirichletBoundaryCondition() <span class="overload">[3/5]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a5c74607aded4a7317f15eada417c39b6">&#9670;&#160;</a></span>UniformDirichletBoundaryCondition() <span class="overload">[3/7]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -274,11 +280,55 @@ std::vector&lt; <a class="el" href="namespacemfem__mgis.html#affd82860eb5258cfce
   </table>
   </dd>
 </dl>
+<dl class="section warning"><dt>Warning</dt><dd>an exception is thrown if <span class="tt">uvalues</span> is empty </dd></dl>
+
+</div>
+</div>
+<a id="ace853b07ea8e612990ed232d90131787" name="ace853b07ea8e612990ed232d90131787"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ace853b07ea8e612990ed232d90131787">&#9670;&#160;</a></span>UniformDirichletBoundaryCondition() <span class="overload">[4/7]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">mfem_mgis::UniformDirichletBoundaryCondition::UniformDirichletBoundaryCondition </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structmfem__mgis_1_1_finite_element_discretization.html">FiniteElementDiscretization</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>fed</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="namespacemfem__mgis.html#affd82860eb5258cfcec20de1083b1495">size_type</a></td>          <td class="paramname"><span class="paramname"><em>bid</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="namespacemfem__mgis.html#affd82860eb5258cfcec20de1083b1495">size_type</a></td>          <td class="paramname"><span class="paramname"><em>c</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::shared_ptr&lt; <a class="el" href="structmfem__mgis_1_1_abstract_loading_evolution.html">AbstractLoadingEvolution</a> &gt;</td>          <td class="paramname"><span class="paramname"><em>loading</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>constructor </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">fed</td><td>finite element discretization </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">bid</td><td>id of the boundary </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">c</td><td>component of the unknowns treated by this boundary condition. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">loading</td><td>loading evolution describing the evolution of the imposed values </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section warning"><dt>Warning</dt><dd>an exception is thrown if <span class="tt">loading</span> is invalid </dd></dl>
 
 </div>
 </div>
 <a id="a7e8348e000998f8e43329394c2ee9b7d" name="a7e8348e000998f8e43329394c2ee9b7d"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a7e8348e000998f8e43329394c2ee9b7d">&#9670;&#160;</a></span>UniformDirichletBoundaryCondition() <span class="overload">[4/5]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a7e8348e000998f8e43329394c2ee9b7d">&#9670;&#160;</a></span>UniformDirichletBoundaryCondition() <span class="overload">[5/7]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -315,7 +365,7 @@ std::vector&lt; <a class="el" href="namespacemfem__mgis.html#affd82860eb5258cfce
 </div>
 </div>
 <a id="a5a25e6c7a061772f424b827981bd24da" name="a5a25e6c7a061772f424b827981bd24da"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a5a25e6c7a061772f424b827981bd24da">&#9670;&#160;</a></span>UniformDirichletBoundaryCondition() <span class="overload">[5/5]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a5a25e6c7a061772f424b827981bd24da">&#9670;&#160;</a></span>UniformDirichletBoundaryCondition() <span class="overload">[6/7]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -353,12 +403,56 @@ std::vector&lt; <a class="el" href="namespacemfem__mgis.html#affd82860eb5258cfce
   </table>
   </dd>
 </dl>
+<dl class="section warning"><dt>Warning</dt><dd>an exception is thrown if <span class="tt">uvalues</span> is empty </dd></dl>
+
+</div>
+</div>
+<a id="a73ab114543f3310d4198dce4e724f73f" name="a73ab114543f3310d4198dce4e724f73f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a73ab114543f3310d4198dce4e724f73f">&#9670;&#160;</a></span>UniformDirichletBoundaryCondition() <span class="overload">[7/7]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">mfem_mgis::UniformDirichletBoundaryCondition::UniformDirichletBoundaryCondition </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structmfem__mgis_1_1_finite_element_discretization.html">FiniteElementDiscretization</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>fed</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::string_view</td>          <td class="paramname"><span class="paramname"><em>bid</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="namespacemfem__mgis.html#affd82860eb5258cfcec20de1083b1495">size_type</a></td>          <td class="paramname"><span class="paramname"><em>c</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::shared_ptr&lt; <a class="el" href="structmfem__mgis_1_1_abstract_loading_evolution.html">AbstractLoadingEvolution</a> &gt;</td>          <td class="paramname"><span class="paramname"><em>loading</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>constructor </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">fed</td><td>finite element discretization </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">bid</td><td>regular expression selecting the boundaries by name </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">c</td><td>component of the unknowns treated by this boundary condition. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">loading</td><td>loading evolution describing the evolution of the imposed values </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section warning"><dt>Warning</dt><dd>an exception is thrown if <span class="tt">loading</span> is invalid </dd></dl>
 
 </div>
 </div>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
-<a id="ae13a1aa3110774c638d4cd415ede27f3" name="ae13a1aa3110774c638d4cd415ede27f3"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ae13a1aa3110774c638d4cd415ede27f3">&#9670;&#160;</a></span>setImposedValuesIncrements()</h2>
+<a id="a0f5790ba9b6f25f0fd2257c6edee2ae7" name="a0f5790ba9b6f25f0fd2257c6edee2ae7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0f5790ba9b6f25f0fd2257c6edee2ae7">&#9670;&#160;</a></span>getLoadingEvolutionManager()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -367,8 +461,43 @@ std::vector&lt; <a class="el" href="namespacemfem__mgis.html#affd82860eb5258cfce
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">void mfem_mgis::UniformDirichletBoundaryCondition::setImposedValuesIncrements </td>
+          <td class="memname">const <a class="el" href="structmfem__mgis_1_1_loading_evolution_manager.html">LoadingEvolutionManager</a> * mfem_mgis::UniformDirichletBoundaryCondition::getLoadingEvolutionManager </td>
           <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>return the loading evolution manager the boundary condition is bound to </p>
+<dl class="section return"><dt>Returns</dt><dd>the manager, null if the boundary condition has been built without a problem </dd></dl>
+
+<p>Reimplemented from <a class="el" href="structmfem__mgis_1_1_dirichlet_boundary_condition_base.html#aa23cea36431cb3d97b9a9304c31fc4a2">mfem_mgis::DirichletBoundaryConditionBase</a>.</p>
+
+</div>
+</div>
+<a id="a762cd4af7fcbdc61f8a5f2f1ab6da465" name="a762cd4af7fcbdc61f8a5f2f1ab6da465"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a762cd4af7fcbdc61f8a5f2f1ab6da465">&#9670;&#160;</a></span>setImposedValuesIncrements()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool mfem_mgis::UniformDirichletBoundaryCondition::setImposedValuesIncrements </td>
+          <td>(</td>
+          <td class="paramtype">Context &amp;</td>          <td class="paramname"><span class="paramname"><em>ctx</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
           <td class="paramtype">mfem::Vector &amp;</td>          <td class="paramname"><span class="paramname"><em>du</em></span>, </td>
         </tr>
         <tr>
@@ -389,7 +518,7 @@ std::vector&lt; <a class="el" href="namespacemfem__mgis.html#affd82860eb5258cfce
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span></span>  </td>
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -397,6 +526,7 @@ std::vector&lt; <a class="el" href="namespacemfem__mgis.html#affd82860eb5258cfce
 <p>set the increments of the imposed degrees of freedom between the two given times, multiplied by the given factor </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">ctx</td><td>execution context </td></tr>
     <tr><td class="paramdir">[in,out]</td><td class="paramname">du</td><td>increment of the unknowns </td></tr>
     <tr><td class="paramdir">[in]</td><td class="paramname">ti</td><td>time at the beginning of the time step </td></tr>
     <tr><td class="paramdir">[in]</td><td class="paramname">te</td><td>time at the end of the time step </td></tr>
@@ -404,13 +534,14 @@ std::vector&lt; <a class="el" href="namespacemfem__mgis.html#affd82860eb5258cfce
   </table>
   </dd>
 </dl>
+<dl class="section return"><dt>Returns</dt><dd>true on success </dd></dl>
 
-<p>Implements <a class="el" href="structmfem__mgis_1_1_abstract_dirichlet_boundary_condition.html#ac94e9e543ea3ca1ac557c064c3eac510">mfem_mgis::AbstractDirichletBoundaryCondition</a>.</p>
+<p>Implements <a class="el" href="structmfem__mgis_1_1_abstract_dirichlet_boundary_condition.html#ae03a0a4e0e02e823f40babbc4b519ba3">mfem_mgis::AbstractDirichletBoundaryCondition</a>.</p>
 
 </div>
 </div>
-<a id="aab6f502b4873c30654c5736c113f8182" name="aab6f502b4873c30654c5736c113f8182"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aab6f502b4873c30654c5736c113f8182">&#9670;&#160;</a></span>updateImposedValues()</h2>
+<a id="a80c7ed02e7b2fd74f331b79150911788" name="a80c7ed02e7b2fd74f331b79150911788"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a80c7ed02e7b2fd74f331b79150911788">&#9670;&#160;</a></span>updateImposedValues()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -419,8 +550,13 @@ std::vector&lt; <a class="el" href="namespacemfem__mgis.html#affd82860eb5258cfce
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">void mfem_mgis::UniformDirichletBoundaryCondition::updateImposedValues </td>
+          <td class="memname">bool mfem_mgis::UniformDirichletBoundaryCondition::updateImposedValues </td>
           <td>(</td>
+          <td class="paramtype">Context &amp;</td>          <td class="paramname"><span class="paramname"><em>ctx</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
           <td class="paramtype">mfem::Vector &amp;</td>          <td class="paramname"><span class="paramname"><em>u</em></span>, </td>
         </tr>
         <tr>
@@ -431,7 +567,7 @@ std::vector&lt; <a class="el" href="namespacemfem__mgis.html#affd82860eb5258cfce
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span></span>  </td>
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -439,18 +575,20 @@ std::vector&lt; <a class="el" href="namespacemfem__mgis.html#affd82860eb5258cfce
 <p>update the values of the imposed degrees of freedom </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">ctx</td><td>execution context </td></tr>
     <tr><td class="paramdir">[in,out]</td><td class="paramname">u</td><td>unknown vector </td></tr>
     <tr><td class="paramdir">[in]</td><td class="paramname">t</td><td>time at the end of the time step </td></tr>
   </table>
   </dd>
 </dl>
+<dl class="section return"><dt>Returns</dt><dd>true on success </dd></dl>
 
-<p>Implements <a class="el" href="structmfem__mgis_1_1_abstract_dirichlet_boundary_condition.html#aa5755fb378a7715591ecab0b5aaa2ea3">mfem_mgis::AbstractDirichletBoundaryCondition</a>.</p>
+<p>Implements <a class="el" href="structmfem__mgis_1_1_abstract_dirichlet_boundary_condition.html#a78b5be1a14f321cf00daf6c9694e5fa5">mfem_mgis::AbstractDirichletBoundaryCondition</a>.</p>
 
 </div>
 </div>
 <hr/>The documentation for this struct was generated from the following file:<ul>
-<li><a class="el" href="_uniform_dirichlet_boundary_condition_8hxx.html">UniformDirichletBoundaryCondition.hxx</a></li>
+<li><a class="el" href="_boundary_conditions_2_uniform_dirichlet_boundary_condition_8hxx.html">BoundaryConditions/UniformDirichletBoundaryCondition.hxx</a></li>
 </ul>
 </div><!-- contents -->
 </div><!-- doc-content -->

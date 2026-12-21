@@ -190,12 +190,24 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:ada253579ac0bf3add55760c4deaf1b03"><td class="mdescLeft">&#160;</td><td class="mdescRight">add a boundary condition  <br /></td></tr>
 <tr class="memitem:a4221c2cfcdcab3874bfe69c30e75c427" id="r_a4221c2cfcdcab3874bfe69c30e75c427"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4221c2cfcdcab3874bfe69c30e75c427">addBoundaryCondition</a> (Context &amp;ctx, std::unique_ptr&lt; <a class="el" href="structmfem__mgis_1_1_abstract_dirichlet_boundary_condition.html">AbstractDirichletBoundaryCondition</a> &gt; bc)=0</td></tr>
 <tr class="memdesc:a4221c2cfcdcab3874bfe69c30e75c427"><td class="mdescLeft">&#160;</td><td class="mdescRight">add a Dirichlet boundary condition  <br /></td></tr>
-<tr class="memitem:a2b522ffd073436867d83361ac54ac02f" id="r_a2b522ffd073436867d83361ac54ac02f"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2b522ffd073436867d83361ac54ac02f">addBoundaryCondition</a> (Context &amp;ctx, std::unique_ptr&lt; <a class="el" href="structmfem__mgis_1_1_abstract_constraint.html">AbstractConstraint</a> &gt; c) noexcept</td></tr>
-<tr class="memdesc:a2b522ffd073436867d83361ac54ac02f"><td class="mdescLeft">&#160;</td><td class="mdescRight">add a multi-point constraint  <br /></td></tr>
-<tr class="memitem:a1f573238ad44a2e0bff2528d552517b2" id="r_a1f573238ad44a2e0bff2528d552517b2"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1f573238ad44a2e0bff2528d552517b2">addBoundaryCondition</a> (Context &amp;ctx, std::string_view n, const <a class="el" href="structmfem__mgis_1_1_parameters.html">Parameters</a> &amp;p) noexcept</td></tr>
-<tr class="memdesc:a1f573238ad44a2e0bff2528d552517b2"><td class="mdescLeft">&#160;</td><td class="mdescRight">add a boundary condition or a multi-point constraint from its name and parameters  <br /></td></tr>
-<tr class="memitem:a97df61e78965703591885a437f110770" id="r_a97df61e78965703591885a437f110770"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a97df61e78965703591885a437f110770">getConstraintMultipliers</a> (Context &amp;ctx, mfem::Vector &amp;lambda) noexcept</td></tr>
-<tr class="memdesc:a97df61e78965703591885a437f110770"><td class="mdescLeft">&#160;</td><td class="mdescRight">get the Lagrange multipliers associated with the multi-point constraints  <br /></td></tr>
+<tr class="memitem:a365ac883df8dfa07f35ede703361b4f9" id="r_a365ac883df8dfa07f35ede703361b4f9"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a365ac883df8dfa07f35ede703361b4f9">addBoundaryCondition</a> (Context &amp;ctx, std::unique_ptr&lt; <a class="el" href="structmfem__mgis_1_1_abstract_constraint.html">AbstractConstraint</a> &gt; c) noexcept=0</td></tr>
+<tr class="memdesc:a365ac883df8dfa07f35ede703361b4f9"><td class="mdescLeft">&#160;</td><td class="mdescRight">add a multi-point constraint  <br /></td></tr>
+<tr class="memitem:a857609a511766308388651555bb7dcc6" id="r_a857609a511766308388651555bb7dcc6"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a857609a511766308388651555bb7dcc6">addBoundaryCondition</a> (Context &amp;ctx, std::string_view n, const <a class="el" href="structmfem__mgis_1_1_parameters.html">Parameters</a> &amp;p) noexcept=0</td></tr>
+<tr class="memdesc:a857609a511766308388651555bb7dcc6"><td class="mdescLeft">&#160;</td><td class="mdescRight">add a boundary condition or a multi-point constraint from its name and parameters  <br /></td></tr>
+<tr class="memitem:ab89004c903de8cc03e1138d9c8553e2b" id="r_ab89004c903de8cc03e1138d9c8553e2b"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab89004c903de8cc03e1138d9c8553e2b">getConstraintMultipliers</a> (Context &amp;ctx, mfem::Vector &amp;lambda) noexcept=0</td></tr>
+<tr class="memdesc:ab89004c903de8cc03e1138d9c8553e2b"><td class="mdescLeft">&#160;</td><td class="mdescRight">get the Lagrange multipliers associated with the multi-point constraints  <br /></td></tr>
+<tr class="memitem:ad0890bb1b8278c2e8f76261a46ed7d3a" id="r_ad0890bb1b8278c2e8f76261a46ed7d3a"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad0890bb1b8278c2e8f76261a46ed7d3a">addLoadingEvolution</a> (Context &amp;ctx, std::string_view n, const <a class="el" href="structmfem__mgis_1_1_parameters.html">Parameters</a> &amp;p) noexcept=0</td></tr>
+<tr class="memdesc:ad0890bb1b8278c2e8f76261a46ed7d3a"><td class="mdescLeft">&#160;</td><td class="mdescRight">register a loading evolution  <br /></td></tr>
+<tr class="memitem:ac61c705bc8e5aa97fbc59f184185bb3c" id="r_ac61c705bc8e5aa97fbc59f184185bb3c"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac61c705bc8e5aa97fbc59f184185bb3c">addLoadingEvolution</a> (Context &amp;ctx, std::string_view n, std::shared_ptr&lt; <a class="el" href="structmfem__mgis_1_1_abstract_loading_evolution.html">AbstractLoadingEvolution</a> &gt; loading) noexcept=0</td></tr>
+<tr class="memdesc:ac61c705bc8e5aa97fbc59f184185bb3c"><td class="mdescLeft">&#160;</td><td class="mdescRight">register a loading evolution  <br /></td></tr>
+<tr class="memitem:a788946fd198a8c7c20843999c54e8b1d" id="r_a788946fd198a8c7c20843999c54e8b1d"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a788946fd198a8c7c20843999c54e8b1d">containsLoadingEvolution</a> (std::string_view n) const noexcept=0</td></tr>
+<tr class="memdesc:a788946fd198a8c7c20843999c54e8b1d"><td class="mdescLeft">&#160;</td><td class="mdescRight">check whether a loading evolution with the given name is registered  <br /></td></tr>
+<tr class="memitem:a0090d5f5c978f45aa2406dbb89ce3bb0" id="r_a0090d5f5c978f45aa2406dbb89ce3bb0"><td class="memItemLeft" align="right" valign="top">virtual std::shared_ptr&lt; <a class="el" href="structmfem__mgis_1_1_abstract_loading_evolution.html">AbstractLoadingEvolution</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0090d5f5c978f45aa2406dbb89ce3bb0">getLoadingEvolution</a> (Context &amp;ctx, std::string_view n) const noexcept=0</td></tr>
+<tr class="memdesc:a0090d5f5c978f45aa2406dbb89ce3bb0"><td class="mdescLeft">&#160;</td><td class="mdescRight">get a registered loading evolution  <br /></td></tr>
+<tr class="memitem:a13f19a0a53573f993da159f042539072" id="r_a13f19a0a53573f993da159f042539072"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="structmfem__mgis_1_1_loading_evolution_manager.html">LoadingEvolutionManager</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a13f19a0a53573f993da159f042539072">getLoadingEvolutionManager</a> () noexcept=0</td></tr>
+<tr class="memdesc:a13f19a0a53573f993da159f042539072"><td class="mdescLeft">&#160;</td><td class="mdescRight">get the manager handling the loading evolutions registered in the problem  <br /></td></tr>
+<tr class="memitem:a98472ed930ce39e4fb93984a32c72e6f" id="r_a98472ed930ce39e4fb93984a32c72e6f"><td class="memItemLeft" align="right" valign="top">virtual const <a class="el" href="structmfem__mgis_1_1_loading_evolution_manager.html">LoadingEvolutionManager</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a98472ed930ce39e4fb93984a32c72e6f">getLoadingEvolutionManager</a> () const noexcept=0</td></tr>
+<tr class="memdesc:a98472ed930ce39e4fb93984a32c72e6f"><td class="mdescLeft">&#160;</td><td class="mdescRight">get the manager handling the loading evolutions registered in the problem  <br /></td></tr>
 <tr class="memitem:a9fe5d5abef3291decc62c4964e647576" id="r_a9fe5d5abef3291decc62c4964e647576"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9fe5d5abef3291decc62c4964e647576">addPostProcessing</a> (Context &amp;ctx, const std::function&lt; void(const <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a>, const <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a>)&gt; &amp;p) noexcept=0</td></tr>
 <tr class="memdesc:a9fe5d5abef3291decc62c4964e647576"><td class="mdescLeft">&#160;</td><td class="mdescRight">add a new post-processing  <br /></td></tr>
 <tr class="memitem:a6724186ee472814a765dd84abd5d47d5" id="r_a6724186ee472814a765dd84abd5d47d5"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6724186ee472814a765dd84abd5d47d5">addPostProcessing</a> (Context &amp;ctx, std::string_view n, const <a class="el" href="structmfem__mgis_1_1_parameters.html">Parameters</a> &amp;p) noexcept=0</td></tr>
@@ -397,8 +409,8 @@ static const char *const&#160;</td><td class="memItemRight" valign="bottom"><b>S
 
 </div>
 </div>
-<a id="a1f573238ad44a2e0bff2528d552517b2" name="a1f573238ad44a2e0bff2528d552517b2"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a1f573238ad44a2e0bff2528d552517b2">&#9670;&#160;</a></span>addBoundaryCondition() <span class="overload">[1/4]</span></h2>
+<a id="a857609a511766308388651555bb7dcc6" name="a857609a511766308388651555bb7dcc6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a857609a511766308388651555bb7dcc6">&#9670;&#160;</a></span>addBoundaryCondition() <span class="overload">[1/4]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -424,7 +436,7 @@ static const char *const&#160;</td><td class="memItemRight" valign="bottom"><b>S
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel virtual">virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel pure-virtual">pure virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -439,10 +451,10 @@ static const char *const&#160;</td><td class="memItemRight" valign="bottom"><b>S
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>true on success </dd></dl>
-<dl class="section note"><dt>Note</dt><dd>the method checks whether the name refers to a multi-point constraint or to a boundary condition: the name is looked up in the <span class="tt"><a class="el" href="structmfem__mgis_1_1_constraint_factory.html" title="abstract factory for multi-point constraints">ConstraintFactory</a></span>; boundary conditions cannot yet be built from parameters, as there is no <span class="tt">BoundaryConditionFactory</span>, and a name which is neither a declared constraint nor a boundary condition yields an error. See <span class="tt"><a class="el" href="structmfem__mgis_1_1_abstract_constraint.html" title="abstract base class for multi-point constraints">AbstractConstraint</a></span> for more details on multi-point constraints. </dd></dl>
-<dl class="section see"><dt>See also</dt><dd><a class="el" href="#a2b522ffd073436867d83361ac54ac02f" title="add a multi-point constraint">addBoundaryCondition(Context&amp;, std::unique_ptr&lt;AbstractConstraint&gt;)</a> </dd></dl>
+<dl class="section note"><dt>Note</dt><dd>the method checks whether the name refers to a multi-point constraint or to a boundary condition: the name is looked up in the <span class="tt"><a class="el" href="structmfem__mgis_1_1_constraint_factory.html" title="abstract factory for multi-point constraints">ConstraintFactory</a></span> and in the <span class="tt"><a class="el" href="structmfem__mgis_1_1_boundary_condition_factory.html" title="abstract factory for boundary conditions">BoundaryConditionFactory</a></span>. See <span class="tt"><a class="el" href="structmfem__mgis_1_1_abstract_constraint.html" title="abstract base class for multi-point constraints">AbstractConstraint</a></span> for more details on multi-point constraints. </dd></dl>
+<dl class="section see"><dt>See also</dt><dd><a class="el" href="#a365ac883df8dfa07f35ede703361b4f9" title="add a multi-point constraint">addBoundaryCondition(Context&amp;, std::unique_ptr&lt;AbstractConstraint&gt;)</a> </dd></dl>
 
-<p>Reimplemented in <a class="el" href="structmfem__mgis_1_1_non_linear_evolution_problem.html#a1f573238ad44a2e0bff2528d552517b2">mfem_mgis::NonLinearEvolutionProblem</a>, <a class="el" href="structmfem__mgis_1_1_non_linear_evolution_problem_implementation_3_01false_01_4.html#a1f573238ad44a2e0bff2528d552517b2">mfem_mgis::NonLinearEvolutionProblemImplementation&lt; false &gt;</a>, <a class="el" href="structmfem__mgis_1_1_non_linear_evolution_problem_implementation_3_01true_01_4.html#a1f573238ad44a2e0bff2528d552517b2">mfem_mgis::NonLinearEvolutionProblemImplementation&lt; true &gt;</a>, <a class="el" href="structmfem__mgis_1_1_non_linear_evolution_problem_implementation_base.html#a1f573238ad44a2e0bff2528d552517b2">mfem_mgis::NonLinearEvolutionProblemImplementationBase</a>, and <a class="el" href="structmfem__mgis_1_1_periodic_non_linear_evolution_problem.html#a1f573238ad44a2e0bff2528d552517b2">mfem_mgis::PeriodicNonLinearEvolutionProblem</a>.</p>
+<p>Implemented in <a class="el" href="structmfem__mgis_1_1_non_linear_evolution_problem.html#aff933ad98f49cc5f2c49e4681c64785f">mfem_mgis::NonLinearEvolutionProblem</a>, <a class="el" href="structmfem__mgis_1_1_non_linear_evolution_problem_implementation_3_01false_01_4.html#a857609a511766308388651555bb7dcc6">mfem_mgis::NonLinearEvolutionProblemImplementation&lt; false &gt;</a>, <a class="el" href="structmfem__mgis_1_1_non_linear_evolution_problem_implementation_3_01true_01_4.html#a857609a511766308388651555bb7dcc6">mfem_mgis::NonLinearEvolutionProblemImplementation&lt; true &gt;</a>, <a class="el" href="structmfem__mgis_1_1_non_linear_evolution_problem_implementation_base.html#a4fb0eb13f5bd9c8f71eaf8cb86db8026">mfem_mgis::NonLinearEvolutionProblemImplementationBase</a>, and <a class="el" href="structmfem__mgis_1_1_periodic_non_linear_evolution_problem.html#aff933ad98f49cc5f2c49e4681c64785f">mfem_mgis::PeriodicNonLinearEvolutionProblem</a>.</p>
 
 </div>
 </div>
@@ -487,8 +499,8 @@ static const char *const&#160;</td><td class="memItemRight" valign="bottom"><b>S
 
 </div>
 </div>
-<a id="a2b522ffd073436867d83361ac54ac02f" name="a2b522ffd073436867d83361ac54ac02f"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a2b522ffd073436867d83361ac54ac02f">&#9670;&#160;</a></span>addBoundaryCondition() <span class="overload">[3/4]</span></h2>
+<a id="a365ac883df8dfa07f35ede703361b4f9" name="a365ac883df8dfa07f35ede703361b4f9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a365ac883df8dfa07f35ede703361b4f9">&#9670;&#160;</a></span>addBoundaryCondition() <span class="overload">[3/4]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -509,7 +521,7 @@ static const char *const&#160;</td><td class="memItemRight" valign="bottom"><b>S
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel virtual">virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel pure-virtual">pure virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -523,9 +535,9 @@ static const char *const&#160;</td><td class="memItemRight" valign="bottom"><b>S
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>true on success </dd></dl>
-<dl class="section note"><dt>Note</dt><dd>from the user point of view, multi-point constraints are boundary conditions, although their internal treatment is totally different: boundary conditions contribute to the weak form of the problem, while multi-point constraints are enforced by elimination in the <span class="tt"><a class="el" href="structmfem__mgis_1_1_constrained_newton_solver.html" title="implementation of the Newton solver accounting for multi-point constraints">ConstrainedNewtonSolver</a></span> nonlinear solver. The default implementation reports an error, as multi-point constraints are not supported by all the implementations of this interface. See <span class="tt"><a class="el" href="structmfem__mgis_1_1_abstract_constraint.html" title="abstract base class for multi-point constraints">AbstractConstraint</a></span> for more details on multi-point constraints. Degrees of freedom must not be shared by distinct constraints, as required by the elimination strategy, see <span class="tt"><a class="el" href="structmfem__mgis_1_1_constrained_newton_solver.html" title="implementation of the Newton solver accounting for multi-point constraints">ConstrainedNewtonSolver</a></span>. </dd></dl>
+<dl class="section note"><dt>Note</dt><dd>from the user point of view, multi-point constraints are boundary conditions, although their internal treatment is totally different: boundary conditions contribute to the weak form of the problem, while multi-point constraints are enforced by elimination in the <span class="tt"><a class="el" href="structmfem__mgis_1_1_constrained_newton_solver.html" title="implementation of the Newton solver accounting for multi-point constraints">ConstrainedNewtonSolver</a></span> nonlinear solver. Multi-point constraints are not supported by all the implementations of this interface. See <span class="tt"><a class="el" href="structmfem__mgis_1_1_abstract_constraint.html" title="abstract base class for multi-point constraints">AbstractConstraint</a></span> for more details on multi-point constraints. Degrees of freedom must not be shared by distinct constraints, as required by the elimination strategy, see <span class="tt"><a class="el" href="structmfem__mgis_1_1_constrained_newton_solver.html" title="implementation of the Newton solver accounting for multi-point constraints">ConstrainedNewtonSolver</a></span>. </dd></dl>
 
-<p>Reimplemented in <a class="el" href="structmfem__mgis_1_1_non_linear_evolution_problem.html#a7fd65fe6d42f8a495770820d4ca75daa">mfem_mgis::NonLinearEvolutionProblem</a>, <a class="el" href="structmfem__mgis_1_1_non_linear_evolution_problem_implementation_3_01false_01_4.html#a2b522ffd073436867d83361ac54ac02f">mfem_mgis::NonLinearEvolutionProblemImplementation&lt; false &gt;</a>, <a class="el" href="structmfem__mgis_1_1_non_linear_evolution_problem_implementation_3_01true_01_4.html#a2b522ffd073436867d83361ac54ac02f">mfem_mgis::NonLinearEvolutionProblemImplementation&lt; true &gt;</a>, <a class="el" href="structmfem__mgis_1_1_non_linear_evolution_problem_implementation_base.html#a2560839e6d1aca7e1c5fcd25e82707ad">mfem_mgis::NonLinearEvolutionProblemImplementationBase</a>, and <a class="el" href="structmfem__mgis_1_1_periodic_non_linear_evolution_problem.html#a7fd65fe6d42f8a495770820d4ca75daa">mfem_mgis::PeriodicNonLinearEvolutionProblem</a>.</p>
+<p>Implemented in <a class="el" href="structmfem__mgis_1_1_non_linear_evolution_problem.html#a7fd65fe6d42f8a495770820d4ca75daa">mfem_mgis::NonLinearEvolutionProblem</a>, <a class="el" href="structmfem__mgis_1_1_non_linear_evolution_problem_implementation_3_01false_01_4.html#a365ac883df8dfa07f35ede703361b4f9">mfem_mgis::NonLinearEvolutionProblemImplementation&lt; false &gt;</a>, <a class="el" href="structmfem__mgis_1_1_non_linear_evolution_problem_implementation_3_01true_01_4.html#a365ac883df8dfa07f35ede703361b4f9">mfem_mgis::NonLinearEvolutionProblemImplementation&lt; true &gt;</a>, <a class="el" href="structmfem__mgis_1_1_non_linear_evolution_problem_implementation_base.html#a2560839e6d1aca7e1c5fcd25e82707ad">mfem_mgis::NonLinearEvolutionProblemImplementationBase</a>, and <a class="el" href="structmfem__mgis_1_1_periodic_non_linear_evolution_problem.html#a7fd65fe6d42f8a495770820d4ca75daa">mfem_mgis::PeriodicNonLinearEvolutionProblem</a>.</p>
 
 </div>
 </div>
@@ -568,6 +580,103 @@ static const char *const&#160;</td><td class="memItemRight" valign="bottom"><b>S
 <dl class="section note"><dt>Note</dt><dd>the degrees of freedom handled by an essential boundary condition must not be involved in a multi-point constraint, else an error is registered </dd></dl>
 
 <p>Implemented in <a class="el" href="structmfem__mgis_1_1_non_linear_evolution_problem.html#a70fb0b7ae17bb5906afce5ee726208a3">mfem_mgis::NonLinearEvolutionProblem</a>, <a class="el" href="structmfem__mgis_1_1_non_linear_evolution_problem_implementation_3_01false_01_4.html#a992d00bac3b16d897ef8ec95dc26e482">mfem_mgis::NonLinearEvolutionProblemImplementation&lt; false &gt;</a>, <a class="el" href="structmfem__mgis_1_1_non_linear_evolution_problem_implementation_3_01true_01_4.html#a02263db95ea19533faa77da2af1da279">mfem_mgis::NonLinearEvolutionProblemImplementation&lt; true &gt;</a>, <a class="el" href="structmfem__mgis_1_1_non_linear_evolution_problem_implementation_base.html#a4221c2cfcdcab3874bfe69c30e75c427">mfem_mgis::NonLinearEvolutionProblemImplementationBase</a>, and <a class="el" href="structmfem__mgis_1_1_periodic_non_linear_evolution_problem.html#abe8a7ab636634a36bd7da6157e6fca38">mfem_mgis::PeriodicNonLinearEvolutionProblem</a>.</p>
+
+</div>
+</div>
+<a id="ad0890bb1b8278c2e8f76261a46ed7d3a" name="ad0890bb1b8278c2e8f76261a46ed7d3a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad0890bb1b8278c2e8f76261a46ed7d3a">&#9670;&#160;</a></span>addLoadingEvolution() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool mfem_mgis::AbstractNonLinearEvolutionProblem::addLoadingEvolution </td>
+          <td>(</td>
+          <td class="paramtype">Context &amp;</td>          <td class="paramname"><span class="paramname"><em>ctx</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::string_view</td>          <td class="paramname"><span class="paramname"><em>n</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structmfem__mgis_1_1_parameters.html">Parameters</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>p</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel pure-virtual">pure virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>register a loading evolution </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">ctx</td><td>execution context </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">n</td><td>name of the loading evolution </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">p</td><td>dictionary with a unique entry, associating the type of the loading evolution, as declared in the <span class="tt"><a class="el" href="structmfem__mgis_1_1_loading_evolution_factory.html" title="abstract factory for loading evolutions">LoadingEvolutionFactory</a></span>, to its parameters, e.g. <span class="tt">{{"Formula", <a class="el" href="structmfem__mgis_1_1_parameters.html" title="a structure representing a map associating a name to a parameter.">Parameters</a>{{"Formula", "2 * t"}}}}</span> </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>true on success </dd></dl>
+<dl class="section see"><dt>See also</dt><dd><a class="el" href="structmfem__mgis_1_1_loading_evolution_manager.html#aa4b3a4403568890db9925422efeb9fce" title="register a loading evolution built with the LoadingEvolutionFactory">LoadingEvolutionManager::add</a> </dd></dl>
+
+<p>Implemented in <a class="el" href="structmfem__mgis_1_1_non_linear_evolution_problem.html#a03cb1e6b051046aae9cb9a5407f10389">mfem_mgis::NonLinearEvolutionProblem</a>, and <a class="el" href="structmfem__mgis_1_1_non_linear_evolution_problem_implementation_base.html#aa18112d48bd265849f88c1870a59b90b">mfem_mgis::NonLinearEvolutionProblemImplementationBase</a>.</p>
+
+</div>
+</div>
+<a id="ac61c705bc8e5aa97fbc59f184185bb3c" name="ac61c705bc8e5aa97fbc59f184185bb3c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac61c705bc8e5aa97fbc59f184185bb3c">&#9670;&#160;</a></span>addLoadingEvolution() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool mfem_mgis::AbstractNonLinearEvolutionProblem::addLoadingEvolution </td>
+          <td>(</td>
+          <td class="paramtype">Context &amp;</td>          <td class="paramname"><span class="paramname"><em>ctx</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::string_view</td>          <td class="paramname"><span class="paramname"><em>n</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::shared_ptr&lt; <a class="el" href="structmfem__mgis_1_1_abstract_loading_evolution.html">AbstractLoadingEvolution</a> &gt;</td>          <td class="paramname"><span class="paramname"><em>loading</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel pure-virtual">pure virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>register a loading evolution </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">ctx</td><td>execution context </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">n</td><td>name of the loading evolution </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">loading</td><td>loading evolution </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>true on success </dd></dl>
+<dl class="section note"><dt>Note</dt><dd>the loading evolution is kept alive by the problem </dd></dl>
+<dl class="section see"><dt>See also</dt><dd><a class="el" href="structmfem__mgis_1_1_loading_evolution_manager.html#aa4b3a4403568890db9925422efeb9fce" title="register a loading evolution built with the LoadingEvolutionFactory">LoadingEvolutionManager::add</a> </dd></dl>
+
+<p>Implemented in <a class="el" href="structmfem__mgis_1_1_non_linear_evolution_problem.html#a51bcc7d88473b44be246503f891134f8">mfem_mgis::NonLinearEvolutionProblem</a>, and <a class="el" href="structmfem__mgis_1_1_non_linear_evolution_problem_implementation_base.html#a339724a58c5ab46145e07efa79d0872e">mfem_mgis::NonLinearEvolutionProblemImplementationBase</a>.</p>
 
 </div>
 </div>
@@ -684,6 +793,43 @@ static const char *const&#160;</td><td class="memItemRight" valign="bottom"><b>S
 <dl class="section return"><dt>Returns</dt><dd>if the stiffness operators from the last iteration are available </dd></dl>
 
 <p>Implemented in <a class="el" href="structmfem__mgis_1_1_non_linear_evolution_problem.html#ae6d088b4d83b618fd733867212b50492">mfem_mgis::NonLinearEvolutionProblem</a>, and <a class="el" href="structmfem__mgis_1_1_non_linear_evolution_problem_implementation_base.html#ad79b15cc862ecf92a20cbd80b5e9f925">mfem_mgis::NonLinearEvolutionProblemImplementationBase</a>.</p>
+
+</div>
+</div>
+<a id="a788946fd198a8c7c20843999c54e8b1d" name="a788946fd198a8c7c20843999c54e8b1d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a788946fd198a8c7c20843999c54e8b1d">&#9670;&#160;</a></span>containsLoadingEvolution()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool mfem_mgis::AbstractNonLinearEvolutionProblem::containsLoadingEvolution </td>
+          <td>(</td>
+          <td class="paramtype">std::string_view</td>          <td class="paramname"><span class="paramname"><em>n</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel pure-virtual">pure virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>check whether a loading evolution with the given name is registered </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">n</td><td>name of the loading evolution </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>true if a loading evolution with this name is registered </dd></dl>
+<dl class="section see"><dt>See also</dt><dd><a class="el" href="structmfem__mgis_1_1_loading_evolution_manager.html#ac964965106af1d8e272bba026625f0d3" title="check whether a loading evolution with the given name is registered">LoadingEvolutionManager::contains</a> </dd></dl>
+
+<p>Implemented in <a class="el" href="structmfem__mgis_1_1_non_linear_evolution_problem.html#a4ccd1d7183cd8be4b1eb930d7f517afd">mfem_mgis::NonLinearEvolutionProblem</a>, and <a class="el" href="structmfem__mgis_1_1_non_linear_evolution_problem_implementation_base.html#a7dd31e9af2aa3a9cbce8f462fd5bb3c5">mfem_mgis::NonLinearEvolutionProblemImplementationBase</a>.</p>
 
 </div>
 </div>
@@ -1016,8 +1162,8 @@ static const char *const&#160;</td><td class="memItemRight" valign="bottom"><b>S
 
 </div>
 </div>
-<a id="a97df61e78965703591885a437f110770" name="a97df61e78965703591885a437f110770"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a97df61e78965703591885a437f110770">&#9670;&#160;</a></span>getConstraintMultipliers()</h2>
+<a id="ab89004c903de8cc03e1138d9c8553e2b" name="ab89004c903de8cc03e1138d9c8553e2b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab89004c903de8cc03e1138d9c8553e2b">&#9670;&#160;</a></span>getConstraintMultipliers()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -1038,7 +1184,7 @@ static const char *const&#160;</td><td class="memItemRight" valign="bottom"><b>S
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel virtual">virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel pure-virtual">pure virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -1052,12 +1198,12 @@ static const char *const&#160;</td><td class="memItemRight" valign="bottom"><b>S
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>true on success </dd></dl>
-<dl class="section note"><dt>Note</dt><dd>the multipliers are recovered from the solution of the last resolution. They represent the forces required to enforce the constraints. The default implementation reports an error, as multipliers are only available when the constraints are enforced by the :cxx:<span class="tt"><a class="el" href="structmfem__mgis_1_1_constrained_newton_solver.html" title="implementation of the Newton solver accounting for multi-point constraints">ConstrainedNewtonSolver</a></span> nonlinear solver. </dd>
+<dl class="section note"><dt>Note</dt><dd>the multipliers are recovered from the solution of the last resolution. They represent the forces required to enforce the constraints. They are only available when the constraints are enforced by the :cxx:<span class="tt"><a class="el" href="structmfem__mgis_1_1_constrained_newton_solver.html" title="implementation of the Newton solver accounting for multi-point constraints">ConstrainedNewtonSolver</a></span> nonlinear solver. </dd>
 <dd>
 in parallel computations, this method must be called by all the processes </dd></dl>
 <dl class="section see"><dt>See also</dt><dd><a class="el" href="structmfem__mgis_1_1_abstract_constraint.html" title="abstract base class for multi-point constraints">AbstractConstraint</a> </dd></dl>
 
-<p>Reimplemented in <a class="el" href="structmfem__mgis_1_1_non_linear_evolution_problem.html#ae870f61bbd9695de854c03738d3fe9b6">mfem_mgis::NonLinearEvolutionProblem</a>, and <a class="el" href="structmfem__mgis_1_1_non_linear_evolution_problem_implementation_base.html#a5af90253bbd3d686765edb215423d47f">mfem_mgis::NonLinearEvolutionProblemImplementationBase</a>.</p>
+<p>Implemented in <a class="el" href="structmfem__mgis_1_1_non_linear_evolution_problem.html#ae870f61bbd9695de854c03738d3fe9b6">mfem_mgis::NonLinearEvolutionProblem</a>, and <a class="el" href="structmfem__mgis_1_1_non_linear_evolution_problem_implementation_base.html#a5af90253bbd3d686765edb215423d47f">mfem_mgis::NonLinearEvolutionProblemImplementationBase</a>.</p>
 
 </div>
 </div>
@@ -1184,6 +1330,110 @@ in parallel computations, this method must be called by all the processes </dd><
 <dl class="section note"><dt>Note</dt><dd>the integrate method shall be called appropriately before calling those operators </dd></dl>
 
 <p>Implemented in <a class="el" href="structmfem__mgis_1_1_non_linear_evolution_problem.html#a26833b98b01243b8a5daf264b983d051">mfem_mgis::NonLinearEvolutionProblem</a>, and <a class="el" href="structmfem__mgis_1_1_non_linear_evolution_problem_implementation_base.html#a00214d1b5ba03f2e90ff8404952f934a">mfem_mgis::NonLinearEvolutionProblemImplementationBase</a>.</p>
+
+</div>
+</div>
+<a id="a0090d5f5c978f45aa2406dbb89ce3bb0" name="a0090d5f5c978f45aa2406dbb89ce3bb0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0090d5f5c978f45aa2406dbb89ce3bb0">&#9670;&#160;</a></span>getLoadingEvolution()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual std::shared_ptr&lt; <a class="el" href="structmfem__mgis_1_1_abstract_loading_evolution.html">AbstractLoadingEvolution</a> &gt; mfem_mgis::AbstractNonLinearEvolutionProblem::getLoadingEvolution </td>
+          <td>(</td>
+          <td class="paramtype">Context &amp;</td>          <td class="paramname"><span class="paramname"><em>ctx</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::string_view</td>          <td class="paramname"><span class="paramname"><em>n</em></span>&#160;) const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel pure-virtual">pure virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>get a registered loading evolution </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">ctx</td><td>execution context </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">n</td><td>name of the loading evolution </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>a shared pointer to the registered loading evolution, null on failure </dd></dl>
+<dl class="section see"><dt>See also</dt><dd><a class="el" href="structmfem__mgis_1_1_loading_evolution_manager.html#a8afcf9005640970d4c720c8487bdd212" title="get a registered loading evolution">LoadingEvolutionManager::get</a> </dd></dl>
+
+<p>Implemented in <a class="el" href="structmfem__mgis_1_1_non_linear_evolution_problem.html#ae18cb03239d5fb17bee52850157f8910">mfem_mgis::NonLinearEvolutionProblem</a>, and <a class="el" href="structmfem__mgis_1_1_non_linear_evolution_problem_implementation_base.html#a7e54ead8578b95654faaa423d9b1efd9">mfem_mgis::NonLinearEvolutionProblemImplementationBase</a>.</p>
+
+</div>
+</div>
+<a id="a98472ed930ce39e4fb93984a32c72e6f" name="a98472ed930ce39e4fb93984a32c72e6f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a98472ed930ce39e4fb93984a32c72e6f">&#9670;&#160;</a></span>getLoadingEvolutionManager() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual const <a class="el" href="structmfem__mgis_1_1_loading_evolution_manager.html">LoadingEvolutionManager</a> &amp; mfem_mgis::AbstractNonLinearEvolutionProblem::getLoadingEvolutionManager </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel pure-virtual">pure virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>get the manager handling the loading evolutions registered in the problem </p>
+<dl class="section return"><dt>Returns</dt><dd>the loading evolution manager </dd></dl>
+<dl class="section see"><dt>See also</dt><dd><a class="el" href="structmfem__mgis_1_1_loading_evolution_manager.html" title="a manager handling a set of loading evolutions, sorted by names">LoadingEvolutionManager</a> </dd></dl>
+
+<p>Implemented in <a class="el" href="structmfem__mgis_1_1_non_linear_evolution_problem.html#a487ea117f0b58205ef3b4e90eeeb3efc">mfem_mgis::NonLinearEvolutionProblem</a>, and <a class="el" href="structmfem__mgis_1_1_non_linear_evolution_problem_implementation_base.html#afa17a69d01c5151ee28c91e943be6005">mfem_mgis::NonLinearEvolutionProblemImplementationBase</a>.</p>
+
+</div>
+</div>
+<a id="a13f19a0a53573f993da159f042539072" name="a13f19a0a53573f993da159f042539072"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a13f19a0a53573f993da159f042539072">&#9670;&#160;</a></span>getLoadingEvolutionManager() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="structmfem__mgis_1_1_loading_evolution_manager.html">LoadingEvolutionManager</a> &amp; mfem_mgis::AbstractNonLinearEvolutionProblem::getLoadingEvolutionManager </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel pure-virtual">pure virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>get the manager handling the loading evolutions registered in the problem </p>
+<dl class="section return"><dt>Returns</dt><dd>the loading evolution manager </dd></dl>
+<dl class="section see"><dt>See also</dt><dd><a class="el" href="structmfem__mgis_1_1_loading_evolution_manager.html" title="a manager handling a set of loading evolutions, sorted by names">LoadingEvolutionManager</a> </dd></dl>
+
+<p>Implemented in <a class="el" href="structmfem__mgis_1_1_non_linear_evolution_problem.html#aa2b6b1586f1a10bfb692e84c0b04f457">mfem_mgis::NonLinearEvolutionProblem</a>, and <a class="el" href="structmfem__mgis_1_1_non_linear_evolution_problem_implementation_base.html#aa154d37eac88775a00f456a41989d8e5">mfem_mgis::NonLinearEvolutionProblemImplementationBase</a>.</p>
 
 </div>
 </div>

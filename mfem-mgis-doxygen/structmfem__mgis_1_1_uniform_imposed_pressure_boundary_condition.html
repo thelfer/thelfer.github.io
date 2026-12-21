@@ -112,7 +112,7 @@ $(function(){initNavTree('structmfem__mgis_1_1_uniform_imposed_pressure_boundary
 <p>a uniform pressure imposed on a set of boundaries. Its value evolves in time.  
  <a href="#details">More...</a></p>
 
-<p><code>#include &lt;/home/runner/work/mfem-mgis/mfem-mgis/include/MFEMMGIS/UniformImposedPressureBoundaryCondition.hxx&gt;</code></p>
+<p><code>#include &lt;/home/runner/work/mfem-mgis/mfem-mgis/include/MFEMMGIS/BoundaryConditions/UniformImposedPressureBoundaryCondition.hxx&gt;</code></p>
 <div class="dynheader">
 Inheritance diagram for mfem_mgis::UniformImposedPressureBoundaryCondition:</div>
 <div class="dyncontent">
@@ -129,8 +129,12 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a4b7cbf4e2f1312c293a691820736035c"><td class="mdescLeft">&#160;</td><td class="mdescRight">constructor  <br /></td></tr>
 <tr class="memitem:a6908031504cc225528a2db88b14ec8cb" id="r_a6908031504cc225528a2db88b14ec8cb"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6908031504cc225528a2db88b14ec8cb">UniformImposedPressureBoundaryCondition</a> (const <a class="el" href="structmfem__mgis_1_1_finite_element_discretization.html">FiniteElementDiscretization</a> &amp;fed, const <a class="el" href="namespacemfem__mgis.html#affd82860eb5258cfcec20de1083b1495">size_type</a> bid, std::function&lt; <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a>(const <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a>)&gt; prvalues)</td></tr>
 <tr class="memdesc:a6908031504cc225528a2db88b14ec8cb"><td class="mdescLeft">&#160;</td><td class="mdescRight">constructor  <br /></td></tr>
+<tr class="memitem:ab699d761aa7b39ef79b2d5629b6d7657" id="r_ab699d761aa7b39ef79b2d5629b6d7657"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab699d761aa7b39ef79b2d5629b6d7657">UniformImposedPressureBoundaryCondition</a> (const <a class="el" href="structmfem__mgis_1_1_finite_element_discretization.html">FiniteElementDiscretization</a> &amp;fed, const <a class="el" href="namespacemfem__mgis.html#affd82860eb5258cfcec20de1083b1495">size_type</a> bid, std::shared_ptr&lt; <a class="el" href="structmfem__mgis_1_1_abstract_loading_evolution.html">AbstractLoadingEvolution</a> &gt; loading)</td></tr>
+<tr class="memdesc:ab699d761aa7b39ef79b2d5629b6d7657"><td class="mdescLeft">&#160;</td><td class="mdescRight">constructor  <br /></td></tr>
 <tr class="memitem:ac9936a558598ec8726db74f4e4ca738c" id="r_ac9936a558598ec8726db74f4e4ca738c"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac9936a558598ec8726db74f4e4ca738c">UniformImposedPressureBoundaryCondition</a> (const <a class="el" href="structmfem__mgis_1_1_finite_element_discretization.html">FiniteElementDiscretization</a> &amp;fed, const std::string_view bid, std::function&lt; <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a>(const <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a>)&gt; prvalues)</td></tr>
 <tr class="memdesc:ac9936a558598ec8726db74f4e4ca738c"><td class="mdescLeft">&#160;</td><td class="mdescRight">constructor  <br /></td></tr>
+<tr class="memitem:a05af627fd33b538b74572d77b6d5156f" id="r_a05af627fd33b538b74572d77b6d5156f"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a05af627fd33b538b74572d77b6d5156f">UniformImposedPressureBoundaryCondition</a> (const <a class="el" href="structmfem__mgis_1_1_finite_element_discretization.html">FiniteElementDiscretization</a> &amp;fed, const std::string_view bid, std::shared_ptr&lt; <a class="el" href="structmfem__mgis_1_1_abstract_loading_evolution.html">AbstractLoadingEvolution</a> &gt; loading)</td></tr>
+<tr class="memdesc:a05af627fd33b538b74572d77b6d5156f"><td class="mdescLeft">&#160;</td><td class="mdescRight">constructor  <br /></td></tr>
 <tr class="memitem:ae464cd9f7866c950270c1d0d7efe0c22" id="r_ae464cd9f7866c950270c1d0d7efe0c22"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae464cd9f7866c950270c1d0d7efe0c22">addNonlinearFormIntegrator</a> (Context &amp;ctx, <a class="el" href="namespacemfem__mgis.html#ab22a82f456b6af85f5ce79d18cef8905">NonlinearForm</a>&lt; true &gt; &amp;f, const mfem::Vector &amp;u) noexcept override</td></tr>
 <tr class="memdesc:ae464cd9f7866c950270c1d0d7efe0c22"><td class="mdescLeft">&#160;</td><td class="mdescRight">add the nonlinear form integrator describing the imposed pressure  <br /></td></tr>
 <tr class="memitem:a143ac7324fc7c8d8ad7156c7d65548bd" id="r_a143ac7324fc7c8d8ad7156c7d65548bd"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a143ac7324fc7c8d8ad7156c7d65548bd">addNonlinearFormIntegrator</a> (Context &amp;ctx, <a class="el" href="namespacemfem__mgis.html#ab22a82f456b6af85f5ce79d18cef8905">NonlinearForm</a>&lt; false &gt; &amp;f, const mfem::Vector &amp;u) noexcept override</td></tr>
@@ -141,6 +145,20 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a41259170872722832b1f7967899bb5e4"><td class="mdescLeft">&#160;</td><td class="mdescRight">add the linear form integrator describing the imposed pressure at the end of the time step  <br /></td></tr>
 <tr class="memitem:aa3d9c72457509628fdd14ea37feb08cb" id="r_aa3d9c72457509628fdd14ea37feb08cb"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa3d9c72457509628fdd14ea37feb08cb">setup</a> (Context &amp;ctx, const <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a> t, const <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a> dt) noexcept override</td></tr>
 <tr class="memdesc:aa3d9c72457509628fdd14ea37feb08cb"><td class="mdescLeft">&#160;</td><td class="mdescRight">set the pressure to its value at the end of the time step  <br /></td></tr>
+<tr class="memitem:ad5a1cb09b804f3860ec9c83291bd63f7" id="r_ad5a1cb09b804f3860ec9c83291bd63f7"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="structmfem__mgis_1_1_loading_evolution_manager.html">LoadingEvolutionManager</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad5a1cb09b804f3860ec9c83291bd63f7">getLoadingEvolutionManager</a> () const noexcept override</td></tr>
+<tr class="memdesc:ad5a1cb09b804f3860ec9c83291bd63f7"><td class="mdescLeft">&#160;</td><td class="mdescRight">return the loading evolution manager the boundary condition is bound to  <br /></td></tr>
+<tr class="memitem:aac1a06f99fd77ef9d3a05dc36057df67" id="r_aac1a06f99fd77ef9d3a05dc36057df67"><td class="memItemLeft" align="right" valign="top"><a id="aac1a06f99fd77ef9d3a05dc36057df67" name="aac1a06f99fd77ef9d3a05dc36057df67"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>UniformImposedPressureBoundaryCondition</b> (const UniformImposedPressureBoundaryCondition &amp;)=delete</td></tr>
+<tr class="memdesc:aac1a06f99fd77ef9d3a05dc36057df67"><td class="mdescLeft">&#160;</td><td class="mdescRight">copy constructor (disabled) <br /></td></tr>
+<tr class="memitem:a80f513b84f8348852e603c252263e33f" id="r_a80f513b84f8348852e603c252263e33f"><td class="memItemLeft" align="right" valign="top"><a id="a80f513b84f8348852e603c252263e33f" name="a80f513b84f8348852e603c252263e33f"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>UniformImposedPressureBoundaryCondition</b> (UniformImposedPressureBoundaryCondition &amp;&amp;)=delete</td></tr>
+<tr class="memdesc:a80f513b84f8348852e603c252263e33f"><td class="mdescLeft">&#160;</td><td class="mdescRight">move constructor (disabled) <br /></td></tr>
+<tr class="memitem:af62be79ef8922b1647630e8252fbf764" id="r_af62be79ef8922b1647630e8252fbf764"><td class="memItemLeft" align="right" valign="top"><a id="af62be79ef8922b1647630e8252fbf764" name="af62be79ef8922b1647630e8252fbf764"></a>
+<a class="el" href="#a4b7cbf4e2f1312c293a691820736035c">UniformImposedPressureBoundaryCondition</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>operator=</b> (const <a class="el" href="#a4b7cbf4e2f1312c293a691820736035c">UniformImposedPressureBoundaryCondition</a> &amp;)=delete</td></tr>
+<tr class="memdesc:af62be79ef8922b1647630e8252fbf764"><td class="mdescLeft">&#160;</td><td class="mdescRight">standard assignment (disabled) <br /></td></tr>
+<tr class="memitem:a12338de26648d3bba8b9626299c96b08" id="r_a12338de26648d3bba8b9626299c96b08"><td class="memItemLeft" align="right" valign="top"><a id="a12338de26648d3bba8b9626299c96b08" name="a12338de26648d3bba8b9626299c96b08"></a>
+<a class="el" href="#a4b7cbf4e2f1312c293a691820736035c">UniformImposedPressureBoundaryCondition</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>operator=</b> (<a class="el" href="#a4b7cbf4e2f1312c293a691820736035c">UniformImposedPressureBoundaryCondition</a> &amp;&amp;)=delete</td></tr>
+<tr class="memdesc:a12338de26648d3bba8b9626299c96b08"><td class="mdescLeft">&#160;</td><td class="mdescRight">move assignment (disabled) <br /></td></tr>
 <tr class="memitem:a87e1edb314d0815509e61cd04933731c" id="r_a87e1edb314d0815509e61cd04933731c"><td class="memItemLeft" align="right" valign="top"><a id="a87e1edb314d0815509e61cd04933731c" name="a87e1edb314d0815509e61cd04933731c"></a>
 &#160;</td><td class="memItemRight" valign="bottom"><b>~UniformImposedPressureBoundaryCondition</b> () override</td></tr>
 <tr class="memdesc:a87e1edb314d0815509e61cd04933731c"><td class="mdescLeft">&#160;</td><td class="mdescRight">destructor <br /></td></tr>
@@ -160,9 +178,9 @@ std::vector&lt; <a class="el" href="namespacemfem__mgis.html#affd82860eb5258cfce
 <tr class="memitem:aa0218c8bc49d685902ffdd305e6a46c8" id="r_aa0218c8bc49d685902ffdd305e6a46c8"><td class="memItemLeft" align="right" valign="top"><a id="aa0218c8bc49d685902ffdd305e6a46c8" name="aa0218c8bc49d685902ffdd305e6a46c8"></a>
 mfem::Array&lt; <a class="el" href="namespacemfem__mgis.html#affd82860eb5258cfcec20de1083b1495">mfem_mgis::size_type</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>boundaries_markers</b></td></tr>
 <tr class="memdesc:aa0218c8bc49d685902ffdd305e6a46c8"><td class="mdescLeft">&#160;</td><td class="mdescRight">markers of the boundaries <br /></td></tr>
-<tr class="memitem:a3a46b9431052b91eeb64febab00c9aa3" id="r_a3a46b9431052b91eeb64febab00c9aa3"><td class="memItemLeft" align="right" valign="top"><a id="a3a46b9431052b91eeb64febab00c9aa3" name="a3a46b9431052b91eeb64febab00c9aa3"></a>
-std::function&lt; <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a>(const <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a>)&gt;&#160;</td><td class="memItemRight" valign="bottom"><b>prfct</b></td></tr>
-<tr class="memdesc:a3a46b9431052b91eeb64febab00c9aa3"><td class="mdescLeft">&#160;</td><td class="mdescRight">function returning the value of the imposed pressure <br /></td></tr>
+<tr class="memitem:ab676f40cf02cc2974f71fab0291792b9" id="r_ab676f40cf02cc2974f71fab0291792b9"><td class="memItemLeft" align="right" valign="top"><a id="ab676f40cf02cc2974f71fab0291792b9" name="ab676f40cf02cc2974f71fab0291792b9"></a>
+<a class="el" href="structmfem__mgis_1_1_loading_evolution_handle.html">LoadingEvolutionHandle</a>&#160;</td><td class="memItemRight" valign="bottom"><b>loading_evolution</b></td></tr>
+<tr class="memdesc:ab676f40cf02cc2974f71fab0291792b9"><td class="mdescLeft">&#160;</td><td class="mdescRight">handle to the loading evolution describing the evolution of the imposed pressure <br /></td></tr>
 <tr class="memitem:aeee1dcada64e5497ddbb17c60cfe1faa" id="r_aeee1dcada64e5497ddbb17c60cfe1faa"><td class="memItemLeft" align="right" valign="top"><a id="aeee1dcada64e5497ddbb17c60cfe1faa" name="aeee1dcada64e5497ddbb17c60cfe1faa"></a>
 UniformImposedPressureNonlinearFormIntegrator *const&#160;</td><td class="memItemRight" valign="bottom"><b>nfi</b> = nullptr</td></tr>
 <tr class="memdesc:aeee1dcada64e5497ddbb17c60cfe1faa"><td class="mdescLeft">&#160;</td><td class="mdescRight">underlying integrator <br /></td></tr>
@@ -174,7 +192,7 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>shallFreeIntegrator</
 <div class="textblock"><p>a uniform pressure imposed on a set of boundaries. Its value evolves in time. </p>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a4b7cbf4e2f1312c293a691820736035c" name="a4b7cbf4e2f1312c293a691820736035c"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a4b7cbf4e2f1312c293a691820736035c">&#9670;&#160;</a></span>UniformImposedPressureBoundaryCondition() <span class="overload">[1/3]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a4b7cbf4e2f1312c293a691820736035c">&#9670;&#160;</a></span>UniformImposedPressureBoundaryCondition() <span class="overload">[1/5]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -196,15 +214,16 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>shallFreeIntegrator</
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[in]</td><td class="paramname">p</td><td>non linear evolution problem </td></tr>
-    <tr><td class="paramdir">[in]</td><td class="paramname">params</td><td>parameters defining the boundary condition: <span class="tt">Boundary</span> or <span class="tt">Boundaries</span>, and <span class="tt">LoadingEvolution</span> </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">params</td><td>parameters defining the boundary condition: <span class="tt">Boundary</span> or <span class="tt">Boundaries</span> and <span class="tt">LoadingEvolution</span>, which is either a string naming a loading evolution registered in <span class="tt">p</span> or a function returning the imposed pressure (required) </td></tr>
   </table>
   </dd>
 </dl>
+<dl class="section warning"><dt>Warning</dt><dd>an exception is thrown if <span class="tt">LoadingEvolution</span> is missing or invalid </dd></dl>
 
 </div>
 </div>
 <a id="a6908031504cc225528a2db88b14ec8cb" name="a6908031504cc225528a2db88b14ec8cb"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a6908031504cc225528a2db88b14ec8cb">&#9670;&#160;</a></span>UniformImposedPressureBoundaryCondition() <span class="overload">[2/3]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a6908031504cc225528a2db88b14ec8cb">&#9670;&#160;</a></span>UniformImposedPressureBoundaryCondition() <span class="overload">[2/5]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -236,11 +255,49 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>shallFreeIntegrator</
   </table>
   </dd>
 </dl>
+<dl class="section warning"><dt>Warning</dt><dd>an exception is thrown if <span class="tt">prvalues</span> is empty </dd></dl>
+
+</div>
+</div>
+<a id="ab699d761aa7b39ef79b2d5629b6d7657" name="ab699d761aa7b39ef79b2d5629b6d7657"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab699d761aa7b39ef79b2d5629b6d7657">&#9670;&#160;</a></span>UniformImposedPressureBoundaryCondition() <span class="overload">[3/5]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">mfem_mgis::UniformImposedPressureBoundaryCondition::UniformImposedPressureBoundaryCondition </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structmfem__mgis_1_1_finite_element_discretization.html">FiniteElementDiscretization</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>fed</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="namespacemfem__mgis.html#affd82860eb5258cfcec20de1083b1495">size_type</a></td>          <td class="paramname"><span class="paramname"><em>bid</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::shared_ptr&lt; <a class="el" href="structmfem__mgis_1_1_abstract_loading_evolution.html">AbstractLoadingEvolution</a> &gt;</td>          <td class="paramname"><span class="paramname"><em>loading</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>constructor </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">fed</td><td>finite element discretization </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">bid</td><td>id of the boundary </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">loading</td><td>loading evolution describing the evolution of the imposed pressure </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section warning"><dt>Warning</dt><dd>an exception is thrown if <span class="tt">loading</span> is invalid </dd></dl>
 
 </div>
 </div>
 <a id="ac9936a558598ec8726db74f4e4ca738c" name="ac9936a558598ec8726db74f4e4ca738c"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ac9936a558598ec8726db74f4e4ca738c">&#9670;&#160;</a></span>UniformImposedPressureBoundaryCondition() <span class="overload">[3/3]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ac9936a558598ec8726db74f4e4ca738c">&#9670;&#160;</a></span>UniformImposedPressureBoundaryCondition() <span class="overload">[4/5]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -272,6 +329,44 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>shallFreeIntegrator</
   </table>
   </dd>
 </dl>
+<dl class="section warning"><dt>Warning</dt><dd>an exception is thrown if <span class="tt">prvalues</span> is empty </dd></dl>
+
+</div>
+</div>
+<a id="a05af627fd33b538b74572d77b6d5156f" name="a05af627fd33b538b74572d77b6d5156f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a05af627fd33b538b74572d77b6d5156f">&#9670;&#160;</a></span>UniformImposedPressureBoundaryCondition() <span class="overload">[5/5]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">mfem_mgis::UniformImposedPressureBoundaryCondition::UniformImposedPressureBoundaryCondition </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structmfem__mgis_1_1_finite_element_discretization.html">FiniteElementDiscretization</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>fed</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::string_view</td>          <td class="paramname"><span class="paramname"><em>bid</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::shared_ptr&lt; <a class="el" href="structmfem__mgis_1_1_abstract_loading_evolution.html">AbstractLoadingEvolution</a> &gt;</td>          <td class="paramname"><span class="paramname"><em>loading</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>constructor </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">fed</td><td>finite element discretization </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">bid</td><td>regular expression selecting the boundaries by name </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">loading</td><td>loading evolution describing the evolution of the imposed pressure </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section warning"><dt>Warning</dt><dd>an exception is thrown if <span class="tt">loading</span> is invalid </dd></dl>
 
 </div>
 </div>
@@ -500,6 +595,36 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>shallFreeIntegrator</
 
 </div>
 </div>
+<a id="ad5a1cb09b804f3860ec9c83291bd63f7" name="ad5a1cb09b804f3860ec9c83291bd63f7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad5a1cb09b804f3860ec9c83291bd63f7">&#9670;&#160;</a></span>getLoadingEvolutionManager()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const <a class="el" href="structmfem__mgis_1_1_loading_evolution_manager.html">LoadingEvolutionManager</a> * mfem_mgis::UniformImposedPressureBoundaryCondition::getLoadingEvolutionManager </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>return the loading evolution manager the boundary condition is bound to </p>
+<dl class="section return"><dt>Returns</dt><dd>the manager, null if the boundary condition has been built without a problem </dd></dl>
+
+<p>Reimplemented from <a class="el" href="structmfem__mgis_1_1_abstract_boundary_condition.html#a79dcc0cc22d9c81b3837b28b62b7e170">mfem_mgis::AbstractBoundaryCondition</a>.</p>
+
+</div>
+</div>
 <a id="aa3d9c72457509628fdd14ea37feb08cb" name="aa3d9c72457509628fdd14ea37feb08cb"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aa3d9c72457509628fdd14ea37feb08cb">&#9670;&#160;</a></span>setup()</h2>
 
@@ -548,7 +673,7 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>shallFreeIntegrator</
 </div>
 </div>
 <hr/>The documentation for this struct was generated from the following file:<ul>
-<li><a class="el" href="_uniform_imposed_pressure_boundary_condition_8hxx.html">UniformImposedPressureBoundaryCondition.hxx</a></li>
+<li><a class="el" href="_boundary_conditions_2_uniform_imposed_pressure_boundary_condition_8hxx.html">BoundaryConditions/UniformImposedPressureBoundaryCondition.hxx</a></li>
 </ul>
 </div><!-- contents -->
 </div><!-- doc-content -->

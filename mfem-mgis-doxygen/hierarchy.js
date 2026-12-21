@@ -82,6 +82,9 @@ var hierarchy =
       [ "mfem_mgis::UniformHeatSourceBoundaryCondition", "structmfem__mgis_1_1_uniform_heat_source_boundary_condition.html", null ],
       [ "mfem_mgis::UniformImposedPressureBoundaryCondition", "structmfem__mgis_1_1_uniform_imposed_pressure_boundary_condition.html", null ]
     ] ],
+    [ "mfem_mgis::AbstractBoundaryConditionGenerator", "structmfem__mgis_1_1_abstract_boundary_condition_generator.html", [
+      [ "mfem_mgis::StandardBoundaryConditionGenerator< BoundaryConditionType >", "structmfem__mgis_1_1_standard_boundary_condition_generator.html", null ]
+    ] ],
     [ "mfem_mgis::AbstractConstraint", "structmfem__mgis_1_1_abstract_constraint.html", [
       [ "mfem_mgis::ConstraintBase", "structmfem__mgis_1_1_constraint_base.html", [
         [ "mfem_mgis::FractureSurfaceConstraint", "structmfem__mgis_1_1_fracture_surface_constraint.html", null ],
@@ -127,6 +130,14 @@ var hierarchy =
       ] ],
       [ "mfem_mgis::ImposedDirichletBoundaryConditionAtClosestNode", "structmfem__mgis_1_1_imposed_dirichlet_boundary_condition_at_closest_node.html", null ]
     ] ],
+    [ "mfem_mgis::AbstractLoadingEvolution", "structmfem__mgis_1_1_abstract_loading_evolution.html", [
+      [ "mfem_mgis::DataLoadingEvolution", "structmfem__mgis_1_1_data_loading_evolution.html", null ],
+      [ "mfem_mgis::FormulaLoadingEvolution", "structmfem__mgis_1_1_formula_loading_evolution.html", null ],
+      [ "mfem_mgis::FunctionLoadingEvolution", "structmfem__mgis_1_1_function_loading_evolution.html", null ]
+    ] ],
+    [ "mfem_mgis::AbstractLoadingEvolutionGenerator", "structmfem__mgis_1_1_abstract_loading_evolution_generator.html", [
+      [ "mfem_mgis::StandardLoadingEvolutionGenerator< LoadingEvolutionType >", "structmfem__mgis_1_1_standard_loading_evolution_generator.html", null ]
+    ] ],
     [ "mfem_mgis::AbstractNonLinearEvolutionProblem", "structmfem__mgis_1_1_abstract_non_linear_evolution_problem.html", [
       [ "mfem_mgis::NonLinearEvolutionProblem", "structmfem__mgis_1_1_non_linear_evolution_problem.html", [
         [ "mfem_mgis::PeriodicNonLinearEvolutionProblem", "structmfem__mgis_1_1_periodic_non_linear_evolution_problem.html", null ]
@@ -150,8 +161,10 @@ var hierarchy =
       ] ]
     ] ],
     [ "mfem_mgis::AbstractNonLinearSolverConvergenceCriterion", "structmfem__mgis_1_1_abstract_non_linear_solver_convergence_criterion.html", [
-      [ "mfem_mgis::ElementaryResidualConvergenceCriterion", "structmfem__mgis_1_1_elementary_residual_convergence_criterion.html", null ],
-      [ "mfem_mgis::L2ConvergenceCriterion", "structmfem__mgis_1_1_l2_convergence_criterion.html", null ]
+      [ "mfem_mgis::NonLinearSolverConvergenceCriterionBase", "structmfem__mgis_1_1_non_linear_solver_convergence_criterion_base.html", [
+        [ "mfem_mgis::ElementaryResidualConvergenceCriterion", "structmfem__mgis_1_1_elementary_residual_convergence_criterion.html", null ],
+        [ "mfem_mgis::L2ConvergenceCriterion", "structmfem__mgis_1_1_l2_convergence_criterion.html", null ]
+      ] ]
     ] ],
     [ "mfem_mgis::AbstractNonLinearSolverConvergenceCriterionGenerator", "structmfem__mgis_1_1_abstract_non_linear_solver_convergence_criterion_generator.html", [
       [ "mfem_mgis::StandardNonLinearSolverConvergenceCriterionGenerator< CriterionType >", "structmfem__mgis_1_1_standard_non_linear_solver_convergence_criterion_generator.html", null ]
@@ -237,6 +250,7 @@ var hierarchy =
     [ "mfem_mgis::BehaviourIntegratorTraits&lt; OrthotropicTridimensionalStandardSmallStrainMechanicsBehaviourIntegrator &gt;", "structmfem__mgis_1_1_behaviour_integrator_traits_3_01_orthotropic_tridimensional_standard_small_5a4f15b906d3c681863e254a22446e58.html", null ],
     [ "mfem_mgis::BehaviourIntegratorTraits&lt; OrthotropicTridimensionalStationaryNonLinearHeatTransferBehaviourIntegrator &gt;", "structmfem__mgis_1_1_behaviour_integrator_traits_3_01_orthotropic_tridimensional_stationary_non_f3c5025a602c5357d2adce42482f7d73.html", null ],
     [ "mfem_mgis::BehaviourIntegratorTraits&lt; TransientHeatTransferBehaviourIntegrator &gt;", "structmfem__mgis_1_1_behaviour_integrator_traits_3_01_transient_heat_transfer_behaviour_integrator_01_4.html", null ],
+    [ "mfem_mgis::BoundaryConditionFactory", "structmfem__mgis_1_1_boundary_condition_factory.html", null ],
     [ "mfem_mgis::AbstractNonLinearSolverConvergenceCriterion::CheckArguments", "structmfem__mgis_1_1_abstract_non_linear_solver_convergence_criterion_1_1_check_arguments.html", null ],
     [ "mfem_mgis::BehaviourIntegratorBase::CheckBehaviourVariablesSizesArguments", "structmfem__mgis_1_1_behaviour_integrator_base_1_1_check_behaviour_variables_sizes_arguments.html", null ],
     [ "mfem_mgis::ComputeResultantForceOnBoundary&lt; parallel &gt;", "structmfem__mgis_1_1_compute_resultant_force_on_boundary.html", null ],
@@ -284,6 +298,11 @@ var hierarchy =
     [ "mfem_mgis::LinearSolverFactory&lt; false &gt;", "structmfem__mgis_1_1_linear_solver_factory_3_01false_01_4.html", null ],
     [ "mfem_mgis::LinearSolverFactory&lt; true &gt;", "structmfem__mgis_1_1_linear_solver_factory_3_01true_01_4.html", null ],
     [ "mfem_mgis::LinearSolverHandler", "structmfem__mgis_1_1_linear_solver_handler.html", null ],
+    [ "mfem_mgis::LoadingEvolutionFactory", "structmfem__mgis_1_1_loading_evolution_factory.html", null ],
+    [ "mfem_mgis::LoadingEvolutionHandle", "structmfem__mgis_1_1_loading_evolution_handle.html", null ],
+    [ "mfem_mgis::LoadingEvolutionManager", "structmfem__mgis_1_1_loading_evolution_manager.html", [
+      [ "mfem_mgis::NonLinearEvolutionProblemImplementationBase", "structmfem__mgis_1_1_non_linear_evolution_problem_implementation_base.html", null ]
+    ] ],
     [ "mfem_mgis::QPEvaluatorsFactory::LocalDependenciesAnalysisOutput", "structmfem__mgis_1_1_q_p_evaluators_factory_1_1_local_dependencies_analysis_output.html", null ],
     [ "mfem_mgis::MeshDiscretization::LocationIdentifier", "structmfem__mgis_1_1_mesh_discretization_1_1_location_identifier.html", null ],
     [ "std::map", null, [

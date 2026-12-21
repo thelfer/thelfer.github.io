@@ -12,6 +12,7 @@ var searchData=
   ['nonlinearmodel_9',['NonLinearModel',['../structmfem__mgis_1_1_non_linear_model.html',1,'mfem_mgis']]],
   ['nonlinearresolutionoutput_10',['NonLinearResolutionOutput',['../structmfem__mgis_1_1_non_linear_resolution_output.html',1,'mfem_mgis']]],
   ['nonlinearsolverbase_11',['NonLinearSolverBase',['../structmfem__mgis_1_1_non_linear_solver_base.html',1,'mfem_mgis']]],
-  ['nonlinearsolverconvergencecriterionfactory_12',['NonLinearSolverConvergenceCriterionFactory',['../structmfem__mgis_1_1_non_linear_solver_convergence_criterion_factory.html',1,'mfem_mgis']]],
-  ['nonlinearsolverfactory_13',['NonLinearSolverFactory',['../structmfem__mgis_1_1_non_linear_solver_factory.html',1,'mfem_mgis']]]
+  ['nonlinearsolverconvergencecriterionbase_12',['NonLinearSolverConvergenceCriterionBase',['../structmfem__mgis_1_1_non_linear_solver_convergence_criterion_base.html',1,'mfem_mgis']]],
+  ['nonlinearsolverconvergencecriterionfactory_13',['NonLinearSolverConvergenceCriterionFactory',['../structmfem__mgis_1_1_non_linear_solver_convergence_criterion_factory.html',1,'mfem_mgis']]],
+  ['nonlinearsolverfactory_14',['NonLinearSolverFactory',['../structmfem__mgis_1_1_non_linear_solver_factory.html',1,'mfem_mgis']]]
 ];

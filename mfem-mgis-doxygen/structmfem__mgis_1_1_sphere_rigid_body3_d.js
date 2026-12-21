@@ -3,7 +3,7 @@ var structmfem__mgis_1_1_sphere_rigid_body3_d =
     [ "Arguments", "structmfem__mgis_1_1_sphere_rigid_body3_d_1_1_arguments.html", "structmfem__mgis_1_1_sphere_rigid_body3_d_1_1_arguments" ],
     [ "SphereRigidBody3D", "structmfem__mgis_1_1_sphere_rigid_body3_d.html#addfe1f4e918ff99ffd1ed00bd3028c16", null ],
     [ "SphereRigidBody3D", "structmfem__mgis_1_1_sphere_rigid_body3_d.html#a6b43bc16807b87c30b46a828785c07de", null ],
-    [ "SphereRigidBody3D", "structmfem__mgis_1_1_sphere_rigid_body3_d.html#a0c46fca673f7d48f02cafc79f4e0ac70", null ],
+    [ "SphereRigidBody3D", "structmfem__mgis_1_1_sphere_rigid_body3_d.html#a64e64aa45030ed2e7eb06df66c681f27", null ],
     [ "addMotion", "structmfem__mgis_1_1_sphere_rigid_body3_d.html#ac9d6f031c69b3acd29817cc5dabfb1b3", null ],
     [ "distance", "structmfem__mgis_1_1_sphere_rigid_body3_d.html#a6eb3e18ba2c2dbfb060ace06cda17797", null ],
     [ "hasMotion", "structmfem__mgis_1_1_sphere_rigid_body3_d.html#a8626e24a10dbb0e74251ac6f88d975b1", null ],

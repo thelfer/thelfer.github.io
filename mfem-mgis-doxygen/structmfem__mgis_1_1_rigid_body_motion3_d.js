@@ -3,7 +3,7 @@ var structmfem__mgis_1_1_rigid_body_motion3_d =
     [ "Arguments", "structmfem__mgis_1_1_rigid_body_motion3_d_1_1_arguments.html", "structmfem__mgis_1_1_rigid_body_motion3_d_1_1_arguments" ],
     [ "RigidBodyMotion3D", "structmfem__mgis_1_1_rigid_body_motion3_d.html#a414f64d196e1a830e515f9bdc3c0368a", null ],
     [ "RigidBodyMotion3D", "structmfem__mgis_1_1_rigid_body_motion3_d.html#a2636bf93ac99644de45ed5f976263ce2", null ],
-    [ "RigidBodyMotion3D", "structmfem__mgis_1_1_rigid_body_motion3_d.html#a0b2037cadad4dbc65ba46b817161bba0", null ],
+    [ "RigidBodyMotion3D", "structmfem__mgis_1_1_rigid_body_motion3_d.html#a1b340d54314d91b461c5cf51a2019d80", null ],
     [ "orientation", "structmfem__mgis_1_1_rigid_body_motion3_d.html#a99c35ff12e15fac732d53d03745a4ed4", null ],
     [ "position", "structmfem__mgis_1_1_rigid_body_motion3_d.html#a40f4558cce9deaee26ddc63bdc5a4a5a", null ],
     [ "toGlobal", "structmfem__mgis_1_1_rigid_body_motion3_d.html#a55a8183172724a6ada6e512f04f3e42c", null ],

@@ -3,7 +3,7 @@ var structmfem__mgis_1_1_ellipsoid_rigid_body3_d =
     [ "Arguments", "structmfem__mgis_1_1_ellipsoid_rigid_body3_d_1_1_arguments.html", "structmfem__mgis_1_1_ellipsoid_rigid_body3_d_1_1_arguments" ],
     [ "EllipsoidRigidBody3D", "structmfem__mgis_1_1_ellipsoid_rigid_body3_d.html#a66a5232f826c8ed48289ab160f6a9ebc", null ],
     [ "EllipsoidRigidBody3D", "structmfem__mgis_1_1_ellipsoid_rigid_body3_d.html#ae240f8a84de49775a0c2442fd7bfe7dd", null ],
-    [ "EllipsoidRigidBody3D", "structmfem__mgis_1_1_ellipsoid_rigid_body3_d.html#ad9944411db7ce8ff2a8a285fb87c402f", null ],
+    [ "EllipsoidRigidBody3D", "structmfem__mgis_1_1_ellipsoid_rigid_body3_d.html#a9bf61b522fd235a449c10bfb352a3c1c", null ],
     [ "addMotion", "structmfem__mgis_1_1_ellipsoid_rigid_body3_d.html#aa5595916b0cf9dd3c9c74e0d9ac7f49e", null ],
     [ "distance", "structmfem__mgis_1_1_ellipsoid_rigid_body3_d.html#a89858c839ffa44b6832acf8bcc2dfc35", null ],
     [ "hasMotion", "structmfem__mgis_1_1_ellipsoid_rigid_body3_d.html#ab58c555df17ff194b75a39f3b8467d3e", null ],

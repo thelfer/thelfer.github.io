@@ -134,8 +134,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:ab465318679488c94c98cce890bc42c7d"><td class="mdescLeft">&#160;</td><td class="mdescRight">constructor from named arguments  <br /></td></tr>
 <tr class="memitem:a74bcea0c3425c9b5404474d570fe719f" id="r_a74bcea0c3425c9b5404474d570fe719f"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a74bcea0c3425c9b5404474d570fe719f">PlaneRigidBody3D</a> (<a class="el" href="namespacemfem__mgis.html#a52a05d9998193eb43ca05316424fd74d">Point</a>&lt; 3 &gt; p, <a class="el" href="namespacemfem__mgis.html#a52a05d9998193eb43ca05316424fd74d">Point</a>&lt; 3 &gt; n, std::optional&lt; <a class="el" href="structmfem__mgis_1_1_rigid_body_motion3_d.html">RigidBodyMotion3D</a> &gt; m)</td></tr>
 <tr class="memdesc:a74bcea0c3425c9b5404474d570fe719f"><td class="mdescLeft">&#160;</td><td class="mdescRight">constructor  <br /></td></tr>
-<tr class="memitem:ae0f51c45b18a4d72f1f8532926b96246" id="r_ae0f51c45b18a4d72f1f8532926b96246"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae0f51c45b18a4d72f1f8532926b96246">PlaneRigidBody3D</a> (const <a class="el" href="structmfem__mgis_1_1_parameters.html">Parameters</a> &amp;params)</td></tr>
-<tr class="memdesc:ae0f51c45b18a4d72f1f8532926b96246"><td class="mdescLeft">&#160;</td><td class="mdescRight">constructor from parameters  <br /></td></tr>
+<tr class="memitem:a06ed93e9fc1036ce48ea3b26d3eaebca" id="r_a06ed93e9fc1036ce48ea3b26d3eaebca"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a06ed93e9fc1036ce48ea3b26d3eaebca">PlaneRigidBody3D</a> (Context &amp;ctx, const <a class="el" href="structmfem__mgis_1_1_parameters.html">Parameters</a> &amp;params)</td></tr>
+<tr class="memdesc:a06ed93e9fc1036ce48ea3b26d3eaebca"><td class="mdescLeft">&#160;</td><td class="mdescRight">constructor from parameters  <br /></td></tr>
 <tr class="memitem:ab3d31faee2989defb4d02b18c40d9b9b" id="r_ab3d31faee2989defb4d02b18c40d9b9b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab3d31faee2989defb4d02b18c40d9b9b">distance</a> (const <a class="el" href="namespacemfem__mgis.html#a52a05d9998193eb43ca05316424fd74d">Point</a>&lt; 3 &gt; &amp;x, const <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a> t) const noexcept override</td></tr>
 <tr class="memdesc:ab3d31faee2989defb4d02b18c40d9b9b"><td class="mdescLeft">&#160;</td><td class="mdescRight">signed distance from <span class="tt">x</span> to the plane at time <span class="tt">t</span>  <br /></td></tr>
 <tr class="memitem:a7e5381e7f23f8ddb3cd260543a9b2c22" id="r_a7e5381e7f23f8ddb3cd260543a9b2c22"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespacemfem__mgis.html#a52a05d9998193eb43ca05316424fd74d">Point</a>&lt; 3 &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7e5381e7f23f8ddb3cd260543a9b2c22">normal</a> (const <a class="el" href="namespacemfem__mgis.html#a52a05d9998193eb43ca05316424fd74d">Point</a>&lt; 3 &gt; &amp;x, const <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a> t) const noexcept override</td></tr>
@@ -175,8 +175,8 @@ Additional Inherited Members</h2></td></tr>
 <div class="fragment"><div class="line">d(x, t)  = (toLocal(x, t) - <a class="code hl_variable" href="#a66b53d5e7e4316dbc6b277eb3956ed4d">point</a>) . <a class="code hl_function" href="#a7e5381e7f23f8ddb3cd260543a9b2c22">normal</a></div>
 <div class="line">n(x, t)  = orientation(t) . <a class="code hl_function" href="#a7e5381e7f23f8ddb3cd260543a9b2c22">normal</a></div>
 <div class="line">v(x, t)  = <a class="code hl_variable" href="#a3f7c8f18db11eec8fc5fb422db65baee">motion</a>.velocity(x, t)</div>
-<div class="ttc" id="astructmfem__mgis_1_1_plane_rigid_body3_d_html_a3f7c8f18db11eec8fc5fb422db65baee"><div class="ttname"><a href="#a3f7c8f18db11eec8fc5fb422db65baee">mfem_mgis::PlaneRigidBody3D::motion</a></div><div class="ttdeci">std::optional&lt; RigidBodyMotion3D &gt; motion</div><div class="ttdoc">the rigid body motion, if the plane is moving</div><div class="ttdef"><b>Definition</b> PlaneRigidBody3D.hxx:90</div></div>
-<div class="ttc" id="astructmfem__mgis_1_1_plane_rigid_body3_d_html_a66b53d5e7e4316dbc6b277eb3956ed4d"><div class="ttname"><a href="#a66b53d5e7e4316dbc6b277eb3956ed4d">mfem_mgis::PlaneRigidBody3D::point</a></div><div class="ttdeci">Point&lt; 3 &gt; point</div><div class="ttdoc">a point of the plane, in the body frame</div><div class="ttdef"><b>Definition</b> PlaneRigidBody3D.hxx:86</div></div>
+<div class="ttc" id="astructmfem__mgis_1_1_plane_rigid_body3_d_html_a3f7c8f18db11eec8fc5fb422db65baee"><div class="ttname"><a href="#a3f7c8f18db11eec8fc5fb422db65baee">mfem_mgis::PlaneRigidBody3D::motion</a></div><div class="ttdeci">std::optional&lt; RigidBodyMotion3D &gt; motion</div><div class="ttdoc">the rigid body motion, if the plane is moving</div><div class="ttdef"><b>Definition</b> PlaneRigidBody3D.hxx:91</div></div>
+<div class="ttc" id="astructmfem__mgis_1_1_plane_rigid_body3_d_html_a66b53d5e7e4316dbc6b277eb3956ed4d"><div class="ttname"><a href="#a66b53d5e7e4316dbc6b277eb3956ed4d">mfem_mgis::PlaneRigidBody3D::point</a></div><div class="ttdeci">Point&lt; 3 &gt; point</div><div class="ttdoc">a point of the plane, in the body frame</div><div class="ttdef"><b>Definition</b> PlaneRigidBody3D.hxx:87</div></div>
 <div class="ttc" id="astructmfem__mgis_1_1_plane_rigid_body3_d_html_a7e5381e7f23f8ddb3cd260543a9b2c22"><div class="ttname"><a href="#a7e5381e7f23f8ddb3cd260543a9b2c22">mfem_mgis::PlaneRigidBody3D::normal</a></div><div class="ttdeci">Point&lt; 3 &gt; normal(const Point&lt; 3 &gt; &amp;x, const real t) const noexcept override</div><div class="ttdoc">unit normal of the plane at time t</div></div>
 </div><!-- fragment --><p>When no motion is provided the plane is fixed: its body frame coincides with the global frame, the normal is constant and its velocity vanishes.</p>
 <p>For a plane the closest point and the normal do not depend on <span class="tt">x</span>, so this is the exact finite-strain treatment (no linearisation). </p>
@@ -242,8 +242,8 @@ Additional Inherited Members</h2></td></tr>
 
 </div>
 </div>
-<a id="ae0f51c45b18a4d72f1f8532926b96246" name="ae0f51c45b18a4d72f1f8532926b96246"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ae0f51c45b18a4d72f1f8532926b96246">&#9670;&#160;</a></span>PlaneRigidBody3D() <span class="overload">[3/3]</span></h2>
+<a id="a06ed93e9fc1036ce48ea3b26d3eaebca" name="a06ed93e9fc1036ce48ea3b26d3eaebca"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a06ed93e9fc1036ce48ea3b26d3eaebca">&#9670;&#160;</a></span>PlaneRigidBody3D() <span class="overload">[3/3]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -251,8 +251,12 @@ Additional Inherited Members</h2></td></tr>
         <tr>
           <td class="memname">mfem_mgis::PlaneRigidBody3D::PlaneRigidBody3D </td>
           <td>(</td>
-          <td class="paramtype">const <a class="el" href="structmfem__mgis_1_1_parameters.html">Parameters</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>params</em></span></td><td>)</td>
+          <td class="paramtype">Context &amp;</td>          <td class="paramname"><span class="paramname"><em>ctx</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
           <td></td>
+          <td class="paramtype">const <a class="el" href="structmfem__mgis_1_1_parameters.html">Parameters</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>params</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -260,6 +264,7 @@ Additional Inherited Members</h2></td></tr>
 <p>constructor from parameters </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">ctx</td><td>execution context </td></tr>
     <tr><td class="paramdir">[in]</td><td class="paramname">params</td><td>parameters of the body; the required keys are <span class="tt">Origin</span> and <span class="tt">Normal</span>; the optional key <span class="tt">Motion</span> holds the parameters of the rigid body motion </td></tr>
   </table>
   </dd>

@@ -142,6 +142,9 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a060b074ed6e4b0c3787eef0eb523d10f"><td class="mdescLeft">&#160;</td><td class="mdescRight">write the decomposition of a matrix prior to a resolution of one or several linear systems (see <span class="tt"><a class="el" href="#a40e57f56c8b0b065b933fdf2d2bc117f" title="write the resolution of a linear system after the matrix decomposition">writeLinearSystemSubstitution</a></span>)  <br /></td></tr>
 <tr class="memitem:a40e57f56c8b0b065b933fdf2d2bc117f" id="r_a40e57f56c8b0b065b933fdf2d2bc117f"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="include_2_cyrano_2_behaviour_8hxx.html#a1f775cf4fa3cbc5f015abdd0796e276c">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a40e57f56c8b0b065b933fdf2d2bc117f">writeLinearSystemSubstitution</a> (std::ostream &amp;, const <a class="el" href="structmfront_1_1_abstract_linear_system_solver_1_1_matrix_decomposition_result.html">MatrixDecompositionResult</a> &amp;, const <a class="el" href="structmfront_1_1_abstract_linear_system_solver_1_1_linear_system_substitution_variables.html">LinearSystemSubstitutionVariables</a> &amp;) const =0</td></tr>
 <tr class="memdesc:a40e57f56c8b0b065b933fdf2d2bc117f"><td class="mdescLeft">&#160;</td><td class="mdescRight">write the resolution of a linear system after the matrix decomposition  <br /></td></tr>
+<tr class="memitem:a5dc9fc9bc482568b62dc68c906e00591" id="r_a5dc9fc9bc482568b62dc68c906e00591"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5dc9fc9bc482568b62dc68c906e00591">usesSimultaneousSubstitutions</a> () const =0</td></tr>
+<tr class="memitem:a2690af4b47b8694c7e8cae374d6b6869" id="r_a2690af4b47b8694c7e8cae374d6b6869"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="include_2_cyrano_2_behaviour_8hxx.html#a1f775cf4fa3cbc5f015abdd0796e276c">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2690af4b47b8694c7e8cae374d6b6869">writeIdentityColumnsSubstitution</a> (std::ostream &amp;, const <a class="el" href="structmfront_1_1_abstract_linear_system_solver_1_1_matrix_decomposition_result.html">MatrixDecompositionResult</a> &amp;, const <a class="el" href="structmfront_1_1_abstract_linear_system_solver_1_1_linear_system_substitution_variables.html">LinearSystemSubstitutionVariables</a> &amp;) const =0</td></tr>
+<tr class="memdesc:a2690af4b47b8694c7e8cae374d6b6869"><td class="mdescLeft">&#160;</td><td class="mdescRight">write the resolution, after the matrix decomposition, of the linear systems whose right-hand sides are the first columns of the identity matrix. The solutions are the first columns of the inverse of the matrix.  <br /></td></tr>
 <tr class="memitem:a65adf82f216ec8185b979b09151b2fff" id="r_a65adf82f216ec8185b979b09151b2fff"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="include_2_cyrano_2_behaviour_8hxx.html#a1f775cf4fa3cbc5f015abdd0796e276c">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a65adf82f216ec8185b979b09151b2fff">writeSpecificMembers</a> (std::ostream &amp;, const <a class="el" href="structmfront_1_1_behaviour_description.html">BehaviourDescription</a> &amp;, const <a class="el" href="structtfel_1_1material_1_1_modelling_hypothesis.html#a9a637e1af46e51842514a724c47da119">Hypothesis</a>) const =0</td></tr>
 <tr class="memdesc:a65adf82f216ec8185b979b09151b2fff"><td class="mdescLeft">&#160;</td><td class="mdescRight">write the solver specific members  <br /></td></tr>
 <tr class="memitem:a9b8d71aee96188d1b2f1029afaf1e6e0" id="r_a9b8d71aee96188d1b2f1029afaf1e6e0"><td class="memItemLeft" align="right" valign="top"><a id="a9b8d71aee96188d1b2f1029afaf1e6e0" name="a9b8d71aee96188d1b2f1029afaf1e6e0"></a>
@@ -256,6 +259,80 @@ virtual&#160;</td><td class="memItemRight" valign="bottom"><b>~AbstractLinearSys
 <dl class="section return"><dt>Returns</dt><dd>the header to be included </dd></dl>
 
 <p>Implemented in <a class="el" href="structmfront_1_1_linear_system_solver_base.html#a2176dba92f84f4ee727c8da27abd1659">mfront::LinearSystemSolverBase</a>, and <a class="el" href="structmfront_1_1_t_d_l_s_linear_system_solver.html#a194f882b0db78cba3244bde7974285f5">mfront::TDLSLinearSystemSolver</a>.</p>
+
+</div>
+</div>
+<a id="a5dc9fc9bc482568b62dc68c906e00591" name="a5dc9fc9bc482568b62dc68c906e00591"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5dc9fc9bc482568b62dc68c906e00591">&#9670;&#160;</a></span>usesSimultaneousSubstitutions()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool mfront::AbstractLinearSystemSolver::usesSimultaneousSubstitutions </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel pure-virtual">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<dl class="section return"><dt>Returns</dt><dd>true if the linear systems whose right-hand sides are the first columns of the identity matrix must be solved by a single substitution (see <span class="tt"><a class="el" href="#a2690af4b47b8694c7e8cae374d6b6869" title="write the resolution, after the matrix decomposition, of the linear systems whose right-hand sides ar...">writeIdentityColumnsSubstitution</a></span>), false if each of them must be solved by its own substitution (see <span class="tt"><a class="el" href="#a40e57f56c8b0b065b933fdf2d2bc117f" title="write the resolution of a linear system after the matrix decomposition">writeLinearSystemSubstitution</a></span>) </dd></dl>
+
+<p>Implemented in <a class="el" href="structmfront_1_1_linear_system_solver_base.html#ad7cbed8c8f9e9ef11b746cc168776ff1">mfront::LinearSystemSolverBase</a>.</p>
+
+</div>
+</div>
+<a id="a2690af4b47b8694c7e8cae374d6b6869" name="a2690af4b47b8694c7e8cae374d6b6869"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2690af4b47b8694c7e8cae374d6b6869">&#9670;&#160;</a></span>writeIdentityColumnsSubstitution()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="include_2_cyrano_2_behaviour_8hxx.html#a1f775cf4fa3cbc5f015abdd0796e276c">void</a> mfront::AbstractLinearSystemSolver::writeIdentityColumnsSubstitution </td>
+          <td>(</td>
+          <td class="paramtype">std::ostream &amp;</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structmfront_1_1_abstract_linear_system_solver_1_1_matrix_decomposition_result.html">MatrixDecompositionResult</a> &amp;</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structmfront_1_1_abstract_linear_system_solver_1_1_linear_system_substitution_variables.html">LinearSystemSubstitutionVariables</a> &amp;</td>          <td class="paramname"><span class="paramname"><em></em></span>&#160;) const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel pure-virtual">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>write the resolution, after the matrix decomposition, of the linear systems whose right-hand sides are the first columns of the identity matrix. The solutions are the first columns of the inverse of the matrix. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">os</td><td>output stream </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">r</td><td>result of the matrix decomposition </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">s</td><td>description of the substitution variables. The right hand side is a matrix which has as many columns as linear systems. Its values, meaningless on input, are the solutions on output. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p>Implemented in <a class="el" href="structmfront_1_1_linear_system_solver_base.html#ae8944cde4fafefb27b481f10270bacdf">mfront::LinearSystemSolverBase</a>, and <a class="el" href="structmfront_1_1_t_d_l_s_linear_system_solver.html#adf2d38cd825d9f69829ea17fa92515b3">mfront::TDLSLinearSystemSolver</a>.</p>
 
 </div>
 </div>

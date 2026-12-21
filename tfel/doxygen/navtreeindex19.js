@@ -1,5 +1,9 @@
 var NAVTREEINDEX19 =
 {
+"structmfront_1_1_abstract_linear_system_solver.html#aae6f9572d246c7157a42297196c6befb":[5,0,7,18,11],
+"structmfront_1_1_abstract_linear_system_solver.html#aae6f9572d246c7157a42297196c6befb":[7,0,10,21,11],
+"structmfront_1_1_abstract_linear_system_solver.html#ab6b0ded8b9c50e57bd78ba2471b43dff":[5,0,7,18,6],
+"structmfront_1_1_abstract_linear_system_solver.html#ab6b0ded8b9c50e57bd78ba2471b43dff":[7,0,10,21,6],
 "structmfront_1_1_abstract_linear_system_solver_1_1_linear_system_substitution_variables.html":[5,0,7,18,3],
 "structmfront_1_1_abstract_linear_system_solver_1_1_linear_system_substitution_variables.html":[7,0,10,21,3],
 "structmfront_1_1_abstract_linear_system_solver_1_1_linear_system_substitution_variables.html#a098a483b12e2565e32dee02d20b7032c":[5,0,7,18,3,1],
@@ -245,9 +249,5 @@ var NAVTREEINDEX19 =
 "structmfront_1_1_behaviour_brick_base.html":[5,0,7,27],
 "structmfront_1_1_behaviour_brick_base.html":[7,0,10,30],
 "structmfront_1_1_behaviour_brick_base.html#a12c6b731660902e331b312db53e49464":[5,0,7,27,11],
-"structmfront_1_1_behaviour_brick_base.html#a12c6b731660902e331b312db53e49464":[7,0,10,30,11],
-"structmfront_1_1_behaviour_brick_base.html#a1605cff2c99c2053578c79729bf3a164":[5,0,7,27,10],
-"structmfront_1_1_behaviour_brick_base.html#a1605cff2c99c2053578c79729bf3a164":[7,0,10,30,10],
-"structmfront_1_1_behaviour_brick_base.html#a18616594e2fa9dfc81ef67dcc9fa2700":[5,0,7,27,9],
-"structmfront_1_1_behaviour_brick_base.html#a18616594e2fa9dfc81ef67dcc9fa2700":[7,0,10,30,9]
+"structmfront_1_1_behaviour_brick_base.html#a12c6b731660902e331b312db53e49464":[7,0,10,30,11]
 };

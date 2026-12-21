@@ -126,6 +126,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a3daeac74bb09177a57cb377bbd34f218"><td class="mdescLeft">&#160;</td><td class="mdescRight">write the decomposition of a matrix prior to a resolution of one or several linear systems (see <span class="tt"><a class="el" href="#a197d01f1c41c6ddc136a38f322f6cc56" title="write the resolution of a linear system after the matrix decomposition">writeLinearSystemSubstitution</a></span>)  <br /></td></tr>
 <tr class="memitem:a197d01f1c41c6ddc136a38f322f6cc56" id="r_a197d01f1c41c6ddc136a38f322f6cc56"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2_cyrano_2_behaviour_8hxx.html#a1f775cf4fa3cbc5f015abdd0796e276c">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a197d01f1c41c6ddc136a38f322f6cc56">writeLinearSystemSubstitution</a> (std::ostream &amp;, const <a class="el" href="structmfront_1_1_abstract_linear_system_solver_1_1_matrix_decomposition_result.html">MatrixDecompositionResult</a> &amp;, const <a class="el" href="structmfront_1_1_abstract_linear_system_solver_1_1_linear_system_substitution_variables.html">LinearSystemSubstitutionVariables</a> &amp;) const override</td></tr>
 <tr class="memdesc:a197d01f1c41c6ddc136a38f322f6cc56"><td class="mdescLeft">&#160;</td><td class="mdescRight">write the resolution of a linear system after the matrix decomposition  <br /></td></tr>
+<tr class="memitem:adf2d38cd825d9f69829ea17fa92515b3" id="r_adf2d38cd825d9f69829ea17fa92515b3"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2_cyrano_2_behaviour_8hxx.html#a1f775cf4fa3cbc5f015abdd0796e276c">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#adf2d38cd825d9f69829ea17fa92515b3">writeIdentityColumnsSubstitution</a> (std::ostream &amp;, const <a class="el" href="structmfront_1_1_abstract_linear_system_solver_1_1_matrix_decomposition_result.html">MatrixDecompositionResult</a> &amp;, const <a class="el" href="structmfront_1_1_abstract_linear_system_solver_1_1_linear_system_substitution_variables.html">LinearSystemSubstitutionVariables</a> &amp;) const override</td></tr>
+<tr class="memdesc:adf2d38cd825d9f69829ea17fa92515b3"><td class="mdescLeft">&#160;</td><td class="mdescRight">write the initialisation of the right hand side to the first columns of the identity matrix, followed by its substitution (see <span class="tt"><a class="el" href="#a197d01f1c41c6ddc136a38f322f6cc56" title="write the resolution of a linear system after the matrix decomposition">writeLinearSystemSubstitution</a></span>)  <br /></td></tr>
 <tr class="memitem:a4018d3b9544e17f6ff9ed474bb20d2f5" id="r_a4018d3b9544e17f6ff9ed474bb20d2f5"><td class="memItemLeft" align="right" valign="top"><a id="a4018d3b9544e17f6ff9ed474bb20d2f5" name="a4018d3b9544e17f6ff9ed474bb20d2f5"></a>
 &#160;</td><td class="memItemRight" valign="bottom"><b>~TDLSLinearSystemSolver</b> () override</td></tr>
 <tr class="memdesc:a4018d3b9544e17f6ff9ed474bb20d2f5"><td class="mdescLeft">&#160;</td><td class="mdescRight">destructor <br /></td></tr>
@@ -133,6 +135,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a5f442f898df5e32d8e20095aa646b62b inherit pub_methods_structmfront_1_1_linear_system_solver_base" id="r_a5f442f898df5e32d8e20095aa646b62b"><td class="memItemLeft" align="right" valign="top">
 &#160;</td><td class="memItemRight" valign="bottom"><b>LinearSystemSolverBase</b> ()</td></tr>
 <tr class="memdesc:a5f442f898df5e32d8e20095aa646b62b inherit pub_methods_structmfront_1_1_linear_system_solver_base"><td class="mdescLeft">&#160;</td><td class="mdescRight">constructor <br /></td></tr>
+<tr class="memitem:ad7cbed8c8f9e9ef11b746cc168776ff1 inherit pub_methods_structmfront_1_1_linear_system_solver_base" id="r_ad7cbed8c8f9e9ef11b746cc168776ff1"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structmfront_1_1_linear_system_solver_base.html#ad7cbed8c8f9e9ef11b746cc168776ff1">usesSimultaneousSubstitutions</a> () const override</td></tr>
 <tr class="memitem:a2327c63828f92802a3009c335809ac17 inherit pub_methods_structmfront_1_1_linear_system_solver_base" id="r_a2327c63828f92802a3009c335809ac17"><td class="memItemLeft" align="right" valign="top">
 &#160;</td><td class="memItemRight" valign="bottom"><b>~LinearSystemSolverBase</b> () override</td></tr>
 <tr class="memdesc:a2327c63828f92802a3009c335809ac17 inherit pub_methods_structmfront_1_1_linear_system_solver_base"><td class="mdescLeft">&#160;</td><td class="mdescRight">destructor <br /></td></tr>
@@ -168,6 +171,10 @@ std::optional&lt; double &gt;&#160;</td><td class="memItemRight" valign="bottom"
 std::optional&lt; double &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>singular_pivot_threshold</b></td></tr>
 <tr class="memitem:a458b470ed556baa6a0c2d48f63705026" id="r_a458b470ed556baa6a0c2d48f63705026"><td class="memItemLeft" align="right" valign="top"><a id="a458b470ed556baa6a0c2d48f63705026" name="a458b470ed556baa6a0c2d48f63705026"></a>
 bool&#160;</td><td class="memItemRight" valign="bottom"><b>out_of_tile_search_diagnostics</b> = false</td></tr>
+<tr class="inherit_header pro_attribs_structmfront_1_1_linear_system_solver_base"><td colspan="2" onclick="javascript:dynsection.toggleInherit('pro_attribs_structmfront_1_1_linear_system_solver_base')"><span class="dynarrow"><span class="arrowhead closed"></span></span>Protected Attributes inherited from <a class="el" href="structmfront_1_1_linear_system_solver_base.html">mfront::LinearSystemSolverBase</a></td></tr>
+<tr class="memitem:afaff01946c73c2931c09e9bbe132ced8 inherit pro_attribs_structmfront_1_1_linear_system_solver_base" id="r_afaff01946c73c2931c09e9bbe132ced8"><td class="memItemLeft" align="right" valign="top">
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>simultaneous_substitutions</b> = true</td></tr>
+<tr class="memdesc:afaff01946c73c2931c09e9bbe132ced8 inherit pro_attribs_structmfront_1_1_linear_system_solver_base"><td class="mdescLeft">&#160;</td><td class="mdescRight">if true, the linear systems whose right-hand sides are the first columns of the identity matrix are solved by a single substitution <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-inherited" class="groupheader"><a id="inherited" name="inherited"></a>
 Additional Inherited Members</h2></td></tr>
@@ -308,6 +315,52 @@ using&#160;</td><td class="memItemRight" valign="bottom"><b>Hypothesis</b> = <a 
 <dl class="section return"><dt>Returns</dt><dd>the header to be included </dd></dl>
 
 <p>Reimplemented from <a class="el" href="structmfront_1_1_linear_system_solver_base.html#a2176dba92f84f4ee727c8da27abd1659">mfront::LinearSystemSolverBase</a>.</p>
+
+</div>
+</div>
+<a id="adf2d38cd825d9f69829ea17fa92515b3" name="adf2d38cd825d9f69829ea17fa92515b3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adf2d38cd825d9f69829ea17fa92515b3">&#9670;&#160;</a></span>writeIdentityColumnsSubstitution()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2_cyrano_2_behaviour_8hxx.html#a1f775cf4fa3cbc5f015abdd0796e276c">void</a> mfront::TDLSLinearSystemSolver::writeIdentityColumnsSubstitution </td>
+          <td>(</td>
+          <td class="paramtype">std::ostream &amp;</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structmfront_1_1_abstract_linear_system_solver_1_1_matrix_decomposition_result.html">MatrixDecompositionResult</a> &amp;</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structmfront_1_1_abstract_linear_system_solver_1_1_linear_system_substitution_variables.html">LinearSystemSubstitutionVariables</a> &amp;</td>          <td class="paramname"><span class="paramname"><em></em></span>&#160;) const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>write the initialisation of the right hand side to the first columns of the identity matrix, followed by its substitution (see <span class="tt"><a class="el" href="#a197d01f1c41c6ddc136a38f322f6cc56" title="write the resolution of a linear system after the matrix decomposition">writeLinearSystemSubstitution</a></span>) </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">os</td><td>output stream </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">r</td><td>result of the matrix decomposition </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">s</td><td>description of the substitution variables </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p>Reimplemented from <a class="el" href="structmfront_1_1_linear_system_solver_base.html#ae8944cde4fafefb27b481f10270bacdf">mfront::LinearSystemSolverBase</a>.</p>
 
 </div>
 </div>

@@ -93,7 +93,7 @@ var searchData=
   ['defaultfinitestraindsl_2ehxx_90',['DefaultFiniteStrainDSL.hxx',['../_default_finite_strain_d_s_l_8hxx.html',1,'']]],
   ['defaultgenericbehaviourdsl_91',['DefaultGenericBehaviourDSL',['../structmfront_1_1_default_generic_behaviour_d_s_l.html',1,'mfront::DefaultGenericBehaviourDSL'],['../structmfront_1_1_default_generic_behaviour_d_s_l.html#a28e52e488ea94c1b184ca5d4b9adfa24',1,'mfront::DefaultGenericBehaviourDSL::DefaultGenericBehaviourDSL()']]],
   ['defaultgenericbehaviourdsl_2ehxx_92',['DefaultGenericBehaviourDSL.hxx',['../_default_generic_behaviour_d_s_l_8hxx.html',1,'']]],
-  ['defaultlinearsystemsolver_93',['DefaultLinearSystemSolver',['../structmfront_1_1_default_linear_system_solver.html',1,'mfront']]],
+  ['defaultlinearsystemsolver_93',['DefaultLinearSystemSolver',['../structmfront_1_1_default_linear_system_solver.html',1,'mfront::DefaultLinearSystemSolver'],['../structmfront_1_1_default_linear_system_solver.html#af5680a7214acc4f11586ceed2347e425',1,'mfront::DefaultLinearSystemSolver::DefaultLinearSystemSolver()']]],
   ['defaultlinearsystemsolver_2ehxx_94',['DefaultLinearSystemSolver.hxx',['../_default_linear_system_solver_8hxx.html',1,'']]],
   ['defaultmodeldsl_95',['DefaultModelDSL',['../structmfront_1_1_default_model_d_s_l.html',1,'mfront::DefaultModelDSL'],['../structmfront_1_1_default_model_d_s_l.html#aa8c5af7341b9ebe358ce1c1ae58e1c8b',1,'mfront::DefaultModelDSL::DefaultModelDSL()']]],
   ['defaultmodeldsl_2ehxx_96',['DefaultModelDSL.hxx',['../_default_model_d_s_l_8hxx.html',1,'']]],

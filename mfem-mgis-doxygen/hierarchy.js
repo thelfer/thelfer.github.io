@@ -285,9 +285,11 @@ var hierarchy =
     [ "mgis::internal::InvalidValueTraits&lt;::mfem_mgis::LocationIdentifier &gt;", "structmgis_1_1internal_1_1_invalid_value_traits_3_1_1mfem__mgis_1_1_location_identifier_01_4.html", null ],
     [ "mfem::IterativeSolver", null, [
       [ "mfem_mgis::AbstractNonLinearSolver", "structmfem__mgis_1_1_abstract_non_linear_solver.html", [
+        [ "mfem_mgis::NewtonSolver", "structmfem__mgis_1_1_newton_solver.html", null ],
         [ "mfem_mgis::NonLinearSolverBase", "structmfem__mgis_1_1_non_linear_solver_base.html", [
-          [ "mfem_mgis::NewtonSolver", "structmfem__mgis_1_1_newton_solver.html", [
-            [ "mfem_mgis::ConstrainedNewtonSolver", "structmfem__mgis_1_1_constrained_newton_solver.html", null ]
+          [ "mfem_mgis::NewtonSolverBase", "structmfem__mgis_1_1_newton_solver_base.html", [
+            [ "mfem_mgis::ConstrainedNewtonSolver", "structmfem__mgis_1_1_constrained_newton_solver.html", null ],
+            [ "mfem_mgis::UnconstrainedNewtonSolver", "structmfem__mgis_1_1_unconstrained_newton_solver.html", null ]
           ] ]
         ] ]
       ] ]

@@ -119,9 +119,11 @@ Inheritance diagram for mfem_mgis::AbstractNonLinearSolver:</div>
  <div class="center">
   <img src="structmfem__mgis_1_1_abstract_non_linear_solver.png" usemap="#mfem_5Fmgis_3A_3AAbstractNonLinearSolver_map" alt=""/>
   <map id="mfem_5Fmgis_3A_3AAbstractNonLinearSolver_map" name="mfem_5Fmgis_3A_3AAbstractNonLinearSolver_map">
-<area href="structmfem__mgis_1_1_non_linear_solver_base.html" title="base class for nonlinear solvers" alt="mfem_mgis::NonLinearSolverBase" shape="rect" coords="0,112,226,136"/>
-<area href="structmfem__mgis_1_1_newton_solver.html" title="custom implementation of the Newton Solver" alt="mfem_mgis::NewtonSolver" shape="rect" coords="0,168,226,192"/>
-<area href="structmfem__mgis_1_1_constrained_newton_solver.html" title="implementation of the Newton solver accounting for multi-point constraints" alt="mfem_mgis::ConstrainedNewtonSolver" shape="rect" coords="0,224,226,248"/>
+<area href="structmfem__mgis_1_1_newton_solver.html" title="facade dispatching to the unconstrained or the constrained Newton solver depending on the problem" alt="mfem_mgis::NewtonSolver" shape="rect" coords="0,112,239,136"/>
+<area href="structmfem__mgis_1_1_non_linear_solver_base.html" title="base class for nonlinear solvers" alt="mfem_mgis::NonLinearSolverBase" shape="rect" coords="249,112,488,136"/>
+<area href="structmfem__mgis_1_1_newton_solver_base.html" title="base class for the Newton-type nonlinear solvers" alt="mfem_mgis::NewtonSolverBase" shape="rect" coords="249,168,488,192"/>
+<area href="structmfem__mgis_1_1_constrained_newton_solver.html" title="implementation of the Newton solver accounting for multi-point constraints" alt="mfem_mgis::ConstrainedNewtonSolver" shape="rect" coords="124,224,363,248"/>
+<area href="structmfem__mgis_1_1_unconstrained_newton_solver.html" title="custom implementation of the Newton Solver for the problems without multi-point constraints" alt="mfem_mgis::UnconstrainedNewtonSolver" shape="rect" coords="373,224,612,248"/>
   </map>
 </div></div>
 <table class="memberdecls">
@@ -157,6 +159,10 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:af59a2d99453e4e88524683d91c909648" id="r_af59a2d99453e4e88524683d91c909648"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af59a2d99453e4e88524683d91c909648">unsetContext</a> () noexcept=0</td></tr>
 <tr class="memdesc:af59a2d99453e4e88524683d91c909648"><td class="mdescLeft">&#160;</td><td class="mdescRight">unset the execution context  <br /></td></tr>
 <tr class="memitem:a5f17a619a110c5a686db06aaf1210295" id="r_a5f17a619a110c5a686db06aaf1210295"><td class="memItemLeft" align="right" valign="top">virtual std::vector&lt; <a class="el" href="structmfem__mgis_1_1_parameter.html">Parameter</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5f17a619a110c5a686db06aaf1210295">getIterationsInformation</a> () const noexcept=0</td></tr>
+<tr class="memitem:abbd208f162bff9a4a62dfed3c85791e9" id="r_abbd208f162bff9a4a62dfed3c85791e9"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abbd208f162bff9a4a62dfed3c85791e9">areMultiPointConstraintsEnforced</a> () const noexcept</td></tr>
+<tr class="memdesc:abbd208f162bff9a4a62dfed3c85791e9"><td class="mdescLeft">&#160;</td><td class="mdescRight">state whether the solver enforces the multi-point constraints  <br /></td></tr>
+<tr class="memitem:a76a19ed734cf3b64c5a8b554ea388af6" id="r_a76a19ed734cf3b64c5a8b554ea388af6"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a76a19ed734cf3b64c5a8b554ea388af6">getLagrangeMultipliers</a> (Context &amp;ctx, mfem::Vector &amp;lambda) const noexcept</td></tr>
+<tr class="memdesc:a76a19ed734cf3b64c5a8b554ea388af6"><td class="mdescLeft">&#160;</td><td class="mdescRight">return the Lagrange multipliers of the multi-point constraints  <br /></td></tr>
 <tr class="memitem:a350495f65294f2fd2258f9a33f4adaf9" id="r_a350495f65294f2fd2258f9a33f4adaf9"><td class="memItemLeft" align="right" valign="top"><a id="a350495f65294f2fd2258f9a33f4adaf9" name="a350495f65294f2fd2258f9a33f4adaf9"></a>
 virtual&#160;</td><td class="memItemRight" valign="bottom"><b>~AbstractNonLinearSolver</b> () noexcept</td></tr>
 <tr class="memdesc:a350495f65294f2fd2258f9a33f4adaf9"><td class="mdescLeft">&#160;</td><td class="mdescRight">destructor <br /></td></tr>
@@ -223,7 +229,7 @@ virtual&#160;</td><td class="memItemRight" valign="bottom"><b>~AbstractNonLinear
   </dd>
 </dl>
 
-<p>Implemented in <a class="el" href="structmfem__mgis_1_1_non_linear_solver_base.html#a20f9e8b6dffd4a53429eaa1cd8430593">mfem_mgis::NonLinearSolverBase</a>.</p>
+<p>Implemented in <a class="el" href="structmfem__mgis_1_1_newton_solver.html#ae9ff3383a2649f8a3bb4ae59702a448f">mfem_mgis::NewtonSolver</a>, and <a class="el" href="structmfem__mgis_1_1_non_linear_solver_base.html#a20f9e8b6dffd4a53429eaa1cd8430593">mfem_mgis::NonLinearSolverBase</a>.</p>
 
 </div>
 </div>
@@ -258,7 +264,38 @@ virtual&#160;</td><td class="memItemRight" valign="bottom"><b>~AbstractNonLinear
   </dd>
 </dl>
 
-<p>Implemented in <a class="el" href="structmfem__mgis_1_1_non_linear_solver_base.html#a118ba6a1e66306b832d9f8ba342ff105">mfem_mgis::NonLinearSolverBase</a>.</p>
+<p>Implemented in <a class="el" href="structmfem__mgis_1_1_newton_solver.html#afded8ec4d4876c11199b1031a53f3e4e">mfem_mgis::NewtonSolver</a>, and <a class="el" href="structmfem__mgis_1_1_non_linear_solver_base.html#a118ba6a1e66306b832d9f8ba342ff105">mfem_mgis::NonLinearSolverBase</a>.</p>
+
+</div>
+</div>
+<a id="abbd208f162bff9a4a62dfed3c85791e9" name="abbd208f162bff9a4a62dfed3c85791e9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abbd208f162bff9a4a62dfed3c85791e9">&#9670;&#160;</a></span>areMultiPointConstraintsEnforced()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool mfem_mgis::AbstractNonLinearSolver::areMultiPointConstraintsEnforced </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel virtual">virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>state whether the solver enforces the multi-point constraints </p>
+<p>Multi-point constraints are enforced only by some nonlinear solvers, such as <span class="tt"><a class="el" href="structmfem__mgis_1_1_constrained_newton_solver.html" title="implementation of the Newton solver accounting for multi-point constraints">ConstrainedNewtonSolver</a></span>. The default implementation returns false, so that a problem does not have to know the type of the solver it uses, see <span class="tt"><a class="el" href="structmfem__mgis_1_1_non_linear_evolution_problem_implementation_base.html#a03940100de4bbe3e72e9add5491c126c" title="method called before each resolution">NonLinearEvolutionProblemImplementationBase::setup</a></span> and <span class="tt"><a class="el" href="structmfem__mgis_1_1_non_linear_evolution_problem_implementation_base.html#a5af90253bbd3d686765edb215423d47f" title="get the Lagrange multipliers associated with the multi-point constraints">NonLinearEvolutionProblemImplementationBase::getConstraintMultipliers</a></span></p>
+<dl class="section return"><dt>Returns</dt><dd>true if the solver enforces the multi-point constraints </dd></dl>
+
+<p>Reimplemented in <a class="el" href="structmfem__mgis_1_1_constrained_newton_solver.html#a068268e6296c74bb42fb29a97c1df2f0">mfem_mgis::ConstrainedNewtonSolver</a>, and <a class="el" href="structmfem__mgis_1_1_newton_solver.html#aac0054c29baee4edd3cf982ff416f215">mfem_mgis::NewtonSolver</a>.</p>
 
 </div>
 </div>
@@ -286,7 +323,7 @@ virtual&#160;</td><td class="memItemRight" valign="bottom"><b>~AbstractNonLinear
 </div><div class="memdoc">
 <dl class="section return"><dt>Returns</dt><dd>the initial norm of the residual </dd></dl>
 
-<p>Implemented in <a class="el" href="structmfem__mgis_1_1_non_linear_solver_base.html#a26653f8db29ca694738f0f871ad24081">mfem_mgis::NonLinearSolverBase</a>.</p>
+<p>Implemented in <a class="el" href="structmfem__mgis_1_1_newton_solver.html#a67930590359965fe49f783d83e6cceae">mfem_mgis::NewtonSolver</a>, and <a class="el" href="structmfem__mgis_1_1_non_linear_solver_base.html#a26653f8db29ca694738f0f871ad24081">mfem_mgis::NonLinearSolverBase</a>.</p>
 
 </div>
 </div>
@@ -314,7 +351,49 @@ virtual&#160;</td><td class="memItemRight" valign="bottom"><b>~AbstractNonLinear
 </div><div class="memdoc">
 <dl class="section return"><dt>Returns</dt><dd>the information collected during the iterations </dd></dl>
 
-<p>Implemented in <a class="el" href="structmfem__mgis_1_1_non_linear_solver_base.html#a9ead23acb6f58e88e4899a9fcdcb3333">mfem_mgis::NonLinearSolverBase</a>.</p>
+<p>Implemented in <a class="el" href="structmfem__mgis_1_1_newton_solver.html#a2042f26b267d9fd693b1783232f566dc">mfem_mgis::NewtonSolver</a>, and <a class="el" href="structmfem__mgis_1_1_non_linear_solver_base.html#a9ead23acb6f58e88e4899a9fcdcb3333">mfem_mgis::NonLinearSolverBase</a>.</p>
+
+</div>
+</div>
+<a id="a76a19ed734cf3b64c5a8b554ea388af6" name="a76a19ed734cf3b64c5a8b554ea388af6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a76a19ed734cf3b64c5a8b554ea388af6">&#9670;&#160;</a></span>getLagrangeMultipliers()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool mfem_mgis::AbstractNonLinearSolver::getLagrangeMultipliers </td>
+          <td>(</td>
+          <td class="paramtype">Context &amp;</td>          <td class="paramname"><span class="paramname"><em>ctx</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">mfem::Vector &amp;</td>          <td class="paramname"><span class="paramname"><em>lambda</em></span>&#160;) const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel virtual">virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>return the Lagrange multipliers of the multi-point constraints </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">ctx</td><td>execution context </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">lambda</td><td>the Lagrange multipliers, sized as the total number of constraint rows and ordered as the constraint rows </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>true on success </dd></dl>
+<dl class="section note"><dt>Note</dt><dd>the default implementation registers an error, since the solver does not enforce the multi-point constraints; the solvers which enforce them, such as <span class="tt"><a class="el" href="structmfem__mgis_1_1_constrained_newton_solver.html" title="implementation of the Newton solver accounting for multi-point constraints">ConstrainedNewtonSolver</a></span>, override it </dd></dl>
+
+<p>Reimplemented in <a class="el" href="structmfem__mgis_1_1_constrained_newton_solver.html#a7ef92eb8062d58b7247e7523cd9937e8">mfem_mgis::ConstrainedNewtonSolver</a>, and <a class="el" href="structmfem__mgis_1_1_newton_solver.html#a422c9c3e1e0b8ca77ef3f502f19fa31d">mfem_mgis::NewtonSolver</a>.</p>
 
 </div>
 </div>
@@ -342,7 +421,7 @@ virtual&#160;</td><td class="memItemRight" valign="bottom"><b>~AbstractNonLinear
 </div><div class="memdoc">
 <dl class="section return"><dt>Returns</dt><dd>if the failure of the linear solver is discarded </dd></dl>
 
-<p>Implemented in <a class="el" href="structmfem__mgis_1_1_non_linear_solver_base.html#a412b5ee6b410eb70d9c666352e280a66">mfem_mgis::NonLinearSolverBase</a>.</p>
+<p>Implemented in <a class="el" href="structmfem__mgis_1_1_newton_solver.html#abbb22d63c1828d08f88ac29cd1409bd5">mfem_mgis::NewtonSolver</a>, and <a class="el" href="structmfem__mgis_1_1_non_linear_solver_base.html#a412b5ee6b410eb70d9c666352e280a66">mfem_mgis::NonLinearSolverBase</a>.</p>
 
 </div>
 </div>
@@ -378,7 +457,7 @@ virtual&#160;</td><td class="memItemRight" valign="bottom"><b>~AbstractNonLinear
 </dl>
 <dl class="section note"><dt>Note</dt><dd>called once the non-linear solver has computed a prediction, see <span class="tt"><a class="el" href="structmfem__mgis_1_1_non_linear_evolution_problem_implementation_base.html#a361913a51082cfb83a3987fbea7c9236" title="solve the non linear problem over the given time step">NonLinearEvolutionProblemImplementationBase::solve</a></span> </dd></dl>
 
-<p>Implemented in <a class="el" href="structmfem__mgis_1_1_non_linear_solver_base.html#a915b59de69e803a5a29f26c6ac6cbf99">mfem_mgis::NonLinearSolverBase</a>.</p>
+<p>Implemented in <a class="el" href="structmfem__mgis_1_1_newton_solver.html#ab0800386370c304128638b03677bd713">mfem_mgis::NewtonSolver</a>, and <a class="el" href="structmfem__mgis_1_1_non_linear_solver_base.html#a915b59de69e803a5a29f26c6ac6cbf99">mfem_mgis::NonLinearSolverBase</a>.</p>
 
 </div>
 </div>
@@ -426,7 +505,7 @@ virtual&#160;</td><td class="memItemRight" valign="bottom"><b>~AbstractNonLinear
 <dl class="section return"><dt>Returns</dt><dd>the conjunction of <span class="tt">base_converged</span> and the results of all the registered additional convergence criteria</dd></dl>
 <dl class="section note"><dt>Note</dt><dd>in parallel, the combination of the results is synchronized over the communicator of the finite element space of the problem, so that the same convergence state is returned on all processes, since the solver decides from it whether to iterate again. </dd></dl>
 
-<p>Implemented in <a class="el" href="structmfem__mgis_1_1_non_linear_solver_base.html#ab5a4e52f770747353591c8ad0458783b">mfem_mgis::NonLinearSolverBase</a>.</p>
+<p>Implemented in <a class="el" href="structmfem__mgis_1_1_newton_solver.html#acd23809316a389cf23790bc2af58e93f">mfem_mgis::NewtonSolver</a>, and <a class="el" href="structmfem__mgis_1_1_non_linear_solver_base.html#ab5a4e52f770747353591c8ad0458783b">mfem_mgis::NonLinearSolverBase</a>.</p>
 
 </div>
 </div>
@@ -462,7 +541,7 @@ virtual&#160;</td><td class="memItemRight" valign="bottom"><b>~AbstractNonLinear
 </dl>
 <dl class="section note"><dt>Note</dt><dd>called when the non-linear solver is setting up, see <span class="tt"><a class="el" href="structmfem__mgis_1_1_non_linear_evolution_problem_implementation_base.html#a03940100de4bbe3e72e9add5491c126c" title="method called before each resolution">NonLinearEvolutionProblemImplementationBase::setup</a></span> </dd></dl>
 
-<p>Implemented in <a class="el" href="structmfem__mgis_1_1_non_linear_solver_base.html#a68739b8a7386867009e0264ca6a14b03">mfem_mgis::NonLinearSolverBase</a>.</p>
+<p>Implemented in <a class="el" href="structmfem__mgis_1_1_newton_solver.html#ad60bc4d1e9ddbf4da8006dd8ca81576f">mfem_mgis::NewtonSolver</a>, and <a class="el" href="structmfem__mgis_1_1_non_linear_solver_base.html#a68739b8a7386867009e0264ca6a14b03">mfem_mgis::NonLinearSolverBase</a>.</p>
 
 </div>
 </div>
@@ -498,7 +577,7 @@ virtual&#160;</td><td class="memItemRight" valign="bottom"><b>~AbstractNonLinear
 </dl>
 <dl class="section note"><dt>Note</dt><dd>this execution context is used inside the <span class="tt">Mult</span> method whose prototype is imposed by <span class="tt">MFEM</span>'s API. </dd></dl>
 
-<p>Implemented in <a class="el" href="structmfem__mgis_1_1_non_linear_solver_base.html#abaa27d7508ed964edc73e8bcfe50dc17">mfem_mgis::NonLinearSolverBase</a>.</p>
+<p>Implemented in <a class="el" href="structmfem__mgis_1_1_newton_solver.html#a5174830dc183e89e9f2e49247fda6cd6">mfem_mgis::NewtonSolver</a>, and <a class="el" href="structmfem__mgis_1_1_non_linear_solver_base.html#abaa27d7508ed964edc73e8bcfe50dc17">mfem_mgis::NonLinearSolverBase</a>.</p>
 
 </div>
 </div>
@@ -539,7 +618,7 @@ virtual&#160;</td><td class="memItemRight" valign="bottom"><b>~AbstractNonLinear
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>true on success </dd></dl>
 
-<p>Implemented in <a class="el" href="structmfem__mgis_1_1_non_linear_solver_base.html#a5a968cc6271f9236f8539fbc2023c16d">mfem_mgis::NonLinearSolverBase</a>.</p>
+<p>Implemented in <a class="el" href="structmfem__mgis_1_1_newton_solver.html#a4b7523384bb492ebc391804fc9fa963c">mfem_mgis::NewtonSolver</a>, and <a class="el" href="structmfem__mgis_1_1_non_linear_solver_base.html#a5a968cc6271f9236f8539fbc2023c16d">mfem_mgis::NonLinearSolverBase</a>.</p>
 
 </div>
 </div>
@@ -574,7 +653,7 @@ virtual&#160;</td><td class="memItemRight" valign="bottom"><b>~AbstractNonLinear
   </dd>
 </dl>
 
-<p>Implemented in <a class="el" href="structmfem__mgis_1_1_non_linear_solver_base.html#aeb5a1492e25a63c9c6ff51fbf623c635">mfem_mgis::NonLinearSolverBase</a>.</p>
+<p>Implemented in <a class="el" href="structmfem__mgis_1_1_newton_solver.html#a8626526521eda386aba8cf15248ffc0a">mfem_mgis::NewtonSolver</a>, and <a class="el" href="structmfem__mgis_1_1_non_linear_solver_base.html#aeb5a1492e25a63c9c6ff51fbf623c635">mfem_mgis::NonLinearSolverBase</a>.</p>
 
 </div>
 </div>
@@ -615,7 +694,7 @@ virtual&#160;</td><td class="memItemRight" valign="bottom"><b>~AbstractNonLinear
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>true on success </dd></dl>
 
-<p>Implemented in <a class="el" href="structmfem__mgis_1_1_constrained_newton_solver.html#afe0d9d8bb48748924d2abc76b88ab31e">mfem_mgis::ConstrainedNewtonSolver</a>, and <a class="el" href="structmfem__mgis_1_1_non_linear_solver_base.html#a9b7ccc944d4fafa55683b8c307069b74">mfem_mgis::NonLinearSolverBase</a>.</p>
+<p>Implemented in <a class="el" href="structmfem__mgis_1_1_constrained_newton_solver.html#afe0d9d8bb48748924d2abc76b88ab31e">mfem_mgis::ConstrainedNewtonSolver</a>, <a class="el" href="structmfem__mgis_1_1_newton_solver.html#a2b88c6e5ec9493d6dbdb6a047a4edd7d">mfem_mgis::NewtonSolver</a>, and <a class="el" href="structmfem__mgis_1_1_non_linear_solver_base.html#a9b7ccc944d4fafa55683b8c307069b74">mfem_mgis::NonLinearSolverBase</a>.</p>
 
 </div>
 </div>
@@ -644,7 +723,7 @@ virtual&#160;</td><td class="memItemRight" valign="bottom"><b>~AbstractNonLinear
 
 <p>unset the execution context </p>
 
-<p>Implemented in <a class="el" href="structmfem__mgis_1_1_non_linear_solver_base.html#abe50da4b21a518c870cf792321685e80">mfem_mgis::NonLinearSolverBase</a>.</p>
+<p>Implemented in <a class="el" href="structmfem__mgis_1_1_newton_solver.html#ad989f6ca4676dc4b528eb2f0cc3e06f5">mfem_mgis::NewtonSolver</a>, and <a class="el" href="structmfem__mgis_1_1_non_linear_solver_base.html#abe50da4b21a518c870cf792321685e80">mfem_mgis::NonLinearSolverBase</a>.</p>
 
 </div>
 </div>
@@ -673,7 +752,7 @@ virtual&#160;</td><td class="memItemRight" valign="bottom"><b>~AbstractNonLinear
 
 <p>unset the global reference residual norm </p>
 
-<p>Implemented in <a class="el" href="structmfem__mgis_1_1_non_linear_solver_base.html#aa6a2327e12d2d6b6bc9fdae5f329f261">mfem_mgis::NonLinearSolverBase</a>.</p>
+<p>Implemented in <a class="el" href="structmfem__mgis_1_1_newton_solver.html#a11d354f7e9aa522d2a94bbad3322b665">mfem_mgis::NewtonSolver</a>, and <a class="el" href="structmfem__mgis_1_1_non_linear_solver_base.html#aa6a2327e12d2d6b6bc9fdae5f329f261">mfem_mgis::NonLinearSolverBase</a>.</p>
 
 </div>
 </div>

@@ -1,5 +1,11 @@
 var NAVTREEINDEX74 =
 {
+"structtfel_1_1math_1_1_geometric_discretization_invalid_density.html":[7,0,14,5,100],
+"structtfel_1_1math_1_1_geometric_discretization_invalid_density.html#a0d72307ba025172f754132672d30c098":[5,0,9,1,94,0],
+"structtfel_1_1math_1_1_geometric_discretization_invalid_density.html#a0d72307ba025172f754132672d30c098":[7,0,14,5,100,0],
+"structtfel_1_1math_1_1_geometric_discretization_invalid_density.html#afc046f8d02bec2bf0eb933cc749b5984":[5,0,9,1,94,1],
+"structtfel_1_1math_1_1_geometric_discretization_invalid_density.html#afc046f8d02bec2bf0eb933cc749b5984":[7,0,14,5,100,1],
+"structtfel_1_1math_1_1_geometric_discretization_invalid_length.html":[5,0,9,1,95],
 "structtfel_1_1math_1_1_geometric_discretization_invalid_length.html":[7,0,14,5,101],
 "structtfel_1_1math_1_1_geometric_discretization_invalid_length.html#a27db482b153e170b91c1ba5171a4e469":[5,0,9,1,95,1],
 "structtfel_1_1math_1_1_geometric_discretization_invalid_length.html#a27db482b153e170b91c1ba5171a4e469":[7,0,14,5,101,1],
@@ -243,11 +249,5 @@ var NAVTREEINDEX74 =
 "structtfel_1_1math_1_1_multi_indices_binary_operator_functor.html":[7,0,14,5,59],
 "structtfel_1_1math_1_1_multi_indices_random_access_interator_wrapper.html":[5,0,9,1,54],
 "structtfel_1_1math_1_1_multi_indices_random_access_interator_wrapper.html":[7,0,14,5,60],
-"structtfel_1_1math_1_1_multi_indices_random_access_interator_wrapper.html#a5114567b478561eb892084c930c5eefa":[5,0,9,1,54,0],
-"structtfel_1_1math_1_1_multi_indices_random_access_interator_wrapper.html#a5114567b478561eb892084c930c5eefa":[7,0,14,5,60,0],
-"structtfel_1_1math_1_1_multi_indices_random_access_interator_wrapper.html#a65d54d28f3691b9d2a6a046c3ce1433e":[5,0,9,1,54,3],
-"structtfel_1_1math_1_1_multi_indices_random_access_interator_wrapper.html#a65d54d28f3691b9d2a6a046c3ce1433e":[7,0,14,5,60,3],
-"structtfel_1_1math_1_1_multi_indices_random_access_interator_wrapper.html#a99344b7457e39adc5cd2871493664a85":[5,0,9,1,54,1],
-"structtfel_1_1math_1_1_multi_indices_random_access_interator_wrapper.html#a99344b7457e39adc5cd2871493664a85":[7,0,14,5,60,1],
-"structtfel_1_1math_1_1_multi_indices_random_access_interator_wrapper.html#aa03892b260626f4e5573dadc9212b768":[5,0,9,1,54,2]
+"structtfel_1_1math_1_1_multi_indices_random_access_interator_wrapper.html#a5114567b478561eb892084c930c5eefa":[5,0,9,1,54,0]
 };

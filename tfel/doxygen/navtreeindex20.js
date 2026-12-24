@@ -1,5 +1,7 @@
 var NAVTREEINDEX20 =
 {
+"structmfront_1_1_aster_symbols_generator.html#ae9cb801db56ba720157624bf68181a55":[7,0,10,29,1],
+"structmfront_1_1_aster_symbols_generator.html#af1b3edee3b1df386d84b81d4f8251542":[5,0,7,26,6],
 "structmfront_1_1_aster_symbols_generator.html#af1b3edee3b1df386d84b81d4f8251542":[7,0,10,29,6],
 "structmfront_1_1_behaviour_brick_base.html":[5,0,7,27],
 "structmfront_1_1_behaviour_brick_base.html":[7,0,10,30],
@@ -247,7 +249,5 @@ var NAVTREEINDEX20 =
 "structmfront_1_1_behaviour_d_s_l_common.html#a0f80178e8d6121c2ee49acbc1906d4f2":[7,0,10,38,73],
 "structmfront_1_1_behaviour_d_s_l_common.html#a10557945291fe9b83dc3722fa1306c56":[5,0,7,35,115],
 "structmfront_1_1_behaviour_d_s_l_common.html#a10557945291fe9b83dc3722fa1306c56":[7,0,10,38,115],
-"structmfront_1_1_behaviour_d_s_l_common.html#a1193d9bdf5feddb5d05ef5bc5b5751fd":[5,0,7,35,85],
-"structmfront_1_1_behaviour_d_s_l_common.html#a1193d9bdf5feddb5d05ef5bc5b5751fd":[7,0,10,38,85],
-"structmfront_1_1_behaviour_d_s_l_common.html#a11fe066d7f90cd44f220ccc85ca9be27":[5,0,7,35,82]
+"structmfront_1_1_behaviour_d_s_l_common.html#a1193d9bdf5feddb5d05ef5bc5b5751fd":[5,0,7,35,85]
 };

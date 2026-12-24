@@ -1,5 +1,7 @@
 var NAVTREEINDEX24 =
 {
+"structmfront_1_1_behaviour_data_1_1_volume_swelling_stress_free_expansion.html#a526f2333bfe56b6d7d5cefc4a055a118":[7,0,10,34,2,0],
+"structmfront_1_1_behaviour_description.html":[5,0,7,32],
 "structmfront_1_1_behaviour_description.html":[7,0,10,35],
 "structmfront_1_1_behaviour_description.html#a000d8e155f2422171376d15fc5594e20":[5,0,7,32,134],
 "structmfront_1_1_behaviour_description.html#a000d8e155f2422171376d15fc5594e20":[7,0,10,35,134],
@@ -247,7 +249,5 @@ var NAVTREEINDEX24 =
 "structmfront_1_1_behaviour_description.html#a823d6deb208b9ce8481637a18ee45ef8":[7,0,10,35,210],
 "structmfront_1_1_behaviour_description.html#a825d45a5ea596678852645c7576b5949":[5,0,7,32,178],
 "structmfront_1_1_behaviour_description.html#a825d45a5ea596678852645c7576b5949":[7,0,10,35,178],
-"structmfront_1_1_behaviour_description.html#a828cfb2f8dcc4c6f40c12772f032ea4b":[5,0,7,32,149],
-"structmfront_1_1_behaviour_description.html#a828cfb2f8dcc4c6f40c12772f032ea4b":[7,0,10,35,149],
-"structmfront_1_1_behaviour_description.html#a82f6f3bb1bddda00eba683c090e7feeb":[5,0,7,32,19]
+"structmfront_1_1_behaviour_description.html#a828cfb2f8dcc4c6f40c12772f032ea4b":[5,0,7,32,149]
 };

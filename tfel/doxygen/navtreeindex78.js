@@ -1,5 +1,11 @@
 var NAVTREEINDEX78 =
 {
+"structtfel_1_1math_1_1_result_type.html#ad52644350a45ae83e73d1595a044b748":[7,0,14,5,289,1],
+"structtfel_1_1math_1_1_result_type.html#ad52644350a45ae83e73d1595a044b748":[7,0,14,5,290,1],
+"structtfel_1_1math_1_1_result_type.html#ad52644350a45ae83e73d1595a044b748":[7,0,14,5,291,1],
+"structtfel_1_1math_1_1_result_type.html#ad52644350a45ae83e73d1595a044b748":[7,0,14,5,292,1],
+"structtfel_1_1math_1_1_result_type.html#ad52644350a45ae83e73d1595a044b748":[7,0,14,5,293,1],
+"structtfel_1_1math_1_1_result_type.html#ad52644350a45ae83e73d1595a044b748":[7,0,14,5,318,1],
 "structtfel_1_1math_1_1_result_type.html#ad52644350a45ae83e73d1595a044b748":[7,0,14,5,319,1],
 "structtfel_1_1math_1_1_result_type.html#ad52644350a45ae83e73d1595a044b748":[7,0,14,5,320,1],
 "structtfel_1_1math_1_1_result_type.html#ad52644350a45ae83e73d1595a044b748":[7,0,14,5,321,1],
@@ -243,11 +249,5 @@ var NAVTREEINDEX78 =
 "structtfel_1_1math_1_1_stack_allocated_tiny_broyden_solver_workspace.html#af1abfb138be9c9f80eec2dcfefd85b9d":[7,0,14,5,608,1],
 "structtfel_1_1math_1_1_stack_allocated_tiny_levenberg_marquardt_solver_workspace.html":[5,0,9,1,604],
 "structtfel_1_1math_1_1_stack_allocated_tiny_levenberg_marquardt_solver_workspace.html":[7,0,14,5,610],
-"structtfel_1_1math_1_1_stack_allocated_tiny_levenberg_marquardt_solver_workspace.html#a740b8219d0c446ec5c9dcdfa7e2f7598":[5,0,9,1,604,0],
-"structtfel_1_1math_1_1_stack_allocated_tiny_levenberg_marquardt_solver_workspace.html#a740b8219d0c446ec5c9dcdfa7e2f7598":[7,0,14,5,610,0],
-"structtfel_1_1math_1_1_stack_allocated_tiny_levenberg_marquardt_solver_workspace.html#a87295389aa417eef09137b27889da8de":[5,0,9,1,604,2],
-"structtfel_1_1math_1_1_stack_allocated_tiny_levenberg_marquardt_solver_workspace.html#a87295389aa417eef09137b27889da8de":[7,0,14,5,610,2],
-"structtfel_1_1math_1_1_stack_allocated_tiny_levenberg_marquardt_solver_workspace.html#ad8584245b1274339a57257cbd6dc259c":[5,0,9,1,604,1],
-"structtfel_1_1math_1_1_stack_allocated_tiny_levenberg_marquardt_solver_workspace.html#ad8584245b1274339a57257cbd6dc259c":[7,0,14,5,610,1],
-"structtfel_1_1math_1_1_stack_allocated_tiny_newton_raphson_solver_workspace.html":[5,0,9,1,612]
+"structtfel_1_1math_1_1_stack_allocated_tiny_levenberg_marquardt_solver_workspace.html#a740b8219d0c446ec5c9dcdfa7e2f7598":[5,0,9,1,604,0]
 };

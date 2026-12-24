@@ -1,5 +1,11 @@
 var NAVTREEINDEX64 =
 {
+"structtfel_1_1material_1_1homogenization_1_1elasticity_1_1_anisotropic_localisation_tensor_3_013u_00_01_stress_type_01_4.html":[7,0,14,4,0,0,2],
+"structtfel_1_1material_1_1homogenization_1_1elasticity_1_1_disk.html":[5,0,9,0,0,0,18],
+"structtfel_1_1material_1_1homogenization_1_1elasticity_1_1_disk.html":[7,0,14,4,0,0,17],
+"structtfel_1_1material_1_1homogenization_1_1elasticity_1_1_distribution.html":[5,0,9,0,0,0,4],
+"structtfel_1_1material_1_1homogenization_1_1elasticity_1_1_distribution.html":[7,0,14,4,0,0,3],
+"structtfel_1_1material_1_1homogenization_1_1elasticity_1_1_ellipse.html":[5,0,9,0,0,0,17],
 "structtfel_1_1material_1_1homogenization_1_1elasticity_1_1_ellipse.html":[7,0,14,4,0,0,16],
 "structtfel_1_1material_1_1homogenization_1_1elasticity_1_1_ellipsoid.html":[5,0,9,0,0,0,14],
 "structtfel_1_1material_1_1homogenization_1_1elasticity_1_1_ellipsoid.html":[7,0,14,4,0,0,13],
@@ -243,11 +249,5 @@ var NAVTREEINDEX64 =
 "structtfel_1_1math_1_1_aitken_acceleration_algorithm.html#ac6477d1f84f3c9449a9623b0e04842c5":[7,0,14,5,8,0],
 "structtfel_1_1math_1_1_anderson_base.html":[5,0,9,1,3],
 "structtfel_1_1math_1_1_anderson_base.html":[7,0,14,5,9],
-"structtfel_1_1math_1_1_anderson_base.html#a135504fb5bdbc8fbe7667cfcc426783c":[5,0,9,1,3,0],
-"structtfel_1_1math_1_1_anderson_base.html#a135504fb5bdbc8fbe7667cfcc426783c":[7,0,14,5,9,0],
-"structtfel_1_1math_1_1_anderson_base.html#a35e644a18075db2c482b1793c8d85c4e":[5,0,9,1,3,4],
-"structtfel_1_1math_1_1_anderson_base.html#a35e644a18075db2c482b1793c8d85c4e":[7,0,14,5,9,4],
-"structtfel_1_1math_1_1_anderson_base.html#a377a6c69e36d053eefa08101528b71e4":[5,0,9,1,3,8],
-"structtfel_1_1math_1_1_anderson_base.html#a377a6c69e36d053eefa08101528b71e4":[7,0,14,5,9,8],
-"structtfel_1_1math_1_1_anderson_base.html#a4e5e76b3cf8e4e2ff267b1f4b5335b99":[5,0,9,1,3,3]
+"structtfel_1_1math_1_1_anderson_base.html#a135504fb5bdbc8fbe7667cfcc426783c":[5,0,9,1,3,0]
 };

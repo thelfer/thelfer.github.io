@@ -1,5 +1,11 @@
 var NAVTREEINDEX79 =
 {
+"structtfel_1_1math_1_1_stack_allocated_tiny_levenberg_marquardt_solver_workspace.html#a740b8219d0c446ec5c9dcdfa7e2f7598":[7,0,14,5,610,0],
+"structtfel_1_1math_1_1_stack_allocated_tiny_levenberg_marquardt_solver_workspace.html#a87295389aa417eef09137b27889da8de":[5,0,9,1,604,2],
+"structtfel_1_1math_1_1_stack_allocated_tiny_levenberg_marquardt_solver_workspace.html#a87295389aa417eef09137b27889da8de":[7,0,14,5,610,2],
+"structtfel_1_1math_1_1_stack_allocated_tiny_levenberg_marquardt_solver_workspace.html#ad8584245b1274339a57257cbd6dc259c":[5,0,9,1,604,1],
+"structtfel_1_1math_1_1_stack_allocated_tiny_levenberg_marquardt_solver_workspace.html#ad8584245b1274339a57257cbd6dc259c":[7,0,14,5,610,1],
+"structtfel_1_1math_1_1_stack_allocated_tiny_newton_raphson_solver_workspace.html":[5,0,9,1,612],
 "structtfel_1_1math_1_1_stack_allocated_tiny_newton_raphson_solver_workspace.html":[7,0,14,5,618],
 "structtfel_1_1math_1_1_stack_allocated_tiny_newton_raphson_solver_workspace.html#a41d8570c58e73864b457538b0318be5a":[5,0,9,1,612,1],
 "structtfel_1_1math_1_1_stack_allocated_tiny_newton_raphson_solver_workspace.html#a41d8570c58e73864b457538b0318be5a":[7,0,14,5,618,1],
@@ -243,11 +249,5 @@ var NAVTREEINDEX79 =
 "structtfel_1_1math_1_1_tensor_transpose_expr_base.html":[7,0,14,5,602],
 "structtfel_1_1math_1_1_tensor_view_from_stensor.html":[5,0,9,1,599],
 "structtfel_1_1math_1_1_tensor_view_from_stensor.html":[7,0,14,5,605],
-"structtfel_1_1math_1_1_tensor_view_from_stensor_expr.html":[5,0,9,1,597],
-"structtfel_1_1math_1_1_tensor_view_from_stensor_expr.html":[7,0,14,5,603],
-"structtfel_1_1math_1_1_tiny_broyden2_solver.html":[5,0,9,1,601],
-"structtfel_1_1math_1_1_tiny_broyden2_solver.html":[7,0,14,5,607],
-"structtfel_1_1math_1_1_tiny_broyden2_solver.html#a322a8d8024809c309d7e11a5d7d154bb":[5,0,9,1,601,6],
-"structtfel_1_1math_1_1_tiny_broyden2_solver.html#a322a8d8024809c309d7e11a5d7d154bb":[7,0,14,5,607,6],
-"structtfel_1_1math_1_1_tiny_broyden2_solver.html#a4e560dd7faf2bda175f13cbd4a5b49e0":[5,0,9,1,601,7]
+"structtfel_1_1math_1_1_tensor_view_from_stensor_expr.html":[5,0,9,1,597]
 };

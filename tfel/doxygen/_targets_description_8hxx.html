@@ -100,11 +100,14 @@ $(function(){initNavTree('_targets_description_8hxx.html','',''); });
 </div><!--header-->
 <div class="contents">
 <div class="textblock"><code>#include &lt;map&gt;</code><br />
+<code>#include &lt;set&gt;</code><br />
 <code>#include &lt;string&gt;</code><br />
 <code>#include &lt;vector&gt;</code><br />
 <code>#include &lt;iosfwd&gt;</code><br />
+<code>#include &lt;optional&gt;</code><br />
 <code>#include &quot;<a class="el" href="_m_front_config_8hxx.html">MFront/MFrontConfig.hxx</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="_d_s_l_utilities_8hxx.html">MFront/DSLUtilities.hxx</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="_compatibility_mode_8hxx.html">MFront/CompatibilityMode.hxx</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="_library_description_8hxx.html">MFront/LibraryDescription.hxx</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="_executable_description_8hxx.html">MFront/ExecutableDescription.hxx</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="_specific_target_description_8hxx.html">MFront/SpecificTargetDescription.hxx</a>&quot;</code><br />
@@ -124,6 +127,9 @@ Functions</h2></td></tr>
 <tr class="memitem:a8ba13d8532f943f5c56744d78f71e9d3" id="r_a8ba13d8532f943f5c56744d78f71e9d3"><td class="memItemLeft" align="right" valign="top">MFRONT_VISIBILITY_EXPORT bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacemfront.html#a8ba13d8532f943f5c56744d78f71e9d3">mfront::describes</a> (const <a class="el" href="structmfront_1_1_targets_description.html">TargetsDescription</a> &amp;, const std::string &amp;)</td></tr>
 <tr class="memitem:a52e8e0e717df9694a1eb87461e5d20c9" id="r_a52e8e0e717df9694a1eb87461e5d20c9"><td class="memItemLeft" align="right" valign="top">MFRONT_VISIBILITY_EXPORT <a class="el" href="include_2_cyrano_2_behaviour_8hxx.html#a1f775cf4fa3cbc5f015abdd0796e276c">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacemfront.html#a52e8e0e717df9694a1eb87461e5d20c9">mfront::mergeTargetsDescription</a> (<a class="el" href="structmfront_1_1_targets_description.html">TargetsDescription</a> &amp;, const <a class="el" href="structmfront_1_1_targets_description.html">TargetsDescription</a> &amp;, const bool)</td></tr>
 <tr class="memdesc:a52e8e0e717df9694a1eb87461e5d20c9"><td class="mdescLeft">&#160;</td><td class="mdescRight">merge two targets description  <br /></td></tr>
+<tr class="memitem:abbba4f05fdd91536b547b2f9732ff1b2" id="r_abbba4f05fdd91536b547b2f9732ff1b2"><td class="memItemLeft" align="right" valign="top">MFRONT_VISIBILITY_EXPORT <a class="el" href="include_2_cyrano_2_behaviour_8hxx.html#a1f775cf4fa3cbc5f015abdd0796e276c">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacemfront.html#abbba4f05fdd91536b547b2f9732ff1b2">mfront::mergeCompatibilityModes</a> (<a class="el" href="structmfront_1_1_targets_description.html">TargetsDescription</a> &amp;, const <a class="el" href="structmfront_1_1_targets_description.html">TargetsDescription</a> &amp;, const std::set&lt; std::string &gt; &amp;={})</td></tr>
+<tr class="memdesc:abbba4f05fdd91536b547b2f9732ff1b2"><td class="mdescLeft">&#160;</td><td class="mdescRight">replace the compatibility modes of the sources of the libraries of the source description in the destination  <br /></td></tr>
+<tr class="memitem:a9fec24513412876473a3fa75f2dcb717" id="r_a9fec24513412876473a3fa75f2dcb717"><td class="memItemLeft" align="right" valign="top">MFRONT_VISIBILITY_EXPORT std::map&lt; std::optional&lt; <a class="el" href="structmfront_1_1_compatibility_mode_1_1_version.html">CompatibilityMode::Version</a> &gt;, std::vector&lt; std::string &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacemfront.html#a9fec24513412876473a3fa75f2dcb717">mfront::sortSourcesByCompatibilityMode</a> (const <a class="el" href="structmfront_1_1_targets_description.html">TargetsDescription</a> &amp;, const std::vector&lt; std::string &gt; &amp;)</td></tr>
 <tr class="memitem:ac978189af6e0f182c8cc7653d8a3e0f9" id="r_ac978189af6e0f182c8cc7653d8a3e0f9"><td class="memItemLeft" align="right" valign="top">MFRONT_VISIBILITY_EXPORT std::ostream &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacemfront.html#ac978189af6e0f182c8cc7653d8a3e0f9">mfront::operator&lt;&lt;</a> (std::ostream &amp;, const <a class="el" href="structmfront_1_1_targets_description.html">TargetsDescription</a> &amp;)</td></tr>
 <tr class="memdesc:ac978189af6e0f182c8cc7653d8a3e0f9"><td class="mdescLeft">&#160;</td><td class="mdescRight">write a target description to a stream  <br /></td></tr>
 <tr class="memitem:a2959bc26d843d96ef1376be34b9016f2" id="r_a2959bc26d843d96ef1376be34b9016f2"><td class="memItemLeft" align="right" valign="top">template&lt;&gt; </td></tr>

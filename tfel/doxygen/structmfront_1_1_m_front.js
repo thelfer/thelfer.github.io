@@ -20,6 +20,7 @@ var structmfront_1_1_m_front =
     [ "treatSilentBuild", "structmfront_1_1_m_front.html#a6ce8f4207b225591b4f2b2192f608904", null ],
     [ "treatUnknownArgument", "structmfront_1_1_m_front.html#ab472f68652928c6aa0beb93c1e521046", null ],
     [ "defines", "structmfront_1_1_m_front.html#a979a08cc7b061ed5453f532cb13445e0", null ],
+    [ "generated_sources", "structmfront_1_1_m_front.html#a89d9d13f354ac3e9b8f9678a8fa1868f", null ],
     [ "opts", "structmfront_1_1_m_front.html#ade7939de929570093470d2ff1163fe12", null ],
     [ "specifiedTargets", "structmfront_1_1_m_front.html#a58923ac3e877280a1f073a4c14992f31", null ],
     [ "targets", "structmfront_1_1_m_front.html#a9fbfcbd0fdbbe8759ed6f4ff93d4fa45", null ]

@@ -1,5 +1,11 @@
 var NAVTREEINDEX81 =
 {
+"structtfel_1_1math_1_1_view.html#a7100f400fb10210844bbcf4111fd1e09":[7,0,14,5,81,3],
+"structtfel_1_1math_1_1_view.html#a8643d2764bcd8fa54d7e3c2c151cb12f":[5,0,9,1,75,11],
+"structtfel_1_1math_1_1_view.html#a8643d2764bcd8fa54d7e3c2c151cb12f":[7,0,14,5,81,11],
+"structtfel_1_1math_1_1_view.html#a891db766b3ccfe35681425da6474eb88":[5,0,9,1,75,5],
+"structtfel_1_1math_1_1_view.html#a891db766b3ccfe35681425da6474eb88":[7,0,14,5,81,5],
+"structtfel_1_1math_1_1_view.html#a8ca7190d03c02e24f32ddd7366d05700":[5,0,9,1,75,7],
 "structtfel_1_1math_1_1_view.html#a8ca7190d03c02e24f32ddd7366d05700":[7,0,14,5,81,7],
 "structtfel_1_1math_1_1_view.html#aad8ee2810f23a83209f67fd1a77483f7":[5,0,9,1,75,1],
 "structtfel_1_1math_1_1_view.html#aad8ee2810f23a83209f67fd1a77483f7":[7,0,14,5,81,1],
@@ -243,11 +249,5 @@ var NAVTREEINDEX81 =
 "structtfel_1_1math_1_1internals_1_1_check_unit_compatibility_implementation.html":[5,0,9,1,0,114],
 "structtfel_1_1math_1_1internals_1_1_check_unit_compatibility_implementation.html":[7,0,14,5,1,114],
 "structtfel_1_1math_1_1internals_1_1_check_unit_compatibility_implementation_3_01_unit_00_01_math_object_type_01_4.html":[5,0,9,1,0,116],
-"structtfel_1_1math_1_1internals_1_1_check_unit_compatibility_implementation_3_01_unit_00_01_math_object_type_01_4.html":[7,0,14,5,1,116],
-"structtfel_1_1math_1_1internals_1_1_check_unit_compatibility_implementation_3_01_unit_00_01_numeric_type_01_4.html":[5,0,9,1,0,115],
-"structtfel_1_1math_1_1internals_1_1_check_unit_compatibility_implementation_3_01_unit_00_01_numeric_type_01_4.html":[7,0,14,5,1,115],
-"structtfel_1_1math_1_1internals_1_1_cubic_spline_collocation_point_comparator.html":[5,0,9,1,0,29],
-"structtfel_1_1math_1_1internals_1_1_cubic_spline_collocation_point_comparator.html":[7,0,14,5,1,29],
-"structtfel_1_1math_1_1internals_1_1_cubic_spline_collocation_point_comparator.html#aaa0c12be90f203eab89aad81c8a3e9f9":[5,0,9,1,0,29,0],
-"structtfel_1_1math_1_1internals_1_1_cubic_spline_collocation_point_comparator.html#aaa0c12be90f203eab89aad81c8a3e9f9":[7,0,14,5,1,29,0]
+"structtfel_1_1math_1_1internals_1_1_check_unit_compatibility_implementation_3_01_unit_00_01_math_object_type_01_4.html":[7,0,14,5,1,116]
 };

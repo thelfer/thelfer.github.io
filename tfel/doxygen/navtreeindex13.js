@@ -1,5 +1,7 @@
 var NAVTREEINDEX13 =
 {
+"namespacetfel_1_1math.html#afe180717d80c6d7e9af64539b3cf591f":[5,0,9,1,902],
+"namespacetfel_1_1math_1_1ieee754.html":[5,0,9,1,1],
 "namespacetfel_1_1math_1_1ieee754.html#a0226d7f8106bc6889f0500ab747fb766":[5,0,9,1,1,4],
 "namespacetfel_1_1math_1_1ieee754.html#a32e8329a1f3c8276f6dfad5507e8032e":[5,0,9,1,1,3],
 "namespacetfel_1_1math_1_1ieee754.html#a3450c8ef9f16ee7b747eec1e045ec45c":[5,0,9,1,1,9],
@@ -247,7 +249,5 @@ var NAVTREEINDEX13 =
 "structabaqus_1_1_stress_free_expansion_handler_type.html#a2fa584e88b89e5bdf6ea1837cb136643":[7,0,0,0,0],
 "structabaqus_1_1_u_m_a_t_export_thermodynamic_forces.html":[5,0,0,33],
 "structabaqus_1_1_u_m_a_t_export_thermodynamic_forces.html":[7,0,0,33],
-"structabaqus_1_1_u_m_a_t_export_thermodynamic_forces_3_01tfel_1_1material_1_1_modelling_hypothes3c36c20864e957073fdc7dc3fa283c51.html":[5,0,0,34],
-"structabaqus_1_1_u_m_a_t_export_thermodynamic_forces_3_01tfel_1_1material_1_1_modelling_hypothes3c36c20864e957073fdc7dc3fa283c51.html":[7,0,0,34],
-"structabaqus_1_1_u_m_a_t_import_gradients.html":[5,0,0,29]
+"structabaqus_1_1_u_m_a_t_export_thermodynamic_forces_3_01tfel_1_1material_1_1_modelling_hypothes3c36c20864e957073fdc7dc3fa283c51.html":[5,0,0,34]
 };

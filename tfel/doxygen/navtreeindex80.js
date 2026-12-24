@@ -1,5 +1,11 @@
 var NAVTREEINDEX80 =
 {
+"structtfel_1_1math_1_1_tensor_view_from_stensor_expr.html":[7,0,14,5,603],
+"structtfel_1_1math_1_1_tiny_broyden2_solver.html":[5,0,9,1,601],
+"structtfel_1_1math_1_1_tiny_broyden2_solver.html":[7,0,14,5,607],
+"structtfel_1_1math_1_1_tiny_broyden2_solver.html#a322a8d8024809c309d7e11a5d7d154bb":[5,0,9,1,601,6],
+"structtfel_1_1math_1_1_tiny_broyden2_solver.html#a322a8d8024809c309d7e11a5d7d154bb":[7,0,14,5,607,6],
+"structtfel_1_1math_1_1_tiny_broyden2_solver.html#a4e560dd7faf2bda175f13cbd4a5b49e0":[5,0,9,1,601,7],
 "structtfel_1_1math_1_1_tiny_broyden2_solver.html#a4e560dd7faf2bda175f13cbd4a5b49e0":[7,0,14,5,607,7],
 "structtfel_1_1math_1_1_tiny_broyden2_solver.html#a678700af37d79e13ed80ab8a39c64faa":[5,0,9,1,601,3],
 "structtfel_1_1math_1_1_tiny_broyden2_solver.html#a678700af37d79e13ed80ab8a39c64faa":[7,0,14,5,607,3],
@@ -243,11 +249,5 @@ var NAVTREEINDEX80 =
 "structtfel_1_1math_1_1_view.html#a32cf30b2d11cabc307299b6e72420c22":[7,0,14,5,81,9],
 "structtfel_1_1math_1_1_view.html#a365ef8fc9dff051dd7bdad17b572e973":[5,0,9,1,75,8],
 "structtfel_1_1math_1_1_view.html#a365ef8fc9dff051dd7bdad17b572e973":[7,0,14,5,81,8],
-"structtfel_1_1math_1_1_view.html#a7100f400fb10210844bbcf4111fd1e09":[5,0,9,1,75,3],
-"structtfel_1_1math_1_1_view.html#a7100f400fb10210844bbcf4111fd1e09":[7,0,14,5,81,3],
-"structtfel_1_1math_1_1_view.html#a8643d2764bcd8fa54d7e3c2c151cb12f":[5,0,9,1,75,11],
-"structtfel_1_1math_1_1_view.html#a8643d2764bcd8fa54d7e3c2c151cb12f":[7,0,14,5,81,11],
-"structtfel_1_1math_1_1_view.html#a891db766b3ccfe35681425da6474eb88":[5,0,9,1,75,5],
-"structtfel_1_1math_1_1_view.html#a891db766b3ccfe35681425da6474eb88":[7,0,14,5,81,5],
-"structtfel_1_1math_1_1_view.html#a8ca7190d03c02e24f32ddd7366d05700":[5,0,9,1,75,7]
+"structtfel_1_1math_1_1_view.html#a7100f400fb10210844bbcf4111fd1e09":[5,0,9,1,75,3]
 };

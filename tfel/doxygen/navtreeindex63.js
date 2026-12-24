@@ -1,5 +1,7 @@
 var NAVTREEINDEX63 =
 {
+"structtfel_1_1material_1_1_modelling_hypothesis_to_space_dimension_3_01_modelling_hypothesis_1_1a82380955733212de6c87eeb5c69c3fb.html":[7,0,14,4,66],
+"structtfel_1_1material_1_1_modelling_hypothesis_to_space_dimension_3_01_modelling_hypothesis_1_1f0b6d96c0643de74a73d3bdd3ac935f1.html":[5,0,9,0,71],
 "structtfel_1_1material_1_1_modelling_hypothesis_to_space_dimension_3_01_modelling_hypothesis_1_1f0b6d96c0643de74a73d3bdd3ac935f1.html":[7,0,14,4,70],
 "structtfel_1_1material_1_1_modelling_hypothesis_to_stensor_size.html":[5,0,9,0,72],
 "structtfel_1_1material_1_1_modelling_hypothesis_to_stensor_size.html":[7,0,14,4,71],
@@ -247,7 +249,5 @@ var NAVTREEINDEX63 =
 "structtfel_1_1material_1_1homogenization_1_1elasticity_1_1_disk.html":[7,0,14,4,0,0,17],
 "structtfel_1_1material_1_1homogenization_1_1elasticity_1_1_distribution.html":[5,0,9,0,0,0,4],
 "structtfel_1_1material_1_1homogenization_1_1elasticity_1_1_distribution.html":[7,0,14,4,0,0,3],
-"structtfel_1_1material_1_1homogenization_1_1elasticity_1_1_ellipse.html":[5,0,9,0,0,0,17],
-"structtfel_1_1material_1_1homogenization_1_1elasticity_1_1_ellipse.html":[7,0,14,4,0,0,16],
-"structtfel_1_1material_1_1homogenization_1_1elasticity_1_1_ellipsoid.html":[5,0,9,0,0,0,14]
+"structtfel_1_1material_1_1homogenization_1_1elasticity_1_1_ellipse.html":[5,0,9,0,0,0,17]
 };

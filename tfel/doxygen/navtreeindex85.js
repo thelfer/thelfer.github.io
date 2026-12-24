@@ -1,5 +1,7 @@
 var NAVTREEINDEX85 =
 {
+"structtfel_1_1math_1_1unit_1_1_unit_rebind_3_01exponents_3_01_inv_length_01_4_01_4.html":[7,0,14,5,2,37],
+"structtfel_1_1math_1_1unit_1_1_unit_rebind_3_01exponents_3_01_inv_temperature_01_4_01_4.html":[7,0,14,5,2,38],
 "structtfel_1_1math_1_1unit_1_1_unit_rebind_3_01exponents_3_01_length_01_4_01_4.html":[7,0,14,5,2,30],
 "structtfel_1_1math_1_1unit_1_1_unit_rebind_3_01exponents_3_01_mass_01_4_01_4.html":[7,0,14,5,2,31],
 "structtfel_1_1math_1_1unit_1_1_unit_rebind_3_01exponents_3_01_mole_01_4_01_4.html":[7,0,14,5,2,36],
@@ -247,7 +249,5 @@ var NAVTREEINDEX85 =
 "structtfel_1_1system_1_1_external_behaviour_description.html#adff7b5f8e54fc4b624265a00ac8292f5":[7,0,14,11,21,28],
 "structtfel_1_1system_1_1_external_behaviour_description.html#ae5a2337e6e77dccbf77c34909366b0aa":[7,0,14,11,21,1],
 "structtfel_1_1system_1_1_external_behaviour_description.html#af2e74bbbeb0c8865ce752d2a83835406":[7,0,14,11,21,40],
-"structtfel_1_1system_1_1_external_behaviour_description.html#af8abc673c117b4d11033aaf34f8a76a2":[7,0,14,11,21,32],
-"structtfel_1_1system_1_1_external_library_manager.html":[7,0,14,11,22],
-"structtfel_1_1system_1_1_external_library_manager.html#a03eaa2516442173fa1c871d648b3b7f7":[7,0,14,11,22,56]
+"structtfel_1_1system_1_1_external_behaviour_description.html#af8abc673c117b4d11033aaf34f8a76a2":[7,0,14,11,21,32]
 };

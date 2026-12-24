@@ -1,5 +1,7 @@
 var NAVTREEINDEX43 =
 {
+"structmfront_1_1_variable_description_container.html#ab561361f2d3b539ba6399e168e23f761":[7,0,10,201,9],
+"structmfront_1_1_variable_description_container.html#ab8eb30fd8dc63068c22de2a6e434bf53":[5,0,7,198,3],
 "structmfront_1_1_variable_description_container.html#ab8eb30fd8dc63068c22de2a6e434bf53":[7,0,10,201,3],
 "structmfront_1_1_variable_description_container.html#ac1edb5cf9d57e63a977cacf1d084d720":[5,0,7,198,1],
 "structmfront_1_1_variable_description_container.html#ac1edb5cf9d57e63a977cacf1d084d720":[7,0,10,201,1],
@@ -247,7 +249,5 @@ var NAVTREEINDEX43 =
 "structmfront_1_1bbrick_1_1_generalised_rousselier_tanguy_besson_stress_criterion.html#ae66ebb03a093d4f6ef84e688835a0069":[7,0,10,0,15,4],
 "structmfront_1_1bbrick_1_1_generalised_rousselier_tanguy_besson_stress_criterion.html#afaf828bd5b3e008c53c174c8a0b46e86":[7,0,10,0,15,1],
 "structmfront_1_1bbrick_1_1_gurson_tvergaard_needleman1982_stress_criterion.html":[7,0,10,0,16],
-"structmfront_1_1bbrick_1_1_gurson_tvergaard_needleman1982_stress_criterion.html#a4d390f367aa283b9fc5920f892fd220c":[7,0,10,0,16,8],
-"structmfront_1_1bbrick_1_1_gurson_tvergaard_needleman1982_stress_criterion.html#a6b53796935d0b129d8d63717e004a68d":[7,0,10,0,16,2],
-"structmfront_1_1bbrick_1_1_gurson_tvergaard_needleman1982_stress_criterion.html#a85ca6899d5df2479a8d918f2cdf906c1":[7,0,10,0,16,3]
+"structmfront_1_1bbrick_1_1_gurson_tvergaard_needleman1982_stress_criterion.html#a4d390f367aa283b9fc5920f892fd220c":[7,0,10,0,16,8]
 };

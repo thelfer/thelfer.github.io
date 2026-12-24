@@ -1,5 +1,7 @@
 var NAVTREEINDEX79 =
 {
+"structtfel_1_1math_1_1_stack_allocated_tiny_newton_raphson_solver_workspace.html":[7,0,14,5,618],
+"structtfel_1_1math_1_1_stack_allocated_tiny_newton_raphson_solver_workspace.html#a41d8570c58e73864b457538b0318be5a":[5,0,9,1,612,1],
 "structtfel_1_1math_1_1_stack_allocated_tiny_newton_raphson_solver_workspace.html#a41d8570c58e73864b457538b0318be5a":[7,0,14,5,618,1],
 "structtfel_1_1math_1_1_stack_allocated_tiny_newton_raphson_solver_workspace.html#a60121fb01cda0f458d00ef87814b90f0":[5,0,9,1,612,2],
 "structtfel_1_1math_1_1_stack_allocated_tiny_newton_raphson_solver_workspace.html#a60121fb01cda0f458d00ef87814b90f0":[7,0,14,5,618,2],
@@ -247,7 +249,5 @@ var NAVTREEINDEX79 =
 "structtfel_1_1math_1_1_tiny_broyden2_solver.html":[7,0,14,5,607],
 "structtfel_1_1math_1_1_tiny_broyden2_solver.html#a322a8d8024809c309d7e11a5d7d154bb":[5,0,9,1,601,6],
 "structtfel_1_1math_1_1_tiny_broyden2_solver.html#a322a8d8024809c309d7e11a5d7d154bb":[7,0,14,5,607,6],
-"structtfel_1_1math_1_1_tiny_broyden2_solver.html#a4e560dd7faf2bda175f13cbd4a5b49e0":[5,0,9,1,601,7],
-"structtfel_1_1math_1_1_tiny_broyden2_solver.html#a4e560dd7faf2bda175f13cbd4a5b49e0":[7,0,14,5,607,7],
-"structtfel_1_1math_1_1_tiny_broyden2_solver.html#a678700af37d79e13ed80ab8a39c64faa":[5,0,9,1,601,3]
+"structtfel_1_1math_1_1_tiny_broyden2_solver.html#a4e560dd7faf2bda175f13cbd4a5b49e0":[5,0,9,1,601,7]
 };

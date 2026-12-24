@@ -1,5 +1,7 @@
 var NAVTREEINDEX80 =
 {
+"structtfel_1_1math_1_1_tiny_broyden2_solver.html#a4e560dd7faf2bda175f13cbd4a5b49e0":[7,0,14,5,607,7],
+"structtfel_1_1math_1_1_tiny_broyden2_solver.html#a678700af37d79e13ed80ab8a39c64faa":[5,0,9,1,601,3],
 "structtfel_1_1math_1_1_tiny_broyden2_solver.html#a678700af37d79e13ed80ab8a39c64faa":[7,0,14,5,607,3],
 "structtfel_1_1math_1_1_tiny_broyden2_solver.html#a6e0859a732dce4d455a683361571f3fd":[5,0,9,1,601,2],
 "structtfel_1_1math_1_1_tiny_broyden2_solver.html#a6e0859a732dce4d455a683361571f3fd":[7,0,14,5,607,2],
@@ -247,7 +249,5 @@ var NAVTREEINDEX80 =
 "structtfel_1_1math_1_1_view.html#a8643d2764bcd8fa54d7e3c2c151cb12f":[7,0,14,5,81,11],
 "structtfel_1_1math_1_1_view.html#a891db766b3ccfe35681425da6474eb88":[5,0,9,1,75,5],
 "structtfel_1_1math_1_1_view.html#a891db766b3ccfe35681425da6474eb88":[7,0,14,5,81,5],
-"structtfel_1_1math_1_1_view.html#a8ca7190d03c02e24f32ddd7366d05700":[5,0,9,1,75,7],
-"structtfel_1_1math_1_1_view.html#a8ca7190d03c02e24f32ddd7366d05700":[7,0,14,5,81,7],
-"structtfel_1_1math_1_1_view.html#aad8ee2810f23a83209f67fd1a77483f7":[5,0,9,1,75,1]
+"structtfel_1_1math_1_1_view.html#a8ca7190d03c02e24f32ddd7366d05700":[5,0,9,1,75,7]
 };

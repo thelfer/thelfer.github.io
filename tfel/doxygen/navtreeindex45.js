@@ -1,5 +1,7 @@
 var NAVTREEINDEX45 =
 {
+"structmfront_1_1bbrick_1_1_mohr_coulomb_stress_criterion.html#ae75d3c5e988de8cb98dd5fdfc4ac8c52":[7,0,10,0,35,3],
+"structmfront_1_1bbrick_1_1_mohr_coulomb_stress_criterion.html#aeec65807e4373cc702133f88f20b9a83":[7,0,10,0,35,7],
 "structmfront_1_1bbrick_1_1_mohr_coulomb_stress_criterion.html#af29de5d8130e512078340d7615bccc7b":[7,0,10,0,35,6],
 "structmfront_1_1bbrick_1_1_norton_hoff_viscoplastic_flow.html":[7,0,10,0,36],
 "structmfront_1_1bbrick_1_1_norton_hoff_viscoplastic_flow.html#a08c3833c26263a78072a28a35f7d6614":[7,0,10,0,36,3],
@@ -247,7 +249,5 @@ var NAVTREEINDEX45 =
 "structmfront_1_1bbrick_1_1_stress_potential.html#aacce7973bbffba4788c67b13ac116f8d":[7,0,10,0,60,13],
 "structmfront_1_1bbrick_1_1_stress_potential.html#abe35dfd1637c49e2781faf94b55fb98f":[7,0,10,0,60,11],
 "structmfront_1_1bbrick_1_1_stress_potential.html#abf8d7f7d72a5d1e64b89e9ba54d60afb":[7,0,10,0,60,4],
-"structmfront_1_1bbrick_1_1_stress_potential.html#ac37c4320fb11c64e6d1b2079d495cecb":[7,0,10,0,60,7],
-"structmfront_1_1bbrick_1_1_stress_potential.html#afd7f30f6a8946b9f2076c13d6fa51138":[7,0,10,0,60,16],
-"structmfront_1_1bbrick_1_1_stress_potential_factory.html":[7,0,10,0,61]
+"structmfront_1_1bbrick_1_1_stress_potential.html#ac37c4320fb11c64e6d1b2079d495cecb":[7,0,10,0,60,7]
 };

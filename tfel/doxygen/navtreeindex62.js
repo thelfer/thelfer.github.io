@@ -1,5 +1,7 @@
 var NAVTREEINDEX62 =
 {
+"structtfel_1_1material_1_1_logarithmic_strain_handler_3_011u_00_01_stress_type_01_4.html#a2a39156d03169a198b97cb4afae1ac0d":[7,0,14,4,48,23],
+"structtfel_1_1material_1_1_logarithmic_strain_handler_3_011u_00_01_stress_type_01_4.html#a4108d438b559858d7b5c16a7d5e2aef8":[5,0,9,0,49,5],
 "structtfel_1_1material_1_1_logarithmic_strain_handler_3_011u_00_01_stress_type_01_4.html#a4108d438b559858d7b5c16a7d5e2aef8":[7,0,14,4,48,5],
 "structtfel_1_1material_1_1_logarithmic_strain_handler_3_011u_00_01_stress_type_01_4.html#a445e5422c27ddb08ac661382ff0be446":[5,0,9,0,49,1],
 "structtfel_1_1material_1_1_logarithmic_strain_handler_3_011u_00_01_stress_type_01_4.html#a445e5422c27ddb08ac661382ff0be446":[7,0,14,4,48,1],
@@ -247,7 +249,5 @@ var NAVTREEINDEX62 =
 "structtfel_1_1material_1_1_modelling_hypothesis_to_space_dimension_3_01_modelling_hypothesis_1_1_p_l_a_n_e_s_t_r_a_i_n_01_4.html":[7,0,14,4,68],
 "structtfel_1_1material_1_1_modelling_hypothesis_to_space_dimension_3_01_modelling_hypothesis_1_1_p_l_a_n_e_s_t_r_e_s_s_01_4.html":[5,0,9,0,68],
 "structtfel_1_1material_1_1_modelling_hypothesis_to_space_dimension_3_01_modelling_hypothesis_1_1_p_l_a_n_e_s_t_r_e_s_s_01_4.html":[7,0,14,4,67],
-"structtfel_1_1material_1_1_modelling_hypothesis_to_space_dimension_3_01_modelling_hypothesis_1_1a82380955733212de6c87eeb5c69c3fb.html":[5,0,9,0,67],
-"structtfel_1_1material_1_1_modelling_hypothesis_to_space_dimension_3_01_modelling_hypothesis_1_1a82380955733212de6c87eeb5c69c3fb.html":[7,0,14,4,66],
-"structtfel_1_1material_1_1_modelling_hypothesis_to_space_dimension_3_01_modelling_hypothesis_1_1f0b6d96c0643de74a73d3bdd3ac935f1.html":[5,0,9,0,71]
+"structtfel_1_1material_1_1_modelling_hypothesis_to_space_dimension_3_01_modelling_hypothesis_1_1a82380955733212de6c87eeb5c69c3fb.html":[5,0,9,0,67]
 };

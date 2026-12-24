@@ -140,6 +140,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:ae01872203f7e18eb447fdc09a44a0fae" id="r_ae01872203f7e18eb447fdc09a44a0fae"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae01872203f7e18eb447fdc09a44a0fae">allowsJacobianInitialisation</a> () const override</td></tr>
 <tr class="memitem:ae81d54822e91590f0309b3b87558ed08" id="r_ae81d54822e91590f0309b3b87558ed08"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae81d54822e91590f0309b3b87558ed08">allowsJacobianInvertInitialisation</a> () const override</td></tr>
 <tr class="memitem:a81cac73890538f4b2610ae0a04ebb519" id="r_a81cac73890538f4b2610ae0a04ebb519"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a81cac73890538f4b2610ae0a04ebb519">requiresJacobianToBeReinitialisedToIdentityAtEachIterations</a> () const override</td></tr>
+<tr class="memitem:a4801d450332b536be379ff4e2d589737" id="r_a4801d450332b536be379ff4e2d589737"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4801d450332b536be379ff4e2d589737">allowsUninitializedInternalObjects</a> () const override</td></tr>
 <tr class="memitem:ad9c27a62445b37337f8b57c6e9bd7fb5" id="r_ad9c27a62445b37337f8b57c6e9bd7fb5"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2_cyrano_2_behaviour_8hxx.html#a1f775cf4fa3cbc5f015abdd0796e276c">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad9c27a62445b37337f8b57c6e9bd7fb5">writeSpecificInitializeMethodPart</a> (std::ostream &amp;, const <a class="el" href="structmfront_1_1_behaviour_description.html">BehaviourDescription</a> &amp;, const <a class="el" href="#aee740fcc00f8bc83b88f6046f7b2a317">Hypothesis</a>) const override</td></tr>
 <tr class="memdesc:ad9c27a62445b37337f8b57c6e9bd7fb5"><td class="mdescLeft">&#160;</td><td class="mdescRight">write algorithm specific initialisations This method may be used to initialise the jacobian to identity at the beginning of the computations (if the user did no provide an initialisation of the jacobian).  <br /></td></tr>
 <tr class="memitem:a6773a8321bac519463a19026b685911e" id="r_a6773a8321bac519463a19026b685911e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2_cyrano_2_behaviour_8hxx.html#a1f775cf4fa3cbc5f015abdd0796e276c">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6773a8321bac519463a19026b685911e">writeSpecificMembers</a> (std::ostream &amp;, const <a class="el" href="structmfront_1_1_behaviour_description.html">BehaviourDescription</a> &amp;, const <a class="el" href="#aee740fcc00f8bc83b88f6046f7b2a317">Hypothesis</a>) const override</td></tr>
@@ -239,6 +240,34 @@ Additional Inherited Members</h2></td></tr>
 <dl class="section note"><dt>Note</dt><dd>If the solver does not provide such initialisation, the invert of the jacobian could for example be initialised to identity in the behaviour constructor. </dd></dl>
 
 <p>Implements <a class="el" href="structmfront_1_1_abstract_non_linear_system_solver.html#a038b79dfcfe459c4984922f897886560">mfront::AbstractNonLinearSystemSolver</a>.</p>
+
+</div>
+</div>
+<a id="a4801d450332b536be379ff4e2d589737" name="a4801d450332b536be379ff4e2d589737"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4801d450332b536be379ff4e2d589737">&#9670;&#160;</a></span>allowsUninitializedInternalObjects()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool mfront::BroydenSolverBase::allowsUninitializedInternalObjects </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<dl class="section return"><dt>Returns</dt><dd>true if the objects internal to the solver which are computed before being used can be left uninitialized, i.e. if the class implementing the external algorithm can be built from the <span class="tt"><a class="el" href="namespacetfel_1_1math.html#a231fd8fc2f84dc6ae0f599a77eefd535" title="tag selecting the constructor of a fixed size array which leaves its values uninitialized.">tfel::math::uninitialized</a></span> tag. </dd></dl>
+
+<p>Implements <a class="el" href="structmfront_1_1_abstract_non_linear_system_solver.html#a7abbec5178e65abe4620733cbf20c1dd">mfront::AbstractNonLinearSystemSolver</a>.</p>
 
 </div>
 </div>

@@ -1,6 +1,7 @@
 var structtfel_1_1math_1_1_tiny_broyden2_solver =
 [
     [ "TinyBroyden2Solver", "structtfel_1_1math_1_1_tiny_broyden2_solver.html#a9859e2725ef25b62b3bb4ae17d4d1d26", null ],
+    [ "TinyBroyden2Solver", "structtfel_1_1math_1_1_tiny_broyden2_solver.html#ab2019508002d86f56d2dae9f08b01474", null ],
     [ "TinyBroyden2Solver", "structtfel_1_1math_1_1_tiny_broyden2_solver.html#a6e0859a732dce4d455a683361571f3fd", null ],
     [ "TinyBroyden2Solver", "structtfel_1_1math_1_1_tiny_broyden2_solver.html#a678700af37d79e13ed80ab8a39c64faa", null ],
     [ "~TinyBroyden2Solver", "structtfel_1_1math_1_1_tiny_broyden2_solver.html#aa4f6d79e6122f317f173fee2e5cee669", null ],

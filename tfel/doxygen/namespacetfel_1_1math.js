@@ -57,6 +57,7 @@ var namespacetfel_1_1math =
     [ "FixedSizeRowMajorMatrixIndexingPolicy", "structtfel_1_1math_1_1_fixed_size_row_major_matrix_indexing_policy.html", "structtfel_1_1math_1_1_fixed_size_row_major_matrix_indexing_policy" ],
     [ "IndexingPoliciesCompatiblityCheck&lt; FixedSizeRowMajorMatrixIndexingPolicy&lt; SizeType, N, M, Stride1 &gt;, FixedSizeRowMajorMatrixIndexingPolicy&lt; SizeType, N, M, Stride2 &gt; &gt;", "structtfel_1_1math_1_1_indexing_policies_compatiblity_check_3_01_fixed_size_row_major_matrix_indc87d843b3c2b4577b6e93ba1b052d26e.html", null ],
     [ "FixedSizeIndexingPoliciesCartesianProduct", "structtfel_1_1math_1_1_fixed_size_indexing_policies_cartesian_product.html", "structtfel_1_1math_1_1_fixed_size_indexing_policies_cartesian_product" ],
+    [ "UninitializedTag", "structtfel_1_1math_1_1_uninitialized_tag.html", "structtfel_1_1math_1_1_uninitialized_tag" ],
     [ "GenericFixedSizeArray", "structtfel_1_1math_1_1_generic_fixed_size_array.html", "structtfel_1_1math_1_1_generic_fixed_size_array" ],
     [ "GenericFixedSizeConstArrayView", "structtfel_1_1math_1_1_generic_fixed_size_const_array_view.html", "structtfel_1_1math_1_1_generic_fixed_size_const_array_view" ],
     [ "GenericRuntimeArray", "structtfel_1_1math_1_1_generic_runtime_array.html", "structtfel_1_1math_1_1_generic_runtime_array" ],
@@ -1054,5 +1055,6 @@ var namespacetfel_1_1math =
     [ "indexing_policy_size", "namespacetfel_1_1math.html#a6e37bef81b04bcc53e11d0ce8f3c32ae", null ],
     [ "is_delta_zeros_defined", "namespacetfel_1_1math.html#a92a70c5868c1e14980dd976dd63518c1", null ],
     [ "iter", "namespacetfel_1_1math.html#a787bf785a22ef12d7e465e73327c35b2", null ],
-    [ "space_dimension", "namespacetfel_1_1math.html#a7b000194c618b8f38c3184f7845918eb", null ]
+    [ "space_dimension", "namespacetfel_1_1math.html#a7b000194c618b8f38c3184f7845918eb", null ],
+    [ "uninitialized", "namespacetfel_1_1math.html#a231fd8fc2f84dc6ae0f599a77eefd535", null ]
 ];

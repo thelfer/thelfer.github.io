@@ -116,6 +116,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a7f512bf6f8dd418a161bbc4c8124acfa" id="r_a7f512bf6f8dd418a161bbc4c8124acfa"><td class="memItemLeft" align="right" valign="top"><a id="a7f512bf6f8dd418a161bbc4c8124acfa" name="a7f512bf6f8dd418a161bbc4c8124acfa"></a>
 &#160;</td><td class="memItemRight" valign="bottom"><b>TinyNewtonRaphsonSolver</b> ()=default</td></tr>
 <tr class="memdesc:a7f512bf6f8dd418a161bbc4c8124acfa"><td class="mdescLeft">&#160;</td><td class="mdescRight">default constructor <br /></td></tr>
+<tr class="memitem:a37924da472bf81ccde03eaa6a9456246" id="r_a37924da472bf81ccde03eaa6a9456246"><td class="memItemLeft" align="right" valign="top">TFEL_HOST_DEVICE&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a37924da472bf81ccde03eaa6a9456246">TinyNewtonRaphsonSolver</a> (const <a class="el" href="structtfel_1_1math_1_1_uninitialized_tag.html">UninitializedTag</a> t) noexcept</td></tr>
+<tr class="memdesc:a37924da472bf81ccde03eaa6a9456246"><td class="mdescLeft">&#160;</td><td class="mdescRight">constructor leaving uninitialized the data members of the workspace which are computed before being used  <br /></td></tr>
 <tr class="memitem:a0b762eea18c136f1741b653f9e561de7" id="r_a0b762eea18c136f1741b653f9e561de7"><td class="memTemplParams" colspan="2"><a id="a0b762eea18c136f1741b653f9e561de7" name="a0b762eea18c136f1741b653f9e561de7"></a>
 template&lt;typename... ExternalWorkSpaceArguments&gt; </td></tr>
 <tr class="memitem:a0b762eea18c136f1741b653f9e561de7 template"><td class="memItemLeft" align="right" valign="top">TFEL_HOST_DEVICE&#160;</td><td class="memItemRight" valign="bottom"><b>TinyNewtonRaphsonSolver</b> (ExternalWorkSpaceArguments &amp;&amp;...)</td></tr>
@@ -159,7 +161,38 @@ struct tfel::math::TinyNewtonRaphsonSolver&lt; N, NumericType, Child, ExternalWo
 <li>Set the values of <span class="tt">epsilon</span> and <span class="tt">iterMax</span> data members and the initial guess of the unknowns, i.e. by setting the value of the <span class="tt">zeros</span> data member.</li>
 <li>Provide a method called <span class="tt">computeResidual</span> which must computes the residual, i.e. the data member <span class="tt">fzeros</span> and the jacobian matrix, i.e. the data member <span class="tt">jacobian</span> using the current estimate of the solution, i.e. the data member <span class="tt">zeros</span>. </li>
 </ol>
-</div><hr/>The documentation for this struct was generated from the following files:<ul>
+</div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
+<a id="a37924da472bf81ccde03eaa6a9456246" name="a37924da472bf81ccde03eaa6a9456246"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a37924da472bf81ccde03eaa6a9456246">&#9670;&#160;</a></span>TinyNewtonRaphsonSolver()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;unsigned short N, typename NumericType, typename Child, template&lt; unsigned short, typename &gt; typename ExternalWorkSpace = StackAllocatedTinyNewtonRaphsonSolverWorkspace&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">TFEL_HOST_DEVICE <a class="el" href="structtfel_1_1math_1_1_tiny_newton_raphson_solver.html">tfel::math::TinyNewtonRaphsonSolver</a>&lt; N, NumericType, Child, ExternalWorkSpace &gt;::TinyNewtonRaphsonSolver </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structtfel_1_1math_1_1_uninitialized_tag.html">UninitializedTag</a></td>          <td class="paramname"><span class="paramname"><em>t</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel explicit">explicit</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>constructor leaving uninitialized the data members of the workspace which are computed before being used </p>
+<dl class="section see"><dt>See also</dt><dd><span class="tt"><a class="el" href="namespacetfel_1_1math.html#a231fd8fc2f84dc6ae0f599a77eefd535" title="tag selecting the constructor of a fixed size array which leaves its values uninitialized.">tfel::math::uninitialized</a></span> </dd></dl>
+
+</div>
+</div>
+<hr/>The documentation for this struct was generated from the following files:<ul>
 <li><a class="el" href="_tiny_newton_raphson_solver_8hxx.html">TinyNewtonRaphsonSolver.hxx</a></li>
 <li><a class="el" href="_tiny_newton_raphson_solver_8ixx.html">TinyNewtonRaphsonSolver.ixx</a></li>
 </ul>

@@ -116,6 +116,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a5c0568a5cf0564aa8453b7711e41a65d" id="r_a5c0568a5cf0564aa8453b7711e41a65d"><td class="memItemLeft" align="right" valign="top"><a id="a5c0568a5cf0564aa8453b7711e41a65d" name="a5c0568a5cf0564aa8453b7711e41a65d"></a>
 &#160;</td><td class="memItemRight" valign="bottom"><b>TinyPowellDogLegNewtonRaphsonSolver</b> ()=default</td></tr>
 <tr class="memdesc:a5c0568a5cf0564aa8453b7711e41a65d"><td class="mdescLeft">&#160;</td><td class="mdescRight">default constructor <br /></td></tr>
+<tr class="memitem:ad3acf19072a5fcc3fc1ae69a1d1f4bca" id="r_ad3acf19072a5fcc3fc1ae69a1d1f4bca"><td class="memItemLeft" align="right" valign="top">TFEL_HOST_DEVICE&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad3acf19072a5fcc3fc1ae69a1d1f4bca">TinyPowellDogLegNewtonRaphsonSolver</a> (const <a class="el" href="structtfel_1_1math_1_1_uninitialized_tag.html">UninitializedTag</a> t) noexcept</td></tr>
+<tr class="memdesc:ad3acf19072a5fcc3fc1ae69a1d1f4bca"><td class="mdescLeft">&#160;</td><td class="mdescRight">constructor leaving uninitialized the data members of the workspace which are computed before being used  <br /></td></tr>
 <tr class="memitem:ad7009cc1f2c4b54d03ace249da728bda" id="r_ad7009cc1f2c4b54d03ace249da728bda"><td class="memItemLeft" align="right" valign="top"><a id="ad7009cc1f2c4b54d03ace249da728bda" name="ad7009cc1f2c4b54d03ace249da728bda"></a>
 &#160;</td><td class="memItemRight" valign="bottom"><b>TinyPowellDogLegNewtonRaphsonSolver</b> (TinyPowellDogLegNewtonRaphsonSolver &amp;) noexcept=default</td></tr>
 <tr class="memdesc:ad7009cc1f2c4b54d03ace249da728bda"><td class="mdescLeft">&#160;</td><td class="mdescRight">default constructor <br /></td></tr>
@@ -164,7 +166,38 @@ struct tfel::math::v6_0_0::TinyPowellDogLegNewtonRaphsonSolver&lt; N, NumericTyp
 <li>Set the values of <span class="tt">epsilon</span>, <span class="tt">iterMax</span> and <span class="tt"><a class="el" href="#a01b540fcfd72e71e2452d67604bddc03" title="radius of the trust region at the beginning of the resolution">powell_dogleg_trust_region_size</a></span> data members and the initial guess of the unknowns, i.e. by setting the value of the <span class="tt">zeros</span> data member.</li>
 <li>Provide a method called <span class="tt">computeResidual</span> which must computes the residual, i.e. the data member <span class="tt">fzeros</span> and the jacobian matrix, i.e. the data member <span class="tt">jacobian</span> using the current estimate of the solution, i.e. the data member <span class="tt">zeros</span>. </li>
 </ol>
-</div><hr/>The documentation for this struct was generated from the following files:<ul>
+</div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
+<a id="ad3acf19072a5fcc3fc1ae69a1d1f4bca" name="ad3acf19072a5fcc3fc1ae69a1d1f4bca"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad3acf19072a5fcc3fc1ae69a1d1f4bca">&#9670;&#160;</a></span>TinyPowellDogLegNewtonRaphsonSolver()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;unsigned short N, typename NumericType, typename Child, template&lt; unsigned short, typename &gt; typename ExternalWorkSpace = StackAllocatedTinyPowellDogLegNewtonRaphsonSolverWorkspace&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">TFEL_HOST_DEVICE <a class="el" href="structtfel_1_1math_1_1v6__0__0_1_1_tiny_powell_dog_leg_newton_raphson_solver.html">tfel::math::v6_0_0::TinyPowellDogLegNewtonRaphsonSolver</a>&lt; N, NumericType, Child, ExternalWorkSpace &gt;::TinyPowellDogLegNewtonRaphsonSolver </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structtfel_1_1math_1_1_uninitialized_tag.html">UninitializedTag</a></td>          <td class="paramname"><span class="paramname"><em>t</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel explicit">explicit</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>constructor leaving uninitialized the data members of the workspace which are computed before being used </p>
+<dl class="section see"><dt>See also</dt><dd><span class="tt"><a class="el" href="namespacetfel_1_1math.html#a231fd8fc2f84dc6ae0f599a77eefd535" title="tag selecting the constructor of a fixed size array which leaves its values uninitialized.">tfel::math::uninitialized</a></span> </dd></dl>
+
+</div>
+</div>
+<hr/>The documentation for this struct was generated from the following files:<ul>
 <li><a class="el" href="_tiny_powell_dog_leg_newton_raphson_solver-6_80_80_8hxx.html">TinyPowellDogLegNewtonRaphsonSolver-6.0.0.hxx</a></li>
 <li><a class="el" href="_tiny_powell_dog_leg_newton_raphson_solver-6_80_80_8ixx.html">TinyPowellDogLegNewtonRaphsonSolver-6.0.0.ixx</a></li>
 </ul>

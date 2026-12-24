@@ -232,6 +232,10 @@ static const char *const&#160;</td><td class="memItemRight" valign="bottom"><b>e
 <tr class="memdesc:ab71234325e6d7dc1eabdc0646bd5d3b6"><td class="mdescLeft">&#160;</td><td class="mdescRight">error normalisation factor <br /></td></tr>
 <tr class="memitem:a0d520df31a6fd4986a65559c672d6190" id="r_a0d520df31a6fd4986a65559c672d6190"><td class="memItemLeft" align="right" valign="top">static const char *const&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0d520df31a6fd4986a65559c672d6190">variableDeclaredInBaseClass</a></td></tr>
 <tr class="memdesc:a0d520df31a6fd4986a65559c672d6190"><td class="mdescLeft">&#160;</td><td class="mdescRight">attribute stating that a variable has already been declared in a based class.  <br /></td></tr>
+<tr class="memitem:a4793f77810ccaad92658ed88852f8ad2" id="r_a4793f77810ccaad92658ed88852f8ad2"><td class="memItemLeft" align="right" valign="top">static const char *const&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4793f77810ccaad92658ed88852f8ad2">uninitialized</a></td></tr>
+<tr class="memdesc:a4793f77810ccaad92658ed88852f8ad2"><td class="mdescLeft">&#160;</td><td class="mdescRight">boolean attribute stating if the values of a variable are left uninitialized when the behaviour is built.  <br /></td></tr>
+<tr class="memitem:ab7807e124d78f8481f7f55988f6737f6" id="r_ab7807e124d78f8481f7f55988f6737f6"><td class="memItemLeft" align="right" valign="top">static const char *const&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab7807e124d78f8481f7f55988f6737f6">internalLocalVariable</a></td></tr>
+<tr class="memdesc:ab7807e124d78f8481f7f55988f6737f6"><td class="mdescLeft">&#160;</td><td class="mdescRight">standard variable attribute  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-inherited" class="groupheader"><a id="inherited" name="inherited"></a>
 Additional Inherited Members</h2></td></tr>
@@ -1137,6 +1141,31 @@ requires (isVariableAttribute&lt;T&gt;)</div>
 </div>
 </div>
 <a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Member Data Documentation</h2>
+<a id="ab7807e124d78f8481f7f55988f6737f6" name="ab7807e124d78f8481f7f55988f6737f6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab7807e124d78f8481f7f55988f6737f6">&#9670;&#160;</a></span>internalLocalVariable</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const char* const mfront::VariableDescription::internalLocalVariable</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>standard variable attribute </p>
+<p>Boolean stating that a local variable has been added by <span class="tt"><a class="el" href="structmfront_1_1_m_front.html" title="the main class of MFront">MFront</a></span> itself and is never read by the generated code before being assigned. </p><dl class="section see"><dt>See also</dt><dd><span class="tt"><a class="el" href="structmfront_1_1_behaviour_description.html#a1b279c6821c7afaaec07e52e8f6fc5b0" title="add a local variable which is not declared by the user, but by a DSL or a brick, and whose values are...">BehaviourDescription::addInternalLocalVariable</a></span> </dd></dl>
+
+</div>
+</div>
 <a id="a62c1180d926e8fe341a2e1694aa053c0" name="a62c1180d926e8fe341a2e1694aa053c0"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a62c1180d926e8fe341a2e1694aa053c0">&#9670;&#160;</a></span>isVariableAttribute</h2>
 
@@ -1161,6 +1190,31 @@ template&lt;typename T&gt; </div>
 <b>Initial value:</b><div class="fragment"><div class="line">=</div>
 <div class="line">        tfel::meta::TLCountNbrOfT&lt;T, VariableAttributeTypes&gt;::value == 1</div>
 </div><!-- fragment -->
+</div>
+</div>
+<a id="a4793f77810ccaad92658ed88852f8ad2" name="a4793f77810ccaad92658ed88852f8ad2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4793f77810ccaad92658ed88852f8ad2">&#9670;&#160;</a></span>uninitialized</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const char* const mfront::VariableDescription::uninitialized</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>boolean attribute stating if the values of a variable are left uninitialized when the behaviour is built. </p>
+<p>This attribute is set by the <span class="tt">setUninitialized</span> method, which is only available for the local variables and the integration variables which are not state variables. </p>
+
 </div>
 </div>
 <a id="a0d520df31a6fd4986a65559c672d6190" name="a0d520df31a6fd4986a65559c672d6190"></a>

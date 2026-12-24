@@ -6,6 +6,7 @@ var structmfront_1_1_abstract_non_linear_system_solver =
     [ "~AbstractNonLinearSystemSolver", "structmfront_1_1_abstract_non_linear_system_solver.html#a7388f88bd522d8b77bb5e88d7d873016", null ],
     [ "allowsJacobianInitialisation", "structmfront_1_1_abstract_non_linear_system_solver.html#aeefa8369bead11f8f7953784c3ad6172", null ],
     [ "allowsJacobianInvertInitialisation", "structmfront_1_1_abstract_non_linear_system_solver.html#a038b79dfcfe459c4984922f897886560", null ],
+    [ "allowsUninitializedInternalObjects", "structmfront_1_1_abstract_non_linear_system_solver.html#a7abbec5178e65abe4620733cbf20c1dd", null ],
     [ "completeVariableDeclaration", "structmfront_1_1_abstract_non_linear_system_solver.html#ac0cbeb38f140bce8db633f264cfab7b0", null ],
     [ "getExternalAlgorithmClassName", "structmfront_1_1_abstract_non_linear_system_solver.html#ab583dea4a16369bb9b493043b3fc9038", null ],
     [ "getMemberNames", "structmfront_1_1_abstract_non_linear_system_solver.html#a46414168225593f0cca243a21384e9da", null ],

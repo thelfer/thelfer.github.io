@@ -3,6 +3,7 @@ var structmfront_1_1_levenberg_marquardt_solver_base =
     [ "~LevenbergMarquardtSolverBase", "structmfront_1_1_levenberg_marquardt_solver_base.html#ab81600713c78bff0ac2ec1a9395534f6", null ],
     [ "allowsJacobianInitialisation", "structmfront_1_1_levenberg_marquardt_solver_base.html#acdb55d0ba0d11b0199321d242e817974", null ],
     [ "allowsJacobianInvertInitialisation", "structmfront_1_1_levenberg_marquardt_solver_base.html#abd57432fe6955b0e42e25a6a50cd0c19", null ],
+    [ "allowsUninitializedInternalObjects", "structmfront_1_1_levenberg_marquardt_solver_base.html#aca3207b9bb1db015bcfaebe5aab7d12d", null ],
     [ "completeVariableDeclaration", "structmfront_1_1_levenberg_marquardt_solver_base.html#a5e7b81b7c2975f7fefae0bf88da5c9fd", null ],
     [ "getExternalAlgorithmClassName", "structmfront_1_1_levenberg_marquardt_solver_base.html#af590ec0e4e5dde7b989d8c375d4f78b4", null ],
     [ "getReservedNames", "structmfront_1_1_levenberg_marquardt_solver_base.html#aa279be7635134e45814f4c25a2bff108", null ],

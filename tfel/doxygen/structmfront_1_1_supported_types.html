@@ -186,6 +186,7 @@ Static Public Member Functions</h2></td></tr>
 <tr class="memitem:a9bca2fa536b07c052359c7f4ba4dd5d9" id="r_a9bca2fa536b07c052359c7f4ba4dd5d9"><td class="memItemLeft" align="right" valign="top">static std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9bca2fa536b07c052359c7f4ba4dd5d9">extractType</a> (const std::string_view, const <a class="el" href="structmfront_1_1_supported_types_1_1_type_parsing_options.html">TypeParsingOptions</a> &amp;=<a class="el" href="structmfront_1_1_supported_types_1_1_type_parsing_options.html">TypeParsingOptions</a>())</td></tr>
 <tr class="memitem:ad3e989c92db1675661612ebca8aee7be" id="r_ad3e989c92db1675661612ebca8aee7be"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad3e989c92db1675661612ebca8aee7be">hasTypeFlag</a> (const std::string_view)</td></tr>
 <tr class="memitem:ae8f000e3bf1d983ef80db17bf9727f69" id="r_ae8f000e3bf1d983ef80db17bf9727f69"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae8f000e3bf1d983ef80db17bf9727f69">isScalarType</a> (const std::string_view)</td></tr>
+<tr class="memitem:a59fded21431b139caf954fe058cf1fa0" id="r_a59fded21431b139caf954fe058cf1fa0"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a59fded21431b139caf954fe058cf1fa0">isFixedSizeArrayType</a> (const std::string_view)</td></tr>
 <tr class="memitem:a5a47cc59f6c1be645eb66a567ea2f761" id="r_a5a47cc59f6c1be645eb66a567ea2f761"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="#af0c073c65b52897d70ed509cdac576b0">TypeFlag</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5a47cc59f6c1be645eb66a567ea2f761">getTypeFlag</a> (const std::string_view)</td></tr>
 <tr class="memitem:a5935e7f130a217452938ec0854563616" id="r_a5935e7f130a217452938ec0854563616"><td class="memItemLeft" align="right" valign="top">static int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5935e7f130a217452938ec0854563616">getTypeIdentifier</a> (const std::string_view)</td></tr>
 <tr class="memitem:ab7cd3eee484ab7b9da9fde6b91a41e0b" id="r_ab7cd3eee484ab7b9da9fde6b91a41e0b"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="structmfront_1_1_supported_types_1_1_type_size.html">TypeSize</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab7cd3eee484ab7b9da9fde6b91a41e0b">getTypeSize</a> (const std::string_view, const unsigned short=1)</td></tr>
@@ -476,6 +477,39 @@ static constexpr int&#160;</td><td class="memItemRight" valign="bottom"><b>Array
 </table>
 </div><div class="memdoc">
 <dl class="section return"><dt>Returns</dt><dd>if the given type is associated with a flag </dd></dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">t</td><td>: type </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a59fded21431b139caf954fe058cf1fa0" name="a59fded21431b139caf954fe058cf1fa0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a59fded21431b139caf954fe058cf1fa0">&#9670;&#160;</a></span>isFixedSizeArrayType()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool mfront::SupportedTypes::isFixedSizeArrayType </td>
+          <td>(</td>
+          <td class="paramtype">const std::string_view</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<dl class="section return"><dt>Returns</dt><dd>if the given type describes a fixed size array of the <span class="tt">TFEL/Math</span> library, such as a tiny vector, a tiny matrix or a tensorial object </dd></dl>
+<dl class="section note"><dt>Note</dt><dd><span class="tt">false</span> is returned for the types which can't be analysed, such as references or local data structures. </dd></dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[in]</td><td class="paramname">t</td><td>: type </td></tr>

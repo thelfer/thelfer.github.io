@@ -1,6 +1,7 @@
 var structtfel_1_1math_1_1_tiny_newton_raphson_solver =
 [
     [ "TinyNewtonRaphsonSolver", "structtfel_1_1math_1_1_tiny_newton_raphson_solver.html#a7f512bf6f8dd418a161bbc4c8124acfa", null ],
+    [ "TinyNewtonRaphsonSolver", "structtfel_1_1math_1_1_tiny_newton_raphson_solver.html#a37924da472bf81ccde03eaa6a9456246", null ],
     [ "TinyNewtonRaphsonSolver", "structtfel_1_1math_1_1_tiny_newton_raphson_solver.html#a0b762eea18c136f1741b653f9e561de7", null ],
     [ "TinyNewtonRaphsonSolver", "structtfel_1_1math_1_1_tiny_newton_raphson_solver.html#a5dcd87da7620a3f87d334961bb26e200", null ],
     [ "TinyNewtonRaphsonSolver", "structtfel_1_1math_1_1_tiny_newton_raphson_solver.html#a45722a0efa5f4e56bdbccffb7150a5d5", null ],

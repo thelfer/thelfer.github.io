@@ -5,6 +5,7 @@ var structmfront_1_1_newton_raphson_solver_base =
     [ "~NewtonRaphsonSolverBase", "structmfront_1_1_newton_raphson_solver_base.html#a1c70d4dd5964b0fa79b04b9ad709f749", null ],
     [ "allowsJacobianInitialisation", "structmfront_1_1_newton_raphson_solver_base.html#a266420bce544585ab88cbfd0e55d97d5", null ],
     [ "allowsJacobianInvertInitialisation", "structmfront_1_1_newton_raphson_solver_base.html#afc9b82028d4d9f14c72590e165e2d108", null ],
+    [ "allowsUninitializedInternalObjects", "structmfront_1_1_newton_raphson_solver_base.html#aacf95372e80b6b10759ac54d71a5a968", null ],
     [ "completeVariableDeclaration", "structmfront_1_1_newton_raphson_solver_base.html#ac32e47729feef3901aea301649d30109", null ],
     [ "requiresJacobianToBeReinitialisedToIdentityAtEachIterations", "structmfront_1_1_newton_raphson_solver_base.html#a036917ca1a1dcf9816668b4a9a8f4e23", null ],
     [ "treatSpecificKeywords", "structmfront_1_1_newton_raphson_solver_base.html#a5c6f7e8b76ba70bbf99c8007b24ccea9", null ],

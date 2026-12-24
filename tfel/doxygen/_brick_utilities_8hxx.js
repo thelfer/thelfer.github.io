@@ -6,6 +6,7 @@ var _brick_utilities_8hxx =
     [ "mfront::bbrick::addExternalStateVariable", "_brick_utilities_8hxx.html#ab83209f91ce95ce9e1a1dd09ac4fd84b", null ],
     [ "mfront::bbrick::addExternalStateVariable", "_brick_utilities_8hxx.html#a7babaa192c35a5a96910b521b7fb7817", null ],
     [ "mfront::bbrick::addExternalStateVariable", "_brick_utilities_8hxx.html#aeb140ecc9943ea62859cf76038bacd08", null ],
+    [ "mfront::bbrick::addInternalLocalVariable", "_brick_utilities_8hxx.html#a13afc88fe78890b8a9fc8371f2a1bfa5", null ],
     [ "mfront::bbrick::addLocalVariable", "_brick_utilities_8hxx.html#a627fdf8ce1017597a8dbd5ed86cf9514", null ],
     [ "mfront::bbrick::addMaterialPropertyIfNotDefined", "_brick_utilities_8hxx.html#a2e0b893c7134140489aa9d7e1b4b8cc8", null ],
     [ "mfront::bbrick::addMaterialPropertyIfNotDefined", "_brick_utilities_8hxx.html#a7e2735c0111a9c2471027411d3c319ca", null ],

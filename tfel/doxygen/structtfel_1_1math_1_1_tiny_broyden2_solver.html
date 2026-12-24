@@ -116,6 +116,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a9859e2725ef25b62b3bb4ae17d4d1d26" id="r_a9859e2725ef25b62b3bb4ae17d4d1d26"><td class="memItemLeft" align="right" valign="top"><a id="a9859e2725ef25b62b3bb4ae17d4d1d26" name="a9859e2725ef25b62b3bb4ae17d4d1d26"></a>
 &#160;</td><td class="memItemRight" valign="bottom"><b>TinyBroyden2Solver</b> ()=default</td></tr>
 <tr class="memdesc:a9859e2725ef25b62b3bb4ae17d4d1d26"><td class="mdescLeft">&#160;</td><td class="mdescRight">default constructor <br /></td></tr>
+<tr class="memitem:ab2019508002d86f56d2dae9f08b01474" id="r_ab2019508002d86f56d2dae9f08b01474"><td class="memItemLeft" align="right" valign="top">TFEL_HOST_DEVICE&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab2019508002d86f56d2dae9f08b01474">TinyBroyden2Solver</a> (const <a class="el" href="structtfel_1_1math_1_1_uninitialized_tag.html">UninitializedTag</a> t) noexcept</td></tr>
+<tr class="memdesc:ab2019508002d86f56d2dae9f08b01474"><td class="mdescLeft">&#160;</td><td class="mdescRight">constructor leaving uninitialized the data members of the workspace which are computed before being used  <br /></td></tr>
 <tr class="memitem:a6e0859a732dce4d455a683361571f3fd" id="r_a6e0859a732dce4d455a683361571f3fd"><td class="memItemLeft" align="right" valign="top"><a id="a6e0859a732dce4d455a683361571f3fd" name="a6e0859a732dce4d455a683361571f3fd"></a>
 &#160;</td><td class="memItemRight" valign="bottom"><b>TinyBroyden2Solver</b> (TinyBroyden2Solver &amp;) noexcept=default</td></tr>
 <tr class="memdesc:a6e0859a732dce4d455a683361571f3fd"><td class="mdescLeft">&#160;</td><td class="mdescRight">default constructor <br /></td></tr>
@@ -155,7 +157,38 @@ struct tfel::math::TinyBroyden2Solver&lt; N, NumericType, Child, ExternalWorkSpa
 <li>Initialize the invert of the jacobian matrix, i.e. the jacobian data member</li>
 <li>Provide a method called <span class="tt">computeResidual</span> which must computes the residual, i.e. the data member <span class="tt">fzeros</span> using the current estimate of the solution, i.e. the data member <span class="tt">zeros</span>. </li>
 </ol>
-</div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
+</div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
+<a id="ab2019508002d86f56d2dae9f08b01474" name="ab2019508002d86f56d2dae9f08b01474"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab2019508002d86f56d2dae9f08b01474">&#9670;&#160;</a></span>TinyBroyden2Solver()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;unsigned short N, typename NumericType, typename Child, template&lt; unsigned short, typename &gt; typename ExternalWorkSpace = StackAllocatedTinyBroyden2SolverWorkspace&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">TFEL_HOST_DEVICE <a class="el" href="structtfel_1_1math_1_1_tiny_broyden2_solver.html">tfel::math::TinyBroyden2Solver</a>&lt; N, NumericType, Child, ExternalWorkSpace &gt;::TinyBroyden2Solver </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structtfel_1_1math_1_1_uninitialized_tag.html">UninitializedTag</a></td>          <td class="paramname"><span class="paramname"><em>t</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel explicit">explicit</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>constructor leaving uninitialized the data members of the workspace which are computed before being used </p>
+<dl class="section see"><dt>See also</dt><dd><span class="tt"><a class="el" href="namespacetfel_1_1math.html#a231fd8fc2f84dc6ae0f599a77eefd535" title="tag selecting the constructor of a fixed size array which leaves its values uninitialized.">tfel::math::uninitialized</a></span> </dd></dl>
+
+</div>
+</div>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
 <a id="a7adf3611a660e5e91e4b7a4b7a151068" name="a7adf3611a660e5e91e4b7a4b7a151068"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a7adf3611a660e5e91e4b7a4b7a151068">&#9670;&#160;</a></span>updateJacobianInvert()</h2>
 

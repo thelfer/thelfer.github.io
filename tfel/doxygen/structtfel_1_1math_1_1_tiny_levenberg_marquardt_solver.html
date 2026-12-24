@@ -116,6 +116,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a15d685268968e81973e40b6d9bd61c32" id="r_a15d685268968e81973e40b6d9bd61c32"><td class="memItemLeft" align="right" valign="top"><a id="a15d685268968e81973e40b6d9bd61c32" name="a15d685268968e81973e40b6d9bd61c32"></a>
 &#160;</td><td class="memItemRight" valign="bottom"><b>TinyLevenbergMarquardtSolver</b> ()=default</td></tr>
 <tr class="memdesc:a15d685268968e81973e40b6d9bd61c32"><td class="mdescLeft">&#160;</td><td class="mdescRight">default constructor <br /></td></tr>
+<tr class="memitem:a34368df8f8e05dc3979ff81f2536bbef" id="r_a34368df8f8e05dc3979ff81f2536bbef"><td class="memItemLeft" align="right" valign="top">TFEL_HOST_DEVICE&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a34368df8f8e05dc3979ff81f2536bbef">TinyLevenbergMarquardtSolver</a> (const <a class="el" href="structtfel_1_1math_1_1_uninitialized_tag.html">UninitializedTag</a> t) noexcept</td></tr>
+<tr class="memdesc:a34368df8f8e05dc3979ff81f2536bbef"><td class="mdescLeft">&#160;</td><td class="mdescRight">constructor leaving uninitialized the data members of the workspace which are computed before being used  <br /></td></tr>
 <tr class="memitem:a4af034552c8cd66029de3e921ca29f38" id="r_a4af034552c8cd66029de3e921ca29f38"><td class="memItemLeft" align="right" valign="top"><a id="a4af034552c8cd66029de3e921ca29f38" name="a4af034552c8cd66029de3e921ca29f38"></a>
 &#160;</td><td class="memItemRight" valign="bottom"><b>TinyLevenbergMarquardtSolver</b> (TinyLevenbergMarquardtSolver &amp;) noexcept=default</td></tr>
 <tr class="memdesc:a4af034552c8cd66029de3e921ca29f38"><td class="mdescLeft">&#160;</td><td class="mdescRight">default constructor <br /></td></tr>
@@ -173,7 +175,38 @@ struct tfel::math::TinyLevenbergMarquardtSolver&lt; N, NumericType, Child, Exter
 <li>Set the values of <span class="tt">epsilon</span> and <span class="tt">iterMax</span> data members and the initial guess of the unknowns, i.e. by setting the value of the <span class="tt">zeros</span> data member.</li>
 <li>Provide a method called <span class="tt">computeResidual</span> which must computes the residual, i.e. the data member <span class="tt">fzeros</span> and the jacobian matrix, i.e. the data member <span class="tt">jacobian</span> using the current estimate of the solution, i.e. the data member <span class="tt">zeros</span>. </li>
 </ol>
-</div><hr/>The documentation for this struct was generated from the following files:<ul>
+</div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
+<a id="a34368df8f8e05dc3979ff81f2536bbef" name="a34368df8f8e05dc3979ff81f2536bbef"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a34368df8f8e05dc3979ff81f2536bbef">&#9670;&#160;</a></span>TinyLevenbergMarquardtSolver()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;unsigned short N, typename NumericType, typename Child, template&lt; unsigned short, typename &gt; typename ExternalWorkSpace = StackAllocatedTinyLevenbergMarquardtSolverWorkspace&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">TFEL_HOST_DEVICE <a class="el" href="structtfel_1_1math_1_1_tiny_levenberg_marquardt_solver.html">tfel::math::TinyLevenbergMarquardtSolver</a>&lt; N, NumericType, Child, ExternalWorkSpace &gt;::TinyLevenbergMarquardtSolver </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structtfel_1_1math_1_1_uninitialized_tag.html">UninitializedTag</a></td>          <td class="paramname"><span class="paramname"><em>t</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel explicit">explicit</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>constructor leaving uninitialized the data members of the workspace which are computed before being used </p>
+<dl class="section see"><dt>See also</dt><dd><span class="tt"><a class="el" href="namespacetfel_1_1math.html#a231fd8fc2f84dc6ae0f599a77eefd535" title="tag selecting the constructor of a fixed size array which leaves its values uninitialized.">tfel::math::uninitialized</a></span> </dd></dl>
+
+</div>
+</div>
+<hr/>The documentation for this struct was generated from the following files:<ul>
 <li><a class="el" href="_tiny_levenberg_marquardt_solver_8hxx.html">TinyLevenbergMarquardtSolver.hxx</a></li>
 <li><a class="el" href="_tiny_levenberg_marquardt_solver_8ixx.html">TinyLevenbergMarquardtSolver.ixx</a></li>
 </ul>

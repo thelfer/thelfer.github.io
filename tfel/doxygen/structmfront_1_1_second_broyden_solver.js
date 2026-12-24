@@ -3,6 +3,7 @@ var structmfront_1_1_second_broyden_solver =
     [ "~SecondBroydenSolver", "structmfront_1_1_second_broyden_solver.html#a71755cb62c4392e8e428faedf1ba686f", null ],
     [ "allowsJacobianInitialisation", "structmfront_1_1_second_broyden_solver.html#ae929480d9e65d9bd52c5ac8837085879", null ],
     [ "allowsJacobianInvertInitialisation", "structmfront_1_1_second_broyden_solver.html#a2cc63b5636156637bb08c9423a934e65", null ],
+    [ "allowsUninitializedInternalObjects", "structmfront_1_1_second_broyden_solver.html#ae4967f5082cf87932ed0a73f5bda2398", null ],
     [ "completeVariableDeclaration", "structmfront_1_1_second_broyden_solver.html#a23e59ba85926fcaba59d797471d68c82", null ],
     [ "getExternalAlgorithmClassName", "structmfront_1_1_second_broyden_solver.html#ad70d739aaf8ba353dddfa70b883c24a8", null ],
     [ "getMemberNames", "structmfront_1_1_second_broyden_solver.html#a951bce36d3385612cc36b4e655332041", null ],

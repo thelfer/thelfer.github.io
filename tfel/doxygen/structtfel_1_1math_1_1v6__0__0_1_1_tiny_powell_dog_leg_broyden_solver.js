@@ -1,6 +1,7 @@
 var structtfel_1_1math_1_1v6__0__0_1_1_tiny_powell_dog_leg_broyden_solver =
 [
     [ "TinyPowellDogLegBroydenSolver", "structtfel_1_1math_1_1v6__0__0_1_1_tiny_powell_dog_leg_broyden_solver.html#a08e1366d103fc2c9315edf24a710a325", null ],
+    [ "TinyPowellDogLegBroydenSolver", "structtfel_1_1math_1_1v6__0__0_1_1_tiny_powell_dog_leg_broyden_solver.html#a5ef583ee49eaff17951d12a14f46632f", null ],
     [ "TinyPowellDogLegBroydenSolver", "structtfel_1_1math_1_1v6__0__0_1_1_tiny_powell_dog_leg_broyden_solver.html#ab26f40733b15b47a0617ce417b96b5cd", null ],
     [ "TinyPowellDogLegBroydenSolver", "structtfel_1_1math_1_1v6__0__0_1_1_tiny_powell_dog_leg_broyden_solver.html#a7cef7a9d6e834eaefebd2876e92ae2c7", null ],
     [ "~TinyPowellDogLegBroydenSolver", "structtfel_1_1math_1_1v6__0__0_1_1_tiny_powell_dog_leg_broyden_solver.html#a843eea7ae89d118c09b2615707fe6976", null ],

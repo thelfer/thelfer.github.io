@@ -1,4 +1,6 @@
 var structtfel_1_1math_1_1v5__2__0_1_1_stack_allocated_tiny_powell_dog_leg_newton_raphson_solver_workspace =
 [
+    [ "StackAllocatedTinyPowellDogLegNewtonRaphsonSolverWorkspace", "structtfel_1_1math_1_1v5__2__0_1_1_stack_allocated_tiny_powell_dog_leg_newton_raphson_solver_workspace.html#ae627fd381b24e6d1e08cb0208f9b741f", null ],
+    [ "StackAllocatedTinyPowellDogLegNewtonRaphsonSolverWorkspace", "structtfel_1_1math_1_1v5__2__0_1_1_stack_allocated_tiny_powell_dog_leg_newton_raphson_solver_workspace.html#a3c2deb794546c14b4a0232887ded1dfc", null ],
     [ "jacobian", "structtfel_1_1math_1_1v5__2__0_1_1_stack_allocated_tiny_powell_dog_leg_newton_raphson_solver_workspace.html#a299152616f66b11f11946fc89207ecb7", null ]
 ];

@@ -4,6 +4,7 @@ var structmfront_1_1_user_defined_non_linear_system_solver =
     [ "~UserDefinedNonLinearSystemSolver", "structmfront_1_1_user_defined_non_linear_system_solver.html#ae11469ac54d95321f0eaf9264f91c250", null ],
     [ "allowsJacobianInitialisation", "structmfront_1_1_user_defined_non_linear_system_solver.html#a55ca645599408b3a646dd15702c1345e", null ],
     [ "allowsJacobianInvertInitialisation", "structmfront_1_1_user_defined_non_linear_system_solver.html#adc18e00bea216acd2579d68e9d4196b4", null ],
+    [ "allowsUninitializedInternalObjects", "structmfront_1_1_user_defined_non_linear_system_solver.html#af1547e9504bdfa17fe29e4b3686667a9", null ],
     [ "completeVariableDeclaration", "structmfront_1_1_user_defined_non_linear_system_solver.html#a5c671e384bb3689034f6873a04eb3690", null ],
     [ "getExternalAlgorithmClassName", "structmfront_1_1_user_defined_non_linear_system_solver.html#aa47717ab509c7f0a7f74935aa18daa9b", null ],
     [ "getSpecificHeaders", "structmfront_1_1_user_defined_non_linear_system_solver.html#ab6dc85f0669b681e214204f50248c36e", null ],

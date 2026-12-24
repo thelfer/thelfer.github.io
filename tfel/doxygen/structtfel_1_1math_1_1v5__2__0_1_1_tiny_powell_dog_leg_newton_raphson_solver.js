@@ -1,6 +1,7 @@
 var structtfel_1_1math_1_1v5__2__0_1_1_tiny_powell_dog_leg_newton_raphson_solver =
 [
     [ "TinyPowellDogLegNewtonRaphsonSolver", "structtfel_1_1math_1_1v5__2__0_1_1_tiny_powell_dog_leg_newton_raphson_solver.html#ad8fb652a58b1ce7ef1dbf31b05f1492d", null ],
+    [ "TinyPowellDogLegNewtonRaphsonSolver", "structtfel_1_1math_1_1v5__2__0_1_1_tiny_powell_dog_leg_newton_raphson_solver.html#af5da3c9d6c28245fb77a6f1792e23b3e", null ],
     [ "TinyPowellDogLegNewtonRaphsonSolver", "structtfel_1_1math_1_1v5__2__0_1_1_tiny_powell_dog_leg_newton_raphson_solver.html#ac7966ee0af27226a649be9349ea255db", null ],
     [ "TinyPowellDogLegNewtonRaphsonSolver", "structtfel_1_1math_1_1v5__2__0_1_1_tiny_powell_dog_leg_newton_raphson_solver.html#afefcb57c8fc0a6ad3e3b11a190e674b2", null ],
     [ "~TinyPowellDogLegNewtonRaphsonSolver", "structtfel_1_1math_1_1v5__2__0_1_1_tiny_powell_dog_leg_newton_raphson_solver.html#ac62e1bb58d3c366adf64cc9f9bff1efd", null ],

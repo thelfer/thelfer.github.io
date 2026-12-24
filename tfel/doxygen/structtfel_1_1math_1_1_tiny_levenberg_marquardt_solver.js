@@ -1,6 +1,7 @@
 var structtfel_1_1math_1_1_tiny_levenberg_marquardt_solver =
 [
     [ "TinyLevenbergMarquardtSolver", "structtfel_1_1math_1_1_tiny_levenberg_marquardt_solver.html#a15d685268968e81973e40b6d9bd61c32", null ],
+    [ "TinyLevenbergMarquardtSolver", "structtfel_1_1math_1_1_tiny_levenberg_marquardt_solver.html#a34368df8f8e05dc3979ff81f2536bbef", null ],
     [ "TinyLevenbergMarquardtSolver", "structtfel_1_1math_1_1_tiny_levenberg_marquardt_solver.html#a4af034552c8cd66029de3e921ca29f38", null ],
     [ "TinyLevenbergMarquardtSolver", "structtfel_1_1math_1_1_tiny_levenberg_marquardt_solver.html#a0dd0e9fc086c9deaad012f153ff11c06", null ],
     [ "~TinyLevenbergMarquardtSolver", "structtfel_1_1math_1_1_tiny_levenberg_marquardt_solver.html#af2b76216b97f7bf13812f4204d17d780", null ],

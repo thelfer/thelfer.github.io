@@ -153,6 +153,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:aeefa8369bead11f8f7953784c3ad6172" id="r_aeefa8369bead11f8f7953784c3ad6172"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aeefa8369bead11f8f7953784c3ad6172">allowsJacobianInitialisation</a> () const =0</td></tr>
 <tr class="memitem:a038b79dfcfe459c4984922f897886560" id="r_a038b79dfcfe459c4984922f897886560"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a038b79dfcfe459c4984922f897886560">allowsJacobianInvertInitialisation</a> () const =0</td></tr>
 <tr class="memitem:a86a64e3d19d8c7ce3607d6dbc6d61fb9" id="r_a86a64e3d19d8c7ce3607d6dbc6d61fb9"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a86a64e3d19d8c7ce3607d6dbc6d61fb9">requiresJacobianToBeReinitialisedToIdentityAtEachIterations</a> () const =0</td></tr>
+<tr class="memitem:a7abbec5178e65abe4620733cbf20c1dd" id="r_a7abbec5178e65abe4620733cbf20c1dd"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7abbec5178e65abe4620733cbf20c1dd">allowsUninitializedInternalObjects</a> () const =0</td></tr>
 <tr class="memitem:abdf8cbf6e15d2ee76390291be7f9b949" id="r_abdf8cbf6e15d2ee76390291be7f9b949"><td class="memItemLeft" align="right" valign="top">virtual std::pair&lt; bool, <a class="el" href="#af1e88fb53c5d8cad3782f5b672202527">tokens_iterator</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abdf8cbf6e15d2ee76390291be7f9b949">treatSpecificKeywords</a> (<a class="el" href="structmfront_1_1_behaviour_description.html">BehaviourDescription</a> &amp;, const std::string &amp;, const <a class="el" href="#af1e88fb53c5d8cad3782f5b672202527">tokens_iterator</a>, const <a class="el" href="#af1e88fb53c5d8cad3782f5b672202527">tokens_iterator</a>)=0</td></tr>
 <tr class="memdesc:abdf8cbf6e15d2ee76390291be7f9b949"><td class="mdescLeft">&#160;</td><td class="mdescRight">write the algorithm specific members  <br /></td></tr>
 <tr class="memitem:ac0cbeb38f140bce8db633f264cfab7b0" id="r_ac0cbeb38f140bce8db633f264cfab7b0"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="include_2_cyrano_2_behaviour_8hxx.html#a1f775cf4fa3cbc5f015abdd0796e276c">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac0cbeb38f140bce8db633f264cfab7b0">completeVariableDeclaration</a> (<a class="el" href="structmfront_1_1_behaviour_description.html">BehaviourDescription</a> &amp;) const =0</td></tr>
@@ -223,6 +224,34 @@ virtual&#160;</td><td class="memItemRight" valign="bottom"><b>~AbstractNonLinear
 <dl class="section note"><dt>Note</dt><dd>If the solver does not provide such initialisation, the invert of the jacobian could for example be initialised to identity in the behaviour constructor. </dd></dl>
 
 <p>Implemented in <a class="el" href="structmfront_1_1_broyden_solver_base.html#ae81d54822e91590f0309b3b87558ed08">mfront::BroydenSolverBase</a>, <a class="el" href="structmfront_1_1_levenberg_marquardt_solver_base.html#abd57432fe6955b0e42e25a6a50cd0c19">mfront::LevenbergMarquardtSolverBase</a>, <a class="el" href="structmfront_1_1_newton_raphson_solver_base.html#afc9b82028d4d9f14c72590e165e2d108">mfront::NewtonRaphsonSolverBase</a>, <a class="el" href="structmfront_1_1_second_broyden_solver.html#a2cc63b5636156637bb08c9423a934e65">mfront::SecondBroydenSolver</a>, and <a class="el" href="structmfront_1_1_user_defined_non_linear_system_solver.html#adc18e00bea216acd2579d68e9d4196b4">mfront::UserDefinedNonLinearSystemSolver</a>.</p>
+
+</div>
+</div>
+<a id="a7abbec5178e65abe4620733cbf20c1dd" name="a7abbec5178e65abe4620733cbf20c1dd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7abbec5178e65abe4620733cbf20c1dd">&#9670;&#160;</a></span>allowsUninitializedInternalObjects()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool mfront::AbstractNonLinearSystemSolver::allowsUninitializedInternalObjects </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel pure-virtual">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<dl class="section return"><dt>Returns</dt><dd>true if the objects internal to the solver which are computed before being used can be left uninitialized, i.e. if the class implementing the external algorithm can be built from the <span class="tt"><a class="el" href="namespacetfel_1_1math.html#a231fd8fc2f84dc6ae0f599a77eefd535" title="tag selecting the constructor of a fixed size array which leaves its values uninitialized.">tfel::math::uninitialized</a></span> tag. </dd></dl>
+
+<p>Implemented in <a class="el" href="structmfront_1_1_broyden_solver_base.html#a4801d450332b536be379ff4e2d589737">mfront::BroydenSolverBase</a>, <a class="el" href="structmfront_1_1_levenberg_marquardt_solver_base.html#aca3207b9bb1db015bcfaebe5aab7d12d">mfront::LevenbergMarquardtSolverBase</a>, <a class="el" href="structmfront_1_1_newton_raphson_solver_base.html#aacf95372e80b6b10759ac54d71a5a968">mfront::NewtonRaphsonSolverBase</a>, <a class="el" href="structmfront_1_1_second_broyden_solver.html#ae4967f5082cf87932ed0a73f5bda2398">mfront::SecondBroydenSolver</a>, and <a class="el" href="structmfront_1_1_user_defined_non_linear_system_solver.html#af1547e9504bdfa17fe29e4b3686667a9">mfront::UserDefinedNonLinearSystemSolver</a>.</p>
 
 </div>
 </div>

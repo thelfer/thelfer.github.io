@@ -3,6 +3,7 @@ var structmfront_1_1_implicit_code_generator_base =
     [ "DerivativeViewDescription", "structmfront_1_1_implicit_code_generator_base_1_1_derivative_view_description.html", "structmfront_1_1_implicit_code_generator_base_1_1_derivative_view_description" ],
     [ "ImplicitCodeGeneratorBase", "structmfront_1_1_implicit_code_generator_base.html#ae72c36235929512d74a9c292c24a7c3a", null ],
     [ "~ImplicitCodeGeneratorBase", "structmfront_1_1_implicit_code_generator_base.html#aa7f73636d120e1b5f4462a150a815367", null ],
+    [ "getBehaviourConstructorsInitializers", "structmfront_1_1_implicit_code_generator_base.html#a2b27e2aff87f6621497855a2eead3b4c", null ],
     [ "getIntegrationVariablesIncrementsInitializers", "structmfront_1_1_implicit_code_generator_base.html#a2b6f6296e1059b2f853721f274893f03", null ],
     [ "getLocalVariablesInitializers", "structmfront_1_1_implicit_code_generator_base.html#ab33aadb1db0afde7015a74058ca01d4f", null ],
     [ "writeBehaviourComputeTangentOperatorBody", "structmfront_1_1_implicit_code_generator_base.html#a7bc5b76b0f37ce77e0502195bca40b1c", null ],

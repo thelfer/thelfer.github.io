@@ -4329,6 +4329,7 @@ var hierarchy =
     [ "tfel::math::UnaryResultType&lt; tvector&lt; N, T &gt;, OpNeg &gt;", "structtfel_1_1math_1_1_unary_result_type_3_01tvector_3_01_n_00_01_t_01_4_00_01_op_neg_01_4.html", null ],
     [ "tfel::math::UnaryResultType&lt; vector&lt; T &gt;, OpNeg &gt;", "structtfel_1_1math_1_1_unary_result_type_3_01vector_3_01_t_01_4_00_01_op_neg_01_4.html", null ],
     [ "tfel::unicode::UnicodeCharacterDescription", "structtfel_1_1unicode_1_1_unicode_character_description.html", null ],
+    [ "tfel::math::UninitializedTag", "structtfel_1_1math_1_1_uninitialized_tag.html", null ],
     [ "mfront::CastemInterface::UniqueCast3MIdentifiersGenerator", "structmfront_1_1_castem_interface_1_1_unique_cast3_m_identifiers_generator.html", null ],
     [ "tfel::math::unit::UnitBase&lt; e &gt;", "structtfel_1_1math_1_1unit_1_1_unit_base.html", null ],
     [ "tfel::math::unit::UnitBase&lt; makeUnitExponents&lt; N1, N2, N3, N4, N5, N6, N7, 1, 1, 1, 1, 1, 1, 1 &gt;()&gt;", "structtfel_1_1math_1_1unit_1_1_unit_base.html", [

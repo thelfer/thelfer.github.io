@@ -164,6 +164,10 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:abbd208f162bff9a4a62dfed3c85791e9 inherit pub_methods_structmfem__mgis_1_1_abstract_non_linear_solver"><td class="mdescLeft">&#160;</td><td class="mdescRight">state whether the solver enforces the multi-point constraints  <br /></td></tr>
 <tr class="memitem:a76a19ed734cf3b64c5a8b554ea388af6 inherit pub_methods_structmfem__mgis_1_1_abstract_non_linear_solver" id="r_a76a19ed734cf3b64c5a8b554ea388af6"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structmfem__mgis_1_1_abstract_non_linear_solver.html#a76a19ed734cf3b64c5a8b554ea388af6">getLagrangeMultipliers</a> (Context &amp;ctx, mfem::Vector &amp;lambda) const noexcept</td></tr>
 <tr class="memdesc:a76a19ed734cf3b64c5a8b554ea388af6 inherit pub_methods_structmfem__mgis_1_1_abstract_non_linear_solver"><td class="mdescLeft">&#160;</td><td class="mdescRight">return the Lagrange multipliers of the multi-point constraints  <br /></td></tr>
+<tr class="memitem:a361ba4d4497ed6da3803c1490d02bfe2 inherit pub_methods_structmfem__mgis_1_1_abstract_non_linear_solver" id="r_a361ba4d4497ed6da3803c1490d02bfe2"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="namespacemfem__mgis.html#affd82860eb5258cfcec20de1083b1495">size_type</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structmfem__mgis_1_1_abstract_non_linear_solver.html#a361ba4d4497ed6da3803c1490d02bfe2">getActiveSetIterations</a> () const noexcept</td></tr>
+<tr class="memdesc:a361ba4d4497ed6da3803c1490d02bfe2 inherit pub_methods_structmfem__mgis_1_1_abstract_non_linear_solver"><td class="mdescLeft">&#160;</td><td class="mdescRight">return the number of active-set iterations carried out during the last resolution to stabilise the active sets of the unilateral constraints  <br /></td></tr>
+<tr class="memitem:a07a1411423b3d5dc60d50fcad0e8d14e inherit pub_methods_structmfem__mgis_1_1_abstract_non_linear_solver" id="r_a07a1411423b3d5dc60d50fcad0e8d14e"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structmfem__mgis_1_1_abstract_non_linear_solver.html#a07a1411423b3d5dc60d50fcad0e8d14e">revert</a> () noexcept</td></tr>
+<tr class="memdesc:a07a1411423b3d5dc60d50fcad0e8d14e inherit pub_methods_structmfem__mgis_1_1_abstract_non_linear_solver"><td class="mdescLeft">&#160;</td><td class="mdescRight">revert the transient state of the solver to the beginning of the time step  <br /></td></tr>
 <tr class="memitem:a350495f65294f2fd2258f9a33f4adaf9 inherit pub_methods_structmfem__mgis_1_1_abstract_non_linear_solver" id="r_a350495f65294f2fd2258f9a33f4adaf9"><td class="memItemLeft" align="right" valign="top">
 virtual&#160;</td><td class="memItemRight" valign="bottom"><b>~AbstractNonLinearSolver</b> () noexcept</td></tr>
 <tr class="memdesc:a350495f65294f2fd2258f9a33f4adaf9 inherit pub_methods_structmfem__mgis_1_1_abstract_non_linear_solver"><td class="mdescLeft">&#160;</td><td class="mdescRight">destructor <br /></td></tr>
@@ -530,7 +534,7 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>discardLinearSolverFa
   </table>
   </dd>
 </dl>
-<dl class="section note"><dt>Note</dt><dd>called once the non-linear solver has computed a prediction, see <span class="tt"><a class="el" href="structmfem__mgis_1_1_non_linear_evolution_problem_implementation_base.html#a361913a51082cfb83a3987fbea7c9236" title="solve the non linear problem over the given time step">NonLinearEvolutionProblemImplementationBase::solve</a></span> </dd></dl>
+<dl class="section note"><dt>Note</dt><dd>called once the non-linear solver has computed a prediction, see <span class="tt"><a class="el" href="structmfem__mgis_1_1_non_linear_evolution_problem_implementation_base.html#a361913a51082cfb83a3987fbea7c9236" title="solve the non linear problem over the given time step">NonLinearEvolutionProblemImplementationBase::solve</a></span>. All the criteria receive this hook: the configured ones, which drive the convergence of the solver, and the additional ones, which complement it, see the M9 audit finding </dd></dl>
 
 <p>Implements <a class="el" href="structmfem__mgis_1_1_abstract_non_linear_solver.html#a00829f46441797a45836aa4c9970c3de">mfem_mgis::AbstractNonLinearSolver</a>.</p>
 
@@ -614,7 +618,7 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>discardLinearSolverFa
   </table>
   </dd>
 </dl>
-<dl class="section note"><dt>Note</dt><dd>called when the non-linear solver is setting up, see <span class="tt"><a class="el" href="structmfem__mgis_1_1_non_linear_evolution_problem_implementation_base.html#a03940100de4bbe3e72e9add5491c126c" title="method called before each resolution">NonLinearEvolutionProblemImplementationBase::setup</a></span> </dd></dl>
+<dl class="section note"><dt>Note</dt><dd>called when the non-linear solver is setting up, see <span class="tt"><a class="el" href="structmfem__mgis_1_1_non_linear_evolution_problem_implementation_base.html#a03940100de4bbe3e72e9add5491c126c" title="method called before each resolution">NonLinearEvolutionProblemImplementationBase::setup</a></span>. All the criteria receive this hook, see <span class="tt"><a class="el" href="#a915b59de69e803a5a29f26c6ac6cbf99" title="call the afterPrediction method of the registered criteria">processAdditionalConvergenceCriterionAfterPrediction</a></span> </dd></dl>
 
 <p>Implements <a class="el" href="structmfem__mgis_1_1_abstract_non_linear_solver.html#a669147f7b0d0051f64d20dd9a0f8956f">mfem_mgis::AbstractNonLinearSolver</a>.</p>
 

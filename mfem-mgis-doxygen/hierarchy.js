@@ -250,14 +250,17 @@ var hierarchy =
     [ "mfem_mgis::BehaviourIntegratorTraits&lt; OrthotropicTridimensionalStandardSmallStrainMechanicsBehaviourIntegrator &gt;", "structmfem__mgis_1_1_behaviour_integrator_traits_3_01_orthotropic_tridimensional_standard_small_5a4f15b906d3c681863e254a22446e58.html", null ],
     [ "mfem_mgis::BehaviourIntegratorTraits&lt; OrthotropicTridimensionalStationaryNonLinearHeatTransferBehaviourIntegrator &gt;", "structmfem__mgis_1_1_behaviour_integrator_traits_3_01_orthotropic_tridimensional_stationary_non_f3c5025a602c5357d2adce42482f7d73.html", null ],
     [ "mfem_mgis::BehaviourIntegratorTraits&lt; TransientHeatTransferBehaviourIntegrator &gt;", "structmfem__mgis_1_1_behaviour_integrator_traits_3_01_transient_heat_transfer_behaviour_integrator_01_4.html", null ],
+    [ "mfem_mgis::ConstraintEnforcement::Block", "structmfem__mgis_1_1_constraint_enforcement_1_1_block.html", null ],
     [ "mfem_mgis::BoundaryConditionFactory", "structmfem__mgis_1_1_boundary_condition_factory.html", null ],
     [ "mfem_mgis::AbstractNonLinearSolverConvergenceCriterion::CheckArguments", "structmfem__mgis_1_1_abstract_non_linear_solver_convergence_criterion_1_1_check_arguments.html", null ],
     [ "mfem_mgis::BehaviourIntegratorBase::CheckBehaviourVariablesSizesArguments", "structmfem__mgis_1_1_behaviour_integrator_base_1_1_check_behaviour_variables_sizes_arguments.html", null ],
+    [ "mfem_mgis::ConstraintEnforcement::CoarseCoupling", "structmfem__mgis_1_1_constraint_enforcement_1_1_coarse_coupling.html", null ],
     [ "mfem_mgis::ComputeResultantForceOnBoundary&lt; parallel &gt;", "structmfem__mgis_1_1_compute_resultant_force_on_boundary.html", null ],
     [ "mfem_mgis::ComputeResultantForceOnBoundaryCommon", "structmfem__mgis_1_1_compute_resultant_force_on_boundary_common.html", [
       [ "mfem_mgis::ComputeResultantForceOnBoundary< false >", "structmfem__mgis_1_1_compute_resultant_force_on_boundary_3_01false_01_4.html", null ],
       [ "mfem_mgis::ComputeResultantForceOnBoundary< true >", "structmfem__mgis_1_1_compute_resultant_force_on_boundary_3_01true_01_4.html", null ]
     ] ],
+    [ "mfem_mgis::ConstraintEnforcement", "structmfem__mgis_1_1_constraint_enforcement.html", null ],
     [ "mfem_mgis::ConstraintFactory", "structmfem__mgis_1_1_constraint_factory.html", null ],
     [ "mfem_mgis::CouplingSchemeBase::ContextState", "structmfem__mgis_1_1_coupling_scheme_base_1_1_context_state.html", null ],
     [ "mfem_mgis::CurvesWriter", "structmfem__mgis_1_1_curves_writer.html", null ],
@@ -269,6 +272,7 @@ var hierarchy =
     [ "mfem_mgis::ElementsMapping", "structmfem__mgis_1_1_elements_mapping.html", null ],
     [ "mfem_mgis::ExitStatus", "structmfem__mgis_1_1_exit_status.html", null ],
     [ "mfem_mgis::ParaviewExportIntegrationPointResultsAtNodesBase::ExportedFunctionsDescription", "structmfem__mgis_1_1_paraview_export_integration_point_results_at_nodes_base_1_1_exported_functions_description.html", null ],
+    [ "mfem_mgis::ConstraintEnforcement::ExtraRow", "structmfem__mgis_1_1_constraint_enforcement_1_1_extra_row.html", null ],
     [ "Faltus2026RegularizedIsotropicBehaviourIntegratorBase", null, [
       [ "mfem_mgis::Faltus2026RegularizedIsotropicBehaviourIntegrator< H >", "structmfem__mgis_1_1_faltus2026_regularized_isotropic_behaviour_integrator.html", null ]
     ] ],
@@ -324,6 +328,7 @@ var hierarchy =
     [ "mfem_mgis::MeshDiscretization", "structmfem__mgis_1_1_mesh_discretization.html", [
       [ "mfem_mgis::FiniteElementDiscretization", "structmfem__mgis_1_1_finite_element_discretization.html", null ]
     ] ],
+    [ "mfem_mgis::ConstraintEnforcement::MultiplierRecord", "structmfem__mgis_1_1_constraint_enforcement_1_1_multiplier_record.html", null ],
     [ "mfem_mgis::NonLinearEvolutionProblemImplementation&lt; parallel &gt;", "structmfem__mgis_1_1_non_linear_evolution_problem_implementation.html", null ],
     [ "mfem_mgis::NonLinearEvolutionProblemPostProcessingBase&lt; parallel &gt;", "structmfem__mgis_1_1_non_linear_evolution_problem_post_processing_base.html", [
       [ "mfem_mgis::EnergyPostProcessingBase< parallel >", "structmfem__mgis_1_1_energy_post_processing_base.html", [
@@ -410,6 +415,7 @@ var hierarchy =
     [ "mfem_mgis::Simulation::SimulationRunState", "structmfem__mgis_1_1_simulation_1_1_simulation_run_state.html", null ],
     [ "mgis::function::SpaceTraits&lt; mfem_mgis::PartialQuadratureSpace &gt;", "structmgis_1_1function_1_1_space_traits_3_01mfem__mgis_1_1_partial_quadrature_space_01_4.html", null ],
     [ "mfem_mgis::StateManager", "structmfem__mgis_1_1_state_manager.html", null ],
+    [ "mfem_mgis::StrategySpecifications", "structmfem__mgis_1_1_strategy_specifications.html", null ],
     [ "mfem_mgis::unit_tests::TestParameters", "structmfem__mgis_1_1unit__tests_1_1_test_parameters.html", null ],
     [ "mfem_mgis::TimeStep", "structmfem__mgis_1_1_time_step.html", null ],
     [ "mfem_mgis::TridimensionalStandardFiniteStrainMechanicsBehaviourIntegratorBase", "structmfem__mgis_1_1_tridimensional_standard_finite_strain_mechanics_behaviour_integrator_base.html", [

@@ -14,7 +14,9 @@ var structmfem__mgis_1_1_fracture_surface_constraint =
     [ "isUnilateral", "structmfem__mgis_1_1_fracture_surface_constraint.html#a9c58662e36f01a37fcd000d8d97b4e0f", null ],
     [ "operator=", "structmfem__mgis_1_1_fracture_surface_constraint.html#a8cd2ff9aac577789e451bfd500e93cc1", null ],
     [ "operator=", "structmfem__mgis_1_1_fracture_surface_constraint.html#a82377ba9e1e8d78ce18772ea84e399ea", null ],
-    [ "releaseTensileRows", "structmfem__mgis_1_1_fracture_surface_constraint.html#a2e65d0809da793e5fd3d348f816fe89b", null ],
+    [ "releaseTensileRows", "structmfem__mgis_1_1_fracture_surface_constraint.html#ad7e51af291d0b1c600adf0a1b4295977", null ],
+    [ "revert", "structmfem__mgis_1_1_fracture_surface_constraint.html#a443e374e5c42ab6c7d71c6e929a9be6f", null ],
+    [ "update", "structmfem__mgis_1_1_fracture_surface_constraint.html#a7b85265e4d24f817b1d8b2dd2db190ec", null ],
     [ "updateActiveSet", "structmfem__mgis_1_1_fracture_surface_constraint.html#a2eb30e3b0a7d94250bff9e9b2e04d561", null ],
     [ "updateConstraintValue", "structmfem__mgis_1_1_fracture_surface_constraint.html#acc44c0ed5c6b160582e87a66c8fa8d7a", null ]
 ];

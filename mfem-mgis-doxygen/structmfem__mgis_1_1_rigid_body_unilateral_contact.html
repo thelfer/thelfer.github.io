@@ -168,18 +168,32 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:ae736fab8280664d1cc0aa46dfdfb4885"><td class="mdescLeft">&#160;</td><td class="mdescRight">update the value of the constraints  <br /></td></tr>
 <tr class="memitem:aa190f86afe332c2fb4879f3a3763cb14" id="r_aa190f86afe332c2fb4879f3a3763cb14"><td class="memItemLeft" align="right" valign="top">std::optional&lt; bool &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa190f86afe332c2fb4879f3a3763cb14">updateActiveSet</a> (Context &amp;ctx, const mfem::Vector &amp;u) noexcept override</td></tr>
 <tr class="memdesc:aa190f86afe332c2fb4879f3a3763cb14"><td class="mdescLeft">&#160;</td><td class="mdescRight">update the active set of a unilateral constraint  <br /></td></tr>
-<tr class="memitem:a57cf7ad0f37a0eb3bc7d92c4f103232b" id="r_a57cf7ad0f37a0eb3bc7d92c4f103232b"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a57cf7ad0f37a0eb3bc7d92c4f103232b">releaseTensileRows</a> (Context &amp;ctx, const mfem::Vector &amp;row_multipliers, const <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a> tolerance) noexcept override</td></tr>
-<tr class="memdesc:a57cf7ad0f37a0eb3bc7d92c4f103232b"><td class="mdescLeft">&#160;</td><td class="mdescRight">release the active rows of a unilateral constraint which are in traction  <br /></td></tr>
+<tr class="memitem:a4169b321d026b2e8257698701a2a78da" id="r_a4169b321d026b2e8257698701a2a78da"><td class="memItemLeft" align="right" valign="top">std::optional&lt; bool &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4169b321d026b2e8257698701a2a78da">releaseTensileRows</a> (Context &amp;ctx, const mfem::Vector &amp;row_multipliers, const <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a> tolerance) noexcept override</td></tr>
+<tr class="memdesc:a4169b321d026b2e8257698701a2a78da"><td class="mdescLeft">&#160;</td><td class="mdescRight">release the active rows of a unilateral constraint which are in traction  <br /></td></tr>
+<tr class="memitem:a262619db8323216956bcc874ead1fb47" id="r_a262619db8323216956bcc874ead1fb47"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a262619db8323216956bcc874ead1fb47">revert</a> () override</td></tr>
+<tr class="memdesc:a262619db8323216956bcc874ead1fb47"><td class="mdescLeft">&#160;</td><td class="mdescRight">restore the active set of the beginning of the time step and discard the row gaps and the cached time, which are recomputed during the next resolution, see <span class="tt"><a class="el" href="structmfem__mgis_1_1_abstract_constraint.html#a255d9c8be9c3fa0497f65aa7fc9212c8" title="revert the internal state of the constraint to the beginning of the time step">AbstractConstraint::revert</a></span>  <br /></td></tr>
+<tr class="memitem:a125b98e1cb0f109fbbb353e42a659220" id="r_a125b98e1cb0f109fbbb353e42a659220"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a125b98e1cb0f109fbbb353e42a659220">update</a> () override</td></tr>
+<tr class="memdesc:a125b98e1cb0f109fbbb353e42a659220"><td class="mdescLeft">&#160;</td><td class="mdescRight">save the active set, which is restored by <span class="tt"><a class="el" href="#a262619db8323216956bcc874ead1fb47" title="restore the active set of the beginning of the time step and discard the row gaps and the cached time...">revert</a></span>  <br /></td></tr>
 <tr class="memitem:a570db5f5dd07f79d70b431130822fcda" id="r_a570db5f5dd07f79d70b431130822fcda"><td class="memItemLeft" align="right" valign="top"><a id="a570db5f5dd07f79d70b431130822fcda" name="a570db5f5dd07f79d70b431130822fcda"></a>
 &#160;</td><td class="memItemRight" valign="bottom"><b>~RigidBodyUnilateralContact</b> () override</td></tr>
 <tr class="memdesc:a570db5f5dd07f79d70b431130822fcda"><td class="mdescLeft">&#160;</td><td class="mdescRight">destructor <br /></td></tr>
 <tr class="inherit_header pub_methods_structmfem__mgis_1_1_constraint_base"><td colspan="2" onclick="javascript:dynsection.toggleInherit('pub_methods_structmfem__mgis_1_1_constraint_base')"><span class="dynarrow"><span class="arrowhead closed"></span></span>Public Member Functions inherited from <a class="el" href="structmfem__mgis_1_1_constraint_base.html">mfem_mgis::ConstraintBase</a></td></tr>
 <tr class="memitem:a3730440dba4ec3b3f62ee11cd54ffd0b inherit pub_methods_structmfem__mgis_1_1_constraint_base" id="r_a3730440dba4ec3b3f62ee11cd54ffd0b"><td class="memItemLeft" align="right" valign="top">const mfem::SparseMatrix *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structmfem__mgis_1_1_constraint_base.html#a3730440dba4ec3b3f62ee11cd54ffd0b">getCoarseRow</a> () const noexcept override</td></tr>
 <tr class="memdesc:a3730440dba4ec3b3f62ee11cd54ffd0b inherit pub_methods_structmfem__mgis_1_1_constraint_base"><td class="mdescLeft">&#160;</td><td class="mdescRight">get the local row defining the coarse coupling of the constraint  <br /></td></tr>
+<tr class="memitem:afa202d8ebb32911852778d39a4d28d69 inherit pub_methods_structmfem__mgis_1_1_constraint_base" id="r_afa202d8ebb32911852778d39a4d28d69"><td class="memItemLeft" align="right" valign="top">const mfem::SparseMatrix *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structmfem__mgis_1_1_constraint_base.html#afa202d8ebb32911852778d39a4d28d69">getGlobalRows</a> () const noexcept override</td></tr>
+<tr class="memdesc:afa202d8ebb32911852778d39a4d28d69 inherit pub_methods_structmfem__mgis_1_1_constraint_base"><td class="mdescLeft">&#160;</td><td class="mdescRight">get the global rows of the constraint, see issue #572  <br /></td></tr>
+<tr class="memitem:a3f0572d7d6f5b54c43117d0de07f9d99 inherit pub_methods_structmfem__mgis_1_1_constraint_base" id="r_a3f0572d7d6f5b54c43117d0de07f9d99"><td class="memItemLeft" align="right" valign="top">const mfem::Vector &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structmfem__mgis_1_1_constraint_base.html#a3f0572d7d6f5b54c43117d0de07f9d99">getGlobalRowsRHS</a> () const noexcept override</td></tr>
+<tr class="memdesc:a3f0572d7d6f5b54c43117d0de07f9d99 inherit pub_methods_structmfem__mgis_1_1_constraint_base"><td class="mdescLeft">&#160;</td><td class="mdescRight">get the right-hand side of the global rows  <br /></td></tr>
 <tr class="memitem:a303497a5058ceb8e0635921448a22a8f inherit pub_methods_structmfem__mgis_1_1_constraint_base" id="r_a303497a5058ceb8e0635921448a22a8f"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespacemfem__mgis.html#ad1f75ddda887a0649dfb4423867dc559">Strategy</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structmfem__mgis_1_1_constraint_base.html#a303497a5058ceb8e0635921448a22a8f">getStrategy</a> () const noexcept override</td></tr>
 <tr class="memdesc:a303497a5058ceb8e0635921448a22a8f inherit pub_methods_structmfem__mgis_1_1_constraint_base"><td class="mdescLeft">&#160;</td><td class="mdescRight">get the strategy used to enforce the constraint  <br /></td></tr>
+<tr class="memitem:a8a1956171a89b046388392d6433fc7c9 inherit pub_methods_structmfem__mgis_1_1_constraint_base" id="r_a8a1956171a89b046388392d6433fc7c9"><td class="memItemLeft" align="right" valign="top">const std::string &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structmfem__mgis_1_1_constraint_base.html#a8a1956171a89b046388392d6433fc7c9">getStrategyMethod</a> () const noexcept override</td></tr>
+<tr class="memdesc:a8a1956171a89b046388392d6433fc7c9 inherit pub_methods_structmfem__mgis_1_1_constraint_base"><td class="mdescLeft">&#160;</td><td class="mdescRight">get the method used to enforce the constraint within the strategy  <br /></td></tr>
+<tr class="memitem:a75517e8f4e2e9636c4b991a91b6e3f2d inherit pub_methods_structmfem__mgis_1_1_constraint_base" id="r_a75517e8f4e2e9636c4b991a91b6e3f2d"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="structmfem__mgis_1_1_parameters.html">Parameters</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structmfem__mgis_1_1_constraint_base.html#a75517e8f4e2e9636c4b991a91b6e3f2d">getStrategyMethodParameters</a> () const noexcept override</td></tr>
+<tr class="memdesc:a75517e8f4e2e9636c4b991a91b6e3f2d inherit pub_methods_structmfem__mgis_1_1_constraint_base"><td class="mdescLeft">&#160;</td><td class="mdescRight">get the method parameters of the strategy  <br /></td></tr>
 <tr class="memitem:a492f5fa6635e6790b6b7050b396ce187 inherit pub_methods_structmfem__mgis_1_1_constraint_base" id="r_a492f5fa6635e6790b6b7050b396ce187"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structmfem__mgis_1_1_constraint_base.html#a492f5fa6635e6790b6b7050b396ce187">setStrategy</a> (const <a class="el" href="namespacemfem__mgis.html#ad1f75ddda887a0649dfb4423867dc559">Strategy</a> s) noexcept override</td></tr>
 <tr class="memdesc:a492f5fa6635e6790b6b7050b396ce187 inherit pub_methods_structmfem__mgis_1_1_constraint_base"><td class="mdescLeft">&#160;</td><td class="mdescRight">set the strategy used to enforce the constraint  <br /></td></tr>
+<tr class="memitem:a025b9b63149ad2d6b7496d7c16bb59fd inherit pub_methods_structmfem__mgis_1_1_constraint_base" id="r_a025b9b63149ad2d6b7496d7c16bb59fd"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structmfem__mgis_1_1_constraint_base.html#a025b9b63149ad2d6b7496d7c16bb59fd">setStrategySpecifications</a> (const <a class="el" href="structmfem__mgis_1_1_strategy_specifications.html">StrategySpecifications</a> &amp;spec) noexcept override</td></tr>
+<tr class="memdesc:a025b9b63149ad2d6b7496d7c16bb59fd inherit pub_methods_structmfem__mgis_1_1_constraint_base"><td class="mdescLeft">&#160;</td><td class="mdescRight">set the enforcement strategy and method of the constraint  <br /></td></tr>
 <tr class="memitem:a702af232246dfe0d14e20410c57bcf17 inherit pub_methods_structmfem__mgis_1_1_constraint_base" id="r_a702af232246dfe0d14e20410c57bcf17"><td class="memItemLeft" align="right" valign="top">
 &#160;</td><td class="memItemRight" valign="bottom"><b>~ConstraintBase</b> () override</td></tr>
 <tr class="memdesc:a702af232246dfe0d14e20410c57bcf17 inherit pub_methods_structmfem__mgis_1_1_constraint_base"><td class="mdescLeft">&#160;</td><td class="mdescRight">destructor <br /></td></tr>
@@ -194,19 +208,25 @@ Additional Inherited Members</h2></td></tr>
 <tr class="memitem:a64c84e800859644fb83c4e700b91133d inherit pro_attribs_structmfem__mgis_1_1_constraint_base" id="r_a64c84e800859644fb83c4e700b91133d"><td class="memItemLeft" align="right" valign="top">
 <a class="el" href="namespacemfem__mgis.html#ad1f75ddda887a0649dfb4423867dc559">Strategy</a>&#160;</td><td class="memItemRight" valign="bottom"><b>strategy</b> = <a class="el" href="namespacemfem__mgis.html#ad1f75ddda887a0649dfb4423867dc559a37ce2a99728857da54756961009fe633">Strategy::Elimination</a></td></tr>
 <tr class="memdesc:a64c84e800859644fb83c4e700b91133d inherit pro_attribs_structmfem__mgis_1_1_constraint_base"><td class="mdescLeft">&#160;</td><td class="mdescRight">strategy used to enforce the constraint <br /></td></tr>
+<tr class="memitem:a9dff4e9f685918277565dc271da5ea40 inherit pro_attribs_structmfem__mgis_1_1_constraint_base" id="r_a9dff4e9f685918277565dc271da5ea40"><td class="memItemLeft" align="right" valign="top">
+std::string&#160;</td><td class="memItemRight" valign="bottom"><b>strategy_method</b> = <a class="el" href="namespacemfem__mgis.html#afa643b72197e962237e5a6dc60ac42ab">defaultMethodOf</a>(<a class="el" href="namespacemfem__mgis.html#ad1f75ddda887a0649dfb4423867dc559a37ce2a99728857da54756961009fe633">Strategy::Elimination</a>)</td></tr>
+<tr class="memdesc:a9dff4e9f685918277565dc271da5ea40 inherit pro_attribs_structmfem__mgis_1_1_constraint_base"><td class="mdescLeft">&#160;</td><td class="mdescRight">method used within the strategy <br /></td></tr>
+<tr class="memitem:a575141d55140b83b0b7a6df062be0e48 inherit pro_attribs_structmfem__mgis_1_1_constraint_base" id="r_a575141d55140b83b0b7a6df062be0e48"><td class="memItemLeft" align="right" valign="top">
+<a class="el" href="structmfem__mgis_1_1_parameters.html">Parameters</a>&#160;</td><td class="memItemRight" valign="bottom"><b>strategy_method_parameters</b></td></tr>
+<tr class="memdesc:a575141d55140b83b0b7a6df062be0e48 inherit pro_attribs_structmfem__mgis_1_1_constraint_base"><td class="mdescLeft">&#160;</td><td class="mdescRight">method parameters of the strategy <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>a unilateral multi-point constraint describing the contact of a boundary on a rigid body </p>
 <p>The rigid body is described by a body deriving from <a class="el" href="structmfem__mgis_1_1_abstract_rigid_body2_d.html" title="base class of the two-dimensional rigid bodies">AbstractRigidBody2D</a> or <a class="el" href="structmfem__mgis_1_1_abstract_rigid_body3_d.html" title="base class of the three-dimensional rigid bodies">AbstractRigidBody3D</a>, provided with the <span class="tt"><a class="el" href="#ae31d3b519275a92a89cfe77d410b3633" title="define the rigid body on which the contact is prescribed, in 2D">defineRigidBody</a></span> method: analytic bodies (line, circle and ellipse in 2D, plane, sphere and ellipsoid in 3D), which may carry a prescribed rigid-body motion (<a class="el" href="structmfem__mgis_1_1_rigid_body_motion2_d.html" title="a rigid body motion in two dimensions">RigidBodyMotion2D</a> and <a class="el" href="structmfem__mgis_1_1_rigid_body_motion3_d.html" title="a rigid body motion in three dimensions">RigidBodyMotion3D</a>), and the general fallback defined by an implicit surface (<a class="el" href="structmfem__mgis_1_1_general_rigid_body2_d.html" title="a rigid body of arbitrary shape defined by an implicit surface">GeneralRigidBody2D</a> and <a class="el" href="structmfem__mgis_1_1_general_rigid_body3_d.html" title="a rigid body of arbitrary shape defined by an implicit surface">GeneralRigidBody3D</a>), which is built by the <span class="tt"><a class="el" href="#a4a30c667b5e5b9ed324b2642a249a656" title="define the outer surface of the rigid body in 2D">defineRigidBodyOuterSurface</a></span> method and preserves the behaviour of the first versions of this constraint. The body provides, for a point <span class="tt">x</span> of the global frame and a time <span class="tt">t</span>, the signed distance <span class="tt">d(x, t)</span> to its outer surface, positive as long as <span class="tt">x</span> does not penetrate the body, and the outward unit normal <span class="tt">n(x, t)</span> of the outer surface.</p>
 <p>For each node <span class="tt">i</span> of the contacted boundary, with <span class="tt">x_i</span> the reference position of the node, the contact normal is</p>
-<div class="fragment"><div class="line">n_r,i = sigma_i n(x_i, 0)</div>
-</div><!-- fragment --><p>where <span class="tt">sigma_i</span> is -1, as the normal of a body points outward. The sign of the function given to <span class="tt"><a class="el" href="#a4a30c667b5e5b9ed324b2642a249a656" title="define the outer surface of the rigid body in 2D">defineRigidBodyOuterSurface</a></span> is free. In this case, <span class="tt">sigma_i</span> is the sign of <span class="tt">n(x_i, 0) . n_b,i</span>, with <span class="tt">n_b,i</span> the outward unit normal of the elastic boundary: the contacted boundary must then face the rigid body. The gap between the node and the rigid body outer surface at time <span class="tt">t</span> is</p>
+<div class="fragment"><div class="line">n_r,i = sigma_i n(x_i, t_n)</div>
+</div><!-- fragment --><p>where <span class="tt">sigma_i</span> is -1, as the normal of a body points outward, and <span class="tt">t_n</span> is the initial time under the small strain hypothesis and the time at the end of the time step under the finite strain hypothesis, which is the default: the normal is then evaluated again at the beginning of each resolution, as the gap, see the warning below. The sign of the function given to <span class="tt"><a class="el" href="#a4a30c667b5e5b9ed324b2642a249a656" title="define the outer surface of the rigid body in 2D">defineRigidBodyOuterSurface</a></span> is free. In this case, <span class="tt">sigma_i</span> is the sign of <span class="tt">n(x_i, 0) . n_b,i</span>, with <span class="tt">n_b,i</span> the outward unit normal of the elastic boundary: the contacted boundary must then face the rigid body. The gap between the node and the rigid body outer surface at time <span class="tt">t</span> is</p>
 <div class="fragment"><div class="line">g_i(t) = -sigma_i d(x_i, t)</div>
 </div><!-- fragment --><p>which is positive as long as the node does not penetrate the body. The constraint reads</p>
 <div class="fragment"><div class="line">n_r,i . u_i &lt;= g_i(t, u_i)</div>
 </div><!-- fragment --><p>: the node may move away from the rigid body freely, but it cannot penetrate it. By default the gap is measured at the deformed position of the node, <span class="tt">g_i(t, u_i) = n_r,i . u_i - sigma_i d(x_i + u_i, t)</span>, so that the nodes of the active set lie on the rigid body outer surface at the end of the time step, which is consistent with finite strains; the small strain hypothesis, under which the gap is measured at the reference position of the node, <span class="tt">g_i(t, u_i) = g_i(t)</span>, is an option set with the <span class="tt"><a class="el" href="#a1df2eb785cebec0b1861dba87dd6969a" title="set the small strain hypothesis">setSmallStrainHypothesis</a></span> method. The constraint is handled by the same active-set method as <span class="tt"><a class="el" href="structmfem__mgis_1_1_fracture_surface_constraint.html" title="a unilateral multi-point constraint forbidding the interpenetration of a fracture surface">FractureSurfaceConstraint</a></span>: the rows of the active set are exposed to the solver as equalities <span class="tt">h_i n_r,i . u_i = h_i g_i(t, u_i)</span>, where <span class="tt">h_i</span> is the boundary element scale of the node, the gap being refreshed at each active-set iteration until the nodes lie on the rigid body outer surface. If <span class="tt">lambda_i</span> is the multiplier of an active row, the contact force on the node is <span class="tt">h_i lambda_i</span>.</p>
-<dl class="section warning"><dt>Warning</dt><dd>the contact normal is frozen at its initial evaluation, which corresponds to a small sliding linearization: the motion of the rigid body enters through the time dependent gap, which is refreshed at the beginning of each time step with the time at the end of the time step, and through the deformed position at which the gap is measured. The frozen normal is exact for a flat punch translating without rotating </dd></dl>
-<dl class="section note"><dt>Note</dt><dd>the motion of the rigid body can be added after the rigid body has been given to the constraint, with the addMotion method of any handle sharing the body: the frozen normal is then refreshed at the beginning of the next time step </dd></dl>
+<dl class="section warning"><dt>Warning</dt><dd>the direction of the contact normal depends on the strain hypothesis: under the small strain hypothesis, it is frozen: it is evaluated once, at the reference position of each node and at the initial time. Under the finite strain hypothesis, which is the default, it follows the motion of the rigid body: it is evaluated again at the beginning of each resolution, at the reference position of the nodes and at the time at the end of the time step, as the gap. In both cases the normal corresponds to a small sliding linearization: it is not evaluated at the deformed position of the contact, which is however taken into account by the gap. The normal is exact for a flat punch translating without rotating. Under the small strain hypothesis, if the rigid body starts far from its final position, e.g. if it translates or rotates toward the structure, the frozen normal can differ from the normal of the outer surface at the contact point and the result can be significantly wrong </dd></dl>
+<dl class="section note"><dt>Note</dt><dd>the motion of the rigid body can be added after the rigid body has been given to the constraint, with the addMotion method of any handle sharing the body: the normal is then evaluated again, still at the reference position of the nodes and at the initial time, at the beginning of the next time step </dd></dl>
 <dl class="section warning"><dt>Warning</dt><dd>the contacted boundary shall be a true boundary whose normals point outward, as the orientation of the rigid body normal presumes that the boundary normals are oriented outward; an exception is thrown otherwise </dd></dl>
 <dl class="section note"><dt>Note</dt><dd>the vector dimension of the finite element space must be equal to the spatial dimension of the mesh; an exception is thrown otherwise </dd>
 <dd>
@@ -276,7 +296,7 @@ the rigid body can be provided with the <span class="tt"><a class="el" href="#ae
     <tr><td class="paramdir">[in]</td><td class="paramname">params</td><td>parameters of the constraint. The following parameters are accepted:<ul>
 <li><span class="tt">Body</span>: the rigid body on which the contact is prescribed. It shall be a dictionary with a unique entry, whose key is the name of a rigid body registered in the <a class="el" href="structmfem__mgis_1_1_rigid_body_factory.html" title="abstract factory for rigid bodies">RigidBodyFactory</a> and whose value is the dictionary of the parameters of this rigid body, e.g. <span class="tt">{"Circle", {{"Center", {0.0, 0.0}}, {"Radius", 1.0}}}</span>, or the name of a rigid body previously registered in the mesh discretization with <a class="el" href="structmfem__mgis_1_1_mesh_discretization.html#aab98e21ba46de73d252418810b67ad9f" title="add a rigid body">MeshDiscretization::addRigidBody</a>, e.g. <span class="tt">"punch"</span>;</li>
 <li><span class="tt">Boundary</span> or <span class="tt">Boundaries</span>: identifiers or names of the boundaries on which the unilateral contact is prescribed. Integers are interpreted as boundary identifiers and strings as regular expressions selecting boundaries by names. Both parameters are mutually exclusive.</li>
-<li><span class="tt">SmallStrainHypothesis</span> (optional, boolean): if true, the gap is measured at the reference position of the boundary nodes; if false, the default, the gap is measured at the deformed position of the nodes</li>
+<li><span class="tt">SmallStrainHypothesis</span> (optional, boolean): if true, the gap is measured at the reference position of the boundary nodes and the contact normal is frozen at its initial evaluation; if false, the default, the gap is measured at the deformed position of the nodes and the contact normal follows the motion of the rigid body, see the class documentation</li>
 <li><span class="tt"><a class="el" href="namespacemfem__mgis.html#ad1f75ddda887a0649dfb4423867dc559" title="strategy used to enforce a multi-point constraint">Strategy</a></span>: enforcement strategy, <span class="tt">Elimination</span> (the default) or <span class="tt">LagrangeMultipliers</span>, see <span class="tt"><a class="el" href="structmfem__mgis_1_1_abstract_constraint.html#ad6481b6e98efbc1b1de1d70296dd2d1a" title="get the strategy used to enforce the constraint">AbstractConstraint::getStrategy</a></span>. </li>
 </ul>
 </td></tr>
@@ -312,7 +332,7 @@ the rigid body can be provided with the <span class="tt"><a class="el" href="#ae
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel noexcept">noexcept</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -352,7 +372,7 @@ the rigid body can be provided with the <span class="tt"><a class="el" href="#ae
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel noexcept">noexcept</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -392,7 +412,7 @@ the rigid body can be provided with the <span class="tt"><a class="el" href="#ae
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel noexcept">noexcept</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -442,7 +462,7 @@ the rigid body can be provided with the <span class="tt"><a class="el" href="#ae
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel noexcept">noexcept</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -500,7 +520,7 @@ the rigid body can be provided with the <span class="tt"><a class="el" href="#ae
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel noexcept">noexcept</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -673,8 +693,8 @@ the rigid body can be provided with the <span class="tt"><a class="el" href="#ae
 
 </div>
 </div>
-<a id="a57cf7ad0f37a0eb3bc7d92c4f103232b" name="a57cf7ad0f37a0eb3bc7d92c4f103232b"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a57cf7ad0f37a0eb3bc7d92c4f103232b">&#9670;&#160;</a></span>releaseTensileRows()</h2>
+<a id="a4169b321d026b2e8257698701a2a78da" name="a4169b321d026b2e8257698701a2a78da"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4169b321d026b2e8257698701a2a78da">&#9670;&#160;</a></span>releaseTensileRows()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -683,7 +703,7 @@ the rigid body can be provided with the <span class="tt"><a class="el" href="#ae
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">bool mfem_mgis::RigidBodyUnilateralContact::releaseTensileRows </td>
+          <td class="memname">std::optional&lt; bool &gt; mfem_mgis::RigidBodyUnilateralContact::releaseTensileRows </td>
           <td>(</td>
           <td class="paramtype">Context &amp;</td>          <td class="paramname"><span class="paramname"><em>ctx</em></span>, </td>
         </tr>
@@ -716,7 +736,36 @@ the rigid body can be provided with the <span class="tt"><a class="el" href="#ae
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>false, the exposed constraint data being left unchanged </dd></dl>
 
-<p>Reimplemented from <a class="el" href="structmfem__mgis_1_1_constraint_base.html#a3e17b507cbb1470013b6328090fafe81">mfem_mgis::ConstraintBase</a>.</p>
+<p>Reimplemented from <a class="el" href="structmfem__mgis_1_1_constraint_base.html#aadfbf73bcb9dcfcba645ff23805e187c">mfem_mgis::ConstraintBase</a>.</p>
+
+</div>
+</div>
+<a id="a262619db8323216956bcc874ead1fb47" name="a262619db8323216956bcc874ead1fb47"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a262619db8323216956bcc874ead1fb47">&#9670;&#160;</a></span>revert()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void mfem_mgis::RigidBodyUnilateralContact::revert </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>restore the active set of the beginning of the time step and discard the row gaps and the cached time, which are recomputed during the next resolution, see <span class="tt"><a class="el" href="structmfem__mgis_1_1_abstract_constraint.html#a255d9c8be9c3fa0497f65aa7fc9212c8" title="revert the internal state of the constraint to the beginning of the time step">AbstractConstraint::revert</a></span> </p>
+
+<p>Reimplemented from <a class="el" href="structmfem__mgis_1_1_constraint_base.html#ac5b2ad8d805f8d8fdb07986eb95b4821">mfem_mgis::ConstraintBase</a>.</p>
 
 </div>
 </div>
@@ -738,11 +787,40 @@ the rigid body can be provided with the <span class="tt"><a class="el" href="#ae
 <p>set the small strain hypothesis </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramdir">[in]</td><td class="paramname">b</td><td>if true, the gap is measured at the reference position of the boundary nodes; if false, the default, the gap is measured at the deformed position of the nodes, which is consistent with finite strains </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">b</td><td>if true, the gap is measured at the reference position of the boundary nodes and the contact normal is frozen at its initial evaluation; if false, the default, the gap is measured at the deformed position of the nodes, which is consistent with finite strains, and the contact normal follows the motion of the rigid body </td></tr>
   </table>
   </dd>
 </dl>
 <dl class="section note"><dt>Note</dt><dd>this method shall be called before the constraint is added to the problem </dd></dl>
+
+</div>
+</div>
+<a id="a125b98e1cb0f109fbbb353e42a659220" name="a125b98e1cb0f109fbbb353e42a659220"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a125b98e1cb0f109fbbb353e42a659220">&#9670;&#160;</a></span>update()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void mfem_mgis::RigidBodyUnilateralContact::update </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>save the active set, which is restored by <span class="tt"><a class="el" href="#a262619db8323216956bcc874ead1fb47" title="restore the active set of the beginning of the time step and discard the row gaps and the cached time...">revert</a></span> </p>
+
+<p>Reimplemented from <a class="el" href="structmfem__mgis_1_1_constraint_base.html#a8a2fe1fb3f0c6427ff8915597597c9e0">mfem_mgis::ConstraintBase</a>.</p>
 
 </div>
 </div>

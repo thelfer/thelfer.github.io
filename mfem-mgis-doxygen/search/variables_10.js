@@ -9,6 +9,11 @@ var searchData=
   ['recoverableerror_6',['recoverableError',['../structmfem__mgis_1_1_exit_status.html#ab18eaae3a8d829288c099e4629d7d2b7',1,'mfem_mgis::ExitStatus']]],
   ['reference_5ffile_7',['reference_file',['../structmfem__mgis_1_1unit__tests_1_1_test_parameters.html#a61b35811bf67939b763b16014330374f',1,'mfem_mgis::unit_tests::TestParameters']]],
   ['reference_5fresidual_5fnorm_8',['reference_residual_norm',['../structmfem__mgis_1_1_abstract_non_linear_solver_convergence_criterion_1_1_check_arguments.html#ae9e6c481ab84f73fa1031dc3fd7ace3c',1,'mfem_mgis::AbstractNonLinearSolverConvergenceCriterion::CheckArguments']]],
-  ['required_9',['required',['../structmfem__mgis_1_1_parameters_validator_1_1_add_arguments.html#af142cbe675e225f744e88221a0459bda',1,'mfem_mgis::ParametersValidator::AddArguments']]],
-  ['result_10',['result',['../structmfem__mgis_1_1_l2_projection_result.html#acd9ee3cde7d0aeac176b82a3a9b402a1',1,'mfem_mgis::L2ProjectionResult']]]
+  ['remote_5fcolumns_9',['remote_columns',['../structmfem__mgis_1_1_constraint_enforcement_1_1_extra_row.html#a7fbc826a7a7bc8788d59026c03ce4485',1,'mfem_mgis::ConstraintEnforcement::ExtraRow']]],
+  ['remote_5fentries_10',['remote_entries',['../structmfem__mgis_1_1_constraint_enforcement_1_1_extra_row.html#a88b8db30e272f04a1170184a595d861f',1,'mfem_mgis::ConstraintEnforcement::ExtraRow']]],
+  ['required_11',['required',['../structmfem__mgis_1_1_parameters_validator_1_1_add_arguments.html#af142cbe675e225f744e88221a0459bda',1,'mfem_mgis::ParametersValidator::AddArguments']]],
+  ['result_12',['result',['../structmfem__mgis_1_1_l2_projection_result.html#acd9ee3cde7d0aeac176b82a3a9b402a1',1,'mfem_mgis::L2ProjectionResult']]],
+  ['root_13',['root',['../structmfem__mgis_1_1_constraint_enforcement_1_1_coarse_coupling.html#a661f6d59bc6e726a9ad41fae38c85fa6',1,'mfem_mgis::ConstraintEnforcement::CoarseCoupling::root'],['../structmfem__mgis_1_1_constraint_enforcement_1_1_extra_row.html#a96e61184609a753f238a3956819fe90a',1,'mfem_mgis::ConstraintEnforcement::ExtraRow::root']]],
+  ['row_14',['row',['../structmfem__mgis_1_1_constraint_enforcement_1_1_coarse_coupling.html#a423ee01af36ba8b7a654abdc146915fe',1,'mfem_mgis::ConstraintEnforcement::CoarseCoupling::row'],['../structmfem__mgis_1_1_constraint_enforcement_1_1_extra_row.html#a1beab460376667d8f0921f251e39952e',1,'mfem_mgis::ConstraintEnforcement::ExtraRow::row']]],
+  ['row_5foffset_15',['row_offset',['../structmfem__mgis_1_1_constraint_enforcement_1_1_multiplier_record.html#a3ccabe8cf44034bfe90a85c1b7589875',1,'mfem_mgis::ConstraintEnforcement::MultiplierRecord']]]
 ];

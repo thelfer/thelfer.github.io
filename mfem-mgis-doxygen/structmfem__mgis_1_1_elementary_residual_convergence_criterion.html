@@ -142,6 +142,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a482503983e314c776b03e2256b67c38a"><td class="mdescLeft">&#160;</td><td class="mdescRight">set the absolute tolerance  <br /></td></tr>
 <tr class="memitem:a3d48d226a10b0d9be84f15ba4f4eeff1" id="r_a3d48d226a10b0d9be84f15ba4f4eeff1"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3d48d226a10b0d9be84f15ba4f4eeff1">isSatisfied</a> (Context &amp;ctx, const <a class="el" href="structmfem__mgis_1_1_abstract_non_linear_solver_convergence_criterion_1_1_check_arguments.html">CheckArguments</a> &amp;s) const noexcept override</td></tr>
 <tr class="memdesc:a3d48d226a10b0d9be84f15ba4f4eeff1"><td class="mdescLeft">&#160;</td><td class="mdescRight">check that the norm of the restriction of the residual to each element does not exceed the greater between the product of the relative tolerance by the reference residual associated with the element and the absolute tolerance  <br /></td></tr>
+<tr class="memitem:a6e75fd047fe1c81be19e3202be4bccf1" id="r_a6e75fd047fe1c81be19e3202be4bccf1"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6e75fd047fe1c81be19e3202be4bccf1">prepareStep</a> (Context &amp;ctx) noexcept override</td></tr>
+<tr class="memdesc:a6e75fd047fe1c81be19e3202be4bccf1"><td class="mdescLeft">&#160;</td><td class="mdescRight">prepare a time step: the cached reference residuals are cleared, so that they are computed again from the current reference thermodynamic force amplitudes of the behaviour integrators, see the M10 audit finding  <br /></td></tr>
 <tr class="memitem:aa1cb126944758eb045132a8cafc28511" id="r_aa1cb126944758eb045132a8cafc28511"><td class="memItemLeft" align="right" valign="top"><a id="aa1cb126944758eb045132a8cafc28511" name="aa1cb126944758eb045132a8cafc28511"></a>
 &#160;</td><td class="memItemRight" valign="bottom"><b>~ElementaryResidualConvergenceCriterion</b> () noexcept override</td></tr>
 <tr class="memdesc:aa1cb126944758eb045132a8cafc28511"><td class="mdescLeft">&#160;</td><td class="mdescRight">destructor <br /></td></tr>
@@ -328,6 +330,41 @@ the parameters that can be passed to the constructors are the following ones:<ul
 <dl class="section return"><dt>Returns</dt><dd>true if the criterion is satisfied </dd></dl>
 
 <p>Implements <a class="el" href="structmfem__mgis_1_1_abstract_non_linear_solver_convergence_criterion.html#a34a90f1e2cb61fc5c936f126e47e3ba0">mfem_mgis::AbstractNonLinearSolverConvergenceCriterion</a>.</p>
+
+</div>
+</div>
+<a id="a6e75fd047fe1c81be19e3202be4bccf1" name="a6e75fd047fe1c81be19e3202be4bccf1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6e75fd047fe1c81be19e3202be4bccf1">&#9670;&#160;</a></span>prepareStep()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void mfem_mgis::ElementaryResidualConvergenceCriterion::prepareStep </td>
+          <td>(</td>
+          <td class="paramtype">Context &amp;</td>          <td class="paramname"><span class="paramname"><em>ctx</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>prepare a time step: the cached reference residuals are cleared, so that they are computed again from the current reference thermodynamic force amplitudes of the behaviour integrators, see the M10 audit finding </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">ctx</td><td>execution context </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p>Implements <a class="el" href="structmfem__mgis_1_1_abstract_non_linear_solver_convergence_criterion.html#af0733ce44d3f37a2338e355d7dce0566">mfem_mgis::AbstractNonLinearSolverConvergenceCriterion</a>.</p>
 
 </div>
 </div>

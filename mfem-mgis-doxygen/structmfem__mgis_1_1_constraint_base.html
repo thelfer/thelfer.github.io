@@ -133,18 +133,32 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a096ef4089a7da06651ddd8e963fef0ff"><td class="mdescLeft">&#160;</td><td class="mdescRight">update the value of the constraints  <br /></td></tr>
 <tr class="memitem:a3730440dba4ec3b3f62ee11cd54ffd0b" id="r_a3730440dba4ec3b3f62ee11cd54ffd0b"><td class="memItemLeft" align="right" valign="top">const mfem::SparseMatrix *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3730440dba4ec3b3f62ee11cd54ffd0b">getCoarseRow</a> () const noexcept override</td></tr>
 <tr class="memdesc:a3730440dba4ec3b3f62ee11cd54ffd0b"><td class="mdescLeft">&#160;</td><td class="mdescRight">get the local row defining the coarse coupling of the constraint  <br /></td></tr>
+<tr class="memitem:afa202d8ebb32911852778d39a4d28d69" id="r_afa202d8ebb32911852778d39a4d28d69"><td class="memItemLeft" align="right" valign="top">const mfem::SparseMatrix *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afa202d8ebb32911852778d39a4d28d69">getGlobalRows</a> () const noexcept override</td></tr>
+<tr class="memdesc:afa202d8ebb32911852778d39a4d28d69"><td class="mdescLeft">&#160;</td><td class="mdescRight">get the global rows of the constraint, see issue #572  <br /></td></tr>
+<tr class="memitem:a3f0572d7d6f5b54c43117d0de07f9d99" id="r_a3f0572d7d6f5b54c43117d0de07f9d99"><td class="memItemLeft" align="right" valign="top">const mfem::Vector &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3f0572d7d6f5b54c43117d0de07f9d99">getGlobalRowsRHS</a> () const noexcept override</td></tr>
+<tr class="memdesc:a3f0572d7d6f5b54c43117d0de07f9d99"><td class="mdescLeft">&#160;</td><td class="mdescRight">get the right-hand side of the global rows  <br /></td></tr>
 <tr class="memitem:abf2e97216619c6ae628e1c668eeaeafe" id="r_abf2e97216619c6ae628e1c668eeaeafe"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abf2e97216619c6ae628e1c668eeaeafe">isUnilateral</a> () const noexcept override</td></tr>
 <tr class="memdesc:abf2e97216619c6ae628e1c668eeaeafe"><td class="mdescLeft">&#160;</td><td class="mdescRight">returns true if the constraint is unilateral, i.e. if it reads <span class="tt">C u &lt;= d</span>  <br /></td></tr>
 <tr class="memitem:a456e28e079a0a90fa318f1dfa1423a2c" id="r_a456e28e079a0a90fa318f1dfa1423a2c"><td class="memItemLeft" align="right" valign="top">const mfem::SparseMatrix *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a456e28e079a0a90fa318f1dfa1423a2c">getCandidateConstraintMatrix</a> () const noexcept override</td></tr>
 <tr class="memdesc:a456e28e079a0a90fa318f1dfa1423a2c"><td class="mdescLeft">&#160;</td><td class="mdescRight">get the candidate rows of a unilateral constraint  <br /></td></tr>
 <tr class="memitem:ad6912479cf09ce227ceee0ae0c39af47" id="r_ad6912479cf09ce227ceee0ae0c39af47"><td class="memItemLeft" align="right" valign="top">std::optional&lt; bool &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad6912479cf09ce227ceee0ae0c39af47">updateActiveSet</a> (Context &amp;ctx, const mfem::Vector &amp;u) noexcept override</td></tr>
 <tr class="memdesc:ad6912479cf09ce227ceee0ae0c39af47"><td class="mdescLeft">&#160;</td><td class="mdescRight">update the active set of a unilateral constraint  <br /></td></tr>
-<tr class="memitem:a3e17b507cbb1470013b6328090fafe81" id="r_a3e17b507cbb1470013b6328090fafe81"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3e17b507cbb1470013b6328090fafe81">releaseTensileRows</a> (Context &amp;ctx, const mfem::Vector &amp;row_multipliers, const <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a> tolerance) noexcept override</td></tr>
-<tr class="memdesc:a3e17b507cbb1470013b6328090fafe81"><td class="mdescLeft">&#160;</td><td class="mdescRight">release the active rows of a unilateral constraint which are in traction  <br /></td></tr>
+<tr class="memitem:aadfbf73bcb9dcfcba645ff23805e187c" id="r_aadfbf73bcb9dcfcba645ff23805e187c"><td class="memItemLeft" align="right" valign="top">std::optional&lt; bool &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aadfbf73bcb9dcfcba645ff23805e187c">releaseTensileRows</a> (Context &amp;ctx, const mfem::Vector &amp;row_multipliers, const <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a> tolerance) noexcept override</td></tr>
+<tr class="memdesc:aadfbf73bcb9dcfcba645ff23805e187c"><td class="mdescLeft">&#160;</td><td class="mdescRight">release the active rows of a unilateral constraint which are in traction  <br /></td></tr>
+<tr class="memitem:ac5b2ad8d805f8d8fdb07986eb95b4821" id="r_ac5b2ad8d805f8d8fdb07986eb95b4821"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac5b2ad8d805f8d8fdb07986eb95b4821">revert</a> () override</td></tr>
+<tr class="memdesc:ac5b2ad8d805f8d8fdb07986eb95b4821"><td class="mdescLeft">&#160;</td><td class="mdescRight">revert the internal state of the constraint to the beginning of the time step  <br /></td></tr>
+<tr class="memitem:a8a2fe1fb3f0c6427ff8915597597c9e0" id="r_a8a2fe1fb3f0c6427ff8915597597c9e0"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8a2fe1fb3f0c6427ff8915597597c9e0">update</a> () override</td></tr>
+<tr class="memdesc:a8a2fe1fb3f0c6427ff8915597597c9e0"><td class="mdescLeft">&#160;</td><td class="mdescRight">save the internal state of the constraint at the end of a time step which is accepted  <br /></td></tr>
 <tr class="memitem:a303497a5058ceb8e0635921448a22a8f" id="r_a303497a5058ceb8e0635921448a22a8f"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespacemfem__mgis.html#ad1f75ddda887a0649dfb4423867dc559">Strategy</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a303497a5058ceb8e0635921448a22a8f">getStrategy</a> () const noexcept override</td></tr>
 <tr class="memdesc:a303497a5058ceb8e0635921448a22a8f"><td class="mdescLeft">&#160;</td><td class="mdescRight">get the strategy used to enforce the constraint  <br /></td></tr>
+<tr class="memitem:a8a1956171a89b046388392d6433fc7c9" id="r_a8a1956171a89b046388392d6433fc7c9"><td class="memItemLeft" align="right" valign="top">const std::string &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8a1956171a89b046388392d6433fc7c9">getStrategyMethod</a> () const noexcept override</td></tr>
+<tr class="memdesc:a8a1956171a89b046388392d6433fc7c9"><td class="mdescLeft">&#160;</td><td class="mdescRight">get the method used to enforce the constraint within the strategy  <br /></td></tr>
+<tr class="memitem:a75517e8f4e2e9636c4b991a91b6e3f2d" id="r_a75517e8f4e2e9636c4b991a91b6e3f2d"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="structmfem__mgis_1_1_parameters.html">Parameters</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a75517e8f4e2e9636c4b991a91b6e3f2d">getStrategyMethodParameters</a> () const noexcept override</td></tr>
+<tr class="memdesc:a75517e8f4e2e9636c4b991a91b6e3f2d"><td class="mdescLeft">&#160;</td><td class="mdescRight">get the method parameters of the strategy  <br /></td></tr>
 <tr class="memitem:a492f5fa6635e6790b6b7050b396ce187" id="r_a492f5fa6635e6790b6b7050b396ce187"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a492f5fa6635e6790b6b7050b396ce187">setStrategy</a> (const <a class="el" href="namespacemfem__mgis.html#ad1f75ddda887a0649dfb4423867dc559">Strategy</a> s) noexcept override</td></tr>
 <tr class="memdesc:a492f5fa6635e6790b6b7050b396ce187"><td class="mdescLeft">&#160;</td><td class="mdescRight">set the strategy used to enforce the constraint  <br /></td></tr>
+<tr class="memitem:a025b9b63149ad2d6b7496d7c16bb59fd" id="r_a025b9b63149ad2d6b7496d7c16bb59fd"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a025b9b63149ad2d6b7496d7c16bb59fd">setStrategySpecifications</a> (const <a class="el" href="structmfem__mgis_1_1_strategy_specifications.html">StrategySpecifications</a> &amp;spec) noexcept override</td></tr>
+<tr class="memdesc:a025b9b63149ad2d6b7496d7c16bb59fd"><td class="mdescLeft">&#160;</td><td class="mdescRight">set the enforcement strategy and method of the constraint  <br /></td></tr>
 <tr class="memitem:a702af232246dfe0d14e20410c57bcf17" id="r_a702af232246dfe0d14e20410c57bcf17"><td class="memItemLeft" align="right" valign="top"><a id="a702af232246dfe0d14e20410c57bcf17" name="a702af232246dfe0d14e20410c57bcf17"></a>
 &#160;</td><td class="memItemRight" valign="bottom"><b>~ConstraintBase</b> () override</td></tr>
 <tr class="memdesc:a702af232246dfe0d14e20410c57bcf17"><td class="mdescLeft">&#160;</td><td class="mdescRight">destructor <br /></td></tr>
@@ -164,10 +178,16 @@ Protected Attributes</h2></td></tr>
 <tr class="memitem:a64c84e800859644fb83c4e700b91133d" id="r_a64c84e800859644fb83c4e700b91133d"><td class="memItemLeft" align="right" valign="top"><a id="a64c84e800859644fb83c4e700b91133d" name="a64c84e800859644fb83c4e700b91133d"></a>
 <a class="el" href="namespacemfem__mgis.html#ad1f75ddda887a0649dfb4423867dc559">Strategy</a>&#160;</td><td class="memItemRight" valign="bottom"><b>strategy</b> = <a class="el" href="namespacemfem__mgis.html#ad1f75ddda887a0649dfb4423867dc559a37ce2a99728857da54756961009fe633">Strategy::Elimination</a></td></tr>
 <tr class="memdesc:a64c84e800859644fb83c4e700b91133d"><td class="mdescLeft">&#160;</td><td class="mdescRight">strategy used to enforce the constraint <br /></td></tr>
+<tr class="memitem:a9dff4e9f685918277565dc271da5ea40" id="r_a9dff4e9f685918277565dc271da5ea40"><td class="memItemLeft" align="right" valign="top"><a id="a9dff4e9f685918277565dc271da5ea40" name="a9dff4e9f685918277565dc271da5ea40"></a>
+std::string&#160;</td><td class="memItemRight" valign="bottom"><b>strategy_method</b> = <a class="el" href="namespacemfem__mgis.html#afa643b72197e962237e5a6dc60ac42ab">defaultMethodOf</a>(<a class="el" href="namespacemfem__mgis.html#ad1f75ddda887a0649dfb4423867dc559a37ce2a99728857da54756961009fe633">Strategy::Elimination</a>)</td></tr>
+<tr class="memdesc:a9dff4e9f685918277565dc271da5ea40"><td class="mdescLeft">&#160;</td><td class="mdescRight">method used within the strategy <br /></td></tr>
+<tr class="memitem:a575141d55140b83b0b7a6df062be0e48" id="r_a575141d55140b83b0b7a6df062be0e48"><td class="memItemLeft" align="right" valign="top"><a id="a575141d55140b83b0b7a6df062be0e48" name="a575141d55140b83b0b7a6df062be0e48"></a>
+<a class="el" href="structmfem__mgis_1_1_parameters.html">Parameters</a>&#160;</td><td class="memItemRight" valign="bottom"><b>strategy_method_parameters</b></td></tr>
+<tr class="memdesc:a575141d55140b83b0b7a6df062be0e48"><td class="mdescLeft">&#160;</td><td class="mdescRight">method parameters of the strategy <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>base class for multi-point constraints </p>
-<p>This class provides the default implementations of the optional features declared by <span class="tt"><a class="el" href="structmfem__mgis_1_1_abstract_constraint.html" title="abstract base class for multi-point constraints">AbstractConstraint</a></span>: the constraint values are fixed, i.e. <span class="tt"><a class="el" href="#a096ef4089a7da06651ddd8e963fef0ff" title="update the value of the constraints">updateConstraintValue</a></span> does nothing, the constraint has no coarse coupling, i.e. <span class="tt"><a class="el" href="#a3730440dba4ec3b3f62ee11cd54ffd0b" title="get the local row defining the coarse coupling of the constraint">getCoarseRow</a></span> returns <span class="tt">nullptr</span>, the constraint is not unilateral, i.e. <span class="tt"><a class="el" href="#abf2e97216619c6ae628e1c668eeaeafe" title="returns true if the constraint is unilateral, i.e. if it reads C u &lt;= d">isUnilateral</a></span> returns false, <span class="tt"><a class="el" href="#a456e28e079a0a90fa318f1dfa1423a2c" title="get the candidate rows of a unilateral constraint">getCandidateConstraintMatrix</a></span> returns <span class="tt">nullptr</span>, <span class="tt"><a class="el" href="#ad6912479cf09ce227ceee0ae0c39af47" title="update the active set of a unilateral constraint">updateActiveSet</a></span> and <span class="tt"><a class="el" href="#a3e17b507cbb1470013b6328090fafe81" title="release the active rows of a unilateral constraint which are in traction">releaseTensileRows</a></span> return false, and the enforcement strategy is <span class="tt"><a class="el" href="namespacemfem__mgis.html#ad1f75ddda887a0649dfb4423867dc559a37ce2a99728857da54756961009fe633" title="the constraint is enforced by elimination">Strategy::Elimination</a></span>, which can be changed with <span class="tt"><a class="el" href="#a492f5fa6635e6790b6b7050b396ce187" title="set the strategy used to enforce the constraint">setStrategy</a></span>. Constraints whose value depends on the time shall override <span class="tt"><a class="el" href="#a096ef4089a7da06651ddd8e963fef0ff" title="update the value of the constraints">updateConstraintValue</a></span>.</p>
+<p>This class provides the default implementations of the optional features declared by <span class="tt"><a class="el" href="structmfem__mgis_1_1_abstract_constraint.html" title="abstract base class for multi-point constraints">AbstractConstraint</a></span>: the constraint values are fixed, i.e. <span class="tt"><a class="el" href="#a096ef4089a7da06651ddd8e963fef0ff" title="update the value of the constraints">updateConstraintValue</a></span> does nothing, the constraint has no coarse coupling, i.e. <span class="tt"><a class="el" href="#a3730440dba4ec3b3f62ee11cd54ffd0b" title="get the local row defining the coarse coupling of the constraint">getCoarseRow</a></span> returns <span class="tt">nullptr</span>, the constraint is not unilateral, i.e. <span class="tt"><a class="el" href="#abf2e97216619c6ae628e1c668eeaeafe" title="returns true if the constraint is unilateral, i.e. if it reads C u &lt;= d">isUnilateral</a></span> returns false, <span class="tt"><a class="el" href="#a456e28e079a0a90fa318f1dfa1423a2c" title="get the candidate rows of a unilateral constraint">getCandidateConstraintMatrix</a></span> returns <span class="tt">nullptr</span>, <span class="tt"><a class="el" href="#ad6912479cf09ce227ceee0ae0c39af47" title="update the active set of a unilateral constraint">updateActiveSet</a></span> and <span class="tt"><a class="el" href="#aadfbf73bcb9dcfcba645ff23805e187c" title="release the active rows of a unilateral constraint which are in traction">releaseTensileRows</a></span> return false, and the enforcement strategy is <span class="tt"><a class="el" href="namespacemfem__mgis.html#ad1f75ddda887a0649dfb4423867dc559a37ce2a99728857da54756961009fe633" title="the constraint is enforced by elimination">Strategy::Elimination</a></span> with its default method, which can be changed with <span class="tt"><a class="el" href="#a492f5fa6635e6790b6b7050b396ce187" title="set the strategy used to enforce the constraint">setStrategy</a></span> or <span class="tt"><a class="el" href="#a025b9b63149ad2d6b7496d7c16bb59fd" title="set the enforcement strategy and method of the constraint">setStrategySpecifications</a></span>. Constraints whose value depends on the time shall override <span class="tt"><a class="el" href="#a096ef4089a7da06651ddd8e963fef0ff" title="update the value of the constraints">updateConstraintValue</a></span>.</p>
 <p>The constraint matrix, its row starts and its right-hand side remain pure virtual: a concrete constraint shall provide them.</p>
 <dl class="section see"><dt>See also</dt><dd><a class="el" href="structmfem__mgis_1_1_abstract_constraint.html" title="abstract base class for multi-point constraints">AbstractConstraint</a> </dd></dl>
 </div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
@@ -235,6 +255,66 @@ Protected Attributes</h2></td></tr>
 
 </div>
 </div>
+<a id="afa202d8ebb32911852778d39a4d28d69" name="afa202d8ebb32911852778d39a4d28d69"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afa202d8ebb32911852778d39a4d28d69">&#9670;&#160;</a></span>getGlobalRows()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const mfem::SparseMatrix * mfem_mgis::ConstraintBase::getGlobalRows </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>get the global rows of the constraint, see issue #572 </p>
+<dl class="section return"><dt>Returns</dt><dd><span class="tt">nullptr</span>, the constraint having no global row </dd></dl>
+
+<p>Implements <a class="el" href="structmfem__mgis_1_1_abstract_constraint.html#a347b0a3d7f01eee0c95e3b7d5a037741">mfem_mgis::AbstractConstraint</a>.</p>
+
+</div>
+</div>
+<a id="a3f0572d7d6f5b54c43117d0de07f9d99" name="a3f0572d7d6f5b54c43117d0de07f9d99"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3f0572d7d6f5b54c43117d0de07f9d99">&#9670;&#160;</a></span>getGlobalRowsRHS()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const mfem::Vector &amp; mfem_mgis::ConstraintBase::getGlobalRowsRHS </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>get the right-hand side of the global rows </p>
+<dl class="section return"><dt>Returns</dt><dd>an empty vector, the constraint having no global row </dd></dl>
+
+<p>Implements <a class="el" href="structmfem__mgis_1_1_abstract_constraint.html#af722e977ba3c2248ad9612fec2600865">mfem_mgis::AbstractConstraint</a>.</p>
+
+</div>
+</div>
 <a id="a303497a5058ceb8e0635921448a22a8f" name="a303497a5058ceb8e0635921448a22a8f"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a303497a5058ceb8e0635921448a22a8f">&#9670;&#160;</a></span>getStrategy()</h2>
 
@@ -253,7 +333,7 @@ Protected Attributes</h2></td></tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel nodiscard">nodiscard</span><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -262,6 +342,68 @@ Protected Attributes</h2></td></tr>
 <dl class="section return"><dt>Returns</dt><dd>the strategy </dd></dl>
 
 <p>Implements <a class="el" href="structmfem__mgis_1_1_abstract_constraint.html#ad6481b6e98efbc1b1de1d70296dd2d1a">mfem_mgis::AbstractConstraint</a>.</p>
+
+</div>
+</div>
+<a id="a8a1956171a89b046388392d6433fc7c9" name="a8a1956171a89b046388392d6433fc7c9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8a1956171a89b046388392d6433fc7c9">&#9670;&#160;</a></span>getStrategyMethod()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const std::string &amp; mfem_mgis::ConstraintBase::getStrategyMethod </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>get the method used to enforce the constraint within the strategy </p>
+<dl class="section return"><dt>Returns</dt><dd>the name of the method </dd></dl>
+<dl class="section see"><dt>See also</dt><dd><a class="el" href="structmfem__mgis_1_1_strategy_specifications.html" title="enforcement strategy and method of a multi-point constraint">StrategySpecifications</a> </dd></dl>
+
+<p>Implements <a class="el" href="structmfem__mgis_1_1_abstract_constraint.html#a446482a137ffd9ce4c69ad24d12c22cc">mfem_mgis::AbstractConstraint</a>.</p>
+
+</div>
+</div>
+<a id="a75517e8f4e2e9636c4b991a91b6e3f2d" name="a75517e8f4e2e9636c4b991a91b6e3f2d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a75517e8f4e2e9636c4b991a91b6e3f2d">&#9670;&#160;</a></span>getStrategyMethodParameters()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const <a class="el" href="structmfem__mgis_1_1_parameters.html">Parameters</a> &amp; mfem_mgis::ConstraintBase::getStrategyMethodParameters </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>get the method parameters of the strategy </p>
+<dl class="section return"><dt>Returns</dt><dd>the method parameters </dd></dl>
+<dl class="section see"><dt>See also</dt><dd><a class="el" href="structmfem__mgis_1_1_strategy_specifications.html" title="enforcement strategy and method of a multi-point constraint">StrategySpecifications</a> </dd></dl>
+
+<p>Implements <a class="el" href="structmfem__mgis_1_1_abstract_constraint.html#a1916d223a036a803a418f203252136d6">mfem_mgis::AbstractConstraint</a>.</p>
 
 </div>
 </div>
@@ -297,8 +439,8 @@ Protected Attributes</h2></td></tr>
 
 </div>
 </div>
-<a id="a3e17b507cbb1470013b6328090fafe81" name="a3e17b507cbb1470013b6328090fafe81"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a3e17b507cbb1470013b6328090fafe81">&#9670;&#160;</a></span>releaseTensileRows()</h2>
+<a id="aadfbf73bcb9dcfcba645ff23805e187c" name="aadfbf73bcb9dcfcba645ff23805e187c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aadfbf73bcb9dcfcba645ff23805e187c">&#9670;&#160;</a></span>releaseTensileRows()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -307,7 +449,7 @@ Protected Attributes</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">bool mfem_mgis::ConstraintBase::releaseTensileRows </td>
+          <td class="memname">std::optional&lt; bool &gt; mfem_mgis::ConstraintBase::releaseTensileRows </td>
           <td>(</td>
           <td class="paramtype">Context &amp;</td>          <td class="paramname"><span class="paramname"><em>ctx</em></span>, </td>
         </tr>
@@ -340,9 +482,41 @@ Protected Attributes</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>false, the exposed constraint data being left unchanged </dd></dl>
 
-<p>Implements <a class="el" href="structmfem__mgis_1_1_abstract_constraint.html#aa6398d4181ea7d56e88c9080fa742b19">mfem_mgis::AbstractConstraint</a>.</p>
+<p>Implements <a class="el" href="structmfem__mgis_1_1_abstract_constraint.html#abb491f7afdc7966e2422bcde0d78c2c5">mfem_mgis::AbstractConstraint</a>.</p>
 
-<p>Reimplemented in <a class="el" href="structmfem__mgis_1_1_fracture_surface_constraint.html#a2e65d0809da793e5fd3d348f816fe89b">mfem_mgis::FractureSurfaceConstraint</a>, and <a class="el" href="structmfem__mgis_1_1_rigid_body_unilateral_contact.html#a57cf7ad0f37a0eb3bc7d92c4f103232b">mfem_mgis::RigidBodyUnilateralContact</a>.</p>
+<p>Reimplemented in <a class="el" href="structmfem__mgis_1_1_fracture_surface_constraint.html#ad7e51af291d0b1c600adf0a1b4295977">mfem_mgis::FractureSurfaceConstraint</a>, and <a class="el" href="structmfem__mgis_1_1_rigid_body_unilateral_contact.html#a4169b321d026b2e8257698701a2a78da">mfem_mgis::RigidBodyUnilateralContact</a>.</p>
+
+</div>
+</div>
+<a id="ac5b2ad8d805f8d8fdb07986eb95b4821" name="ac5b2ad8d805f8d8fdb07986eb95b4821"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac5b2ad8d805f8d8fdb07986eb95b4821">&#9670;&#160;</a></span>revert()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void mfem_mgis::ConstraintBase::revert </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>revert the internal state of the constraint to the beginning of the time step </p>
+<dl class="section note"><dt>Note</dt><dd>the default implementation does nothing, the exposed data of a bilateral constraint not depending on the solution. Unilateral constraints override it to restore the active set and discard the row gaps </dd></dl>
+
+<p>Implements <a class="el" href="structmfem__mgis_1_1_abstract_constraint.html#a255d9c8be9c3fa0497f65aa7fc9212c8">mfem_mgis::AbstractConstraint</a>.</p>
+
+<p>Reimplemented in <a class="el" href="structmfem__mgis_1_1_fracture_surface_constraint.html#a443e374e5c42ab6c7d71c6e929a9be6f">mfem_mgis::FractureSurfaceConstraint</a>, and <a class="el" href="structmfem__mgis_1_1_rigid_body_unilateral_contact.html#a262619db8323216956bcc874ead1fb47">mfem_mgis::RigidBodyUnilateralContact</a>.</p>
 
 </div>
 </div>
@@ -364,7 +538,7 @@ Protected Attributes</h2></td></tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -376,8 +550,77 @@ Protected Attributes</h2></td></tr>
   </table>
   </dd>
 </dl>
+<dl class="section note"><dt>Note</dt><dd>the method is reset to the default method of the strategy; use <span class="tt"><a class="el" href="#a025b9b63149ad2d6b7496d7c16bb59fd" title="set the enforcement strategy and method of the constraint">setStrategySpecifications</a></span> to set the method and its parameters </dd></dl>
 
 <p>Implements <a class="el" href="structmfem__mgis_1_1_abstract_constraint.html#ac319015ec3356ee0048379f8ef8207a6">mfem_mgis::AbstractConstraint</a>.</p>
+
+</div>
+</div>
+<a id="a025b9b63149ad2d6b7496d7c16bb59fd" name="a025b9b63149ad2d6b7496d7c16bb59fd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a025b9b63149ad2d6b7496d7c16bb59fd">&#9670;&#160;</a></span>setStrategySpecifications()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void mfem_mgis::ConstraintBase::setStrategySpecifications </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structmfem__mgis_1_1_strategy_specifications.html">StrategySpecifications</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>spec</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>set the enforcement strategy and method of the constraint </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">spec</td><td>strategy specification </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section see"><dt>See also</dt><dd><a class="el" href="structmfem__mgis_1_1_strategy_specifications.html" title="enforcement strategy and method of a multi-point constraint">StrategySpecifications</a> </dd></dl>
+
+<p>Implements <a class="el" href="structmfem__mgis_1_1_abstract_constraint.html#ae2663a4c0a789ea729dd5acdcfa8fb8b">mfem_mgis::AbstractConstraint</a>.</p>
+
+</div>
+</div>
+<a id="a8a2fe1fb3f0c6427ff8915597597c9e0" name="a8a2fe1fb3f0c6427ff8915597597c9e0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8a2fe1fb3f0c6427ff8915597597c9e0">&#9670;&#160;</a></span>update()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void mfem_mgis::ConstraintBase::update </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>save the internal state of the constraint at the end of a time step which is accepted </p>
+<dl class="section note"><dt>Note</dt><dd>the default implementation does nothing </dd></dl>
+
+<p>Implements <a class="el" href="structmfem__mgis_1_1_abstract_constraint.html#a0bcf1fa00a76649cbc59002c7631543b">mfem_mgis::AbstractConstraint</a>.</p>
+
+<p>Reimplemented in <a class="el" href="structmfem__mgis_1_1_fracture_surface_constraint.html#a7b85265e4d24f817b1d8b2dd2db190ec">mfem_mgis::FractureSurfaceConstraint</a>, and <a class="el" href="structmfem__mgis_1_1_rigid_body_unilateral_contact.html#a125b98e1cb0f109fbbb353e42a659220">mfem_mgis::RigidBodyUnilateralContact</a>.</p>
 
 </div>
 </div>

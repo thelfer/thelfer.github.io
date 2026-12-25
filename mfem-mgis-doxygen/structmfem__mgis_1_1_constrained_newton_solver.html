@@ -138,6 +138,10 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a068268e6296c74bb42fb29a97c1df2f0" id="r_a068268e6296c74bb42fb29a97c1df2f0"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a068268e6296c74bb42fb29a97c1df2f0">areMultiPointConstraintsEnforced</a> () const noexcept override</td></tr>
 <tr class="memitem:afe0d9d8bb48748924d2abc76b88ab31e" id="r_afe0d9d8bb48748924d2abc76b88ab31e"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afe0d9d8bb48748924d2abc76b88ab31e">setSolverParameters</a> (Context &amp;ctx, const <a class="el" href="structmfem__mgis_1_1_parameters.html">Parameters</a> &amp;params) noexcept override</td></tr>
 <tr class="memdesc:afe0d9d8bb48748924d2abc76b88ab31e"><td class="mdescLeft">&#160;</td><td class="mdescRight">set the solver parameters  <br /></td></tr>
+<tr class="memitem:aef182ca73ba11c079dd48dfcbff53798" id="r_aef182ca73ba11c079dd48dfcbff53798"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespacemfem__mgis.html#affd82860eb5258cfcec20de1083b1495">size_type</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aef182ca73ba11c079dd48dfcbff53798">getActiveSetIterations</a> () const noexcept override</td></tr>
+<tr class="memdesc:aef182ca73ba11c079dd48dfcbff53798"><td class="mdescLeft">&#160;</td><td class="mdescRight">return the number of active-set iterations carried out during the last resolution to stabilise the active sets of the unilateral constraints  <br /></td></tr>
+<tr class="memitem:a80bf2925e98472b229e0e5652fdbb9b2" id="r_a80bf2925e98472b229e0e5652fdbb9b2"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a80bf2925e98472b229e0e5652fdbb9b2">revert</a> () noexcept override</td></tr>
+<tr class="memdesc:a80bf2925e98472b229e0e5652fdbb9b2"><td class="mdescLeft">&#160;</td><td class="mdescRight">discard the warm-start state built during the last resolution, so that a retry after a <span class="tt"><a class="el" href="#a80bf2925e98472b229e0e5652fdbb9b2" title="discard the warm-start state built during the last resolution, so that a retry after a revert,...">revert</a></span>, e.g. by substepping, does not start from the discarded solution, see <span class="tt"><a class="el" href="structmfem__mgis_1_1_abstract_non_linear_solver.html#a07a1411423b3d5dc60d50fcad0e8d14e" title="revert the transient state of the solver to the beginning of the time step">AbstractNonLinearSolver::revert</a></span> and the H3 audit finding  <br /></td></tr>
 <tr class="memitem:a1a86386afc015a3928fd99670ac28690" id="r_a1a86386afc015a3928fd99670ac28690"><td class="memItemLeft" align="right" valign="top"><a id="a1a86386afc015a3928fd99670ac28690" name="a1a86386afc015a3928fd99670ac28690"></a>
 &#160;</td><td class="memItemRight" valign="bottom"><b>~ConstrainedNewtonSolver</b> () override</td></tr>
 <tr class="memdesc:a1a86386afc015a3928fd99670ac28690"><td class="mdescLeft">&#160;</td><td class="mdescRight">destructor <br /></td></tr>
@@ -257,7 +261,8 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>discardLinearSolverFa
 <div class="line">                                    = [ d - B u_p                ]</div>
 </div><!-- fragment --><p>is solved, where <span class="tt">J</span> is the jacobian of the problem, <span class="tt">R(u)</span> its residual and <span class="tt">lambda</span> the Lagrange multipliers, which are updated at each iteration. The residual monitored by the Newton iterations is the projected augmented residual <span class="tt">T^T ( R(u) + M^T lambda + M^T W (M u -
      d_M) )</span>, which vanishes only at a solution satisfying both the equilibrium equations and the multiplier constraints. <span class="tt">W</span> is a diagonal matrix built from the diagonal terms of <span class="tt">J</span> associated with each row of <span class="tt">M</span> and from the norms of these rows: the residual of the constraints is then a force, which can be compared to <span class="tt">R(u)</span> whatever the units. The rows <span class="tt">B</span> of the coupled system are scaled likewise, for the iterative linear solvers. When no multiplier constraint is present, the system reduces to the reduced system <span class="tt">T^T J T</span> and the residual to <span class="tt">T^T R(u)</span>. The unilateral constraints are handled by the same active-set method for both strategies, the exposed rows being eliminated or multiplied according to the strategy of the constraint.</p>
-<p>In parallel computations, only the elimination strategy is supported: the same strategy as above is applied using the projection operator <span class="tt">P</span> associated with the elimination: the residual is projected onto the null space of the constraints, <span class="tt">r_c = P^T r</span>, and the jacobian is reduced, <span class="tt">J_c = P^T J P</span>, the zero rows introduced by the slaved degrees of freedom being replaced by identity rows. The correction is finally lifted back to the full space, <span class="tt">c = P c_c</span>. Each block of constraints must be processor-local, i.e. the degrees of freedom involved in a block must be owned by the same process, and a slaved degree of freedom must not be involved in another block. This is ensured by <span class="tt"><a class="el" href="structmfem__mgis_1_1_imposed_normal_displacement_constraint.html" title="a multi-point constraint constraining the normal displacement on a set of boundaries,...">ImposedNormalDisplacementConstraint</a></span>, where blocks are grouped per boundary node. The constraints which tie degrees of freedom of several processes provide a row defining a quantity which must be the same on all the processes, see <span class="tt"><a class="el" href="structmfem__mgis_1_1_abstract_constraint.html#a99ed62967e1aebe2c54c9cb6b8fe8258" title="get the local row defining the coarse coupling of the constraint">AbstractConstraint::getCoarseRow</a></span>: a degree of freedom is also slaved on each of these processes, except one. An error is registered when a constraint enforced by Lagrange multipliers is present in a parallel computation, the rows of the coupled system mixing the degrees of freedom of the finite element space with the constraint rows not fitting into the row and column structure of <span class="tt">mfem::HypreParMatrix</span>.</p>
+<p>In parallel computations, the constraints are enforced with the same strategies, using the projection operator <span class="tt">P</span> associated with the elimination: the residual is projected onto the null space of the constraints, <span class="tt">r_c = P^T r</span>, and the jacobian is reduced, <span class="tt">J_c = P^T J
+     P</span>, the zero rows introduced by the slaved degrees of freedom being replaced by identity rows. The correction is finally lifted back to the full space, <span class="tt">c = P c_c</span>. Each block of constraints must be processor-local, i.e. the degrees of freedom involved in a block must be owned by the same process, and a slaved degree of freedom must not be involved in another block. This is ensured by <span class="tt"><a class="el" href="structmfem__mgis_1_1_imposed_normal_displacement_constraint.html" title="a multi-point constraint constraining the normal displacement on a set of boundaries,...">ImposedNormalDisplacementConstraint</a></span>, where blocks are grouped per boundary node. The constraints which tie degrees of freedom of several processes provide a row defining a quantity which must be the same on all the processes, see <span class="tt"><a class="el" href="structmfem__mgis_1_1_abstract_constraint.html#a99ed62967e1aebe2c54c9cb6b8fe8258" title="get the local row defining the coarse coupling of the constraint">AbstractConstraint::getCoarseRow</a></span>: a degree of freedom is also slaved on each of these processes, except one. The constraints enforced by Lagrange multipliers are also supported: their rows are processor-local and their columns are numbered in the true degrees of freedom of the process owning the row, and the coupled KKT system is assembled in an interleaved ordering where the degrees of freedom of a process and its multiplier rows form a contiguous global range owned by the process, see <span class="tt"><a class="el" href="structmfem__mgis_1_1_constraint_enforcement.html#a5acef32c870bed4f5054f9e3824a6e1a" title="assemble the coupled KKT system of parallel computations">ConstraintEnforcement::assembleCoupledSystemParallel</a></span>. The constraints tying degrees of freedom of several processes are rejected when at least one constraint is enforced by Lagrange multipliers.</p>
 <dl class="section warning"><dt>Warning</dt><dd>the right-hand side <span class="tt">d</span> of the constraints may depend on the time at the end of the time step, through the <span class="tt">updateConstraintValue</span> method, but must not depend on the solution; the exception is made for unilateral constraints, whose active-set rows are refreshed by <span class="tt">updateActiveSet</span> between the active-set iterations </dd>
 <dd>
 the constrained degrees of freedom must not be handled by Dirichlet boundary conditions </dd></dl>
@@ -429,6 +434,35 @@ the constrained degrees of freedom must not be handled by Dirichlet boundary con
 
 </div>
 </div>
+<a id="aef182ca73ba11c079dd48dfcbff53798" name="aef182ca73ba11c079dd48dfcbff53798"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aef182ca73ba11c079dd48dfcbff53798">&#9670;&#160;</a></span>getActiveSetIterations()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="namespacemfem__mgis.html#affd82860eb5258cfcec20de1083b1495">size_type</a> mfem_mgis::ConstrainedNewtonSolver::getActiveSetIterations </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel nodiscard">nodiscard</span><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>return the number of active-set iterations carried out during the last resolution to stabilise the active sets of the unilateral constraints </p>
+
+<p>Reimplemented from <a class="el" href="structmfem__mgis_1_1_abstract_non_linear_solver.html#a361ba4d4497ed6da3803c1490d02bfe2">mfem_mgis::AbstractNonLinearSolver</a>.</p>
+
+</div>
+</div>
 <a id="a8257462912158d5df1d4446620fca64b" name="a8257462912158d5df1d4446620fca64b"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a8257462912158d5df1d4446620fca64b">&#9670;&#160;</a></span>getCorrectionLinearSolver()</h2>
 
@@ -597,6 +631,35 @@ the constrained degrees of freedom must not be handled by Dirichlet boundary con
   </dd>
 </dl>
 <dl class="section note"><dt>Note</dt><dd>the initial guess is projected onto the feasible set defined by the constraints before running the Newton iterations </dd></dl>
+
+</div>
+</div>
+<a id="a80bf2925e98472b229e0e5652fdbb9b2" name="a80bf2925e98472b229e0e5652fdbb9b2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a80bf2925e98472b229e0e5652fdbb9b2">&#9670;&#160;</a></span>revert()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void mfem_mgis::ConstrainedNewtonSolver::revert </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>discard the warm-start state built during the last resolution, so that a retry after a <span class="tt"><a class="el" href="#a80bf2925e98472b229e0e5652fdbb9b2" title="discard the warm-start state built during the last resolution, so that a retry after a revert,...">revert</a></span>, e.g. by substepping, does not start from the discarded solution, see <span class="tt"><a class="el" href="structmfem__mgis_1_1_abstract_non_linear_solver.html#a07a1411423b3d5dc60d50fcad0e8d14e" title="revert the transient state of the solver to the beginning of the time step">AbstractNonLinearSolver::revert</a></span> and the H3 audit finding </p>
+
+<p>Reimplemented from <a class="el" href="structmfem__mgis_1_1_abstract_non_linear_solver.html#a07a1411423b3d5dc60d50fcad0e8d14e">mfem_mgis::AbstractNonLinearSolver</a>.</p>
 
 </div>
 </div>

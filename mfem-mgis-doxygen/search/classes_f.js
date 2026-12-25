@@ -32,5 +32,6 @@ var searchData=
   ['standardnonlinearsolvergenerator_29',['StandardNonLinearSolverGenerator',['../structmfem__mgis_1_1_standard_non_linear_solver_generator.html',1,'mfem_mgis']]],
   ['standardqpevaluator_30',['StandardQPEvaluator',['../structmfem__mgis_1_1_standard_q_p_evaluator.html',1,'mfem_mgis']]],
   ['statemanager_31',['StateManager',['../structmfem__mgis_1_1_state_manager.html',1,'mfem_mgis']]],
-  ['storedenergypostprocessing_32',['StoredEnergyPostProcessing',['../structmfem__mgis_1_1_stored_energy_post_processing.html',1,'mfem_mgis']]]
+  ['storedenergypostprocessing_32',['StoredEnergyPostProcessing',['../structmfem__mgis_1_1_stored_energy_post_processing.html',1,'mfem_mgis']]],
+  ['strategyspecifications_33',['StrategySpecifications',['../structmfem__mgis_1_1_strategy_specifications.html',1,'mfem_mgis']]]
 ];

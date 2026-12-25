@@ -17,5 +17,8 @@ var searchData=
   ['preconditioner_14',['preconditioner',['../structmfem__mgis_1_1_linear_solver_handler.html#ad66a38bfa726880ff2926d7c2767c08d',1,'mfem_mgis::LinearSolverHandler']]],
   ['prediction_5foperator_15',['prediction_operator',['../structmfem__mgis_1_1_prediction_policy.html#adf31dd21819229946c556c2425acc9cc',1,'mfem_mgis::PredictionPolicy']]],
   ['prediction_5fpolicy_16',['prediction_policy',['../structmfem__mgis_1_1_non_linear_evolution_problem_implementation_base.html#a39ffee8525f51f958448f9ebb0ecc5cd',1,'mfem_mgis::NonLinearEvolutionProblemImplementationBase']]],
-  ['provider_17',['provider',['../structmfem__mgis_1_1_dependency_base.html#ae5153715bfc255b006be32e2b2f74e16',1,'mfem_mgis::DependencyBase']]]
+  ['primary_17',['primary',['../structmfem__mgis_1_1_constraint_enforcement_1_1_block.html#acbbd11e25018788f83c90ce729e91463',1,'mfem_mgis::ConstraintEnforcement::Block']]],
+  ['projector_18',['projector',['../structmfem__mgis_1_1_constraint_enforcement.html#aedab2d2d748a85c341f8f35fcfaaf87a',1,'mfem_mgis::ConstraintEnforcement']]],
+  ['prolongation_19',['prolongation',['../structmfem__mgis_1_1_constraint_enforcement.html#ad5330f675cba16808d9211c61d89ffb5',1,'mfem_mgis::ConstraintEnforcement']]],
+  ['provider_20',['provider',['../structmfem__mgis_1_1_dependency_base.html#ae5153715bfc255b006be32e2b2f74e16',1,'mfem_mgis::DependencyBase']]]
 ];

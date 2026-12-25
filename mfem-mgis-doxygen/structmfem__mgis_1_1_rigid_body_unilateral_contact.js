@@ -17,8 +17,10 @@ var structmfem__mgis_1_1_rigid_body_unilateral_contact =
     [ "isUnilateral", "structmfem__mgis_1_1_rigid_body_unilateral_contact.html#ab418eaf83d3f6b890dab0d7b03e8810d", null ],
     [ "operator=", "structmfem__mgis_1_1_rigid_body_unilateral_contact.html#a84a3f3cd83670155026bea8635a29853", null ],
     [ "operator=", "structmfem__mgis_1_1_rigid_body_unilateral_contact.html#aad93dc93ea4049758d3ca78ab24681e3", null ],
-    [ "releaseTensileRows", "structmfem__mgis_1_1_rigid_body_unilateral_contact.html#a57cf7ad0f37a0eb3bc7d92c4f103232b", null ],
+    [ "releaseTensileRows", "structmfem__mgis_1_1_rigid_body_unilateral_contact.html#a4169b321d026b2e8257698701a2a78da", null ],
+    [ "revert", "structmfem__mgis_1_1_rigid_body_unilateral_contact.html#a262619db8323216956bcc874ead1fb47", null ],
     [ "setSmallStrainHypothesis", "structmfem__mgis_1_1_rigid_body_unilateral_contact.html#a1df2eb785cebec0b1861dba87dd6969a", null ],
+    [ "update", "structmfem__mgis_1_1_rigid_body_unilateral_contact.html#a125b98e1cb0f109fbbb353e42a659220", null ],
     [ "updateActiveSet", "structmfem__mgis_1_1_rigid_body_unilateral_contact.html#aa190f86afe332c2fb4879f3a3763cb14", null ],
     [ "updateConstraintValue", "structmfem__mgis_1_1_rigid_body_unilateral_contact.html#ae736fab8280664d1cc0aa46dfdfb4885", null ]
 ];

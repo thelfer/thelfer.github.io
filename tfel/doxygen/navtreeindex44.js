@@ -1,5 +1,11 @@
 var NAVTREEINDEX44 =
 {
+"structmfront_1_1bbrick_1_1_generalised_rousselier_tanguy_besson_stress_criterion.html":[7,0,10,0,15],
+"structmfront_1_1bbrick_1_1_generalised_rousselier_tanguy_besson_stress_criterion.html#a1d7a8d8a8062c923815d1ac5afc8dffc":[7,0,10,0,15,8],
+"structmfront_1_1bbrick_1_1_generalised_rousselier_tanguy_besson_stress_criterion.html#a2838376cc47e48b5c71be24377c769bf":[7,0,10,0,15,6],
+"structmfront_1_1bbrick_1_1_generalised_rousselier_tanguy_besson_stress_criterion.html#a3cbe4823114b0f0d15708e7c7fd9e7ef":[7,0,10,0,15,5],
+"structmfront_1_1bbrick_1_1_generalised_rousselier_tanguy_besson_stress_criterion.html#a5200e0699f1814ea8d3024267c89f9ea":[7,0,10,0,15,2],
+"structmfront_1_1bbrick_1_1_generalised_rousselier_tanguy_besson_stress_criterion.html#a595767fb81f4fe825a479e1e44042b95":[7,0,10,0,15,7],
 "structmfront_1_1bbrick_1_1_generalised_rousselier_tanguy_besson_stress_criterion.html#ac6536a6e80aa2d526352c726b51430ec":[7,0,10,0,15,0],
 "structmfront_1_1bbrick_1_1_generalised_rousselier_tanguy_besson_stress_criterion.html#ac716bb3331c7f2567093705831fae942":[7,0,10,0,15,3],
 "structmfront_1_1bbrick_1_1_generalised_rousselier_tanguy_besson_stress_criterion.html#ae66ebb03a093d4f6ef84e688835a0069":[7,0,10,0,15,4],
@@ -243,11 +249,5 @@ var NAVTREEINDEX44 =
 "structmfront_1_1bbrick_1_1_mises_stress_criterion.html#ae15b6a90e2a52f5cc8acb43959cff340":[7,0,10,0,34,8],
 "structmfront_1_1bbrick_1_1_mises_stress_criterion.html#af802577d9d16875925e30dcffaee7b7f":[7,0,10,0,34,6],
 "structmfront_1_1bbrick_1_1_mohr_coulomb_stress_criterion.html":[7,0,10,0,35],
-"structmfront_1_1bbrick_1_1_mohr_coulomb_stress_criterion.html#a17cf699798dfb77a6301c3645e5a7b6f":[7,0,10,0,35,12],
-"structmfront_1_1bbrick_1_1_mohr_coulomb_stress_criterion.html#a1904c2a476fe01e3c67d1b833c219a38":[7,0,10,0,35,2],
-"structmfront_1_1bbrick_1_1_mohr_coulomb_stress_criterion.html#a22f3b7d6b9da3c8b9c46505a9df60936":[7,0,10,0,35,8],
-"structmfront_1_1bbrick_1_1_mohr_coulomb_stress_criterion.html#a2df515a759a7373d1adafba4c908c9cc":[7,0,10,0,35,10],
-"structmfront_1_1bbrick_1_1_mohr_coulomb_stress_criterion.html#a3554aa288e52e64f366767a51d376afa":[7,0,10,0,35,11],
-"structmfront_1_1bbrick_1_1_mohr_coulomb_stress_criterion.html#a35f8b03dda6037214fa82fcd1bf905e6":[7,0,10,0,35,14],
-"structmfront_1_1bbrick_1_1_mohr_coulomb_stress_criterion.html#a4affd2652f4dc378b65d93c95978e0a5":[7,0,10,0,35,1]
+"structmfront_1_1bbrick_1_1_mohr_coulomb_stress_criterion.html#a17cf699798dfb77a6301c3645e5a7b6f":[7,0,10,0,35,12]
 };

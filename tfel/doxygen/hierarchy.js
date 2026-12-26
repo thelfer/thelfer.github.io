@@ -1114,6 +1114,13 @@ var hierarchy =
     [ "tfel::math::ConstArrayWithContiguousDataSTLCompatibilityLayer&lt; Child, ArrayPolicy &gt;", "structtfel_1_1math_1_1_const_array_with_contiguous_data_s_t_l_compatibility_layer.html", [
       [ "tfel::math::MutableArrayWithContiguousDataSTLCompatibilityLayer< Child, ArrayPolicy >", "structtfel_1_1math_1_1_mutable_array_with_contiguous_data_s_t_l_compatibility_layer.html", null ]
     ] ],
+    [ "tfel::math::ConstArrayWithContiguousDataSTLCompatibilityLayer&lt; array_holder&lt; N, numeric_type&lt; ResultType &gt; &gt;, FixedSizeVectorPolicy&lt; N, numeric_type&lt; ResultType &gt; &gt; &gt;", "structtfel_1_1math_1_1_const_array_with_contiguous_data_s_t_l_compatibility_layer.html", [
+      [ "tfel::math::MutableArrayWithContiguousDataSTLCompatibilityLayer< array_holder< N, numeric_type< ResultType > >, FixedSizeVectorPolicy< N, numeric_type< ResultType > > >", "structtfel_1_1math_1_1_mutable_array_with_contiguous_data_s_t_l_compatibility_layer.html", [
+        [ "tfel::math::array_holder< internals::getSize< ResultType >(0) *internals::getSize< ResultType >(1), numeric_type< ResultType > >", "structtfel_1_1math_1_1array__holder.html", [
+          [ "tfel::math::Expr< ResultType, SparseProductExpr >", "structtfel_1_1math_1_1_expr_3_01_result_type_00_01_sparse_product_expr_01_4.html", null ]
+        ] ]
+      ] ]
+    ] ],
     [ "tfel::math::ConstArrayWithContiguousDataSTLCompatibilityLayer&lt; array_holder&lt; N, numeric_type&lt; ST2toST2ResultType &gt; &gt;, FixedSizeVectorPolicy&lt; N, numeric_type&lt; ST2toST2ResultType &gt; &gt; &gt;", "structtfel_1_1math_1_1_const_array_with_contiguous_data_s_t_l_compatibility_layer.html", [
       [ "tfel::math::MutableArrayWithContiguousDataSTLCompatibilityLayer< array_holder< N, numeric_type< ST2toST2ResultType > >, FixedSizeVectorPolicy< N, numeric_type< ST2toST2ResultType > > >", "structtfel_1_1math_1_1_mutable_array_with_contiguous_data_s_t_l_compatibility_layer.html", [
         [ "tfel::math::array_holder< 9u, numeric_type< ST2toST2ResultType > >", "structtfel_1_1math_1_1array__holder.html", [
@@ -3195,6 +3202,19 @@ var hierarchy =
       [ "tfel::system::MemberSignalHandler< Class >", "structtfel_1_1system_1_1_member_signal_handler.html", null ]
     ] ],
     [ "tfel::system::SignalManager", "structtfel_1_1system_1_1_signal_manager.html", null ],
+    [ "tfel::math::SingleArgumentExprSparsityPattern&lt; ExprType, ArgumentType &gt;", "structtfel_1_1math_1_1_single_argument_expr_sparsity_pattern.html", null ],
+    [ "tfel::math::SingleArgumentExprSparsityPattern&lt; Expr&lt; t2tost2&lt; N, double &gt;, LeftCauchyGreenTensorDerivativeExpr&lt; N &gt; &gt;, tensor&lt; N, double &gt; &gt;", "structtfel_1_1math_1_1_single_argument_expr_sparsity_pattern.html", [
+      [ "tfel::math::SparsityPattern< Expr< T2toST2Type, LeftCauchyGreenTensorDerivativeExpr< N > > >", "structtfel_1_1math_1_1_sparsity_pattern_3_01_expr_3_01_t2to_s_t2_type_00_01_left_cauchy_green_te45ebcd8af0650d1bed159a48c56482d9.html", null ]
+    ] ],
+    [ "tfel::math::SingleArgumentExprSparsityPattern&lt; Expr&lt; t2tost2&lt; N, double &gt;, RightCauchyGreenTensorDerivativeExpr&lt; N &gt; &gt;, tensor&lt; N, double &gt; &gt;", "structtfel_1_1math_1_1_single_argument_expr_sparsity_pattern.html", [
+      [ "tfel::math::SparsityPattern< Expr< T2toST2Type, RightCauchyGreenTensorDerivativeExpr< N > > >", "structtfel_1_1math_1_1_sparsity_pattern_3_01_expr_3_01_t2to_s_t2_type_00_01_right_cauchy_green_t133ef10511280844bbb80e1081825e29.html", null ]
+    ] ],
+    [ "tfel::math::SingleArgumentExprSparsityPattern&lt; Expr&lt; t2tot2&lt; N, double &gt;, TensorProductLeftDerivativeExpr&lt; N &gt; &gt;, tensor&lt; N, double &gt; &gt;", "structtfel_1_1math_1_1_single_argument_expr_sparsity_pattern.html", [
+      [ "tfel::math::SparsityPattern< Expr< T2toT2ResultType, SparseTensorProductLeftDerivativeExpr< N > > >", "structtfel_1_1math_1_1_sparsity_pattern_3_01_expr_3_01_t2to_t2_result_type_00_01_sparse_tensor_pd420ab42990f03081954e9a0180e516c.html", null ]
+    ] ],
+    [ "tfel::math::SingleArgumentExprSparsityPattern&lt; Expr&lt; t2tot2&lt; N, double &gt;, TensorProductRightDerivativeExpr&lt; N &gt; &gt;, tensor&lt; N, double &gt; &gt;", "structtfel_1_1math_1_1_single_argument_expr_sparsity_pattern.html", [
+      [ "tfel::math::SparsityPattern< Expr< T2toT2ResultType, SparseTensorProductRightDerivativeExpr< N > > >", "structtfel_1_1math_1_1_sparsity_pattern_3_01_expr_3_01_t2to_t2_result_type_00_01_sparse_tensor_pde06b8fa0406ce7a7cbda4bced8e07c5.html", null ]
+    ] ],
     [ "mfront::SingleVariableInterpolatedData", "structmfront_1_1_single_variable_interpolated_data.html", [
       [ "mfront::bbrick::DataIsotropicHardeningRule", "structmfront_1_1bbrick_1_1_data_isotropic_hardening_rule.html", null ]
     ] ],
@@ -3205,6 +3225,24 @@ var hierarchy =
     ] ],
     [ "mtest::SolverOptions", "structmtest_1_1_solver_options.html", null ],
     [ "mtest::SolverWorkSpace", "structmtest_1_1_solver_work_space.html", null ],
+    [ "tfel::math::SparseProductExpr", "structtfel_1_1math_1_1_sparse_product_expr.html", [
+      [ "tfel::math::Expr< ResultType, SparseProductExpr >", "structtfel_1_1math_1_1_expr_3_01_result_type_00_01_sparse_product_expr_01_4.html", null ]
+    ] ],
+    [ "tfel::math::internals::SparseProductTerms&lt; A, B &gt;", "structtfel_1_1math_1_1internals_1_1_sparse_product_terms.html", null ],
+    [ "tfel::math::SparseTensorProductLeftDerivativeExpr&lt; N &gt;", "structtfel_1_1math_1_1_sparse_tensor_product_left_derivative_expr.html", [
+      [ "tfel::math::Expr< T2toT2ResultType, SparseTensorProductLeftDerivativeExpr< N > >", "structtfel_1_1math_1_1_expr_3_01_t2to_t2_result_type_00_01_sparse_tensor_product_left_derivative_expr_3_01_n_01_4_01_4.html", null ]
+    ] ],
+    [ "tfel::math::SparseTensorProductRightDerivativeExpr&lt; N &gt;", "structtfel_1_1math_1_1_sparse_tensor_product_right_derivative_expr.html", [
+      [ "tfel::math::Expr< T2toT2ResultType, SparseTensorProductRightDerivativeExpr< N > >", "structtfel_1_1math_1_1_expr_3_01_t2to_t2_result_type_00_01_sparse_tensor_product_right_derivative_expr_3_01_n_01_4_01_4.html", null ]
+    ] ],
+    [ "tfel::math::SparsityPattern&lt; T &gt;", "structtfel_1_1math_1_1_sparsity_pattern.html", null ],
+    [ "tfel::math::SparsityPattern&lt; std::decay_t&lt; T1 &gt; &gt;", "structtfel_1_1math_1_1_sparsity_pattern.html", [
+      [ "tfel::math::SparsityPattern< Expr< ResultType, ObjectScalarOperation< T1, T2, Op > > >", "structtfel_1_1math_1_1_sparsity_pattern_3_01_expr_3_01_result_type_00_01_object_scalar_operation925107e9d64e3960b0d1d21c3626bccc.html", null ],
+      [ "tfel::math::SparsityPattern< Expr< ResultType, UnaryOperation< T1, OpNeg > > >", "structtfel_1_1math_1_1_sparsity_pattern_3_01_expr_3_01_result_type_00_01_unary_operation_3_01_t1_00_01_op_neg_01_4_01_4_01_4.html", null ]
+    ] ],
+    [ "tfel::math::SparsityPattern&lt; std::decay_t&lt; T2 &gt; &gt;", "structtfel_1_1math_1_1_sparsity_pattern.html", [
+      [ "tfel::math::SparsityPattern< Expr< ResultType, ScalarObjectOperation< T1, T2, OpMult > > >", "structtfel_1_1math_1_1_sparsity_pattern_3_01_expr_3_01_result_type_00_01_scalar_object_operation43d97c44a284134a2bcd419c89c8f252.html", null ]
+    ] ],
     [ "tfel::config::internals::SpatialGradType&lt; N, T, use_qt &gt;", "structtfel_1_1config_1_1internals_1_1_spatial_grad_type.html", null ],
     [ "tfel::config::internals::SpatialGradType&lt; 1u, T, false &gt;", "structtfel_1_1config_1_1internals_1_1_spatial_grad_type_3_011u_00_01_t_00_01false_01_4.html", null ],
     [ "tfel::config::internals::SpatialGradType&lt; 1u, T, use_qt &gt;", "structtfel_1_1config_1_1internals_1_1_spatial_grad_type_3_011u_00_01_t_00_01use__qt_01_4.html", null ],
@@ -3908,11 +3946,17 @@ var hierarchy =
     [ "tfel::math::internals::TensorConceptMatrixAccessOperator&lt; 3u &gt;", "structtfel_1_1math_1_1internals_1_1_tensor_concept_matrix_access_operator_3_013u_01_4.html", null ],
     [ "tfel::math::TensorDimeToSize&lt; N &gt;", "structtfel_1_1math_1_1_tensor_dime_to_size.html", null ],
     [ "tfel::math::TensorProductLeftDerivativeExpr&lt; N &gt;", "structtfel_1_1math_1_1_tensor_product_left_derivative_expr.html", [
+      [ "tfel::math::Expr< T2toT2ResultType, TensorProductLeftDerivativeExpr< N > >", "structtfel_1_1math_1_1_expr.html", [
+        [ "tfel::math::Expr< T2toT2ResultType, SparseTensorProductLeftDerivativeExpr< N > >", "structtfel_1_1math_1_1_expr_3_01_t2to_t2_result_type_00_01_sparse_tensor_product_left_derivative_expr_3_01_n_01_4_01_4.html", null ]
+      ] ],
       [ "tfel::math::Expr< T2toT2ResultType, TensorProductLeftDerivativeExpr< 1u > >", "structtfel_1_1math_1_1_expr_3_01_t2to_t2_result_type_00_01_tensor_product_left_derivative_expr_3_011u_01_4_01_4.html", null ],
       [ "tfel::math::Expr< T2toT2ResultType, TensorProductLeftDerivativeExpr< 2u > >", "structtfel_1_1math_1_1_expr_3_01_t2to_t2_result_type_00_01_tensor_product_left_derivative_expr_3_012u_01_4_01_4.html", null ],
       [ "tfel::math::Expr< T2toT2ResultType, TensorProductLeftDerivativeExpr< 3u > >", "structtfel_1_1math_1_1_expr_3_01_t2to_t2_result_type_00_01_tensor_product_left_derivative_expr_3_013u_01_4_01_4.html", null ]
     ] ],
     [ "tfel::math::TensorProductRightDerivativeExpr&lt; N &gt;", "structtfel_1_1math_1_1_tensor_product_right_derivative_expr.html", [
+      [ "tfel::math::Expr< T2toT2ResultType, TensorProductRightDerivativeExpr< N > >", "structtfel_1_1math_1_1_expr.html", [
+        [ "tfel::math::Expr< T2toT2ResultType, SparseTensorProductRightDerivativeExpr< N > >", "structtfel_1_1math_1_1_expr_3_01_t2to_t2_result_type_00_01_sparse_tensor_product_right_derivative_expr_3_01_n_01_4_01_4.html", null ]
+      ] ],
       [ "tfel::math::Expr< T2toT2ResultType, TensorProductRightDerivativeExpr< 1u > >", "structtfel_1_1math_1_1_expr_3_01_t2to_t2_result_type_00_01_tensor_product_right_derivative_expr_3_011u_01_4_01_4.html", null ],
       [ "tfel::math::Expr< T2toT2ResultType, TensorProductRightDerivativeExpr< 2u > >", "structtfel_1_1math_1_1_expr_3_01_t2to_t2_result_type_00_01_tensor_product_right_derivative_expr_3_012u_01_4_01_4.html", null ],
       [ "tfel::math::Expr< T2toT2ResultType, TensorProductRightDerivativeExpr< 3u > >", "structtfel_1_1math_1_1_expr_3_01_t2to_t2_result_type_00_01_tensor_product_right_derivative_expr_3_013u_01_4_01_4.html", null ]
@@ -4122,6 +4166,9 @@ var hierarchy =
       [ "tfel::math::Expr< ResultType, ScalarObjectOperation< T1, T2, Op > >", "structtfel_1_1math_1_1_expr_3_01_result_type_00_01_scalar_object_operation_3_01_t1_00_01_t2_00_01_op_01_4_01_4.html", null ]
     ] ],
     [ "ConceptRebind::type", null, [
+      [ "tfel::math::Expr< ResultType, SparseProductExpr >", "structtfel_1_1math_1_1_expr_3_01_result_type_00_01_sparse_product_expr_01_4.html", null ]
+    ] ],
+    [ "ConceptRebind::type", null, [
       [ "tfel::math::Expr< ResultType, UnaryOperation< T1, Op > >", "structtfel_1_1math_1_1_expr_3_01_result_type_00_01_unary_operation_3_01_t1_00_01_op_01_4_01_4.html", null ]
     ] ],
     [ "ConceptRebind::type", null, [
@@ -4223,8 +4270,21 @@ var hierarchy =
       [ "tfel::math::Expr< ResultType, DiadicProductOperation< T1, T2 > >", "structtfel_1_1math_1_1_expr_3_01_result_type_00_01_diadic_product_operation_3_01_t1_00_01_t2_01_4_01_4.html", null ],
       [ "tfel::math::Expr< ResultType, ObjectScalarOperation< T1, T2, Op > >", "structtfel_1_1math_1_1_expr_3_01_result_type_00_01_object_scalar_operation_3_01_t1_00_01_t2_00_01_op_01_4_01_4.html", null ],
       [ "tfel::math::Expr< ResultType, ScalarObjectOperation< T1, T2, Op > >", "structtfel_1_1math_1_1_expr_3_01_result_type_00_01_scalar_object_operation_3_01_t1_00_01_t2_00_01_op_01_4_01_4.html", null ],
+      [ "tfel::math::Expr< ResultType, SparseProductExpr >", "structtfel_1_1math_1_1_expr_3_01_result_type_00_01_sparse_product_expr_01_4.html", null ],
       [ "tfel::math::Expr< ResultType, UnaryOperation< T1, Op > >", "structtfel_1_1math_1_1_expr_3_01_result_type_00_01_unary_operation_3_01_t1_00_01_op_01_4_01_4.html", null ],
       [ "tfel::math::View< MappedType, IndexingPolicyType >", "structtfel_1_1math_1_1_view.html", null ]
+    ] ],
+    [ "ConceptRebind::type", null, [
+      [ "tfel::math::Expr< T2toT2ResultType, SparseTensorProductLeftDerivativeExpr< N > >", "structtfel_1_1math_1_1_expr_3_01_t2to_t2_result_type_00_01_sparse_tensor_product_left_derivative_expr_3_01_n_01_4_01_4.html", null ]
+    ] ],
+    [ "ConceptRebind::type", null, [
+      [ "tfel::math::Expr< T2toT2ResultType, SparseTensorProductRightDerivativeExpr< N > >", "structtfel_1_1math_1_1_expr_3_01_t2to_t2_result_type_00_01_sparse_tensor_product_right_derivative_expr_3_01_n_01_4_01_4.html", null ]
+    ] ],
+    [ "ConceptRebind::type", null, [
+      [ "tfel::math::Expr< T2toT2ResultType, TensorProductLeftDerivativeExpr< N > >", "structtfel_1_1math_1_1_expr.html", null ]
+    ] ],
+    [ "ConceptRebind::type", null, [
+      [ "tfel::math::Expr< T2toT2ResultType, TensorProductRightDerivativeExpr< N > >", "structtfel_1_1math_1_1_expr.html", null ]
     ] ],
     [ "tfel::utilities::internals::StdVariantFromTypeList&lt; List, Types &gt;::type", null, [
       [ "tfel::utilities::GenTypeBase< BehaviourType >", "structtfel_1_1utilities_1_1_gen_type_base.html", null ]

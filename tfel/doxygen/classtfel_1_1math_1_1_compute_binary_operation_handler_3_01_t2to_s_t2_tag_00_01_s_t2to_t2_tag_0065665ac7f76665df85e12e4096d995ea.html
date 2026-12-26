@@ -104,11 +104,11 @@ $(function(){initNavTree('classtfel_1_1math_1_1_compute_binary_operation_handler
 Public Types</h2></td></tr>
 <tr class="memitem:a562ffae99e08cc020579d4433375d340" id="r_a562ffae99e08cc020579d4433375d340"><td class="memItemLeft" align="right" valign="top"><a id="a562ffae99e08cc020579d4433375d340" name="a562ffae99e08cc020579d4433375d340"></a>
 using&#160;</td><td class="memItemRight" valign="bottom"><b>Result</b> = <a class="el" href="namespacetfel_1_1math.html#a88bd2492672ca531913085f093263520">result_type</a>&lt;T2toST2TypeA, ST2toT2TypeB, OpMult&gt;</td></tr>
-<tr class="memitem:ac46dd7d8a4acce6e9cd85198da62dd7c" id="r_ac46dd7d8a4acce6e9cd85198da62dd7c"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac46dd7d8a4acce6e9cd85198da62dd7c">Handle</a></td></tr>
+<tr class="memitem:a99d55c1551fbdbff971867520cf1160a" id="r_a99d55c1551fbdbff971867520cf1160a"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a99d55c1551fbdbff971867520cf1160a">Handle</a></td></tr>
 </table>
 <a name="doc-typedef-members" id="doc-typedef-members"></a><h2 id="header-doc-typedef-members" class="groupheader">Member Typedef Documentation</h2>
-<a id="ac46dd7d8a4acce6e9cd85198da62dd7c" name="ac46dd7d8a4acce6e9cd85198da62dd7c"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ac46dd7d8a4acce6e9cd85198da62dd7c">&#9670;&#160;</a></span>Handle</h2>
+<a id="a99d55c1551fbdbff971867520cf1160a" name="a99d55c1551fbdbff971867520cf1160a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a99d55c1551fbdbff971867520cf1160a">&#9670;&#160;</a></span>Handle</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -123,9 +123,15 @@ template&lt;typename A, typename B&gt; </div>
 <b>Initial value:</b><div class="fragment"><div class="line"> std::conditional_t&lt;</div>
 <div class="line">        <a class="code hl_function" href="namespacetfel_1_1math.html#a6c9156ac8d742a281779507ea5533f3e">isInvalid&lt;Result&gt;</a>(),</div>
 <div class="line">        DummyHandle,</div>
-<div class="line">        <a class="code hl_struct" href="structtfel_1_1math_1_1_expr.html">Expr&lt;Result, T2toST2ST2toT2ProductExpr&lt;getSpaceDimension&lt;Result&gt;</a>()&gt;&gt;&gt;</div>
+<div class="line">        <a class="code hl_struct" href="structtfel_1_1math_1_1_expr.html">Expr</a>&lt;Result,</div>
+<div class="line">             <a class="code hl_typedef" href="namespacetfel_1_1math.html#a93703df4875af818594b753022c5e132">ProductOperation</a>&lt;</div>
+<div class="line">                 A,</div>
+<div class="line">                 B,</div>
+<div class="line">                 <a class="code hl_struct" href="structtfel_1_1math_1_1_t2to_s_t2_s_t2to_t2_product_expr.html">T2toST2ST2toT2ProductExpr&lt;getSpaceDimension&lt;Result&gt;</a>()&gt;&gt;&gt;&gt;</div>
 <div class="ttc" id="anamespacetfel_1_1math_html_a6c9156ac8d742a281779507ea5533f3e"><div class="ttname"><a href="namespacetfel_1_1math.html#a6c9156ac8d742a281779507ea5533f3e">tfel::math::isInvalid</a></div><div class="ttdeci">TFEL_HOST_DEVICE constexpr auto isInvalid()</div><div class="ttdoc">a simple wrapper around tfel::typetraits::IsInvalid</div><div class="ttdef"><b>Definition</b> General.hxx:39</div></div>
+<div class="ttc" id="anamespacetfel_1_1math_html_a93703df4875af818594b753022c5e132"><div class="ttname"><a href="namespacetfel_1_1math.html#a93703df4875af818594b753022c5e132">tfel::math::ProductOperation</a></div><div class="ttdeci">std::conditional_t&lt; SparsityPattern&lt; std::decay_t&lt; A &gt; &gt;::isSparse|| SparsityPattern&lt; std::decay_t&lt; B &gt; &gt;::isSparse, SparseProductExpr, StandardProductExpr &gt; ProductOperation</div><div class="ttdoc">a simple alias giving the operation describing the product of two objects: SparseProductExpr if some ...</div><div class="ttdef"><b>Definition</b> SparseProductExpr.hxx:195</div></div>
 <div class="ttc" id="astructtfel_1_1math_1_1_expr_html"><div class="ttname"><a href="structtfel_1_1math_1_1_expr.html">tfel::math::Expr</a></div><div class="ttdoc">an Expr object allows the lazy evaluation of a mathematical operation.</div><div class="ttdef"><b>Definition</b> ExpressionTemplates/Expr.hxx:54</div></div>
+<div class="ttc" id="astructtfel_1_1math_1_1_t2to_s_t2_s_t2to_t2_product_expr_html"><div class="ttname"><a href="structtfel_1_1math_1_1_t2to_s_t2_s_t2to_t2_product_expr.html">tfel::math::T2toST2ST2toT2ProductExpr</a></div><div class="ttdef"><b>Definition</b> T2toST2ST2toT2ProductExpr.hxx:29</div></div>
 </div><!-- fragment -->
 </div>
 </div>

@@ -43,11 +43,12 @@ var NAVTREEINDEX4 =
 "_solver_work_space_8hxx.html":[8,0,5,0,0,91],
 "_sort_eigen_values_8hxx.html":[8,0,0,3,5,18,0,6],
 "_sort_eigen_vectors_8hxx.html":[8,0,0,3,5,18,0,7],
+"_sparse_product_expr_8hxx.html":[8,0,0,3,5,3,1],
 "_specific_target_description_8hxx.html":[8,0,2,0,0,204],
 "_standard_behaviour_base_8hxx.html":[8,0,5,0,0,92],
 "_standard_elasticity_brick_8hxx.html":[8,0,2,0,0,205],
 "_standard_finite_strain_behaviour_integrate_8hxx.html":[8,0,2,0,0,8,8],
-"_standard_operations_8hxx.html":[8,0,0,3,5,3,1],
+"_standard_operations_8hxx.html":[8,0,0,3,5,3,2],
 "_standard_porous_stress_criterion_base_8hxx.html":[8,0,2,0,0,3,53],
 "_standard_stress_criterion_base_8hxx.html":[8,0,2,0,0,3,54],
 "_standard_template_library_compatibility_layers_8hxx.html":[8,0,0,3,5,1,31],
@@ -248,6 +249,5 @@ var NAVTREEINDEX4 =
 "_u_m_a_t_interface_base_8hxx.html":[8,0,2,0,0,214],
 "_umat_finite_strain_m_test_file_generator_8hxx.html":[8,0,2,0,0,213],
 "_umat_normalise_tangent_operator_8ixx.html":[8,0,0,3,5,16,21],
-"_umat_small_strain_m_test_file_generator_8hxx.html":[8,0,2,0,0,215],
-"_unary_result_type_8hxx.html":[8,0,0,3,5,5,27]
+"_umat_small_strain_m_test_file_generator_8hxx.html":[8,0,2,0,0,215]
 };

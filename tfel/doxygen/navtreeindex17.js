@@ -1,5 +1,11 @@
 var NAVTREEINDEX17 =
 {
+"structlsdyna_1_1_l_s_d_y_n_a_compute_stiffness_tensor_3_01lsdyna_1_1_s_t_a_n_d_a_r_d_s_t_r_a_i_nf24f8d149f3f7fb7a794488d24594f34.html":[7,0,8,13],
+"structlsdyna_1_1_l_s_d_y_n_a_compute_stiffness_tensor_3_01lsdyna_1_1_s_t_a_n_d_a_r_d_s_t_r_a_i_nf7bba22c311de04965b6d2c645d324a9.html":[7,0,8,6],
+"structlsdyna_1_1_l_s_d_y_n_a_compute_stiffness_tensor_3_01lsdyna_1_1_s_t_a_n_d_a_r_d_s_t_r_a_i_nfde5ecc6b4465a67f761bee52a21e2b8.html":[7,0,8,3],
+"structlsdyna_1_1_l_s_d_y_n_a_compute_thermal_expansion_coefficient_tensor.html":[7,0,8,15],
+"structlsdyna_1_1_l_s_d_y_n_a_compute_thermal_expansion_coefficient_tensor_3_01lsdyna_1_1_s_t_a_n07db27a4ab02172d5ffcfce0b6bf0731.html":[7,0,8,26],
+"structlsdyna_1_1_l_s_d_y_n_a_compute_thermal_expansion_coefficient_tensor_3_01lsdyna_1_1_s_t_a_n0a0d55bb74bfeb6477115cf2a9c2b447.html":[7,0,8,21],
 "structlsdyna_1_1_l_s_d_y_n_a_compute_thermal_expansion_coefficient_tensor_3_01lsdyna_1_1_s_t_a_n3f6ed71e9286353c7fd51ad606bf468b.html":[7,0,8,17],
 "structlsdyna_1_1_l_s_d_y_n_a_compute_thermal_expansion_coefficient_tensor_3_01lsdyna_1_1_s_t_a_n62552e34f487ca82ac9097db51bd3bf1.html":[7,0,8,19],
 "structlsdyna_1_1_l_s_d_y_n_a_compute_thermal_expansion_coefficient_tensor_3_01lsdyna_1_1_s_t_a_n87646fd69fe6eb91dc3331b182a0a677.html":[7,0,8,25],
@@ -243,11 +249,5 @@ var NAVTREEINDEX17 =
 "structmfront_1_1_abaqus_interface.html#abfeb1deb5dfbb49f6c4c7a1497979199":[7,0,10,13,11],
 "structmfront_1_1_abaqus_interface.html#ac59a7c312f17a7478a7883a5985ce04e":[5,0,7,10,9],
 "structmfront_1_1_abaqus_interface.html#ac59a7c312f17a7478a7883a5985ce04e":[7,0,10,13,9],
-"structmfront_1_1_abaqus_interface.html#ad1a2b16ec7926aced9085b92ad3a3188":[5,0,7,10,13],
-"structmfront_1_1_abaqus_interface.html#ad1a2b16ec7926aced9085b92ad3a3188":[7,0,10,13,13],
-"structmfront_1_1_abaqus_interface.html#ad3918cfb9180f40ca30efd8650848e8e":[5,0,7,10,3],
-"structmfront_1_1_abaqus_interface.html#ad3918cfb9180f40ca30efd8650848e8e":[7,0,10,13,3],
-"structmfront_1_1_abaqus_interface.html#ae6665d07b326690c6a17149ca4e9c815":[5,0,7,10,0],
-"structmfront_1_1_abaqus_interface.html#ae6665d07b326690c6a17149ca4e9c815":[7,0,10,13,0],
-"structmfront_1_1_abaqus_interface.html#ae86fc4dc2f3d07ff29abc40fede5efff":[5,0,7,10,15]
+"structmfront_1_1_abaqus_interface.html#ad1a2b16ec7926aced9085b92ad3a3188":[5,0,7,10,13]
 };

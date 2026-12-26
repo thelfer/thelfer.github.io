@@ -1,5 +1,11 @@
 var NAVTREEINDEX63 =
 {
+"structtfel_1_1material_1_1_modelling_hypothesis_to_space_dimension.html":[7,0,14,4,63],
+"structtfel_1_1material_1_1_modelling_hypothesis_to_space_dimension_3_01_modelling_hypothesis_1_111cb797a4bbb2477e56dac1457f41532.html":[5,0,9,0,65],
+"structtfel_1_1material_1_1_modelling_hypothesis_to_space_dimension_3_01_modelling_hypothesis_1_111cb797a4bbb2477e56dac1457f41532.html":[7,0,14,4,64],
+"structtfel_1_1material_1_1_modelling_hypothesis_to_space_dimension_3_01_modelling_hypothesis_1_134a48ff073a966482182b0e3cf3340cc.html":[5,0,9,0,66],
+"structtfel_1_1material_1_1_modelling_hypothesis_to_space_dimension_3_01_modelling_hypothesis_1_134a48ff073a966482182b0e3cf3340cc.html":[7,0,14,4,65],
+"structtfel_1_1material_1_1_modelling_hypothesis_to_space_dimension_3_01_modelling_hypothesis_1_14535f01b782ebe44bd39255d76cff10b.html":[5,0,9,0,70],
 "structtfel_1_1material_1_1_modelling_hypothesis_to_space_dimension_3_01_modelling_hypothesis_1_14535f01b782ebe44bd39255d76cff10b.html":[7,0,14,4,69],
 "structtfel_1_1material_1_1_modelling_hypothesis_to_space_dimension_3_01_modelling_hypothesis_1_1_p_l_a_n_e_s_t_r_a_i_n_01_4.html":[5,0,9,0,69],
 "structtfel_1_1material_1_1_modelling_hypothesis_to_space_dimension_3_01_modelling_hypothesis_1_1_p_l_a_n_e_s_t_r_a_i_n_01_4.html":[7,0,14,4,68],
@@ -243,11 +249,5 @@ var NAVTREEINDEX63 =
 "structtfel_1_1material_1_1compute_altered_elastic_stiffness.html":[7,0,14,4,45],
 "structtfel_1_1material_1_1compute_elastic_stiffness.html":[5,0,9,0,41],
 "structtfel_1_1material_1_1compute_elastic_stiffness.html":[7,0,14,4,40],
-"structtfel_1_1material_1_1compute_unaltered_elastic_stiffness.html":[5,0,9,0,42],
-"structtfel_1_1material_1_1compute_unaltered_elastic_stiffness.html":[7,0,14,4,41],
-"structtfel_1_1material_1_1homogenization_1_1elasticity_1_1_anisotropic_localisation_tensor.html":[5,0,9,0,0,0,1],
-"structtfel_1_1material_1_1homogenization_1_1elasticity_1_1_anisotropic_localisation_tensor.html":[7,0,14,4,0,0,0],
-"structtfel_1_1material_1_1homogenization_1_1elasticity_1_1_anisotropic_localisation_tensor_3_012u_00_01_stress_type_01_4.html":[5,0,9,0,0,0,2],
-"structtfel_1_1material_1_1homogenization_1_1elasticity_1_1_anisotropic_localisation_tensor_3_012u_00_01_stress_type_01_4.html":[7,0,14,4,0,0,1],
-"structtfel_1_1material_1_1homogenization_1_1elasticity_1_1_anisotropic_localisation_tensor_3_013u_00_01_stress_type_01_4.html":[5,0,9,0,0,0,3]
+"structtfel_1_1material_1_1compute_unaltered_elastic_stiffness.html":[5,0,9,0,42]
 };

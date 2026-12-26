@@ -14,6 +14,7 @@ var searchData=
   ['powerlawstressbasednucleationmodelstresstype_11',['PowerLawStressBasedNucleationModelStressType',['../namespacetfel_1_1material.html#a260a6e7247d9ca5509d2bba47edd7c4e',1,'tfel::material']]],
   ['pressure_12',['Pressure',['../_forward_2_unit_8hxx.html#af7a69d31480d226baa53f90a10d4f520',1,'tfel::math::unit']]],
   ['processid_13',['ProcessId',['../structtfel_1_1system_1_1_process_manager.html#a0c451e9b654adbcef5d31574a185a640',1,'tfel::system::ProcessManager']]],
-  ['promote_14',['promote',['../structtfel_1_1math_1_1_quantity.html#a1e6490235dffa6d05f144bb37e54ebcd',1,'tfel::math::Quantity']]],
-  ['ptrfun_15',['PtrFun',['../structtfel_1_1math_1_1_f_s_levenberg_marquardt.html#aa658c71b06d6d4734c19724bd043550b',1,'tfel::math::FSLevenbergMarquardt']]]
+  ['productoperation_14',['ProductOperation',['../namespacetfel_1_1math.html#a93703df4875af818594b753022c5e132',1,'tfel::math']]],
+  ['promote_15',['promote',['../structtfel_1_1math_1_1_quantity.html#a1e6490235dffa6d05f144bb37e54ebcd',1,'tfel::math::Quantity']]],
+  ['ptrfun_16',['PtrFun',['../structtfel_1_1math_1_1_f_s_levenberg_marquardt.html#aa658c71b06d6d4734c19724bd043550b',1,'tfel::math::FSLevenbergMarquardt']]]
 ];

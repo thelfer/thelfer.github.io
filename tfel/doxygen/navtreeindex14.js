@@ -1,5 +1,11 @@
 var NAVTREEINDEX14 =
 {
+"structabaqus_1_1_stress_free_expansion_handler_type.html":[7,0,0,0],
+"structabaqus_1_1_stress_free_expansion_handler_type.html#a2fa584e88b89e5bdf6ea1837cb136643":[5,0,0,0,0],
+"structabaqus_1_1_stress_free_expansion_handler_type.html#a2fa584e88b89e5bdf6ea1837cb136643":[7,0,0,0,0],
+"structabaqus_1_1_u_m_a_t_export_thermodynamic_forces.html":[5,0,0,33],
+"structabaqus_1_1_u_m_a_t_export_thermodynamic_forces.html":[7,0,0,33],
+"structabaqus_1_1_u_m_a_t_export_thermodynamic_forces_3_01tfel_1_1material_1_1_modelling_hypothes3c36c20864e957073fdc7dc3fa283c51.html":[5,0,0,34],
 "structabaqus_1_1_u_m_a_t_export_thermodynamic_forces_3_01tfel_1_1material_1_1_modelling_hypothes3c36c20864e957073fdc7dc3fa283c51.html":[7,0,0,34],
 "structabaqus_1_1_u_m_a_t_import_gradients.html":[5,0,0,29],
 "structabaqus_1_1_u_m_a_t_import_gradients.html":[7,0,0,29],
@@ -243,11 +249,5 @@ var NAVTREEINDEX14 =
 "structaster_1_1_aster_compute_thermal_expansion_coefficient_tensor_3_01aster_1_1_s_t_a_n_d_a_r_d07e3089df096ce89e3020f3ed884922e.html":[7,0,2,20],
 "structaster_1_1_aster_compute_thermal_expansion_coefficient_tensor_3_01aster_1_1_s_t_a_n_d_a_r_d12e4c1cc69695f16a05b2f6cecf7eb5b.html":[5,0,2,18],
 "structaster_1_1_aster_compute_thermal_expansion_coefficient_tensor_3_01aster_1_1_s_t_a_n_d_a_r_d12e4c1cc69695f16a05b2f6cecf7eb5b.html":[7,0,2,18],
-"structaster_1_1_aster_compute_thermal_expansion_coefficient_tensor_3_01aster_1_1_s_t_a_n_d_a_r_d2639f1230e964d91d39c5c76bb958e3f.html":[5,0,2,19],
-"structaster_1_1_aster_compute_thermal_expansion_coefficient_tensor_3_01aster_1_1_s_t_a_n_d_a_r_d2639f1230e964d91d39c5c76bb958e3f.html":[7,0,2,19],
-"structaster_1_1_aster_compute_thermal_expansion_coefficient_tensor_3_01aster_1_1_s_t_a_n_d_a_r_d33cabaa7d01a474bf14a0246bd1628e2.html":[5,0,2,23],
-"structaster_1_1_aster_compute_thermal_expansion_coefficient_tensor_3_01aster_1_1_s_t_a_n_d_a_r_d33cabaa7d01a474bf14a0246bd1628e2.html":[7,0,2,23],
-"structaster_1_1_aster_compute_thermal_expansion_coefficient_tensor_3_01aster_1_1_s_t_a_n_d_a_r_d8651230ececb49ea768ccef233bf65bf.html":[5,0,2,16],
-"structaster_1_1_aster_compute_thermal_expansion_coefficient_tensor_3_01aster_1_1_s_t_a_n_d_a_r_d8651230ececb49ea768ccef233bf65bf.html":[7,0,2,16],
-"structaster_1_1_aster_compute_thermal_expansion_coefficient_tensor_3_01aster_1_1_s_t_a_n_d_a_r_d8a129da230f7b6ac3e311f3c4a83b55d.html":[5,0,2,21]
+"structaster_1_1_aster_compute_thermal_expansion_coefficient_tensor_3_01aster_1_1_s_t_a_n_d_a_r_d2639f1230e964d91d39c5c76bb958e3f.html":[5,0,2,19]
 };

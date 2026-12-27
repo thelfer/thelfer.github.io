@@ -122,8 +122,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:aaaecf882e61279f0ebcca13c8a0c18e9"><td class="mdescLeft">&#160;</td><td class="mdescRight">constructor from parameters  <br /></td></tr>
 <tr class="memitem:a4a45e1280e3d973d6d968e60d7448f31" id="r_a4a45e1280e3d973d6d968e60d7448f31"><td class="memItemLeft" align="right" valign="top">std::optional&lt; std::shared_ptr&lt; <a class="el" href="structmfem__mgis_1_1_abstract_loading_evolution.html">AbstractLoadingEvolution</a> &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4a45e1280e3d973d6d968e60d7448f31">get</a> (Context &amp;ctx) const noexcept</td></tr>
 <tr class="memdesc:a4a45e1280e3d973d6d968e60d7448f31"><td class="mdescLeft">&#160;</td><td class="mdescRight">return the loading evolution  <br /></td></tr>
-<tr class="memitem:ae560dbb749d2d5cc606de56716019e37" id="r_ae560dbb749d2d5cc606de56716019e37"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="structmfem__mgis_1_1_loading_evolution_manager.html">LoadingEvolutionManager</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae560dbb749d2d5cc606de56716019e37">getLoadingEvolutionManager</a> () const noexcept</td></tr>
-<tr class="memdesc:ae560dbb749d2d5cc606de56716019e37"><td class="mdescLeft">&#160;</td><td class="mdescRight">return the loading evolution manager the handle is bound to  <br /></td></tr>
+<tr class="memitem:a9be757900be33e3f82e8696cdef44052" id="r_a9be757900be33e3f82e8696cdef44052"><td class="memItemLeft" align="right" valign="top">OptionalReference&lt; const <a class="el" href="structmfem__mgis_1_1_loading_evolution_manager.html">LoadingEvolutionManager</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9be757900be33e3f82e8696cdef44052">getLoadingEvolutionManager</a> () const noexcept</td></tr>
+<tr class="memdesc:a9be757900be33e3f82e8696cdef44052"><td class="mdescLeft">&#160;</td><td class="mdescRight">return the loading evolution manager the handle is bound to  <br /></td></tr>
 <tr class="memitem:aa55ad6cd42e5ef760d5ae7404d7828bc" id="r_aa55ad6cd42e5ef760d5ae7404d7828bc"><td class="memItemLeft" align="right" valign="top"><a id="aa55ad6cd42e5ef760d5ae7404d7828bc" name="aa55ad6cd42e5ef760d5ae7404d7828bc"></a>
 &#160;</td><td class="memItemRight" valign="bottom"><b>~LoadingEvolutionHandle</b> ()</td></tr>
 <tr class="memdesc:aa55ad6cd42e5ef760d5ae7404d7828bc"><td class="mdescLeft">&#160;</td><td class="mdescRight">destructor <br /></td></tr>
@@ -192,7 +192,7 @@ Public Member Functions</h2></td></tr>
   </dd>
 </dl>
 <dl class="section warning"><dt>Warning</dt><dd>an exception is thrown if the parameter is missing, if it is neither a string nor a <span class="tt">std::function&lt;<a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888" title="alias to the numeric type used">real(const real)</a>&gt;</span>, or if the function is empty </dd></dl>
-<dl class="section note"><dt>Note</dt><dd>if the parameter is a string, the handle is bound to the loading evolution registered in the loading evolution manager of <span class="tt">p</span> under this name and the loading evolution is retrieved lazily. If the parameter is a function, a <span class="tt"><a class="el" href="structmfem__mgis_1_1_function_loading_evolution.html" title="loading evolution derived from a function">FunctionLoadingEvolution</a></span> is built. In both cases the handle is bound to the loading evolution manager of <span class="tt">p</span>, see <span class="tt"><a class="el" href="#ae560dbb749d2d5cc606de56716019e37" title="return the loading evolution manager the handle is bound to">getLoadingEvolutionManager</a></span>. </dd></dl>
+<dl class="section note"><dt>Note</dt><dd>if the parameter is a string, the handle is bound to the loading evolution registered in the loading evolution manager of <span class="tt">p</span> under this name and the loading evolution is retrieved lazily. If the parameter is a function, a <span class="tt"><a class="el" href="structmfem__mgis_1_1_function_loading_evolution.html" title="loading evolution derived from a function">FunctionLoadingEvolution</a></span> is built. In both cases the handle is bound to the loading evolution manager of <span class="tt">p</span>, see <span class="tt"><a class="el" href="#a9be757900be33e3f82e8696cdef44052" title="return the loading evolution manager the handle is bound to">getLoadingEvolutionManager</a></span>. </dd></dl>
 
 </div>
 </div>
@@ -232,8 +232,8 @@ Public Member Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="ae560dbb749d2d5cc606de56716019e37" name="ae560dbb749d2d5cc606de56716019e37"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ae560dbb749d2d5cc606de56716019e37">&#9670;&#160;</a></span>getLoadingEvolutionManager()</h2>
+<a id="a9be757900be33e3f82e8696cdef44052" name="a9be757900be33e3f82e8696cdef44052"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9be757900be33e3f82e8696cdef44052">&#9670;&#160;</a></span>getLoadingEvolutionManager()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -242,7 +242,7 @@ Public Member Functions</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">const <a class="el" href="structmfem__mgis_1_1_loading_evolution_manager.html">LoadingEvolutionManager</a> * mfem_mgis::LoadingEvolutionHandle::getLoadingEvolutionManager </td>
+          <td class="memname">OptionalReference&lt; const <a class="el" href="structmfem__mgis_1_1_loading_evolution_manager.html">LoadingEvolutionManager</a> &gt; mfem_mgis::LoadingEvolutionHandle::getLoadingEvolutionManager </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td> const</td>
@@ -256,7 +256,7 @@ Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>return the loading evolution manager the handle is bound to </p>
-<dl class="section return"><dt>Returns</dt><dd>the manager, null if the handle is bound to a loading evolution directly </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>the manager, empty if the handle is bound to a loading evolution directly </dd></dl>
 
 </div>
 </div>

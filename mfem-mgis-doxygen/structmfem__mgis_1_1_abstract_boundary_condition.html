@@ -136,8 +136,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a308fffba9b48b88944cb7d74e64432b4"><td class="mdescLeft">&#160;</td><td class="mdescRight">add the bilinear and linear form integrators describing the boundary condition  <br /></td></tr>
 <tr class="memitem:ab8ef8830a8cef3107ef59302832d11e8" id="r_ab8ef8830a8cef3107ef59302832d11e8"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab8ef8830a8cef3107ef59302832d11e8">setup</a> (Context &amp;ctx, const <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a> t, const <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a> dt) noexcept=0</td></tr>
 <tr class="memdesc:ab8ef8830a8cef3107ef59302832d11e8"><td class="mdescLeft">&#160;</td><td class="mdescRight">method called at the beginning of each resolution  <br /></td></tr>
-<tr class="memitem:a79dcc0cc22d9c81b3837b28b62b7e170" id="r_a79dcc0cc22d9c81b3837b28b62b7e170"><td class="memItemLeft" align="right" valign="top">virtual const <a class="el" href="structmfem__mgis_1_1_loading_evolution_manager.html">LoadingEvolutionManager</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a79dcc0cc22d9c81b3837b28b62b7e170">getLoadingEvolutionManager</a> () const noexcept</td></tr>
-<tr class="memdesc:a79dcc0cc22d9c81b3837b28b62b7e170"><td class="mdescLeft">&#160;</td><td class="mdescRight">return the loading evolution manager the boundary condition is bound to  <br /></td></tr>
+<tr class="memitem:a04e30c3ffbb683855e0cc53c5a7d5ce5" id="r_a04e30c3ffbb683855e0cc53c5a7d5ce5"><td class="memItemLeft" align="right" valign="top">virtual OptionalReference&lt; const <a class="el" href="structmfem__mgis_1_1_loading_evolution_manager.html">LoadingEvolutionManager</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a04e30c3ffbb683855e0cc53c5a7d5ce5">getLoadingEvolutionManager</a> () const noexcept=0</td></tr>
+<tr class="memdesc:a04e30c3ffbb683855e0cc53c5a7d5ce5"><td class="mdescLeft">&#160;</td><td class="mdescRight">return the loading evolution manager the boundary condition is bound to  <br /></td></tr>
 <tr class="memitem:abf54c6b581c1dfee0ecdfcda56d108ba" id="r_abf54c6b581c1dfee0ecdfcda56d108ba"><td class="memItemLeft" align="right" valign="top"><a id="abf54c6b581c1dfee0ecdfcda56d108ba" name="abf54c6b581c1dfee0ecdfcda56d108ba"></a>
 virtual&#160;</td><td class="memItemRight" valign="bottom"><b>~AbstractBoundaryCondition</b> ()</td></tr>
 <tr class="memdesc:abf54c6b581c1dfee0ecdfcda56d108ba"><td class="mdescLeft">&#160;</td><td class="mdescRight">destructor <br /></td></tr>
@@ -369,8 +369,8 @@ virtual&#160;</td><td class="memItemRight" valign="bottom"><b>~AbstractBoundaryC
 
 </div>
 </div>
-<a id="a79dcc0cc22d9c81b3837b28b62b7e170" name="a79dcc0cc22d9c81b3837b28b62b7e170"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a79dcc0cc22d9c81b3837b28b62b7e170">&#9670;&#160;</a></span>getLoadingEvolutionManager()</h2>
+<a id="a04e30c3ffbb683855e0cc53c5a7d5ce5" name="a04e30c3ffbb683855e0cc53c5a7d5ce5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a04e30c3ffbb683855e0cc53c5a7d5ce5">&#9670;&#160;</a></span>getLoadingEvolutionManager()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -379,7 +379,7 @@ virtual&#160;</td><td class="memItemRight" valign="bottom"><b>~AbstractBoundaryC
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">virtual const <a class="el" href="structmfem__mgis_1_1_loading_evolution_manager.html">LoadingEvolutionManager</a> * mfem_mgis::AbstractBoundaryCondition::getLoadingEvolutionManager </td>
+          <td class="memname">virtual OptionalReference&lt; const <a class="el" href="structmfem__mgis_1_1_loading_evolution_manager.html">LoadingEvolutionManager</a> &gt; mfem_mgis::AbstractBoundaryCondition::getLoadingEvolutionManager </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td> const</td>
@@ -387,16 +387,16 @@ virtual&#160;</td><td class="memItemRight" valign="bottom"><b>~AbstractBoundaryC
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel virtual">virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel pure-virtual">pure virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
 
 <p>return the loading evolution manager the boundary condition is bound to </p>
-<dl class="section return"><dt>Returns</dt><dd>the manager, null if the boundary condition is not bound to a problem </dd></dl>
-<dl class="section note"><dt>Note</dt><dd>a boundary condition bound to a problem shall not be added to another problem, see <span class="tt"><a class="el" href="structmfem__mgis_1_1_abstract_non_linear_evolution_problem.html#ada253579ac0bf3add55760c4deaf1b03" title="add a boundary condition">AbstractNonLinearEvolutionProblem::addBoundaryCondition</a></span>. The default implementation returns null </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>the manager, empty if the boundary condition is not bound to a problem </dd></dl>
+<dl class="section note"><dt>Note</dt><dd>a boundary condition bound to a problem shall not be added to another problem, see <span class="tt"><a class="el" href="structmfem__mgis_1_1_abstract_non_linear_evolution_problem.html#ada253579ac0bf3add55760c4deaf1b03" title="add a boundary condition">AbstractNonLinearEvolutionProblem::addBoundaryCondition</a></span> </dd></dl>
 
-<p>Reimplemented in <a class="el" href="structmfem__mgis_1_1_uniform_heat_source_boundary_condition.html#af77c4f8fb412d752f455367407e0fc9d">mfem_mgis::UniformHeatSourceBoundaryCondition</a>, and <a class="el" href="structmfem__mgis_1_1_uniform_imposed_pressure_boundary_condition.html#ad5a1cb09b804f3860ec9c83291bd63f7">mfem_mgis::UniformImposedPressureBoundaryCondition</a>.</p>
+<p>Implemented in <a class="el" href="structmfem__mgis_1_1_uniform_heat_source_boundary_condition.html#af471d0f1302504d6642acb499510bc4d">mfem_mgis::UniformHeatSourceBoundaryCondition</a>, and <a class="el" href="structmfem__mgis_1_1_uniform_imposed_pressure_boundary_condition.html#ab524b83e5c01cfcb0eae2d255f8ae711">mfem_mgis::UniformImposedPressureBoundaryCondition</a>.</p>
 
 </div>
 </div>

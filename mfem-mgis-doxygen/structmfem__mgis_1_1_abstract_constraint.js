@@ -1,11 +1,11 @@
 var structmfem__mgis_1_1_abstract_constraint =
 [
     [ "~AbstractConstraint", "structmfem__mgis_1_1_abstract_constraint.html#a7ff979a720add66ab06041b523c3da74", null ],
-    [ "getCandidateConstraintMatrix", "structmfem__mgis_1_1_abstract_constraint.html#aed9dee9f6a0f158adfaea09d2789b657", null ],
-    [ "getCoarseRow", "structmfem__mgis_1_1_abstract_constraint.html#a99ed62967e1aebe2c54c9cb6b8fe8258", null ],
+    [ "getCandidateConstraintMatrix", "structmfem__mgis_1_1_abstract_constraint.html#a5cfc54005cd07ccd0e26069d218ac3a0", null ],
+    [ "getCoarseRow", "structmfem__mgis_1_1_abstract_constraint.html#a9ef0b35fb582fc613500a04af0ac32b2", null ],
     [ "getConstraintMatrix", "structmfem__mgis_1_1_abstract_constraint.html#ad459014d14c4464db053c407fb9c3647", null ],
     [ "getConstraintRHS", "structmfem__mgis_1_1_abstract_constraint.html#af5cecd15945aa57db8f9c6ad07ac7cd4", null ],
-    [ "getGlobalRows", "structmfem__mgis_1_1_abstract_constraint.html#a347b0a3d7f01eee0c95e3b7d5a037741", null ],
+    [ "getGlobalRows", "structmfem__mgis_1_1_abstract_constraint.html#a9aae2771197946425a9fa952a76ebc8d", null ],
     [ "getGlobalRowsRHS", "structmfem__mgis_1_1_abstract_constraint.html#af722e977ba3c2248ad9612fec2600865", null ],
     [ "getRowStarts", "structmfem__mgis_1_1_abstract_constraint.html#a8a9ba9fbca5e8a71129b8c92af4cf3d8", null ],
     [ "getStrategy", "structmfem__mgis_1_1_abstract_constraint.html#ad6481b6e98efbc1b1de1d70296dd2d1a", null ],

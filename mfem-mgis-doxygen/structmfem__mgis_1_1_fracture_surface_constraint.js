@@ -7,7 +7,7 @@ var structmfem__mgis_1_1_fracture_surface_constraint =
     [ "~FractureSurfaceConstraint", "structmfem__mgis_1_1_fracture_surface_constraint.html#a28901e230e4da1f0514f94f8372e5c8e", null ],
     [ "addGap", "structmfem__mgis_1_1_fracture_surface_constraint.html#a029d222337a62250008513de21afdf45", null ],
     [ "addGap", "structmfem__mgis_1_1_fracture_surface_constraint.html#a85df7c5bd3df38d14053b7f54e4237a0", null ],
-    [ "getCandidateConstraintMatrix", "structmfem__mgis_1_1_fracture_surface_constraint.html#a1bd3c6e213df7c02b22eef29bf95d591", null ],
+    [ "getCandidateConstraintMatrix", "structmfem__mgis_1_1_fracture_surface_constraint.html#a9bbeec9e7c81437065cd1cd12c041eb9", null ],
     [ "getConstraintMatrix", "structmfem__mgis_1_1_fracture_surface_constraint.html#a868e9ac95dda1b32becb5a248c2c0137", null ],
     [ "getConstraintRHS", "structmfem__mgis_1_1_fracture_surface_constraint.html#a3d91e06aa1198e767115657aba3871c1", null ],
     [ "getRowStarts", "structmfem__mgis_1_1_fracture_surface_constraint.html#a2288180fa35af883b7820de5b597fae6", null ],

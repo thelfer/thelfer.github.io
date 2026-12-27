@@ -132,8 +132,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a78b5be1a14f321cf00daf6c9694e5fa5"><td class="mdescLeft">&#160;</td><td class="mdescRight">update the values of the imposed degrees of freedom  <br /></td></tr>
 <tr class="memitem:ae03a0a4e0e02e823f40babbc4b519ba3" id="r_ae03a0a4e0e02e823f40babbc4b519ba3"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae03a0a4e0e02e823f40babbc4b519ba3">setImposedValuesIncrements</a> (Context &amp;ctx, mfem::Vector &amp;du, const <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a> ti, const <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a> te, const <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a> f) const noexcept=0</td></tr>
 <tr class="memdesc:ae03a0a4e0e02e823f40babbc4b519ba3"><td class="mdescLeft">&#160;</td><td class="mdescRight">set the increments of the imposed degrees of freedom between the two given times, multiplied by the given factor  <br /></td></tr>
-<tr class="memitem:a155c9cf8f1395f2d5dd5e232fe90a9af" id="r_a155c9cf8f1395f2d5dd5e232fe90a9af"><td class="memItemLeft" align="right" valign="top">virtual const <a class="el" href="structmfem__mgis_1_1_loading_evolution_manager.html">LoadingEvolutionManager</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a155c9cf8f1395f2d5dd5e232fe90a9af">getLoadingEvolutionManager</a> () const noexcept</td></tr>
-<tr class="memdesc:a155c9cf8f1395f2d5dd5e232fe90a9af"><td class="mdescLeft">&#160;</td><td class="mdescRight">return the loading evolution manager the boundary condition is bound to  <br /></td></tr>
+<tr class="memitem:accbb3318958cc9a4fc854b84191886b2" id="r_accbb3318958cc9a4fc854b84191886b2"><td class="memItemLeft" align="right" valign="top">virtual OptionalReference&lt; const <a class="el" href="structmfem__mgis_1_1_loading_evolution_manager.html">LoadingEvolutionManager</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#accbb3318958cc9a4fc854b84191886b2">getLoadingEvolutionManager</a> () const noexcept=0</td></tr>
+<tr class="memdesc:accbb3318958cc9a4fc854b84191886b2"><td class="mdescLeft">&#160;</td><td class="mdescRight">return the loading evolution manager the boundary condition is bound to  <br /></td></tr>
 <tr class="memitem:a005e6937d2f551ea06d8c89a88ba88c2" id="r_a005e6937d2f551ea06d8c89a88ba88c2"><td class="memItemLeft" align="right" valign="top"><a id="a005e6937d2f551ea06d8c89a88ba88c2" name="a005e6937d2f551ea06d8c89a88ba88c2"></a>
 virtual&#160;</td><td class="memItemRight" valign="bottom"><b>~AbstractDirichletBoundaryCondition</b> ()</td></tr>
 <tr class="memdesc:a005e6937d2f551ea06d8c89a88ba88c2"><td class="mdescLeft">&#160;</td><td class="mdescRight">destructor <br /></td></tr>
@@ -169,8 +169,8 @@ virtual&#160;</td><td class="memItemRight" valign="bottom"><b>~AbstractDirichlet
 
 </div>
 </div>
-<a id="a155c9cf8f1395f2d5dd5e232fe90a9af" name="a155c9cf8f1395f2d5dd5e232fe90a9af"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a155c9cf8f1395f2d5dd5e232fe90a9af">&#9670;&#160;</a></span>getLoadingEvolutionManager()</h2>
+<a id="accbb3318958cc9a4fc854b84191886b2" name="accbb3318958cc9a4fc854b84191886b2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#accbb3318958cc9a4fc854b84191886b2">&#9670;&#160;</a></span>getLoadingEvolutionManager()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -179,7 +179,7 @@ virtual&#160;</td><td class="memItemRight" valign="bottom"><b>~AbstractDirichlet
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">virtual const <a class="el" href="structmfem__mgis_1_1_loading_evolution_manager.html">LoadingEvolutionManager</a> * mfem_mgis::AbstractDirichletBoundaryCondition::getLoadingEvolutionManager </td>
+          <td class="memname">virtual OptionalReference&lt; const <a class="el" href="structmfem__mgis_1_1_loading_evolution_manager.html">LoadingEvolutionManager</a> &gt; mfem_mgis::AbstractDirichletBoundaryCondition::getLoadingEvolutionManager </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td> const</td>
@@ -187,16 +187,16 @@ virtual&#160;</td><td class="memItemRight" valign="bottom"><b>~AbstractDirichlet
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel virtual">virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel pure-virtual">pure virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
 
 <p>return the loading evolution manager the boundary condition is bound to </p>
-<dl class="section return"><dt>Returns</dt><dd>the manager, null if the boundary condition is not bound to a problem </dd></dl>
-<dl class="section note"><dt>Note</dt><dd>a boundary condition bound to a problem shall not be added to another problem, see <span class="tt"><a class="el" href="structmfem__mgis_1_1_abstract_non_linear_evolution_problem.html#ada253579ac0bf3add55760c4deaf1b03" title="add a boundary condition">AbstractNonLinearEvolutionProblem::addBoundaryCondition</a></span>. The default implementation returns null </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>the manager, empty if the boundary condition is not bound to a problem </dd></dl>
+<dl class="section note"><dt>Note</dt><dd>a boundary condition bound to a problem shall not be added to another problem, see <span class="tt"><a class="el" href="structmfem__mgis_1_1_abstract_non_linear_evolution_problem.html#ada253579ac0bf3add55760c4deaf1b03" title="add a boundary condition">AbstractNonLinearEvolutionProblem::addBoundaryCondition</a></span> </dd></dl>
 
-<p>Reimplemented in <a class="el" href="structmfem__mgis_1_1_dirichlet_boundary_condition_base.html#aa23cea36431cb3d97b9a9304c31fc4a2">mfem_mgis::DirichletBoundaryConditionBase</a>, and <a class="el" href="structmfem__mgis_1_1_uniform_dirichlet_boundary_condition.html#a0f5790ba9b6f25f0fd2257c6edee2ae7">mfem_mgis::UniformDirichletBoundaryCondition</a>.</p>
+<p>Implemented in <a class="el" href="structmfem__mgis_1_1_dirichlet_boundary_condition_base.html#a1ade50a9e2b2d7b3ecfcc9c66f78e714">mfem_mgis::DirichletBoundaryConditionBase</a>, <a class="el" href="structmfem__mgis_1_1_imposed_dirichlet_boundary_condition_at_closest_node.html#ad489a83510ff7789147d24331e6cefcf">mfem_mgis::ImposedDirichletBoundaryConditionAtClosestNode</a>, and <a class="el" href="structmfem__mgis_1_1_uniform_dirichlet_boundary_condition.html#a96ea488b46a63c08ab8312464e2ef48c">mfem_mgis::UniformDirichletBoundaryCondition</a>.</p>
 
 </div>
 </div>

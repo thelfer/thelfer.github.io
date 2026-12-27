@@ -10,7 +10,6 @@ var structmfem__mgis_1_1_non_linear_evolution_problem_implementation_3_01true_01
     [ "addPostProcessing", "structmfem__mgis_1_1_non_linear_evolution_problem_implementation_3_01true_01_4.html#ad6c411a984c752d66f4bc966592365c6", null ],
     [ "addPostProcessing", "structmfem__mgis_1_1_non_linear_evolution_problem_implementation_3_01true_01_4.html#a7371123d14dc267a21dc0126033cf59f", null ],
     [ "addPostProcessing", "structmfem__mgis_1_1_non_linear_evolution_problem_implementation_3_01true_01_4.html#a77f2496af5f923e377885c511235b1d7", null ],
-    [ "computePrediction", "structmfem__mgis_1_1_non_linear_evolution_problem_implementation_3_01true_01_4.html#af6e4f94a09dd55f61a2cbe693baad722", null ],
     [ "executeInitialPostProcessings", "structmfem__mgis_1_1_non_linear_evolution_problem_implementation_3_01true_01_4.html#aa6c1f6d2cbe9623211e22e242eb9418f", null ],
     [ "executePostProcessings", "structmfem__mgis_1_1_non_linear_evolution_problem_implementation_3_01true_01_4.html#af845619826e4cd76f4a34e6ce533d5d0", null ],
     [ "getFiniteElementSpace", "structmfem__mgis_1_1_non_linear_evolution_problem_implementation_3_01true_01_4.html#a1a90b88175ad3110816de77f24837a93", null ],

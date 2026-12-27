@@ -137,7 +137,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a8fbe277570723aa96cd1cb3c94bb8ffd" id="r_a8fbe277570723aa96cd1cb3c94bb8ffd"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespacemfem__mgis.html#affd82860eb5258cfcec20de1083b1495">size_type</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8fbe277570723aa96cd1cb3c94bb8ffd">getActiveSetIterations</a> () const noexcept override</td></tr>
 <tr class="memdesc:a8fbe277570723aa96cd1cb3c94bb8ffd"><td class="mdescLeft">&#160;</td><td class="mdescRight">return the number of active-set iterations carried out during the last resolution, by the active inner solver  <br /></td></tr>
 <tr class="memitem:a831897f841131e5493001710a7d46684" id="r_a831897f841131e5493001710a7d46684"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a831897f841131e5493001710a7d46684">revert</a> () noexcept override</td></tr>
-<tr class="memdesc:a831897f841131e5493001710a7d46684"><td class="mdescLeft">&#160;</td><td class="mdescRight">revert the transient state of the inner solvers, see <span class="tt"><a class="el" href="structmfem__mgis_1_1_abstract_non_linear_solver.html#a07a1411423b3d5dc60d50fcad0e8d14e" title="revert the transient state of the solver to the beginning of the time step">AbstractNonLinearSolver::revert</a></span> and the H3 audit finding  <br /></td></tr>
+<tr class="memdesc:a831897f841131e5493001710a7d46684"><td class="mdescLeft">&#160;</td><td class="mdescRight">revert the transient state of the inner solvers, see <span class="tt"><a class="el" href="structmfem__mgis_1_1_abstract_non_linear_solver.html#acb68694eb3dbb743518722b6cdde4c80" title="revert the transient state of the solver to the beginning of the time step">AbstractNonLinearSolver::revert</a></span> and the H3 audit finding  <br /></td></tr>
 <tr class="memitem:a664feec83b674379adae28bfa22cd091" id="r_a664feec83b674379adae28bfa22cd091"><td class="memItemLeft" align="right" valign="top"><a id="a664feec83b674379adae28bfa22cd091" name="a664feec83b674379adae28bfa22cd091"></a>
 &#160;</td><td class="memItemRight" valign="bottom"><b>~NewtonSolver</b> () override</td></tr>
 <tr class="memdesc:a664feec83b674379adae28bfa22cd091"><td class="mdescLeft">&#160;</td><td class="mdescRight">destructor <br /></td></tr>
@@ -156,6 +156,10 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:ab0800386370c304128638b03677bd713"><td class="mdescLeft">&#160;</td><td class="mdescRight">call the <span class="tt">afterPrediction</span> method of the registered criteria  <br /></td></tr>
 <tr class="memitem:ad60bc4d1e9ddbf4da8006dd8ca81576f" id="r_ad60bc4d1e9ddbf4da8006dd8ca81576f"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad60bc4d1e9ddbf4da8006dd8ca81576f">processAdditionalConvergenceCriterionPrepareStep</a> (Context &amp;ctx) noexcept override</td></tr>
 <tr class="memdesc:ad60bc4d1e9ddbf4da8006dd8ca81576f"><td class="mdescLeft">&#160;</td><td class="mdescRight">call the <span class="tt">prepareStep</span> method of the registered criteria  <br /></td></tr>
+<tr class="memitem:aea2a7c83bd76995cf786ebba8d44390d" id="r_aea2a7c83bd76995cf786ebba8d44390d"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aea2a7c83bd76995cf786ebba8d44390d">checkSetup</a> (Context &amp;ctx) noexcept override</td></tr>
+<tr class="memdesc:aea2a7c83bd76995cf786ebba8d44390d"><td class="mdescLeft">&#160;</td><td class="mdescRight">check the consistency of the nonlinear solver, of the multi-point constraints and of the linear solvers  <br /></td></tr>
+<tr class="memitem:ae705f6cc6812a925c5bf3673635c2abd" id="r_ae705f6cc6812a925c5bf3673635c2abd"><td class="memItemLeft" align="right" valign="top">std::optional&lt; <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae705f6cc6812a925c5bf3673635c2abd">computePrediction</a> (Context &amp;ctx, const <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a> t, const <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a> dt) noexcept override</td></tr>
+<tr class="memdesc:ae705f6cc6812a925c5bf3673635c2abd"><td class="mdescLeft">&#160;</td><td class="mdescRight">compute a prediction of the unknowns at the end of the time step  <br /></td></tr>
 <tr class="memitem:a4b7523384bb492ebc391804fc9fa963c" id="r_a4b7523384bb492ebc391804fc9fa963c"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4b7523384bb492ebc391804fc9fa963c">setGlobalResidualReferenceNorm</a> (Context &amp;ctx, const <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a> v) noexcept override</td></tr>
 <tr class="memdesc:a4b7523384bb492ebc391804fc9fa963c"><td class="mdescLeft">&#160;</td><td class="mdescRight">set the global reference value for the norm of the residual.  <br /></td></tr>
 <tr class="memitem:a11d354f7e9aa522d2a94bbad3322b665" id="r_a11d354f7e9aa522d2a94bbad3322b665"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a11d354f7e9aa522d2a94bbad3322b665">unsetGlobalResidualReferenceNorm</a> () noexcept override</td></tr>
@@ -327,7 +331,92 @@ virtual&#160;</td><td class="memItemRight" valign="bottom"><b>~AbstractNonLinear
 </div><div class="memdoc">
 <dl class="section return"><dt>Returns</dt><dd>true as the multi-point constraints are enforced by the inner constrained solver </dd></dl>
 
-<p>Reimplemented from <a class="el" href="structmfem__mgis_1_1_abstract_non_linear_solver.html#abbd208f162bff9a4a62dfed3c85791e9">mfem_mgis::AbstractNonLinearSolver</a>.</p>
+<p>Implements <a class="el" href="structmfem__mgis_1_1_abstract_non_linear_solver.html#a5c7a4905d867713dda25da62d74cecd6">mfem_mgis::AbstractNonLinearSolver</a>.</p>
+
+</div>
+</div>
+<a id="aea2a7c83bd76995cf786ebba8d44390d" name="aea2a7c83bd76995cf786ebba8d44390d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aea2a7c83bd76995cf786ebba8d44390d">&#9670;&#160;</a></span>checkSetup()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool mfem_mgis::NewtonSolver::checkSetup </td>
+          <td>(</td>
+          <td class="paramtype">Context &amp;</td>          <td class="paramname"><span class="paramname"><em>ctx</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>check the consistency of the nonlinear solver, of the multi-point constraints and of the linear solvers </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">ctx</td><td>execution context </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>true on success </dd></dl>
+<dl class="section note"><dt>Note</dt><dd>the check is performed by the active inner solver, see <span class="tt"><a class="el" href="structmfem__mgis_1_1_non_linear_solver_base.html#a1459c1d0e9376d024c685c7cf6c3524c" title="check the consistency of the nonlinear solver, of the multi-point constraints and of the linear solve...">NonLinearSolverBase::checkSetup</a></span> </dd></dl>
+
+<p>Implements <a class="el" href="structmfem__mgis_1_1_abstract_non_linear_solver.html#a11444896233e7eb4c6a15368a3a6c0e6">mfem_mgis::AbstractNonLinearSolver</a>.</p>
+
+</div>
+</div>
+<a id="ae705f6cc6812a925c5bf3673635c2abd" name="ae705f6cc6812a925c5bf3673635c2abd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae705f6cc6812a925c5bf3673635c2abd">&#9670;&#160;</a></span>computePrediction()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::optional&lt; <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a> &gt; mfem_mgis::NewtonSolver::computePrediction </td>
+          <td>(</td>
+          <td class="paramtype">Context &amp;</td>          <td class="paramname"><span class="paramname"><em>ctx</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a></td>          <td class="paramname"><span class="paramname"><em>t</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a></td>          <td class="paramname"><span class="paramname"><em>dt</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>compute a prediction of the unknowns at the end of the time step </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">ctx</td><td>execution context </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">t</td><td>time at the beginning of the time step </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">dt</td><td>time increment </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>the norm of the initial residual </dd></dl>
+<dl class="section note"><dt>Note</dt><dd>the prediction is performed by the active inner solver, see <span class="tt"><a class="el" href="structmfem__mgis_1_1_non_linear_solver_base.html#a84314f2c7381c251d9ccf7bd08885669" title="compute a prediction of the unknowns at the end of the time step">NonLinearSolverBase::computePrediction</a></span> </dd></dl>
+
+<p>Implements <a class="el" href="structmfem__mgis_1_1_abstract_non_linear_solver.html#a1c2defd227babb501f024f7be5901955">mfem_mgis::AbstractNonLinearSolver</a>.</p>
 
 </div>
 </div>
@@ -356,7 +445,7 @@ virtual&#160;</td><td class="memItemRight" valign="bottom"><b>~AbstractNonLinear
 
 <p>return the number of active-set iterations carried out during the last resolution, by the active inner solver </p>
 
-<p>Reimplemented from <a class="el" href="structmfem__mgis_1_1_abstract_non_linear_solver.html#a361ba4d4497ed6da3803c1490d02bfe2">mfem_mgis::AbstractNonLinearSolver</a>.</p>
+<p>Implements <a class="el" href="structmfem__mgis_1_1_abstract_non_linear_solver.html#a4ec0273de00b6a28dbf5782dca1ce391">mfem_mgis::AbstractNonLinearSolver</a>.</p>
 
 </div>
 </div>
@@ -454,7 +543,7 @@ virtual&#160;</td><td class="memItemRight" valign="bottom"><b>~AbstractNonLinear
 <dl class="section return"><dt>Returns</dt><dd>true on success </dd></dl>
 <dl class="section note"><dt>Note</dt><dd>the multipliers are recovered from the constrained Newton solver; an error is registered when the problem has no multi-point constraint </dd></dl>
 
-<p>Reimplemented from <a class="el" href="structmfem__mgis_1_1_abstract_non_linear_solver.html#a76a19ed734cf3b64c5a8b554ea388af6">mfem_mgis::AbstractNonLinearSolver</a>.</p>
+<p>Implements <a class="el" href="structmfem__mgis_1_1_abstract_non_linear_solver.html#a9f6ce9c7fbe56367fa73a4c11b020ce1">mfem_mgis::AbstractNonLinearSolver</a>.</p>
 
 </div>
 </div>
@@ -668,9 +757,9 @@ virtual&#160;</td><td class="memItemRight" valign="bottom"><b>~AbstractNonLinear
 </table>
 </div><div class="memdoc">
 
-<p>revert the transient state of the inner solvers, see <span class="tt"><a class="el" href="structmfem__mgis_1_1_abstract_non_linear_solver.html#a07a1411423b3d5dc60d50fcad0e8d14e" title="revert the transient state of the solver to the beginning of the time step">AbstractNonLinearSolver::revert</a></span> and the H3 audit finding </p>
+<p>revert the transient state of the inner solvers, see <span class="tt"><a class="el" href="structmfem__mgis_1_1_abstract_non_linear_solver.html#acb68694eb3dbb743518722b6cdde4c80" title="revert the transient state of the solver to the beginning of the time step">AbstractNonLinearSolver::revert</a></span> and the H3 audit finding </p>
 
-<p>Reimplemented from <a class="el" href="structmfem__mgis_1_1_abstract_non_linear_solver.html#a07a1411423b3d5dc60d50fcad0e8d14e">mfem_mgis::AbstractNonLinearSolver</a>.</p>
+<p>Implements <a class="el" href="structmfem__mgis_1_1_abstract_non_linear_solver.html#acb68694eb3dbb743518722b6cdde4c80">mfem_mgis::AbstractNonLinearSolver</a>.</p>
 
 </div>
 </div>

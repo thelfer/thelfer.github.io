@@ -145,8 +145,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a41259170872722832b1f7967899bb5e4"><td class="mdescLeft">&#160;</td><td class="mdescRight">add the linear form integrator describing the imposed pressure at the end of the time step  <br /></td></tr>
 <tr class="memitem:aa3d9c72457509628fdd14ea37feb08cb" id="r_aa3d9c72457509628fdd14ea37feb08cb"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa3d9c72457509628fdd14ea37feb08cb">setup</a> (Context &amp;ctx, const <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a> t, const <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a> dt) noexcept override</td></tr>
 <tr class="memdesc:aa3d9c72457509628fdd14ea37feb08cb"><td class="mdescLeft">&#160;</td><td class="mdescRight">set the pressure to its value at the end of the time step  <br /></td></tr>
-<tr class="memitem:ad5a1cb09b804f3860ec9c83291bd63f7" id="r_ad5a1cb09b804f3860ec9c83291bd63f7"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="structmfem__mgis_1_1_loading_evolution_manager.html">LoadingEvolutionManager</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad5a1cb09b804f3860ec9c83291bd63f7">getLoadingEvolutionManager</a> () const noexcept override</td></tr>
-<tr class="memdesc:ad5a1cb09b804f3860ec9c83291bd63f7"><td class="mdescLeft">&#160;</td><td class="mdescRight">return the loading evolution manager the boundary condition is bound to  <br /></td></tr>
+<tr class="memitem:ab524b83e5c01cfcb0eae2d255f8ae711" id="r_ab524b83e5c01cfcb0eae2d255f8ae711"><td class="memItemLeft" align="right" valign="top">OptionalReference&lt; const <a class="el" href="structmfem__mgis_1_1_loading_evolution_manager.html">LoadingEvolutionManager</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab524b83e5c01cfcb0eae2d255f8ae711">getLoadingEvolutionManager</a> () const noexcept override</td></tr>
+<tr class="memdesc:ab524b83e5c01cfcb0eae2d255f8ae711"><td class="mdescLeft">&#160;</td><td class="mdescRight">return the loading evolution manager the boundary condition is bound to  <br /></td></tr>
 <tr class="memitem:aac1a06f99fd77ef9d3a05dc36057df67" id="r_aac1a06f99fd77ef9d3a05dc36057df67"><td class="memItemLeft" align="right" valign="top"><a id="aac1a06f99fd77ef9d3a05dc36057df67" name="aac1a06f99fd77ef9d3a05dc36057df67"></a>
 &#160;</td><td class="memItemRight" valign="bottom"><b>UniformImposedPressureBoundaryCondition</b> (const UniformImposedPressureBoundaryCondition &amp;)=delete</td></tr>
 <tr class="memdesc:aac1a06f99fd77ef9d3a05dc36057df67"><td class="mdescLeft">&#160;</td><td class="mdescRight">copy constructor (disabled) <br /></td></tr>
@@ -595,8 +595,8 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>shallFreeIntegrator</
 
 </div>
 </div>
-<a id="ad5a1cb09b804f3860ec9c83291bd63f7" name="ad5a1cb09b804f3860ec9c83291bd63f7"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ad5a1cb09b804f3860ec9c83291bd63f7">&#9670;&#160;</a></span>getLoadingEvolutionManager()</h2>
+<a id="ab524b83e5c01cfcb0eae2d255f8ae711" name="ab524b83e5c01cfcb0eae2d255f8ae711"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab524b83e5c01cfcb0eae2d255f8ae711">&#9670;&#160;</a></span>getLoadingEvolutionManager()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -605,7 +605,7 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>shallFreeIntegrator</
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">const <a class="el" href="structmfem__mgis_1_1_loading_evolution_manager.html">LoadingEvolutionManager</a> * mfem_mgis::UniformImposedPressureBoundaryCondition::getLoadingEvolutionManager </td>
+          <td class="memname">OptionalReference&lt; const <a class="el" href="structmfem__mgis_1_1_loading_evolution_manager.html">LoadingEvolutionManager</a> &gt; mfem_mgis::UniformImposedPressureBoundaryCondition::getLoadingEvolutionManager </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td> const</td>
@@ -619,9 +619,9 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>shallFreeIntegrator</
 </div><div class="memdoc">
 
 <p>return the loading evolution manager the boundary condition is bound to </p>
-<dl class="section return"><dt>Returns</dt><dd>the manager, null if the boundary condition has been built without a problem </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>the manager, empty if the boundary condition has been built without a problem </dd></dl>
 
-<p>Reimplemented from <a class="el" href="structmfem__mgis_1_1_abstract_boundary_condition.html#a79dcc0cc22d9c81b3837b28b62b7e170">mfem_mgis::AbstractBoundaryCondition</a>.</p>
+<p>Implements <a class="el" href="structmfem__mgis_1_1_abstract_boundary_condition.html#a04e30c3ffbb683855e0cc53c5a7d5ce5">mfem_mgis::AbstractBoundaryCondition</a>.</p>
 
 </div>
 </div>

@@ -6,6 +6,8 @@ var structmfem__mgis_1_1_newton_solver =
     [ "addAdditionalConvergenceCriterion", "structmfem__mgis_1_1_newton_solver.html#ae9ff3383a2649f8a3bb4ae59702a448f", null ],
     [ "addNewUnknownsEstimateActions", "structmfem__mgis_1_1_newton_solver.html#afded8ec4d4876c11199b1031a53f3e4e", null ],
     [ "areMultiPointConstraintsEnforced", "structmfem__mgis_1_1_newton_solver.html#aac0054c29baee4edd3cf982ff416f215", null ],
+    [ "checkSetup", "structmfem__mgis_1_1_newton_solver.html#aea2a7c83bd76995cf786ebba8d44390d", null ],
+    [ "computePrediction", "structmfem__mgis_1_1_newton_solver.html#ae705f6cc6812a925c5bf3673635c2abd", null ],
     [ "getActiveSetIterations", "structmfem__mgis_1_1_newton_solver.html#a8fbe277570723aa96cd1cb3c94bb8ffd", null ],
     [ "GetInitialNorm", "structmfem__mgis_1_1_newton_solver.html#a67930590359965fe49f783d83e6cceae", null ],
     [ "getIterationsInformation", "structmfem__mgis_1_1_newton_solver.html#a2042f26b267d9fd693b1783232f566dc", null ],

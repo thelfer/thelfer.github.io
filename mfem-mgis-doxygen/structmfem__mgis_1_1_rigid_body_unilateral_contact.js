@@ -10,7 +10,7 @@ var structmfem__mgis_1_1_rigid_body_unilateral_contact =
     [ "defineRigidBody", "structmfem__mgis_1_1_rigid_body_unilateral_contact.html#a16150a08caab4d05e2e04beb69b8bdc3", null ],
     [ "defineRigidBodyOuterSurface", "structmfem__mgis_1_1_rigid_body_unilateral_contact.html#a4a30c667b5e5b9ed324b2642a249a656", null ],
     [ "defineRigidBodyOuterSurface", "structmfem__mgis_1_1_rigid_body_unilateral_contact.html#a7c777f9934b4a1276ec8b89093ee2888", null ],
-    [ "getCandidateConstraintMatrix", "structmfem__mgis_1_1_rigid_body_unilateral_contact.html#ab5053159aec0c4c5e8a3da3be16dc61f", null ],
+    [ "getCandidateConstraintMatrix", "structmfem__mgis_1_1_rigid_body_unilateral_contact.html#a671640a6a98374342490109a356b74e3", null ],
     [ "getConstraintMatrix", "structmfem__mgis_1_1_rigid_body_unilateral_contact.html#abc9c37761cbc29a5bc319c5b2aeb8c9c", null ],
     [ "getConstraintRHS", "structmfem__mgis_1_1_rigid_body_unilateral_contact.html#aba30fad45675752d36d5cd8d8454c66b", null ],
     [ "getRowStarts", "structmfem__mgis_1_1_rigid_body_unilateral_contact.html#a3d0936a5e98d29bfddcceec8a500a96e", null ],

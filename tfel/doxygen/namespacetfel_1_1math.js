@@ -4,15 +4,15 @@ var namespacetfel_1_1math =
     [ "ieee754", "namespacetfel_1_1math_1_1ieee754.html", [
       [ "fpclassify", "namespacetfel_1_1math_1_1ieee754.html#a77f402fb715379ca1752b14e314f8dfc", null ],
       [ "fpclassify", "namespacetfel_1_1math_1_1ieee754.html#add4cffb31c0fb5e82030fe9a3efc4063", null ],
-      [ "fpclassify", "namespacetfel_1_1math_1_1ieee754.html#aa6f55c517e3d43b7fc2bfd3130281965", null ],
+      [ "fpclassify", "namespacetfel_1_1math_1_1ieee754.html#a6108f0feeaa26a6b01a0d37751c5e40b", null ],
       [ "fpclassify", "namespacetfel_1_1math_1_1ieee754.html#a32e8329a1f3c8276f6dfad5507e8032e", null ],
       [ "isfinite", "namespacetfel_1_1math_1_1ieee754.html#a0226d7f8106bc6889f0500ab747fb766", null ],
       [ "isfinite", "namespacetfel_1_1math_1_1ieee754.html#a345963abddc7a2d7e9416843396c27f7", null ],
-      [ "isfinite", "namespacetfel_1_1math_1_1ieee754.html#aaa194b47d870cb0c2f0aa6dbbaf8e057", null ],
+      [ "isfinite", "namespacetfel_1_1math_1_1ieee754.html#a9125b29bc84c215c256408bad104f970", null ],
       [ "isfinite", "namespacetfel_1_1math_1_1ieee754.html#a4a89e5251d6f08d73bd5a6893a99513d", null ],
       [ "isnan", "namespacetfel_1_1math_1_1ieee754.html#abf50962f503ef6aaec8db07ea8bae98a", null ],
       [ "isnan", "namespacetfel_1_1math_1_1ieee754.html#a3450c8ef9f16ee7b747eec1e045ec45c", null ],
-      [ "isnan", "namespacetfel_1_1math_1_1ieee754.html#aed1781de8fc7c7fa653dadae15ec2330", null ],
+      [ "isnan", "namespacetfel_1_1math_1_1ieee754.html#a3bf2edddf85751eda120b822d7909ac7", null ],
       [ "isnan", "namespacetfel_1_1math_1_1ieee754.html#a90e8e9457a4f25088959ef445a550cd7", null ]
     ] ],
     [ "AitkenAccelerationAlgorithm", "structtfel_1_1math_1_1_aitken_acceleration_algorithm.html", "structtfel_1_1math_1_1_aitken_acceleration_algorithm" ],

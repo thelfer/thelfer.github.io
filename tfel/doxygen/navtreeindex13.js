@@ -1,6 +1,5 @@
 var NAVTREEINDEX13 =
 {
-"namespacetfel_1_1math.html#af9ab570bca98a231439850399ddd1ab7":[5,0,9,1,912],
 "namespacetfel_1_1math.html#afbb49f92b808e14ffba5226e99c82e7e":[5,0,9,1,765],
 "namespacetfel_1_1math.html#afe180717d80c6d7e9af64539b3cf591f":[5,0,9,1,918],
 "namespacetfel_1_1math_1_1ieee754.html":[5,0,9,1,1],
@@ -249,5 +248,6 @@ var NAVTREEINDEX13 =
 "structabaqus_1_1_extract_and_convert_tangent_operator.html":[7,0,0,53],
 "structabaqus_1_1_extract_and_convert_tangent_operator_3_01tfel_1_1material_1_1_modelling_hypothedf45655b1ca7360ac05719e53ec5b8d2.html":[5,0,0,54],
 "structabaqus_1_1_extract_and_convert_tangent_operator_3_01tfel_1_1material_1_1_modelling_hypothedf45655b1ca7360ac05719e53ec5b8d2.html":[7,0,0,54],
-"structabaqus_1_1_stress_free_expansion_handler_type.html":[5,0,0,0]
+"structabaqus_1_1_stress_free_expansion_handler_type.html":[5,0,0,0],
+"structabaqus_1_1_stress_free_expansion_handler_type.html":[7,0,0,0]
 };

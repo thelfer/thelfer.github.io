@@ -1,6 +1,5 @@
 var NAVTREEINDEX40 =
 {
-"structmfront_1_1_query_handler_base.html#acbf6dd681b1ec6ccde50aa99587ca089":[7,0,10,10,2],
 "structmfront_1_1_query_handler_base.html#acce9f12102df9246de8475c15da7fd25":[5,0,7,7,9],
 "structmfront_1_1_query_handler_base.html#acce9f12102df9246de8475c15da7fd25":[7,0,10,10,9],
 "structmfront_1_1_query_handler_base.html#ad05d5e269fac1da8432b3b283d456d74":[5,0,7,7,10],
@@ -249,5 +248,6 @@ var NAVTREEINDEX40 =
 "structmfront_1_1_supported_types.html#a70e5e8dd79f51a95e4634d9e91ab1927":[7,0,10,190,9],
 "structmfront_1_1_supported_types.html#a7b36faf833ed56f49c53e8de7b20bb3c":[5,0,7,187,5],
 "structmfront_1_1_supported_types.html#a7b36faf833ed56f49c53e8de7b20bb3c":[7,0,10,190,5],
-"structmfront_1_1_supported_types.html#af06af1df09cec34a04ce878d8ac9f0b5":[5,0,7,187,7]
+"structmfront_1_1_supported_types.html#af06af1df09cec34a04ce878d8ac9f0b5":[5,0,7,187,7],
+"structmfront_1_1_supported_types.html#af06af1df09cec34a04ce878d8ac9f0b5":[7,0,10,190,7]
 };

@@ -1,6 +1,5 @@
 var NAVTREEINDEX46 =
 {
-"structmfront_1_1bbrick_1_1_stress_potential.html#a5e998866b65c228bf83efa32e80ecfb7":[7,0,10,0,60,9],
 "structmfront_1_1bbrick_1_1_stress_potential.html#a6b110c7b1f89f2144e236a248425914a":[7,0,10,0,60,8],
 "structmfront_1_1bbrick_1_1_stress_potential.html#a75fc3289411ea5b73726ade864f41a52":[7,0,10,0,60,10],
 "structmfront_1_1bbrick_1_1_stress_potential.html#a788c3eeff0f7b3efc88e8b5586fc88e6":[7,0,10,0,60,1],
@@ -224,8 +223,10 @@ var NAVTREEINDEX46 =
 "structmfront_1_1generic__parallel_1_1_combine_statistics.html#a127357ec2d036b51e7502c9c96764cd2":[7,0,10,2,13,0],
 "structmfront_1_1generic__parallel_1_1_counting_iterator.html":[5,0,7,0,13],
 "structmfront_1_1generic__parallel_1_1_counting_iterator.html":[7,0,10,2,17],
-"structmfront_1_1generic__parallel_1_1_counting_iterator.html#ac41566c034862390b075142dfd115661":[5,0,7,0,13,0],
-"structmfront_1_1generic__parallel_1_1_counting_iterator.html#ac41566c034862390b075142dfd115661":[7,0,10,2,17,0],
+"structmfront_1_1generic__parallel_1_1_counting_iterator.html#ac41566c034862390b075142dfd115661":[5,0,7,0,13,1],
+"structmfront_1_1generic__parallel_1_1_counting_iterator.html#ac41566c034862390b075142dfd115661":[7,0,10,2,17,1],
+"structmfront_1_1generic__parallel_1_1_counting_iterator.html#aef0dbaf92783b1d360c2acc582516390":[5,0,7,0,13,0],
+"structmfront_1_1generic__parallel_1_1_counting_iterator.html#aef0dbaf92783b1d360c2acc582516390":[7,0,10,2,17,0],
 "structmfront_1_1generic__parallel_1_1_device_statistics.html":[5,0,7,0,10],
 "structmfront_1_1generic__parallel_1_1_device_statistics.html":[7,0,10,2,14],
 "structmfront_1_1generic__parallel_1_1_device_statistics.html#a4a6700a492904b2e3399cd3b89a1569e":[5,0,7,0,10,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX46 =
 "structmfront_1_1generic__parallel_1_1_g_p_u_backend.html#aa1c4c0528c4f9cb7e67838c57d49bdc9":[7,0,10,2,20,3],
 "structmfront_1_1generic__parallel_1_1_g_p_u_backend.html#aed1a04736b0633435754ebf86e9a3218":[5,0,7,0,16,1],
 "structmfront_1_1generic__parallel_1_1_g_p_u_backend.html#aed1a04736b0633435754ebf86e9a3218":[7,0,10,2,20,1],
-"structmfront_1_1generic__parallel_1_1_h_i_p_backend.html":[5,0,7,0,18],
-"structmfront_1_1generic__parallel_1_1_h_i_p_backend.html":[7,0,10,2,22]
+"structmfront_1_1generic__parallel_1_1_h_i_p_backend.html":[5,0,7,0,18]
 };

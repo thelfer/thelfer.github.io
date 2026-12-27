@@ -1,5 +1,6 @@
 var NAVTREEINDEX79 =
 {
+"structtfel_1_1math_1_1_scalar_newton_raphson_parameters.html#a5e6b0570927386fb5a3afda85abc5c57":[5,0,9,1,342,3],
 "structtfel_1_1math_1_1_scalar_newton_raphson_parameters.html#a5e6b0570927386fb5a3afda85abc5c57":[7,0,14,5,348,3],
 "structtfel_1_1math_1_1_scalar_object_operation.html":[5,0,9,1,120],
 "structtfel_1_1math_1_1_scalar_object_operation.html":[7,0,14,5,126],
@@ -248,6 +249,5 @@ var NAVTREEINDEX79 =
 "structtfel_1_1math_1_1_t_matrix_t_vector_expr.html#a505259d94bfd35d2272e82bd1cbdc21f":[5,0,9,1,299,4],
 "structtfel_1_1math_1_1_t_matrix_t_vector_expr.html#a505259d94bfd35d2272e82bd1cbdc21f":[7,0,14,5,305,4],
 "structtfel_1_1math_1_1_t_matrix_t_vector_expr.html#aac46296241104db6fc4af01351e3f9f6":[5,0,9,1,299,6],
-"structtfel_1_1math_1_1_t_matrix_t_vector_expr.html#aac46296241104db6fc4af01351e3f9f6":[7,0,14,5,305,6],
-"structtfel_1_1math_1_1_t_matrix_t_vector_expr.html#ab6f59b2fc87282c3b1f790719af5c9d7":[5,0,9,1,299,5]
+"structtfel_1_1math_1_1_t_matrix_t_vector_expr.html#aac46296241104db6fc4af01351e3f9f6":[7,0,14,5,305,6]
 };

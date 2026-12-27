@@ -1,5 +1,6 @@
 var NAVTREEINDEX75 =
 {
+"structtfel_1_1math_1_1_math_object_traits_3_01st2tot2_3_01_n_00_01_t_01_4_01_4.html":[5,0,9,1,144],
 "structtfel_1_1math_1_1_math_object_traits_3_01st2tot2_3_01_n_00_01_t_01_4_01_4.html":[7,0,14,5,150],
 "structtfel_1_1math_1_1_math_object_traits_3_01stensor_3_01_n_00_01_t_01_4_01_4.html":[5,0,9,1,146],
 "structtfel_1_1math_1_1_math_object_traits_3_01stensor_3_01_n_00_01_t_01_4_01_4.html":[7,0,14,5,152],
@@ -248,6 +249,5 @@ var NAVTREEINDEX75 =
 "structtfel_1_1math_1_1_result_type.html#a01447e55f2d3b74af0ebdc896f05e89f":[5,0,9,1,82,3],
 "structtfel_1_1math_1_1_result_type.html#a01447e55f2d3b74af0ebdc896f05e89f":[5,0,9,1,83,3],
 "structtfel_1_1math_1_1_result_type.html#a01447e55f2d3b74af0ebdc896f05e89f":[5,0,9,1,84,3],
-"structtfel_1_1math_1_1_result_type.html#a01447e55f2d3b74af0ebdc896f05e89f":[5,0,9,1,169,3],
-"structtfel_1_1math_1_1_result_type.html#a01447e55f2d3b74af0ebdc896f05e89f":[5,0,9,1,170,3]
+"structtfel_1_1math_1_1_result_type.html#a01447e55f2d3b74af0ebdc896f05e89f":[5,0,9,1,169,3]
 };

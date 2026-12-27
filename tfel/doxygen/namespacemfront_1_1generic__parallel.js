@@ -44,7 +44,6 @@ var namespacemfront_1_1generic__parallel =
     [ "getKokkosExecutionSpace", "namespacemfront_1_1generic__parallel.html#a06f9103c9bb285e39afe9e4d58d932f8", null ],
     [ "getNeutralStatistics", "namespacemfront_1_1generic__parallel.html#afe1cb4d27742793689f16bf5b1902909", null ],
     [ "getNVHPCOffloadMemorySpace", "namespacemfront_1_1generic__parallel.html#a46c596c9bf3d8d2f99733fc4461f047d", null ],
-    [ "getParallelSTLMemorySpace", "namespacemfront_1_1generic__parallel.html#a80995df940f648e5eabfbffb6f28ae77", null ],
     [ "getPointIndex", "namespacemfront_1_1generic__parallel.html#a1cce6d7ae67f5bbd46609114cb9378eb", null ],
     [ "getStackSizeMutex", "namespacemfront_1_1generic__parallel.html#aedb0adfce63bf157bfdc45418efb8c31", null ],
     [ "handleExceptions", "namespacemfront_1_1generic__parallel.html#a93d5766300183e253c257b7c50fb59e5", null ],

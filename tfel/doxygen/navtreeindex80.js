@@ -1,5 +1,6 @@
 var NAVTREEINDEX80 =
 {
+"structtfel_1_1math_1_1_t_matrix_t_vector_expr.html#ab6f59b2fc87282c3b1f790719af5c9d7":[5,0,9,1,299,5],
 "structtfel_1_1math_1_1_t_matrix_t_vector_expr.html#ab6f59b2fc87282c3b1f790719af5c9d7":[7,0,14,5,305,5],
 "structtfel_1_1math_1_1_t_matrix_t_vector_expr.html#ae74a8b61756b84f0bd2126f275e8da44":[5,0,9,1,299,2],
 "structtfel_1_1math_1_1_t_matrix_t_vector_expr.html#ae74a8b61756b84f0bd2126f275e8da44":[7,0,14,5,305,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX80 =
 "structtfel_1_1math_1_1_transverse_isotropic_walpole_basis.html":[5,0,9,1,392],
 "structtfel_1_1math_1_1_transverse_isotropic_walpole_basis.html":[7,0,14,5,398],
 "structtfel_1_1math_1_1_type_rebind.html":[5,0,9,1,635],
-"structtfel_1_1math_1_1_type_rebind.html":[7,0,14,5,641],
-"structtfel_1_1math_1_1_u_anderson.html":[5,0,9,1,5]
+"structtfel_1_1math_1_1_type_rebind.html":[7,0,14,5,641]
 };

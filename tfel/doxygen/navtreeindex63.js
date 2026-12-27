@@ -1,5 +1,6 @@
 var NAVTREEINDEX63 =
 {
+"structtfel_1_1material_1_1_modelling_hypothesis_to_space_dimension.html":[5,0,9,0,64],
 "structtfel_1_1material_1_1_modelling_hypothesis_to_space_dimension.html":[7,0,14,4,63],
 "structtfel_1_1material_1_1_modelling_hypothesis_to_space_dimension_3_01_modelling_hypothesis_1_111cb797a4bbb2477e56dac1457f41532.html":[5,0,9,0,65],
 "structtfel_1_1material_1_1_modelling_hypothesis_to_space_dimension_3_01_modelling_hypothesis_1_111cb797a4bbb2477e56dac1457f41532.html":[7,0,14,4,64],
@@ -248,6 +249,5 @@ var NAVTREEINDEX63 =
 "structtfel_1_1material_1_1compute_altered_elastic_stiffness.html":[5,0,9,0,46],
 "structtfel_1_1material_1_1compute_altered_elastic_stiffness.html":[7,0,14,4,45],
 "structtfel_1_1material_1_1compute_elastic_stiffness.html":[5,0,9,0,41],
-"structtfel_1_1material_1_1compute_elastic_stiffness.html":[7,0,14,4,40],
-"structtfel_1_1material_1_1compute_unaltered_elastic_stiffness.html":[5,0,9,0,42]
+"structtfel_1_1material_1_1compute_elastic_stiffness.html":[7,0,14,4,40]
 };

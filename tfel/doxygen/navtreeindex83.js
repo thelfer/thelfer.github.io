@@ -1,5 +1,6 @@
 var NAVTREEINDEX83 =
 {
+"structtfel_1_1math_1_1internals_1_1_result_type2_3_01_t1_00_01_t2_00_01tfel_1_1math_1_1_op_minus_01_4.html":[7,0,14,5,1,22],
 "structtfel_1_1math_1_1internals_1_1_result_type2_3_01_t1_00_01_t2_00_01tfel_1_1math_1_1_op_mult_01_4.html":[5,0,9,1,0,23],
 "structtfel_1_1math_1_1internals_1_1_result_type2_3_01_t1_00_01_t2_00_01tfel_1_1math_1_1_op_mult_01_4.html":[7,0,14,5,1,23],
 "structtfel_1_1math_1_1internals_1_1_result_type2_3_01_t1_00_01_t2_00_01tfel_1_1math_1_1_op_plus_01_4.html":[5,0,9,1,0,21],
@@ -248,6 +249,5 @@ var NAVTREEINDEX83 =
 "structtfel_1_1math_1_1parser_1_1_external_function_expr2.html#ac7ddac635145b2d93075a006aeef72d4":[7,0,14,5,3,64,1],
 "structtfel_1_1math_1_1parser_1_1_external_function_manager.html":[7,0,14,5,3,65],
 "structtfel_1_1math_1_1parser_1_1_function.html":[7,0,14,5,3,67],
-"structtfel_1_1math_1_1parser_1_1_function.html#a16fecbf16ff23590e185da6301f24c80":[7,0,14,5,3,67,3],
-"structtfel_1_1math_1_1parser_1_1_function.html#a55d3583f18fb29ed86846ab29e4b7ac9":[7,0,14,5,3,67,1]
+"structtfel_1_1math_1_1parser_1_1_function.html#a16fecbf16ff23590e185da6301f24c80":[7,0,14,5,3,67,3]
 };

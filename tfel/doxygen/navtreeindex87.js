@@ -1,5 +1,6 @@
 var NAVTREEINDEX87 =
 {
+"structtfel_1_1system_1_1_external_material_knowledge_description.html#ac17faad64889543247943ba3088a8e15":[7,0,14,11,23,1],
 "structtfel_1_1system_1_1_external_material_knowledge_description.html#acadda738993d78ac9a569af934b330dd":[7,0,14,11,23,14],
 "structtfel_1_1system_1_1_external_material_knowledge_description.html#ad8f9ab376ba9e560d9128bea70528a6e":[7,0,14,11,23,0],
 "structtfel_1_1system_1_1_external_material_knowledge_description.html#ae8ae6cfa3847fb440a0cf3561b9bd84d":[7,0,14,11,23,17],
@@ -248,6 +249,5 @@ var NAVTREEINDEX87 =
 "structtfel_1_1typetraits_1_1_is_assignable_to.html":[7,0,14,6,56],
 "structtfel_1_1typetraits_1_1_is_assignable_to_3_01_math_object_00_01tfel_1_1math_1_1_access_polifa1edaaa6311e3fbeb4b74809d6af926.html":[7,0,14,6,3],
 "structtfel_1_1typetraits_1_1_is_assignable_to_3_01_math_object_00_01tfel_1_1math_1_1_view_3_01_md0266b3485fe6ba56cf4c6589c821b29.html":[7,0,14,6,7],
-"structtfel_1_1typetraits_1_1_is_assignable_to_3_01_quantity_type1_00_01_quantity_type2_01_4.html":[7,0,14,6,39],
-"structtfel_1_1typetraits_1_1_is_assignable_to_3_01_quantity_type_00_01_scalar_type_01_4.html":[7,0,14,6,40]
+"structtfel_1_1typetraits_1_1_is_assignable_to_3_01_quantity_type1_00_01_quantity_type2_01_4.html":[7,0,14,6,39]
 };

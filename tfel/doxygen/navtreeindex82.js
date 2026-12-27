@@ -1,5 +1,9 @@
 var NAVTREEINDEX82 =
 {
+"structtfel_1_1math_1_1internals_1_1_build_derivative_view_from_tiny_matrix_implementation.html#ae8e505ee4dc82641080cc99569544dbb":[7,0,14,5,1,104,3],
+"structtfel_1_1math_1_1internals_1_1_build_derivative_view_from_tiny_matrix_implementation_3_01fab41805e18a88ca5d89950cbb288ad5ec.html":[5,0,9,1,0,106],
+"structtfel_1_1math_1_1internals_1_1_build_derivative_view_from_tiny_matrix_implementation_3_01fab41805e18a88ca5d89950cbb288ad5ec.html":[7,0,14,5,1,106],
+"structtfel_1_1math_1_1internals_1_1_build_derivative_view_from_tiny_matrix_implementation_3_01fab41805e18a88ca5d89950cbb288ad5ec.html#a0b62385de7b3e286cecac7fdfd73a420":[5,0,9,1,0,106,2],
 "structtfel_1_1math_1_1internals_1_1_build_derivative_view_from_tiny_matrix_implementation_3_01fab41805e18a88ca5d89950cbb288ad5ec.html#a0b62385de7b3e286cecac7fdfd73a420":[7,0,14,5,1,106,2],
 "structtfel_1_1math_1_1internals_1_1_build_derivative_view_from_tiny_matrix_implementation_3_01fab41805e18a88ca5d89950cbb288ad5ec.html#a48d10d36a696d571f2baef42acc13ce0":[5,0,9,1,0,106,4],
 "structtfel_1_1math_1_1internals_1_1_build_derivative_view_from_tiny_matrix_implementation_3_01fab41805e18a88ca5d89950cbb288ad5ec.html#a48d10d36a696d571f2baef42acc13ce0":[7,0,14,5,1,106,4],
@@ -245,9 +249,5 @@ var NAVTREEINDEX82 =
 "structtfel_1_1math_1_1internals_1_1_result_type1_3_01_t1_00_01_t2_00_01tfel_1_1math_1_1_op_mult_01_4.html":[7,0,14,5,1,19],
 "structtfel_1_1math_1_1internals_1_1_result_type1_3_01_t1_00_01_t2_00_01tfel_1_1math_1_1_op_plus_01_4.html":[5,0,9,1,0,17],
 "structtfel_1_1math_1_1internals_1_1_result_type1_3_01_t1_00_01_t2_00_01tfel_1_1math_1_1_op_plus_01_4.html":[7,0,14,5,1,17],
-"structtfel_1_1math_1_1internals_1_1_result_type2.html":[5,0,9,1,0,15],
-"structtfel_1_1math_1_1internals_1_1_result_type2.html":[7,0,14,5,1,15],
-"structtfel_1_1math_1_1internals_1_1_result_type2_3_01_t1_00_01_t2_00_01tfel_1_1math_1_1_op_div_01_4.html":[5,0,9,1,0,24],
-"structtfel_1_1math_1_1internals_1_1_result_type2_3_01_t1_00_01_t2_00_01tfel_1_1math_1_1_op_div_01_4.html":[7,0,14,5,1,24],
-"structtfel_1_1math_1_1internals_1_1_result_type2_3_01_t1_00_01_t2_00_01tfel_1_1math_1_1_op_minus_01_4.html":[5,0,9,1,0,22]
+"structtfel_1_1math_1_1internals_1_1_result_type2.html":[5,0,9,1,0,15]
 };

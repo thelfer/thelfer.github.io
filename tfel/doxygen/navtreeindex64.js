@@ -1,5 +1,9 @@
 var NAVTREEINDEX64 =
 {
+"structtfel_1_1material_1_1compute_altered_elastic_stiffness.html":[5,0,9,0,46],
+"structtfel_1_1material_1_1compute_altered_elastic_stiffness.html":[7,0,14,4,45],
+"structtfel_1_1material_1_1compute_elastic_stiffness.html":[5,0,9,0,41],
+"structtfel_1_1material_1_1compute_elastic_stiffness.html":[7,0,14,4,40],
 "structtfel_1_1material_1_1compute_unaltered_elastic_stiffness.html":[5,0,9,0,42],
 "structtfel_1_1material_1_1compute_unaltered_elastic_stiffness.html":[7,0,14,4,41],
 "structtfel_1_1material_1_1homogenization_1_1elasticity_1_1_anisotropic_localisation_tensor.html":[5,0,9,0,0,0,1],
@@ -245,9 +249,5 @@ var NAVTREEINDEX64 =
 "structtfel_1_1math_1_1_access_policy_based_view.html#abef87c3fdf2c27dc2046f7a885ae6d61":[5,0,9,1,62,5],
 "structtfel_1_1math_1_1_access_policy_based_view.html#abef87c3fdf2c27dc2046f7a885ae6d61":[7,0,14,5,68,5],
 "structtfel_1_1math_1_1_access_policy_based_view.html#adb06e5b11c24d186202168616b5a9ae1":[5,0,9,1,62,12],
-"structtfel_1_1math_1_1_access_policy_based_view.html#adb06e5b11c24d186202168616b5a9ae1":[7,0,14,5,68,12],
-"structtfel_1_1math_1_1_access_policy_based_view.html#aec193cc62c45eb866cc19ee6590a2581":[5,0,9,1,62,9],
-"structtfel_1_1math_1_1_access_policy_based_view.html#aec193cc62c45eb866cc19ee6590a2581":[7,0,14,5,68,9],
-"structtfel_1_1math_1_1_aitken_acceleration_algorithm.html":[5,0,9,1,2],
-"structtfel_1_1math_1_1_aitken_acceleration_algorithm.html":[7,0,14,5,8]
+"structtfel_1_1math_1_1_access_policy_based_view.html#adb06e5b11c24d186202168616b5a9ae1":[7,0,14,5,68,12]
 };

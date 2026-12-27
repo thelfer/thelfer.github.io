@@ -1,5 +1,9 @@
 var NAVTREEINDEX80 =
 {
+"structtfel_1_1math_1_1_t_matrix_t_vector_expr.html#a505259d94bfd35d2272e82bd1cbdc21f":[5,0,9,1,299,4],
+"structtfel_1_1math_1_1_t_matrix_t_vector_expr.html#a505259d94bfd35d2272e82bd1cbdc21f":[7,0,14,5,305,4],
+"structtfel_1_1math_1_1_t_matrix_t_vector_expr.html#aac46296241104db6fc4af01351e3f9f6":[5,0,9,1,299,6],
+"structtfel_1_1math_1_1_t_matrix_t_vector_expr.html#aac46296241104db6fc4af01351e3f9f6":[7,0,14,5,305,6],
 "structtfel_1_1math_1_1_t_matrix_t_vector_expr.html#ab6f59b2fc87282c3b1f790719af5c9d7":[5,0,9,1,299,5],
 "structtfel_1_1math_1_1_t_matrix_t_vector_expr.html#ab6f59b2fc87282c3b1f790719af5c9d7":[7,0,14,5,305,5],
 "structtfel_1_1math_1_1_t_matrix_t_vector_expr.html#ae74a8b61756b84f0bd2126f275e8da44":[5,0,9,1,299,2],
@@ -245,9 +249,5 @@ var NAVTREEINDEX80 =
 "structtfel_1_1math_1_1_tiny_runge_kutta_solver_base.html#af7fe311b886c07acbb694fbbe5f82eff":[5,0,9,1,333,1],
 "structtfel_1_1math_1_1_tiny_runge_kutta_solver_base.html#af7fe311b886c07acbb694fbbe5f82eff":[7,0,14,5,339,1],
 "structtfel_1_1math_1_1_tiny_runge_kutta_solver_base.html#aff2a2f0f476edf12250df69575ca3b55":[5,0,9,1,333,7],
-"structtfel_1_1math_1_1_tiny_runge_kutta_solver_base.html#aff2a2f0f476edf12250df69575ca3b55":[7,0,14,5,339,7],
-"structtfel_1_1math_1_1_transverse_isotropic_walpole_basis.html":[5,0,9,1,392],
-"structtfel_1_1math_1_1_transverse_isotropic_walpole_basis.html":[7,0,14,5,398],
-"structtfel_1_1math_1_1_type_rebind.html":[5,0,9,1,635],
-"structtfel_1_1math_1_1_type_rebind.html":[7,0,14,5,641]
+"structtfel_1_1math_1_1_tiny_runge_kutta_solver_base.html#aff2a2f0f476edf12250df69575ca3b55":[7,0,14,5,339,7]
 };

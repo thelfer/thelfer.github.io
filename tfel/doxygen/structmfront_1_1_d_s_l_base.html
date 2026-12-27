@@ -331,6 +331,8 @@ Protected Member Functions</h2></td></tr>
 <tr class="memdesc:a3f212d8fe3c9b9dc8b6195fb8bca1f36"><td class="mdescLeft">&#160;</td><td class="mdescRight">add a dependency to an external <span class="tt"><a class="el" href="structmfront_1_1_m_front.html" title="the main class of MFront">MFront</a></span> file  <br /></td></tr>
 <tr class="memitem:adb084b4ee2e1750f5894c8537f0fd8d4" id="r_adb084b4ee2e1750f5894c8537f0fd8d4"><td class="memItemLeft" align="right" valign="top"><a id="adb084b4ee2e1750f5894c8537f0fd8d4" name="adb084b4ee2e1750f5894c8537f0fd8d4"></a>
 virtual <a class="el" href="structmfront_1_1_abstract_d_s_l.html#ab2c4d3244310655b5554f808a6f66ae9">DSLOptions</a>&#160;</td><td class="memItemRight" valign="bottom"><b>buildDSLOptions</b> () const =0</td></tr>
+<tr class="memitem:a4169d1b09fbd55934fcdc117b3d3961c" id="r_a4169d1b09fbd55934fcdc117b3d3961c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structmfront_1_1_abstract_d_s_l.html#ab2c4d3244310655b5554f808a6f66ae9">DSLOptions</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4169d1b09fbd55934fcdc117b3d3961c">getExternalMFrontFilesDSLOptions</a> () const</td></tr>
+<tr class="memitem:a67421928ba359fc501e1455903252cc2" id="r_a67421928ba359fc501e1455903252cc2"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structmfront_1_1_abstract_d_s_l.html#ab2c4d3244310655b5554f808a6f66ae9">DSLOptions</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a67421928ba359fc501e1455903252cc2">buildChildDSLOptions</a> (const <a class="el" href="structmfront_1_1_abstract_d_s_l.html">AbstractDSL</a> &amp;) const</td></tr>
 <tr class="memitem:a02e00852fadc33babdb677222d7532b6" id="r_a02e00852fadc33babdb677222d7532b6"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="include_2_cyrano_2_behaviour_8hxx.html#a1f775cf4fa3cbc5f015abdd0796e276c">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a02e00852fadc33babdb677222d7532b6">reserveName</a> (const std::string &amp;)=0</td></tr>
 <tr class="memdesc:a02e00852fadc33babdb677222d7532b6"><td class="mdescLeft">&#160;</td><td class="mdescRight">register a name.  <br /></td></tr>
 <tr class="memitem:a4efe5d0cdd190e605d220fa7579510ff" id="r_a4efe5d0cdd190e605d220fa7579510ff"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4efe5d0cdd190e605d220fa7579510ff">isNameReserved</a> (const std::string &amp;) const =0</td></tr>
@@ -951,6 +953,38 @@ using&#160;</td><td class="memItemRight" valign="bottom"><b>size_type</b> = Toke
 
 </div>
 </div>
+<a id="a67421928ba359fc501e1455903252cc2" name="a67421928ba359fc501e1455903252cc2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a67421928ba359fc501e1455903252cc2">&#9670;&#160;</a></span>buildChildDSLOptions()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structmfront_1_1_abstract_d_s_l.html#ab2c4d3244310655b5554f808a6f66ae9">DSLOptions</a> mfront::DSLBase::buildChildDSLOptions </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structmfront_1_1_abstract_d_s_l.html">AbstractDSL</a> &amp;</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<dl class="section return"><dt>Returns</dt><dd>the options used to analyse an external <span class="tt"><a class="el" href="structmfront_1_1_m_front.html" title="the main class of MFront">MFront</a></span> file, i.e. the options for child DSL, except for the compatibility mode, which is the one used to generate the sources of this file. </dd></dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">dsl</td><td>DSL returned by <span class="tt"><a class="el" href="structmfront_1_1_m_front_base.html#a7794541e770b453654ea4cdb98b53880">MFrontBase::getDSL</a></span> for this file using the options returned by <span class="tt"><a class="el" href="#a4169d1b09fbd55934fcdc117b3d3961c">getExternalMFrontFilesDSLOptions</a></span> </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
 <a id="a289f5d6c497921166586eac2df10af35" name="a289f5d6c497921166586eac2df10af35"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a289f5d6c497921166586eac2df10af35">&#9670;&#160;</a></span>buildCommonDSLOptions()</h2>
 
@@ -1230,6 +1264,33 @@ using&#160;</td><td class="memItemRight" valign="bottom"><b>size_type</b> = Toke
 </table>
 </div><div class="memdoc">
 <dl class="section return"><dt>Returns</dt><dd>a validator for the options passed to the DSL </dd></dl>
+
+</div>
+</div>
+<a id="a4169d1b09fbd55934fcdc117b3d3961c" name="a4169d1b09fbd55934fcdc117b3d3961c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4169d1b09fbd55934fcdc117b3d3961c">&#9670;&#160;</a></span>getExternalMFrontFilesDSLOptions()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structmfront_1_1_abstract_d_s_l.html#ab2c4d3244310655b5554f808a6f66ae9">DSLOptions</a> mfront::DSLBase::getExternalMFrontFilesDSLOptions </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<dl class="section return"><dt>Returns</dt><dd>the options used to generate the sources of the external <span class="tt"><a class="el" href="structmfront_1_1_m_front.html" title="the main class of MFront">MFront</a></span> files, i.e. the compatibility mode of the current file, if any. </dd></dl>
+<dl class="section note"><dt>Note</dt><dd>The compatibility mode declared by an external file has precedence over the transmitted one, see <span class="tt"><a class="el" href="structmfront_1_1_m_front_base.html#a7794541e770b453654ea4cdb98b53880">MFrontBase::getDSL</a></span>. </dd></dl>
 
 </div>
 </div>

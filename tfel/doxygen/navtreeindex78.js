@@ -1,5 +1,9 @@
 var NAVTREEINDEX78 =
 {
+"structtfel_1_1math_1_1_result_type.html#ad52644350a45ae83e73d1595a044b748":[5,0,9,1,417,1],
+"structtfel_1_1math_1_1_result_type.html#ad52644350a45ae83e73d1595a044b748":[5,0,9,1,418,1],
+"structtfel_1_1math_1_1_result_type.html#ad52644350a45ae83e73d1595a044b748":[5,0,9,1,419,1],
+"structtfel_1_1math_1_1_result_type.html#ad52644350a45ae83e73d1595a044b748":[5,0,9,1,468,1],
 "structtfel_1_1math_1_1_result_type.html#ad52644350a45ae83e73d1595a044b748":[5,0,9,1,469,1],
 "structtfel_1_1math_1_1_result_type.html#ad52644350a45ae83e73d1595a044b748":[5,0,9,1,470,1],
 "structtfel_1_1math_1_1_result_type.html#ad52644350a45ae83e73d1595a044b748":[5,0,9,1,471,1],
@@ -245,9 +249,5 @@ var NAVTREEINDEX78 =
 "structtfel_1_1math_1_1_scalar_newton_raphson_parameters.html":[5,0,9,1,342],
 "structtfel_1_1math_1_1_scalar_newton_raphson_parameters.html":[7,0,14,5,348],
 "structtfel_1_1math_1_1_scalar_newton_raphson_parameters.html#a1459da613bf504ada670eac3a5bfa235":[5,0,9,1,342,0],
-"structtfel_1_1math_1_1_scalar_newton_raphson_parameters.html#a1459da613bf504ada670eac3a5bfa235":[7,0,14,5,348,0],
-"structtfel_1_1math_1_1_scalar_newton_raphson_parameters.html#a31bae7d9463904bc6c0efa2a635fd8cc":[5,0,9,1,342,1],
-"structtfel_1_1math_1_1_scalar_newton_raphson_parameters.html#a31bae7d9463904bc6c0efa2a635fd8cc":[7,0,14,5,348,1],
-"structtfel_1_1math_1_1_scalar_newton_raphson_parameters.html#a54349c861a5747a78681087d5591e118":[5,0,9,1,342,2],
-"structtfel_1_1math_1_1_scalar_newton_raphson_parameters.html#a54349c861a5747a78681087d5591e118":[7,0,14,5,348,2]
+"structtfel_1_1math_1_1_scalar_newton_raphson_parameters.html#a1459da613bf504ada670eac3a5bfa235":[7,0,14,5,348,0]
 };

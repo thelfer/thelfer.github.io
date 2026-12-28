@@ -29,5 +29,6 @@ var searchData=
   ['behaviourintegratortraits_3c_20transientheattransferbehaviourintegrator_20_3e_26',['BehaviourIntegratorTraits&lt; TransientHeatTransferBehaviourIntegrator &gt;',['../structmfem__mgis_1_1_behaviour_integrator_traits_3_01_transient_heat_transfer_behaviour_integrator_01_4.html',1,'mfem_mgis']]],
   ['bidimensionalmicromorphicdamagebehaviourintegrator_27',['BidimensionalMicromorphicDamageBehaviourIntegrator',['../structmfem__mgis_1_1_bidimensional_micromorphic_damage_behaviour_integrator.html',1,'mfem_mgis']]],
   ['block_28',['Block',['../structmfem__mgis_1_1_constraint_enforcement_1_1_block.html',1,'mfem_mgis::ConstraintEnforcement']]],
-  ['boundaryconditionfactory_29',['BoundaryConditionFactory',['../structmfem__mgis_1_1_boundary_condition_factory.html',1,'mfem_mgis']]]
+  ['boundaryconditionbase_29',['BoundaryConditionBase',['../structmfem__mgis_1_1_boundary_condition_base.html',1,'mfem_mgis']]],
+  ['boundaryconditionfactory_30',['BoundaryConditionFactory',['../structmfem__mgis_1_1_boundary_condition_factory.html',1,'mfem_mgis']]]
 ];

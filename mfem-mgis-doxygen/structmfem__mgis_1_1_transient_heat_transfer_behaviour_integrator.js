@@ -4,7 +4,6 @@ var structmfem__mgis_1_1_transient_heat_transfer_behaviour_integrator =
     [ "TransientHeatTransferBehaviourIntegrator", "structmfem__mgis_1_1_transient_heat_transfer_behaviour_integrator.html#a1738486cf1cbfce526c3ccf74920c5a8", null ],
     [ "~TransientHeatTransferBehaviourIntegrator", "structmfem__mgis_1_1_transient_heat_transfer_behaviour_integrator.html#aaa8f7124b53c3787b7ee5663a03aaf75", null ],
     [ "computeInnerForces", "structmfem__mgis_1_1_transient_heat_transfer_behaviour_integrator.html#a770f38500fd7a5db06514274a2c75011", null ],
-    [ "getIntegrationPointWeight", "structmfem__mgis_1_1_transient_heat_transfer_behaviour_integrator.html#ab82163ec3bd2ec23887792b204078196", null ],
     [ "getIntegrationRule", "structmfem__mgis_1_1_transient_heat_transfer_behaviour_integrator.html#aeb04341867f406f9453ce6aca00ed843", null ],
     [ "getRotationMatrix", "structmfem__mgis_1_1_transient_heat_transfer_behaviour_integrator.html#a493a3dea3ff01bf9a2c854fa23607a44", null ],
     [ "integrate", "structmfem__mgis_1_1_transient_heat_transfer_behaviour_integrator.html#a3ba05b07b82a64e4cc430d2480d47487", null ],

@@ -119,6 +119,7 @@ Inheritance diagram for mfem_mgis::UniformImposedPressureBoundaryCondition:</div
  <div class="center">
   <img src="structmfem__mgis_1_1_uniform_imposed_pressure_boundary_condition.png" usemap="#mfem_5Fmgis_3A_3AUniformImposedPressureBoundaryCondition_map" alt=""/>
   <map id="mfem_5Fmgis_3A_3AUniformImposedPressureBoundaryCondition_map" name="mfem_5Fmgis_3A_3AUniformImposedPressureBoundaryCondition_map">
+<area href="structmfem__mgis_1_1_boundary_condition_base.html" title="base class for defining boundary conditions." alt="mfem_mgis::BoundaryConditionBase" shape="rect" coords="0,56,327,80"/>
 <area href="structmfem__mgis_1_1_abstract_boundary_condition.html" title="base class for non essential boundary conditions" alt="mfem_mgis::AbstractBoundaryCondition" shape="rect" coords="0,0,327,24"/>
   </map>
 </div></div>
@@ -135,6 +136,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:abaab900b09aa42e38b3ca57be7bc25eb"><td class="mdescLeft">&#160;</td><td class="mdescRight">constructor  <br /></td></tr>
 <tr class="memitem:ae53f89dd20a5150f1637179674f45b72" id="r_ae53f89dd20a5150f1637179674f45b72"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae53f89dd20a5150f1637179674f45b72">UniformImposedPressureBoundaryCondition</a> (const <a class="el" href="structmfem__mgis_1_1_finite_element_discretization.html">FiniteElementDiscretization</a> &amp;fed, const std::string_view bid, std::shared_ptr&lt; <a class="el" href="structmfem__mgis_1_1_abstract_loading_evolution.html">AbstractLoadingEvolution</a> &gt; loading, const bool <a class="el" href="#a62daef433d8a9f56a8aa738f403201a4">small_strain_hypothesis</a>=false)</td></tr>
 <tr class="memdesc:ae53f89dd20a5150f1637179674f45b72"><td class="mdescLeft">&#160;</td><td class="mdescRight">constructor  <br /></td></tr>
+<tr class="memitem:a744a27ab056661102c219f5ce94492d9" id="r_a744a27ab056661102c219f5ce94492d9"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a744a27ab056661102c219f5ce94492d9">checkCompatibility</a> (const <a class="el" href="namespacemfem__mgis.html#adcf17c7393fefe98fbad259f324b6799">Hypothesis</a> h) const noexcept override</td></tr>
+<tr class="memdesc:a744a27ab056661102c219f5ce94492d9"><td class="mdescLeft">&#160;</td><td class="mdescRight">check the compatibility of the boundary condition with the modelling hypothesis of the problem it is added to  <br /></td></tr>
 <tr class="memitem:ae464cd9f7866c950270c1d0d7efe0c22" id="r_ae464cd9f7866c950270c1d0d7efe0c22"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae464cd9f7866c950270c1d0d7efe0c22">addNonlinearFormIntegrator</a> (Context &amp;ctx, <a class="el" href="namespacemfem__mgis.html#ab22a82f456b6af85f5ce79d18cef8905">NonlinearForm</a>&lt; true &gt; &amp;f, const mfem::Vector &amp;u) noexcept override</td></tr>
 <tr class="memdesc:ae464cd9f7866c950270c1d0d7efe0c22"><td class="mdescLeft">&#160;</td><td class="mdescRight">add the nonlinear form integrator describing the imposed pressure  <br /></td></tr>
 <tr class="memitem:a143ac7324fc7c8d8ad7156c7d65548bd" id="r_a143ac7324fc7c8d8ad7156c7d65548bd"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a143ac7324fc7c8d8ad7156c7d65548bd">addNonlinearFormIntegrator</a> (Context &amp;ctx, <a class="el" href="namespacemfem__mgis.html#ab22a82f456b6af85f5ce79d18cef8905">NonlinearForm</a>&lt; false &gt; &amp;f, const mfem::Vector &amp;u) noexcept override</td></tr>
@@ -162,6 +165,10 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a87e1edb314d0815509e61cd04933731c" id="r_a87e1edb314d0815509e61cd04933731c"><td class="memItemLeft" align="right" valign="top"><a id="a87e1edb314d0815509e61cd04933731c" name="a87e1edb314d0815509e61cd04933731c"></a>
 &#160;</td><td class="memItemRight" valign="bottom"><b>~UniformImposedPressureBoundaryCondition</b> () override</td></tr>
 <tr class="memdesc:a87e1edb314d0815509e61cd04933731c"><td class="mdescLeft">&#160;</td><td class="mdescRight">destructor <br /></td></tr>
+<tr class="inherit_header pub_methods_structmfem__mgis_1_1_boundary_condition_base"><td colspan="2" onclick="javascript:dynsection.toggleInherit('pub_methods_structmfem__mgis_1_1_boundary_condition_base')"><span class="dynarrow"><span class="arrowhead closed"></span></span>Public Member Functions inherited from <a class="el" href="structmfem__mgis_1_1_boundary_condition_base.html">mfem_mgis::BoundaryConditionBase</a></td></tr>
+<tr class="memitem:ab3f38786436f793d0532624b3cabcedd inherit pub_methods_structmfem__mgis_1_1_boundary_condition_base" id="r_ab3f38786436f793d0532624b3cabcedd"><td class="memItemLeft" align="right" valign="top">
+&#160;</td><td class="memItemRight" valign="bottom"><b>~BoundaryConditionBase</b> () override</td></tr>
+<tr class="memdesc:ab3f38786436f793d0532624b3cabcedd inherit pub_methods_structmfem__mgis_1_1_boundary_condition_base"><td class="mdescLeft">&#160;</td><td class="mdescRight">destructor <br /></td></tr>
 <tr class="inherit_header pub_methods_structmfem__mgis_1_1_abstract_boundary_condition"><td colspan="2" onclick="javascript:dynsection.toggleInherit('pub_methods_structmfem__mgis_1_1_abstract_boundary_condition')"><span class="dynarrow"><span class="arrowhead closed"></span></span>Public Member Functions inherited from <a class="el" href="structmfem__mgis_1_1_abstract_boundary_condition.html">mfem_mgis::AbstractBoundaryCondition</a></td></tr>
 <tr class="memitem:abf54c6b581c1dfee0ecdfcda56d108ba inherit pub_methods_structmfem__mgis_1_1_abstract_boundary_condition" id="r_abf54c6b581c1dfee0ecdfcda56d108ba"><td class="memItemLeft" align="right" valign="top">
 virtual&#160;</td><td class="memItemRight" valign="bottom"><b>~AbstractBoundaryCondition</b> ()</td></tr>
@@ -184,6 +191,9 @@ mfem::Array&lt; <a class="el" href="namespacemfem__mgis.html#affd82860eb5258cfce
 <tr class="memitem:a62daef433d8a9f56a8aa738f403201a4" id="r_a62daef433d8a9f56a8aa738f403201a4"><td class="memItemLeft" align="right" valign="top"><a id="a62daef433d8a9f56a8aa738f403201a4" name="a62daef433d8a9f56a8aa738f403201a4"></a>
 bool&#160;</td><td class="memItemRight" valign="bottom"><b>small_strain_hypothesis</b> = false</td></tr>
 <tr class="memdesc:a62daef433d8a9f56a8aa738f403201a4"><td class="mdescLeft">&#160;</td><td class="mdescRight">if the small strain hypothesis holds: the pressure does not follow the deformation and is applied along the normals of the boundary in the initial configuration <br /></td></tr>
+<tr class="memitem:a6f4ee47041bfb0ae799a5a6901222351" id="r_a6f4ee47041bfb0ae799a5a6901222351"><td class="memItemLeft" align="right" valign="top"><a id="a6f4ee47041bfb0ae799a5a6901222351" name="a6f4ee47041bfb0ae799a5a6901222351"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>axisymmetrical</b> = false</td></tr>
+<tr class="memdesc:a6f4ee47041bfb0ae799a5a6901222351"><td class="mdescLeft">&#160;</td><td class="mdescRight">if the axisymmetrical hypothesis holds: the boundary is a surface of revolution whose axis is the z axis, so the pressure load is weighted by the circumference of the circle described by the integration points, \( 2\pi r \). This flag is set by the constructor taking a non linear evolution problem, from the modelling hypothesis of the problem <br /></td></tr>
 <tr class="memitem:aeee1dcada64e5497ddbb17c60cfe1faa" id="r_aeee1dcada64e5497ddbb17c60cfe1faa"><td class="memItemLeft" align="right" valign="top"><a id="aeee1dcada64e5497ddbb17c60cfe1faa" name="aeee1dcada64e5497ddbb17c60cfe1faa"></a>
 UniformImposedPressureNonlinearFormIntegrator *const&#160;</td><td class="memItemRight" valign="bottom"><b>nfi</b> = nullptr</td></tr>
 <tr class="memdesc:aeee1dcada64e5497ddbb17c60cfe1faa"><td class="mdescLeft">&#160;</td><td class="mdescRight">underlying integrator <br /></td></tr>
@@ -194,7 +204,8 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>shallFreeIntegrator</
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>a uniform pressure imposed on a set of boundaries. Its value evolves in time. </p>
 <p>By default, i.e. when the <span class="tt">SmallStrainHypothesis</span> parameter is false or absent, the pressure is a follower load: the traction applied to the deformed boundary is pulled back to the initial configuration with Nanson's formula, \( \vec{t}_0 = -p\,J\mathbf{F}^{-\top}\vec{N} \), and the associated load stiffness matrix enters the tangent operator. The integrals are mapped onto the parent coordinates of the boundary elements and computed with the reference jacobian. The load stiffness matrix is not symmetric, hence an unsymmetric linear solver shall be used to solve the linear systems. This formulation cannot be used with the plane stress hypothesis, since the out-of-plane component of the deformation gradient is not known.</p>
-<p>When the <span class="tt">SmallStrainHypothesis</span> parameter is true, the boundary condition behaves like its small strain counterpart: the pressure is applied along the normals of the boundary in the initial configuration and it does not follow the deformation. The direct constructors of this class also default to the finite strain formulation; the small strain formulation is obtained by passing <span class="tt">true</span> as their last argument. </p>
+<p>When the <span class="tt">SmallStrainHypothesis</span> parameter is true, the boundary condition behaves like its small strain counterpart: the pressure is applied along the normals of the boundary in the initial configuration and it does not follow the deformation. The direct constructors of this class also default to the finite strain formulation; the small strain formulation is obtained by passing <span class="tt">true</span> as their last argument.</p>
+<p>When the non linear evolution problem the boundary condition is built from declares an axisymmetrical modelling hypothesis, the boundary is a surface of revolution whose axis is the z axis: the pressure load is weighted by the circumference of the circle described by the integration points, \( 2\pi r \), where \( r \) is their radius, i.e. the first coordinate of their position. Boundary conditions built from a finite element discretization are not axisymmetrical: axisymmetrical problems refuse them. One dimensional problems only support the small strain formulation, since the axial component of the deformation gradient is not known. </p>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a4b7cbf4e2f1312c293a691820736035c" name="a4b7cbf4e2f1312c293a691820736035c"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a4b7cbf4e2f1312c293a691820736035c">&#9670;&#160;</a></span>UniformImposedPressureBoundaryCondition() <span class="overload">[1/5]</span></h2>
@@ -621,6 +632,36 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>shallFreeIntegrator</
 <dl class="section return"><dt>Returns</dt><dd>true on success </dd></dl>
 
 <p>Implements <a class="el" href="structmfem__mgis_1_1_abstract_boundary_condition.html#a91dc0cf512147e00fb38c0a1c4e95c19">mfem_mgis::AbstractBoundaryCondition</a>.</p>
+
+</div>
+</div>
+<a id="a744a27ab056661102c219f5ce94492d9" name="a744a27ab056661102c219f5ce94492d9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a744a27ab056661102c219f5ce94492d9">&#9670;&#160;</a></span>checkCompatibility()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool mfem_mgis::UniformImposedPressureBoundaryCondition::checkCompatibility </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="namespacemfem__mgis.html#adcf17c7393fefe98fbad259f324b6799">Hypothesis</a></td>          <td class="paramname"><span class="paramname"><em>h</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>check the compatibility of the boundary condition with the modelling hypothesis of the problem it is added to </p>
+<p>The boundary condition built from an axisymmetrical problem is compatible with the axisymmetrical modelling hypotheses, while the boundary condition built from a finite element discretization is not axisymmetrical: it is compatible with the modelling hypotheses which are not axisymmetrical </p>
+
+<p>Reimplemented from <a class="el" href="structmfem__mgis_1_1_boundary_condition_base.html#ad5e9f66349b76660827b9f641c7d5cd3">mfem_mgis::BoundaryConditionBase</a>.</p>
 
 </div>
 </div>

@@ -4,7 +4,6 @@ var structmfem__mgis_1_1_f_bar_orthotropic_plane_strain_behaviour_integrator =
     [ "FBarOrthotropicPlaneStrainBehaviourIntegrator", "structmfem__mgis_1_1_f_bar_orthotropic_plane_strain_behaviour_integrator.html#abaf63d8d55b51bcf764562009d4c74a8", null ],
     [ "~FBarOrthotropicPlaneStrainBehaviourIntegrator", "structmfem__mgis_1_1_f_bar_orthotropic_plane_strain_behaviour_integrator.html#af24a3cf5ecf52f4e4aa47c97d72242c5", null ],
     [ "computeInnerForces", "structmfem__mgis_1_1_f_bar_orthotropic_plane_strain_behaviour_integrator.html#a453439b4cb9ccfdbf90d30c8bff54b72", null ],
-    [ "getIntegrationPointWeight", "structmfem__mgis_1_1_f_bar_orthotropic_plane_strain_behaviour_integrator.html#af66918d27c5a3eb679ab124fbc03b5be", null ],
     [ "getIntegrationRule", "structmfem__mgis_1_1_f_bar_orthotropic_plane_strain_behaviour_integrator.html#a34743a6df4d78dd800d04381be7ee923", null ],
     [ "getRotationMatrix", "structmfem__mgis_1_1_f_bar_orthotropic_plane_strain_behaviour_integrator.html#a5085e246dc6595604c2d2b7d8b3bf579", null ],
     [ "integrate", "structmfem__mgis_1_1_f_bar_orthotropic_plane_strain_behaviour_integrator.html#a59f3d5aa2bf7e2d5b701b8835165ec26", null ],

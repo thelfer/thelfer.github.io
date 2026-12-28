@@ -119,8 +119,9 @@ Inheritance diagram for mfem_mgis::AbstractBoundaryCondition:</div>
  <div class="center">
   <img src="structmfem__mgis_1_1_abstract_boundary_condition.png" usemap="#mfem_5Fmgis_3A_3AAbstractBoundaryCondition_map" alt=""/>
   <map id="mfem_5Fmgis_3A_3AAbstractBoundaryCondition_map" name="mfem_5Fmgis_3A_3AAbstractBoundaryCondition_map">
-<area href="structmfem__mgis_1_1_uniform_heat_source_boundary_condition.html" title="a uniform heat source imposed on a set of materials. Its value evolves in time." alt="mfem_mgis::UniformHeatSourceBoundaryCondition" shape="rect" coords="0,56,327,80"/>
-<area href="structmfem__mgis_1_1_uniform_imposed_pressure_boundary_condition.html" title="a uniform pressure imposed on a set of boundaries. Its value evolves in time." alt="mfem_mgis::UniformImposedPressureBoundaryCondition" shape="rect" coords="337,56,664,80"/>
+<area href="structmfem__mgis_1_1_boundary_condition_base.html" title="base class for defining boundary conditions." alt="mfem_mgis::BoundaryConditionBase" shape="rect" coords="168,56,495,80"/>
+<area href="structmfem__mgis_1_1_uniform_heat_source_boundary_condition.html" title="a uniform heat source imposed on a set of materials. Its value evolves in time." alt="mfem_mgis::UniformHeatSourceBoundaryCondition" shape="rect" coords="0,112,327,136"/>
+<area href="structmfem__mgis_1_1_uniform_imposed_pressure_boundary_condition.html" title="a uniform pressure imposed on a set of boundaries. Its value evolves in time." alt="mfem_mgis::UniformImposedPressureBoundaryCondition" shape="rect" coords="337,112,664,136"/>
   </map>
 </div></div>
 <table class="memberdecls">
@@ -138,6 +139,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:ab8ef8830a8cef3107ef59302832d11e8"><td class="mdescLeft">&#160;</td><td class="mdescRight">method called at the beginning of each resolution  <br /></td></tr>
 <tr class="memitem:a04e30c3ffbb683855e0cc53c5a7d5ce5" id="r_a04e30c3ffbb683855e0cc53c5a7d5ce5"><td class="memItemLeft" align="right" valign="top">virtual OptionalReference&lt; const <a class="el" href="structmfem__mgis_1_1_loading_evolution_manager.html">LoadingEvolutionManager</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a04e30c3ffbb683855e0cc53c5a7d5ce5">getLoadingEvolutionManager</a> () const noexcept=0</td></tr>
 <tr class="memdesc:a04e30c3ffbb683855e0cc53c5a7d5ce5"><td class="mdescLeft">&#160;</td><td class="mdescRight">return the loading evolution manager the boundary condition is bound to  <br /></td></tr>
+<tr class="memitem:a046e79f5dd3df7534956677f555d4830" id="r_a046e79f5dd3df7534956677f555d4830"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a046e79f5dd3df7534956677f555d4830">checkCompatibility</a> (const <a class="el" href="namespacemfem__mgis.html#adcf17c7393fefe98fbad259f324b6799">Hypothesis</a> h) const noexcept=0</td></tr>
+<tr class="memdesc:a046e79f5dd3df7534956677f555d4830"><td class="mdescLeft">&#160;</td><td class="mdescRight">check the compatibility of the boundary condition with the modelling hypothesis of the problem it is added to  <br /></td></tr>
 <tr class="memitem:abf54c6b581c1dfee0ecdfcda56d108ba" id="r_abf54c6b581c1dfee0ecdfcda56d108ba"><td class="memItemLeft" align="right" valign="top"><a id="abf54c6b581c1dfee0ecdfcda56d108ba" name="abf54c6b581c1dfee0ecdfcda56d108ba"></a>
 virtual&#160;</td><td class="memItemRight" valign="bottom"><b>~AbstractBoundaryCondition</b> ()</td></tr>
 <tr class="memdesc:abf54c6b581c1dfee0ecdfcda56d108ba"><td class="mdescLeft">&#160;</td><td class="mdescRight">destructor <br /></td></tr>
@@ -366,6 +369,43 @@ virtual&#160;</td><td class="memItemRight" valign="bottom"><b>~AbstractBoundaryC
 <dl class="section return"><dt>Returns</dt><dd>true on success </dd></dl>
 
 <p>Implemented in <a class="el" href="structmfem__mgis_1_1_uniform_heat_source_boundary_condition.html#a6961fe8dd4f6d63c25e537cee057fcfc">mfem_mgis::UniformHeatSourceBoundaryCondition</a>, and <a class="el" href="structmfem__mgis_1_1_uniform_imposed_pressure_boundary_condition.html#ae464cd9f7866c950270c1d0d7efe0c22">mfem_mgis::UniformImposedPressureBoundaryCondition</a>.</p>
+
+</div>
+</div>
+<a id="a046e79f5dd3df7534956677f555d4830" name="a046e79f5dd3df7534956677f555d4830"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a046e79f5dd3df7534956677f555d4830">&#9670;&#160;</a></span>checkCompatibility()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool mfem_mgis::AbstractBoundaryCondition::checkCompatibility </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="namespacemfem__mgis.html#adcf17c7393fefe98fbad259f324b6799">Hypothesis</a></td>          <td class="paramname"><span class="paramname"><em>h</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel pure-virtual">pure virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>check the compatibility of the boundary condition with the modelling hypothesis of the problem it is added to </p>
+<p>A boundary condition built from a finite element discretization does not take the axisymmetrical modelling hypotheses into account: the modelling hypothesis is not known by the discretization and the resultants it computes in an axisymmetrical problem would ignore the volume measure of the solid of revolution. Such a boundary condition is not compatible with an axisymmetrical modelling hypothesis. Default implementations are provided by the <span class="tt"><a class="el" href="structmfem__mgis_1_1_boundary_condition_base.html" title="base class for defining boundary conditions.">BoundaryConditionBase</a></span> class.</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">h</td><td>modelling hypothesis of the problem </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>true if the boundary condition is compatible with the modelling hypothesis </dd></dl>
+
+<p>Implemented in <a class="el" href="structmfem__mgis_1_1_boundary_condition_base.html#ad5e9f66349b76660827b9f641c7d5cd3">mfem_mgis::BoundaryConditionBase</a>, <a class="el" href="structmfem__mgis_1_1_uniform_heat_source_boundary_condition.html#a359efee7a966ba5447bf1df25c6b2248">mfem_mgis::UniformHeatSourceBoundaryCondition</a>, and <a class="el" href="structmfem__mgis_1_1_uniform_imposed_pressure_boundary_condition.html#a744a27ab056661102c219f5ce94492d9">mfem_mgis::UniformImposedPressureBoundaryCondition</a>.</p>
 
 </div>
 </div>

@@ -4,7 +4,6 @@ var structmfem__mgis_1_1_orthotropic_plane_stress_standard_finite_strain_mechani
     [ "OrthotropicPlaneStressStandardFiniteStrainMechanicsBehaviourIntegrator", "structmfem__mgis_1_1_orthotropic_plane_stress_standard_finite_strain_mechanics_behaviour_integrator.html#a3a000803daa01ed6b7df8e21eaf54e21", null ],
     [ "~OrthotropicPlaneStressStandardFiniteStrainMechanicsBehaviourIntegrator", "structmfem__mgis_1_1_orthotropic_plane_stress_standard_finite_strain_mechanics_behaviour_integrator.html#a8e6d5782091d6f04e0771d28814aba65", null ],
     [ "computeInnerForces", "structmfem__mgis_1_1_orthotropic_plane_stress_standard_finite_strain_mechanics_behaviour_integrator.html#adee7d111b8ab0245e27e05ce97b067c5", null ],
-    [ "getIntegrationPointWeight", "structmfem__mgis_1_1_orthotropic_plane_stress_standard_finite_strain_mechanics_behaviour_integrator.html#af4414758c9ed58e23864fcd014c6fdca", null ],
     [ "getIntegrationRule", "structmfem__mgis_1_1_orthotropic_plane_stress_standard_finite_strain_mechanics_behaviour_integrator.html#ae0e8258519771b3df3ae4846ad930623", null ],
     [ "getRotationMatrix", "structmfem__mgis_1_1_orthotropic_plane_stress_standard_finite_strain_mechanics_behaviour_integrator.html#a6dbdff41fd0797d1b0568e03401ee98a", null ],
     [ "integrate", "structmfem__mgis_1_1_orthotropic_plane_stress_standard_finite_strain_mechanics_behaviour_integrator.html#ad9f14240bdac1a7d02b83b20814a64d5", null ],

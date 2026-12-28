@@ -4,7 +4,6 @@ var structmfem__mgis_1_1_orthotropic_tridimensional_standard_finite_strain_mecha
     [ "OrthotropicTridimensionalStandardFiniteStrainMechanicsBehaviourIntegrator", "structmfem__mgis_1_1_orthotropic_tridimensional_standard_finite_strain_mechanics_behaviour_integrator.html#a8a8bd2a4ec09cc2d7d1844ef82039308", null ],
     [ "~OrthotropicTridimensionalStandardFiniteStrainMechanicsBehaviourIntegrator", "structmfem__mgis_1_1_orthotropic_tridimensional_standard_finite_strain_mechanics_behaviour_integrator.html#aa2995b56905625911e90afb726d7c136", null ],
     [ "computeInnerForces", "structmfem__mgis_1_1_orthotropic_tridimensional_standard_finite_strain_mechanics_behaviour_integrator.html#a46e8c81e928aff892161b5739ccb8b36", null ],
-    [ "getIntegrationPointWeight", "structmfem__mgis_1_1_orthotropic_tridimensional_standard_finite_strain_mechanics_behaviour_integrator.html#a51188a7d2a0f4f4da5c2f19674b4fe21", null ],
     [ "getIntegrationRule", "structmfem__mgis_1_1_orthotropic_tridimensional_standard_finite_strain_mechanics_behaviour_integrator.html#ac462ab41b7b69980adabc5bdef34ae85", null ],
     [ "getRotationMatrix", "structmfem__mgis_1_1_orthotropic_tridimensional_standard_finite_strain_mechanics_behaviour_integrator.html#ac30577821ccabdc1a50c1db55a65f871", null ],
     [ "integrate", "structmfem__mgis_1_1_orthotropic_tridimensional_standard_finite_strain_mechanics_behaviour_integrator.html#a6a702300fc8b6fd11eeb69b5b49fbb35", null ],

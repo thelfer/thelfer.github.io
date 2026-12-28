@@ -10,6 +10,7 @@ var structmfem__mgis_1_1_behaviour_integrator_base =
     [ "checkIfAFiniteStrainBehaviourIsDeclared", "structmfem__mgis_1_1_behaviour_integrator_base.html#a3a1986a9e0888b7d2f8ccaf0f99b15a5", null ],
     [ "cleanup", "structmfem__mgis_1_1_behaviour_integrator_base.html#a33ebb3c33a1c7c793470b7233b6c85e5", null ],
     [ "computeReferenceElementaryResidualNorm", "structmfem__mgis_1_1_behaviour_integrator_base.html#a91d4bfdda66c0cfbf2101ed45e6a945e", null ],
+    [ "getIntegrationPointWeight", "structmfem__mgis_1_1_behaviour_integrator_base.html#adc10019d09825fa87110dbce912270e5", null ],
     [ "getMaterial", "structmfem__mgis_1_1_behaviour_integrator_base.html#a8aa825b48046b2d66af2611459abb758", null ],
     [ "getMaterial", "structmfem__mgis_1_1_behaviour_integrator_base.html#a7bce2299f4db9ddec1952bf928832cfb", null ],
     [ "getPartialQuadratureSpace", "structmfem__mgis_1_1_behaviour_integrator_base.html#a2b852fc4b323f2697f019895902b7f74", null ],

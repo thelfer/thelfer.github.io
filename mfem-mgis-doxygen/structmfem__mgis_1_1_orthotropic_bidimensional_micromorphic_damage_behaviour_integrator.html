@@ -141,8 +141,6 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:aebfbc54ac762214a1004cdcfa5304b2d"><td class="mdescLeft">&#160;</td><td class="mdescRight">constructor  <br /></td></tr>
 <tr class="memitem:a93bfa62da5078201517d6ec017b5ba14" id="r_a93bfa62da5078201517d6ec017b5ba14"><td class="memItemLeft" align="right" valign="top">const mfem::IntegrationRule &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a93bfa62da5078201517d6ec017b5ba14">getIntegrationRule</a> (const mfem::FiniteElement &amp;e, const mfem::ElementTransformation &amp;tr) const override</td></tr>
 <tr class="memdesc:a93bfa62da5078201517d6ec017b5ba14"><td class="mdescLeft">&#160;</td><td class="mdescRight">return the integration rule for the given element and element transformation  <br /></td></tr>
-<tr class="memitem:adec656395c14400dc672d8d775f72833" id="r_adec656395c14400dc672d8d775f72833"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#adec656395c14400dc672d8d775f72833">getIntegrationPointWeight</a> (mfem::ElementTransformation &amp;tr, const mfem::IntegrationPoint &amp;ip) const noexcept override</td></tr>
-<tr class="memdesc:adec656395c14400dc672d8d775f72833"><td class="mdescLeft">&#160;</td><td class="mdescRight">return the weight of the integration point, taking the modelling hypothesis into account  <br /></td></tr>
 <tr class="memitem:ada1341a8377b59f75cb2164e88e5e073" id="r_ada1341a8377b59f75cb2164e88e5e073"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ada1341a8377b59f75cb2164e88e5e073">integrate</a> (const mfem::FiniteElement &amp;e, mfem::ElementTransformation &amp;tr, const mfem::Vector &amp;u, const <a class="el" href="namespacemfem__mgis.html#a80dd307c07c02bc42b80d745903a8e3a">IntegrationType</a> it) override</td></tr>
 <tr class="memdesc:ada1341a8377b59f75cb2164e88e5e073"><td class="mdescLeft">&#160;</td><td class="mdescRight">integrate the behaviour over the time step at the integration points of the given element  <br /></td></tr>
 <tr class="memitem:ae68027c09a225bb80711e2f9b4b5f910" id="r_ae68027c09a225bb80711e2f9b4b5f910"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae68027c09a225bb80711e2f9b4b5f910">updateResidual</a> (mfem::Vector &amp;Fe, const mfem::FiniteElement &amp;e, mfem::ElementTransformation &amp;tr, const mfem::Vector &amp;u) override</td></tr>
@@ -174,6 +172,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a8aa825b48046b2d66af2611459abb758 inherit pub_methods_structmfem__mgis_1_1_behaviour_integrator_base"><td class="mdescLeft">&#160;</td><td class="mdescRight">return the underlying material  <br /></td></tr>
 <tr class="memitem:a06da9699f118b3da2ddacaada1f2506c inherit pub_methods_structmfem__mgis_1_1_behaviour_integrator_base" id="r_a06da9699f118b3da2ddacaada1f2506c"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structmfem__mgis_1_1_behaviour_integrator_base.html#a06da9699f118b3da2ddacaada1f2506c">setMacroscopicGradients</a> (std::span&lt; const <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a> &gt; g) override</td></tr>
 <tr class="memdesc:a06da9699f118b3da2ddacaada1f2506c inherit pub_methods_structmfem__mgis_1_1_behaviour_integrator_base"><td class="mdescLeft">&#160;</td><td class="mdescRight">set the macroscopic gradients  <br /></td></tr>
+<tr class="memitem:adc10019d09825fa87110dbce912270e5 inherit pub_methods_structmfem__mgis_1_1_behaviour_integrator_base" id="r_adc10019d09825fa87110dbce912270e5"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structmfem__mgis_1_1_behaviour_integrator_base.html#adc10019d09825fa87110dbce912270e5">getIntegrationPointWeight</a> (mfem::ElementTransformation &amp;tr, const mfem::IntegrationPoint &amp;ip) const noexcept override</td></tr>
+<tr class="memdesc:adc10019d09825fa87110dbce912270e5 inherit pub_methods_structmfem__mgis_1_1_behaviour_integrator_base"><td class="mdescLeft">&#160;</td><td class="mdescRight">return the weight of the integration point, taking the modelling hypothesis into account  <br /></td></tr>
 <tr class="memitem:a8116b2f0dfeb32d2c2842f3f09ac0807 inherit pub_methods_structmfem__mgis_1_1_behaviour_integrator_base" id="r_a8116b2f0dfeb32d2c2842f3f09ac0807"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structmfem__mgis_1_1_behaviour_integrator_base.html#a8116b2f0dfeb32d2c2842f3f09ac0807">requiresCurrentSolutionForResidualAssembly</a> () const noexcept override</td></tr>
 <tr class="memitem:a08bbaa4d44284bb5fa04b788329cee43 inherit pub_methods_structmfem__mgis_1_1_behaviour_integrator_base" id="r_a08bbaa4d44284bb5fa04b788329cee43"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structmfem__mgis_1_1_behaviour_integrator_base.html#a08bbaa4d44284bb5fa04b788329cee43">requiresCurrentSolutionForJacobianAssembly</a> () const noexcept override</td></tr>
 <tr class="memitem:af42a39bae724d807117f9ab149f610a4 inherit pub_methods_structmfem__mgis_1_1_behaviour_integrator_base" id="r_af42a39bae724d807117f9ab149f610a4"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structmfem__mgis_1_1_behaviour_integrator_base.html#af42a39bae724d807117f9ab149f610a4">setMaterialProperty</a> (Context &amp;ctx, std::string_view name, std::shared_ptr&lt; const <a class="el" href="structmfem__mgis_1_1_abstract_q_p_evaluator.html">AbstractQPEvaluator</a> &gt; e, const TimeStepStage ts) noexcept override</td></tr>
@@ -382,47 +382,6 @@ std::array&lt; <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a62
 </dl>
 
 <p>Implements <a class="el" href="structmfem__mgis_1_1_abstract_behaviour_integrator.html#a1e85f13ed181357d95f63e75beee17d9">mfem_mgis::AbstractBehaviourIntegrator</a>.</p>
-
-</div>
-</div>
-<a id="adec656395c14400dc672d8d775f72833" name="adec656395c14400dc672d8d775f72833"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#adec656395c14400dc672d8d775f72833">&#9670;&#160;</a></span>getIntegrationPointWeight()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname"><a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a> mfem_mgis::OrthotropicBidimensionalMicromorphicDamageBehaviourIntegrator::getIntegrationPointWeight </td>
-          <td>(</td>
-          <td class="paramtype">mfem::ElementTransformation &amp;</td>          <td class="paramname"><span class="paramname"><em>tr</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">const mfem::IntegrationPoint &amp;</td>          <td class="paramname"><span class="paramname"><em>ip</em></span>&#160;) const</td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p>return the weight of the integration point, taking the modelling hypothesis into account </p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramdir">[in]</td><td class="paramname">tr</td><td>element transformation </td></tr>
-    <tr><td class="paramdir">[in]</td><td class="paramname">ip</td><td>integration point </td></tr>
-  </table>
-  </dd>
-</dl>
-<dl class="section return"><dt>Returns</dt><dd>the weight of the integration point </dd></dl>
-
-<p>Implements <a class="el" href="structmfem__mgis_1_1_abstract_behaviour_integrator.html#aeb2eb5e42612540f4cb71af7c1f76c0c">mfem_mgis::AbstractBehaviourIntegrator</a>.</p>
 
 </div>
 </div>

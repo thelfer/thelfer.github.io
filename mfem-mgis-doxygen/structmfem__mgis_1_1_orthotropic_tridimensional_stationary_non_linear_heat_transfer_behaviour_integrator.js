@@ -4,7 +4,6 @@ var structmfem__mgis_1_1_orthotropic_tridimensional_stationary_non_linear_heat_t
     [ "OrthotropicTridimensionalStationaryNonLinearHeatTransferBehaviourIntegrator", "structmfem__mgis_1_1_orthotropic_tridimensional_stationary_non_linear_heat_transfer_behaviour_integrator.html#a1721cc694eb3e6bab9a5a3d0ced2a0c3", null ],
     [ "~OrthotropicTridimensionalStationaryNonLinearHeatTransferBehaviourIntegrator", "structmfem__mgis_1_1_orthotropic_tridimensional_stationary_non_linear_heat_transfer_behaviour_integrator.html#ac9bc9eb66e23e9c0068bd83322837235", null ],
     [ "computeInnerForces", "structmfem__mgis_1_1_orthotropic_tridimensional_stationary_non_linear_heat_transfer_behaviour_integrator.html#ab14186ee10ab5d53613b583a6501c21b", null ],
-    [ "getIntegrationPointWeight", "structmfem__mgis_1_1_orthotropic_tridimensional_stationary_non_linear_heat_transfer_behaviour_integrator.html#a350b23b608d2ca82558e4e936f67d69b", null ],
     [ "getIntegrationRule", "structmfem__mgis_1_1_orthotropic_tridimensional_stationary_non_linear_heat_transfer_behaviour_integrator.html#a6159038dafeadbf67c5cce8434442e11", null ],
     [ "getRotationMatrix", "structmfem__mgis_1_1_orthotropic_tridimensional_stationary_non_linear_heat_transfer_behaviour_integrator.html#aaa27c683e2359519ba6b25027ea23114", null ],
     [ "integrate", "structmfem__mgis_1_1_orthotropic_tridimensional_stationary_non_linear_heat_transfer_behaviour_integrator.html#a539183be5da84011ff78bfad59286c96", null ],

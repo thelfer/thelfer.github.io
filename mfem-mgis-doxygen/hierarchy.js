@@ -79,8 +79,10 @@ var hierarchy =
       ] ]
     ] ],
     [ "mfem_mgis::AbstractBoundaryCondition", "structmfem__mgis_1_1_abstract_boundary_condition.html", [
-      [ "mfem_mgis::UniformHeatSourceBoundaryCondition", "structmfem__mgis_1_1_uniform_heat_source_boundary_condition.html", null ],
-      [ "mfem_mgis::UniformImposedPressureBoundaryCondition", "structmfem__mgis_1_1_uniform_imposed_pressure_boundary_condition.html", null ]
+      [ "mfem_mgis::BoundaryConditionBase", "structmfem__mgis_1_1_boundary_condition_base.html", [
+        [ "mfem_mgis::UniformHeatSourceBoundaryCondition", "structmfem__mgis_1_1_uniform_heat_source_boundary_condition.html", null ],
+        [ "mfem_mgis::UniformImposedPressureBoundaryCondition", "structmfem__mgis_1_1_uniform_imposed_pressure_boundary_condition.html", null ]
+      ] ]
     ] ],
     [ "mfem_mgis::AbstractBoundaryConditionGenerator", "structmfem__mgis_1_1_abstract_boundary_condition_generator.html", [
       [ "mfem_mgis::StandardBoundaryConditionGenerator< BoundaryConditionType >", "structmfem__mgis_1_1_standard_boundary_condition_generator.html", null ]

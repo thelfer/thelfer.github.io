@@ -160,6 +160,8 @@ Classes</h2></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">base class for non essential boundary conditions  <a href="structmfem__mgis_1_1_abstract_boundary_condition.html#details">More...</a><br /></td></tr>
 <tr class="memitem:AbstractDirichletBoundaryCondition" id="r_AbstractDirichletBoundaryCondition"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structmfem__mgis_1_1_abstract_dirichlet_boundary_condition.html">AbstractDirichletBoundaryCondition</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">abstract class for the definition of Dirichlet boundary conditions.  <a href="structmfem__mgis_1_1_abstract_dirichlet_boundary_condition.html#details">More...</a><br /></td></tr>
+<tr class="memitem:BoundaryConditionBase" id="r_BoundaryConditionBase"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structmfem__mgis_1_1_boundary_condition_base.html">BoundaryConditionBase</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">base class for defining boundary conditions.  <a href="structmfem__mgis_1_1_boundary_condition_base.html#details">More...</a><br /></td></tr>
 <tr class="memitem:AbstractBoundaryConditionGenerator" id="r_AbstractBoundaryConditionGenerator"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structmfem__mgis_1_1_abstract_boundary_condition_generator.html">AbstractBoundaryConditionGenerator</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">interface class for generators of boundary conditions  <a href="structmfem__mgis_1_1_abstract_boundary_condition_generator.html#details">More...</a><br /></td></tr>
 <tr class="memitem:StandardBoundaryConditionGenerator" id="r_StandardBoundaryConditionGenerator"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structmfem__mgis_1_1_standard_boundary_condition_generator.html">StandardBoundaryConditionGenerator</a></td></tr>
@@ -811,6 +813,16 @@ requires (N &gt; 0)</td></tr>
 <tr class="memdesc:a6bc1f077f92ec75a4d4a0a0dede1637e"><td class="mdescLeft">&#160;</td><td class="mdescRight">compute the L2 error against an analytical solution  <br /></td></tr>
 <tr class="memitem:a9b8a808106c78d207d45d030a25e0e2d" id="r_a9b8a808106c78d207d45d030a25e0e2d"><td class="memItemLeft" align="right" valign="top"><a class="el" href="_config_8hxx.html#ad83a2ff92ae6eb1d8ae6c2d40c2424c8">MFEM_MGIS_EXPORT</a> std::optional&lt; bool &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9b8a808106c78d207d45d030a25e0e2d">compareToAnalyticalSolution</a> (Context &amp;ctx, <a class="el" href="structmfem__mgis_1_1_non_linear_evolution_problem.html">NonLinearEvolutionProblem</a> &amp;p, std::function&lt; void(mfem::Vector &amp;, const mfem::Vector &amp;)&gt; f, const <a class="el" href="structmfem__mgis_1_1_parameters.html">Parameters</a> &amp;params) noexcept</td></tr>
 <tr class="memdesc:a9b8a808106c78d207d45d030a25e0e2d"><td class="mdescLeft">&#160;</td><td class="mdescRight">compare the results to an analytical solution with a specified threshold using the L2 norm.  <br /></td></tr>
+<tr class="memitem:aff7eefdfaea86dd6078ae6baba915229" id="r_aff7eefdfaea86dd6078ae6baba915229"><td class="memItemLeft" align="right" valign="top">constexpr <a class="el" href="#a0f38918ed2f75ba0a625b2c8cc869888">real</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aff7eefdfaea86dd6078ae6baba915229">getCircumference</a> (const <a class="el" href="#a0f38918ed2f75ba0a625b2c8cc869888">real</a> r) noexcept</td></tr>
+<tr class="memdesc:aff7eefdfaea86dd6078ae6baba915229"><td class="mdescLeft">&#160;</td><td class="mdescRight">return the circumference \( 2\pi r \) of a circle whose axis is the z axis  <br /></td></tr>
+<tr class="memitem:a2b0175dab197e4602d4fd03c244c0852" id="r_a2b0175dab197e4602d4fd03c244c0852"><td class="memItemLeft" align="right" valign="top"><a class="el" href="_config_8hxx.html#ad83a2ff92ae6eb1d8ae6c2d40c2424c8">MFEM_MGIS_EXPORT</a> <a class="el" href="#a0f38918ed2f75ba0a625b2c8cc869888">real</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2b0175dab197e4602d4fd03c244c0852">getRadius</a> (mfem::ElementTransformation &amp;tr, const mfem::IntegrationPoint &amp;ip) noexcept</td></tr>
+<tr class="memdesc:a2b0175dab197e4602d4fd03c244c0852"><td class="mdescLeft">&#160;</td><td class="mdescRight">return the radius of an integration point, i.e. the first coordinate of its position in the initial configuration  <br /></td></tr>
+<tr class="memitem:a1a6dd8d3949606869efa6c52fc6b0e58" id="r_a1a6dd8d3949606869efa6c52fc6b0e58"><td class="memItemLeft" align="right" valign="top"><a class="el" href="_config_8hxx.html#ad83a2ff92ae6eb1d8ae6c2d40c2424c8">MFEM_MGIS_EXPORT</a> bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1a6dd8d3949606869efa6c52fc6b0e58">isAxisymmetrical</a> (const <a class="el" href="structmfem__mgis_1_1_partial_quadrature_space.html">PartialQuadratureSpace</a> &amp;s) noexcept</td></tr>
+<tr class="memdesc:a1a6dd8d3949606869efa6c52fc6b0e58"><td class="mdescLeft">&#160;</td><td class="mdescRight">return true if a partial quadrature space is defined with an axisymmetrical modelling hypothesis  <br /></td></tr>
+<tr class="memitem:a0fd671c40e15d1a945c8538c9c8492f7" id="r_a0fd671c40e15d1a945c8538c9c8492f7"><td class="memItemLeft" align="right" valign="top"><a class="el" href="_config_8hxx.html#ad83a2ff92ae6eb1d8ae6c2d40c2424c8">MFEM_MGIS_EXPORT</a> bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0fd671c40e15d1a945c8538c9c8492f7">computeProjectionCorrection</a> (mfem::Vector &amp;correction, mfem::Vector &amp;shape, const <a class="el" href="structmfem__mgis_1_1_partial_quadrature_space.html">PartialQuadratureSpace</a> &amp;s, const mfem::FiniteElement &amp;e, mfem::ElementTransformation &amp;tr)</td></tr>
+<tr class="memdesc:a0fd671c40e15d1a945c8538c9c8492f7"><td class="mdescLeft">&#160;</td><td class="mdescRight">compute what the integration rule of a partial quadrature space misses in the integrals of the shape functions of an element  <br /></td></tr>
+<tr class="memitem:ab01b73ec43bb37cd9d5f755f17dd4cf1" id="r_ab01b73ec43bb37cd9d5f755f17dd4cf1"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab01b73ec43bb37cd9d5f755f17dd4cf1">isAxisymmetrical</a> (const <a class="el" href="#adcf17c7393fefe98fbad259f324b6799">Hypothesis</a> h) noexcept</td></tr>
+<tr class="memdesc:ab01b73ec43bb37cd9d5f755f17dd4cf1"><td class="mdescLeft">&#160;</td><td class="mdescRight">return true if the given modelling hypothesis is axisymmetrical  <br /></td></tr>
 <tr class="memitem:ae0da1caa7bec3371cef73a923dd0ca70" id="r_ae0da1caa7bec3371cef73a923dd0ca70"><td class="memItemLeft" align="right" valign="top"><a class="el" href="_config_8hxx.html#ad83a2ff92ae6eb1d8ae6c2d40c2424c8">MFEM_MGIS_EXPORT</a> std::unique_ptr&lt; <a class="el" href="#a06555556a6880caa71388548201dddd3">Behaviour</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae0da1caa7bec3371cef73a923dd0ca70">load</a> (Context &amp;ctx, const std::string &amp;l, const std::string &amp;b, const <a class="el" href="#adcf17c7393fefe98fbad259f324b6799">Hypothesis</a> h) noexcept</td></tr>
 <tr class="memdesc:ae0da1caa7bec3371cef73a923dd0ca70"><td class="mdescLeft">&#160;</td><td class="mdescRight">load a behaviour.  <br /></td></tr>
 <tr class="memitem:a967a05315f3851894887b7ea9a1122c3" id="r_a967a05315f3851894887b7ea9a1122c3"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a967a05315f3851894887b7ea9a1122c3">setReferenceThermodynamicForceAmplitudes</a> (Context &amp;ctx, const std::optional&lt; std::map&lt; std::string, <a class="el" href="#a0f38918ed2f75ba0a625b2c8cc869888">real</a> &gt; &gt; &amp;amplitudes, const std::unique_ptr&lt; <a class="el" href="structmfem__mgis_1_1_abstract_behaviour_integrator.html">AbstractBehaviourIntegrator</a> &gt; &amp;bi)</td></tr>
@@ -4077,6 +4089,68 @@ template&lt;bool parallel&gt; </div>
 
 </div>
 </div>
+<a id="a0fd671c40e15d1a945c8538c9c8492f7" name="a0fd671c40e15d1a945c8538c9c8492f7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0fd671c40e15d1a945c8538c9c8492f7">&#9670;&#160;</a></span>computeProjectionCorrection()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="_config_8hxx.html#ad83a2ff92ae6eb1d8ae6c2d40c2424c8">MFEM_MGIS_EXPORT</a> bool mfem_mgis::computeProjectionCorrection </td>
+          <td>(</td>
+          <td class="paramtype">mfem::Vector &amp;</td>          <td class="paramname"><span class="paramname"><em>correction</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">mfem::Vector &amp;</td>          <td class="paramname"><span class="paramname"><em>shape</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structmfem__mgis_1_1_partial_quadrature_space.html">PartialQuadratureSpace</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>s</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const mfem::FiniteElement &amp;</td>          <td class="paramname"><span class="paramname"><em>e</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">mfem::ElementTransformation &amp;</td>          <td class="paramname"><span class="paramname"><em>tr</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>compute what the integration rule of a partial quadrature space misses in the integrals of the shape functions of an element </p>
+<p>The integration rules of the behaviour integrators are chosen for the integrals over the meridian plane. On segments of order 1 and on triangles of order 1 and 2, they do not integrate exactly the product of a shape function and of the radius: the right hand side of a projection is then not consistent with the mass matrix, and the projection of a uniform function is not uniform. The error does not vanish with the size of the elements next to the axis.</p>
+<p>The correction associated with the shape function \( N_a \) is </p><p class="formulaDsp">
+\[ \int_{\Omega_e} N_a\,2\pi r\,\mathrm{d}S - \sum_g w_g\,N_a(g) \]
+</p>
+<p> where \( w_g \) are the weights of the quadrature space. The first integral is computed with the integration rule of the mass matrix. Multiplied by the mean value of the function over the element and added to the right hand side, the correction makes the projection of a uniform function exact. The mean value over the element is not modified. If the rule of the quadrature space integrates the measure of the element exactly, the sum of the corrections vanishes and the integral of the function is not modified either.</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[out]</td><td class="paramname">correction</td><td>correction for each shape function </td></tr>
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">shape</td><td>storage for the values of the shape functions </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">s</td><td>partial quadrature space </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">e</td><td>finite element </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">tr</td><td>element transformation </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>false if no correction is required, i.e. if the modelling hypothesis is not axisymmetrical </dd></dl>
+
+</div>
+</div>
 <a id="a1b505a11e77039335baf3f2ee075e8fe" name="a1b505a11e77039335baf3f2ee075e8fe"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a1b505a11e77039335baf3f2ee075e8fe">&#9670;&#160;</a></span>computeResultantForceOnBoundary() <span class="overload">[1/2]</span></h2>
 
@@ -6600,6 +6674,39 @@ template&lt;typename ResultType&gt; </div>
 
 </div>
 </div>
+<a id="aff7eefdfaea86dd6078ae6baba915229" name="aff7eefdfaea86dd6078ae6baba915229"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aff7eefdfaea86dd6078ae6baba915229">&#9670;&#160;</a></span>getCircumference()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#a0f38918ed2f75ba0a625b2c8cc869888">real</a> mfem_mgis::getCircumference </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#a0f38918ed2f75ba0a625b2c8cc869888">real</a></td>          <td class="paramname"><span class="paramname"><em>r</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel constexpr">constexpr</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>return the circumference \( 2\pi r \) of a circle whose axis is the z axis </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">r</td><td>radius </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
 <a id="ae9aeef617f04d682df3fab13c5c403e4" name="ae9aeef617f04d682df3fab13c5c403e4"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ae9aeef617f04d682df3fab13c5c403e4">&#9670;&#160;</a></span>getCouplingItemParametersDescription()</h2>
 
@@ -9044,6 +9151,44 @@ this is a requirement of mgis::function::QuadratureSpaceConcept </dd></dl>
 
 </div>
 </div>
+<a id="a2b0175dab197e4602d4fd03c244c0852" name="a2b0175dab197e4602d4fd03c244c0852"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2b0175dab197e4602d4fd03c244c0852">&#9670;&#160;</a></span>getRadius()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="_config_8hxx.html#ad83a2ff92ae6eb1d8ae6c2d40c2424c8">MFEM_MGIS_EXPORT</a> <a class="el" href="#a0f38918ed2f75ba0a625b2c8cc869888">real</a> mfem_mgis::getRadius </td>
+          <td>(</td>
+          <td class="paramtype">mfem::ElementTransformation &amp;</td>          <td class="paramname"><span class="paramname"><em>tr</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const mfem::IntegrationPoint &amp;</td>          <td class="paramname"><span class="paramname"><em>ip</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>return the radius of an integration point, i.e. the first coordinate of its position in the initial configuration </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">tr</td><td>element transformation </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">ip</td><td>integration point </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
 <a id="a2de49bc2e91490440118332e1a71b97d" name="a2de49bc2e91490440118332e1a71b97d"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a2de49bc2e91490440118332e1a71b97d">&#9670;&#160;</a></span>getSelectedBehaviourIntegrators()</h2>
 
@@ -10278,6 +10423,72 @@ template&lt;&gt; </div>
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>true if the given parameter is a double or an integer </dd></dl>
+
+</div>
+</div>
+<a id="ab01b73ec43bb37cd9d5f755f17dd4cf1" name="ab01b73ec43bb37cd9d5f755f17dd4cf1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab01b73ec43bb37cd9d5f755f17dd4cf1">&#9670;&#160;</a></span>isAxisymmetrical() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool mfem_mgis::isAxisymmetrical </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#adcf17c7393fefe98fbad259f324b6799">Hypothesis</a></td>          <td class="paramname"><span class="paramname"><em>h</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>return true if the given modelling hypothesis is axisymmetrical </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">h</td><td>modelling hypothesis </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a1a6dd8d3949606869efa6c52fc6b0e58" name="a1a6dd8d3949606869efa6c52fc6b0e58"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1a6dd8d3949606869efa6c52fc6b0e58">&#9670;&#160;</a></span>isAxisymmetrical() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="_config_8hxx.html#ad83a2ff92ae6eb1d8ae6c2d40c2424c8">MFEM_MGIS_EXPORT</a> bool mfem_mgis::isAxisymmetrical </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structmfem__mgis_1_1_partial_quadrature_space.html">PartialQuadratureSpace</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>s</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>return true if a partial quadrature space is defined with an axisymmetrical modelling hypothesis </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">s</td><td>partial quadrature space </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>

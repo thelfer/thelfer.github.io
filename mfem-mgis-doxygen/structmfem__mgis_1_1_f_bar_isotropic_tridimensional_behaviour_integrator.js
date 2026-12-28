@@ -4,7 +4,6 @@ var structmfem__mgis_1_1_f_bar_isotropic_tridimensional_behaviour_integrator =
     [ "FBarIsotropicTridimensionalBehaviourIntegrator", "structmfem__mgis_1_1_f_bar_isotropic_tridimensional_behaviour_integrator.html#a9d06737e25694df20e687ba0647c9bb1", null ],
     [ "~FBarIsotropicTridimensionalBehaviourIntegrator", "structmfem__mgis_1_1_f_bar_isotropic_tridimensional_behaviour_integrator.html#a6b1c45911241f838f6cebdf89cbb87c1", null ],
     [ "computeInnerForces", "structmfem__mgis_1_1_f_bar_isotropic_tridimensional_behaviour_integrator.html#a7543fab1b46e12bc28040e628afd6e25", null ],
-    [ "getIntegrationPointWeight", "structmfem__mgis_1_1_f_bar_isotropic_tridimensional_behaviour_integrator.html#a075b602b9537262b0a09a592996b6008", null ],
     [ "getIntegrationRule", "structmfem__mgis_1_1_f_bar_isotropic_tridimensional_behaviour_integrator.html#a3b76e95ba188725e56074486c4f866bb", null ],
     [ "getRotationMatrix", "structmfem__mgis_1_1_f_bar_isotropic_tridimensional_behaviour_integrator.html#aed991794ca2f192ed72a4480c4c7511c", null ],
     [ "integrate", "structmfem__mgis_1_1_f_bar_isotropic_tridimensional_behaviour_integrator.html#a562e14c225aa9e7b4822fc088f5c8024", null ],

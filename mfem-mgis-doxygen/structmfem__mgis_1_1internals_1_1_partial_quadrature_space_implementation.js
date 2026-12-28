@@ -1,12 +1,13 @@
 var structmfem__mgis_1_1internals_1_1_partial_quadrature_space_implementation =
 [
-    [ "PartialQuadratureSpaceImplementation", "structmfem__mgis_1_1internals_1_1_partial_quadrature_space_implementation.html#ae4b05582bc566884a144953cd041d781", null ],
-    [ "PartialQuadratureSpaceImplementation", "structmfem__mgis_1_1internals_1_1_partial_quadrature_space_implementation.html#a3c41eb57e7b832cc3a248404136f4edb", null ],
-    [ "PartialQuadratureSpaceImplementation", "structmfem__mgis_1_1internals_1_1_partial_quadrature_space_implementation.html#a40315fd3f7d55c5391ef5509d6fd38a9", null ],
+    [ "PartialQuadratureSpaceImplementation", "structmfem__mgis_1_1internals_1_1_partial_quadrature_space_implementation.html#a224cdfe0e95e3176095ec7aadc0beacd", null ],
+    [ "PartialQuadratureSpaceImplementation", "structmfem__mgis_1_1internals_1_1_partial_quadrature_space_implementation.html#ae7992bcd92a383c50bb0861ec168889b", null ],
+    [ "PartialQuadratureSpaceImplementation", "structmfem__mgis_1_1internals_1_1_partial_quadrature_space_implementation.html#a067753d3b6de76e06780c7f733326b32", null ],
     [ "PartialQuadratureSpaceImplementation", "structmfem__mgis_1_1internals_1_1_partial_quadrature_space_implementation.html#a58c1c7acfc5486ac2fecf2c2a322a075", null ],
     [ "~PartialQuadratureSpaceImplementation", "structmfem__mgis_1_1internals_1_1_partial_quadrature_space_implementation.html#ab732846db35ab54592fbb88df82f565a", null ],
     [ "getFiniteElementDiscretization", "structmfem__mgis_1_1internals_1_1_partial_quadrature_space_implementation.html#aa9488e398841f4db4999ffb56e6a6643", null ],
     [ "getFiniteElementSpace", "structmfem__mgis_1_1internals_1_1_partial_quadrature_space_implementation.html#abe53d5d5948c093bc22cae8ce0d3a26f", null ],
+    [ "getHypothesis", "structmfem__mgis_1_1internals_1_1_partial_quadrature_space_implementation.html#aa798c6f9fae7f20e0ca3749654789f61", null ],
     [ "getIntegrationRule", "structmfem__mgis_1_1internals_1_1_partial_quadrature_space_implementation.html#acbefb20a98fa7df0292bac1983b8f744", null ],
     [ "getLocation", "structmfem__mgis_1_1internals_1_1_partial_quadrature_space_implementation.html#aecb88fed58388c9deb245e06e7fffddf", null ],
     [ "getLocationName", "structmfem__mgis_1_1internals_1_1_partial_quadrature_space_implementation.html#ac4cf401b7cb24e67a21253efb4b9f5e1", null ],

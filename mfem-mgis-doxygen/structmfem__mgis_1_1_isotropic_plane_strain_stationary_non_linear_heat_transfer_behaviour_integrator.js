@@ -4,7 +4,6 @@ var structmfem__mgis_1_1_isotropic_plane_strain_stationary_non_linear_heat_trans
     [ "IsotropicPlaneStrainStationaryNonLinearHeatTransferBehaviourIntegrator", "structmfem__mgis_1_1_isotropic_plane_strain_stationary_non_linear_heat_transfer_behaviour_integrator.html#a07d0bd62181c09aa70de3b8ca6f849e4", null ],
     [ "~IsotropicPlaneStrainStationaryNonLinearHeatTransferBehaviourIntegrator", "structmfem__mgis_1_1_isotropic_plane_strain_stationary_non_linear_heat_transfer_behaviour_integrator.html#aaf1a8129d5c8310478466ae199cb3ad7", null ],
     [ "computeInnerForces", "structmfem__mgis_1_1_isotropic_plane_strain_stationary_non_linear_heat_transfer_behaviour_integrator.html#a590a86b5fb896ef5c48dd431931dae34", null ],
-    [ "getIntegrationPointWeight", "structmfem__mgis_1_1_isotropic_plane_strain_stationary_non_linear_heat_transfer_behaviour_integrator.html#abfd7e23f396aa47410eb05cce8c95103", null ],
     [ "getIntegrationRule", "structmfem__mgis_1_1_isotropic_plane_strain_stationary_non_linear_heat_transfer_behaviour_integrator.html#a0ab715cf2fd000991080a8739c153c24", null ],
     [ "getRotationMatrix", "structmfem__mgis_1_1_isotropic_plane_strain_stationary_non_linear_heat_transfer_behaviour_integrator.html#a42c6ac759d75aab532bb8fabe613ed16", null ],
     [ "integrate", "structmfem__mgis_1_1_isotropic_plane_strain_stationary_non_linear_heat_transfer_behaviour_integrator.html#a80f260b4721f555b7b3ae963bbc27a93", null ],

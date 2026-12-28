@@ -31,6 +31,7 @@ var annotated_dup =
       [ "BidimensionalMicromorphicDamageBehaviourIntegrator", "structmfem__mgis_1_1_bidimensional_micromorphic_damage_behaviour_integrator.html", "structmfem__mgis_1_1_bidimensional_micromorphic_damage_behaviour_integrator" ],
       [ "AbstractBoundaryCondition", "structmfem__mgis_1_1_abstract_boundary_condition.html", "structmfem__mgis_1_1_abstract_boundary_condition" ],
       [ "AbstractDirichletBoundaryCondition", "structmfem__mgis_1_1_abstract_dirichlet_boundary_condition.html", "structmfem__mgis_1_1_abstract_dirichlet_boundary_condition" ],
+      [ "BoundaryConditionBase", "structmfem__mgis_1_1_boundary_condition_base.html", "structmfem__mgis_1_1_boundary_condition_base" ],
       [ "AbstractBoundaryConditionGenerator", "structmfem__mgis_1_1_abstract_boundary_condition_generator.html", "structmfem__mgis_1_1_abstract_boundary_condition_generator" ],
       [ "StandardBoundaryConditionGenerator", "structmfem__mgis_1_1_standard_boundary_condition_generator.html", "structmfem__mgis_1_1_standard_boundary_condition_generator" ],
       [ "BoundaryConditionFactory", "structmfem__mgis_1_1_boundary_condition_factory.html", "structmfem__mgis_1_1_boundary_condition_factory" ],

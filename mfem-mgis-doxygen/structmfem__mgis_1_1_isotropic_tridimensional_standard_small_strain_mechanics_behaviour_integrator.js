@@ -4,7 +4,6 @@ var structmfem__mgis_1_1_isotropic_tridimensional_standard_small_strain_mechanic
     [ "IsotropicTridimensionalStandardSmallStrainMechanicsBehaviourIntegrator", "structmfem__mgis_1_1_isotropic_tridimensional_standard_small_strain_mechanics_behaviour_integrator.html#a832ca216e0afd8f9ba70bc2baba8f07f", null ],
     [ "~IsotropicTridimensionalStandardSmallStrainMechanicsBehaviourIntegrator", "structmfem__mgis_1_1_isotropic_tridimensional_standard_small_strain_mechanics_behaviour_integrator.html#a6fccfcb570016528d0d87f08798b9724", null ],
     [ "computeInnerForces", "structmfem__mgis_1_1_isotropic_tridimensional_standard_small_strain_mechanics_behaviour_integrator.html#aeb1585bc774e81d21bb55b0e868a701c", null ],
-    [ "getIntegrationPointWeight", "structmfem__mgis_1_1_isotropic_tridimensional_standard_small_strain_mechanics_behaviour_integrator.html#aaf4510380e6f361cb909c9dabdbd117d", null ],
     [ "getIntegrationRule", "structmfem__mgis_1_1_isotropic_tridimensional_standard_small_strain_mechanics_behaviour_integrator.html#a9120a21c69c5da4d08e68d6aa4b8a8ad", null ],
     [ "getRotationMatrix", "structmfem__mgis_1_1_isotropic_tridimensional_standard_small_strain_mechanics_behaviour_integrator.html#a5fe02fa53062ef3d75b095cc9dc92fa9", null ],
     [ "integrate", "structmfem__mgis_1_1_isotropic_tridimensional_standard_small_strain_mechanics_behaviour_integrator.html#a8365ba77743d6c8a1dacc1659e92490a", null ],

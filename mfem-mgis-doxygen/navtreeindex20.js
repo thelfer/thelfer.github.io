@@ -1,5 +1,11 @@
 var NAVTREEINDEX20 =
 {
+"structmfem__mgis_1_1_partial_quadrature_functions_set.html#aee6095bf84a4d3b2b84d36319dfdedac":[3,0,0,192,7],
+"structmfem__mgis_1_1_partial_quadrature_space.html":[1,0,0,191],
+"structmfem__mgis_1_1_partial_quadrature_space.html":[3,0,0,193],
+"structmfem__mgis_1_1_partial_quadrature_space.html#a1ce929615b69a1b4a3bdde5c2cefe742":[1,0,0,191,15],
+"structmfem__mgis_1_1_partial_quadrature_space.html#a1ce929615b69a1b4a3bdde5c2cefe742":[3,0,0,193,15],
+"structmfem__mgis_1_1_partial_quadrature_space.html#a21a53fa770a57192c6ff65acd1f296e6":[1,0,0,191,4],
 "structmfem__mgis_1_1_partial_quadrature_space.html#a21a53fa770a57192c6ff65acd1f296e6":[3,0,0,193,4],
 "structmfem__mgis_1_1_partial_quadrature_space.html#a280fae8103c5d97a40f399c5e565edd3":[1,0,0,191,7],
 "structmfem__mgis_1_1_partial_quadrature_space.html#a280fae8103c5d97a40f399c5e565edd3":[3,0,0,193,7],
@@ -243,11 +249,5 @@ var NAVTREEINDEX20 =
 "structmfem__mgis_1_1_points_set_curves_writer.html#a0b584abac5e4f42db76fa37dc1d5e8c7":[3,0,0,211,1],
 "structmfem__mgis_1_1_points_set_curves_writer.html#a74d5e3c34578f9a0f184184b48cbd7ac":[1,0,0,209,4],
 "structmfem__mgis_1_1_points_set_curves_writer.html#a74d5e3c34578f9a0f184184b48cbd7ac":[3,0,0,211,4],
-"structmfem__mgis_1_1_points_set_curves_writer.html#a9531ef7b652fde6e3cc4dd9580b90d43":[1,0,0,209,2],
-"structmfem__mgis_1_1_points_set_curves_writer.html#a9531ef7b652fde6e3cc4dd9580b90d43":[3,0,0,211,2],
-"structmfem__mgis_1_1_points_set_curves_writer.html#a966809c1413be4897ff7db55d0d60b78":[1,0,0,209,5],
-"structmfem__mgis_1_1_points_set_curves_writer.html#a966809c1413be4897ff7db55d0d60b78":[3,0,0,211,5],
-"structmfem__mgis_1_1_points_set_curves_writer.html#ac3cdadbc53fab30988096d53455e5749":[1,0,0,209,3],
-"structmfem__mgis_1_1_points_set_curves_writer.html#ac3cdadbc53fab30988096d53455e5749":[3,0,0,211,3],
-"structmfem__mgis_1_1_points_set_curves_writer.html#ad089470b2add0f6fcd5bccdf2fbefe6b":[1,0,0,209,0]
+"structmfem__mgis_1_1_points_set_curves_writer.html#a9531ef7b652fde6e3cc4dd9580b90d43":[1,0,0,209,2]
 };

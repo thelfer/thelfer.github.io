@@ -28,6 +28,7 @@ var structmfem__mgis_1_1_non_linear_evolution_problem_implementation_base =
     [ "getEliminationLinearSolver", "structmfem__mgis_1_1_non_linear_evolution_problem_implementation_base.html#ab4cc98318804f8e98a47944a2d487bab", null ],
     [ "getEssentialDegreesOfFreedom", "structmfem__mgis_1_1_non_linear_evolution_problem_implementation_base.html#a55133f4f0819b1d9270a5d1c815484c1", null ],
     [ "getFiniteElementDiscretization", "structmfem__mgis_1_1_non_linear_evolution_problem_implementation_base.html#aaa05ffa091863a90aeda568db9b5e03a", null ],
+    [ "getHypothesis", "structmfem__mgis_1_1_non_linear_evolution_problem_implementation_base.html#a16e74be21a81d827aee51f1288a4d8ca", null ],
     [ "getLinearizedOperators", "structmfem__mgis_1_1_non_linear_evolution_problem_implementation_base.html#a00214d1b5ba03f2e90ff8404952f934a", null ],
     [ "getLinearSolver", "structmfem__mgis_1_1_non_linear_evolution_problem_implementation_base.html#aac0ddcd9a5151da8f97daa336b5ef16a", null ],
     [ "getLinearSolverPreconditioner", "structmfem__mgis_1_1_non_linear_evolution_problem_implementation_base.html#a3fc3321f57fe204c9db22c1acb33a070", null ],

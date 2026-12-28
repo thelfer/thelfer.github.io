@@ -1,10 +1,10 @@
 var structmfem__mgis_1_1_uniform_imposed_pressure_boundary_condition =
 [
     [ "UniformImposedPressureBoundaryCondition", "structmfem__mgis_1_1_uniform_imposed_pressure_boundary_condition.html#a4b7cbf4e2f1312c293a691820736035c", null ],
-    [ "UniformImposedPressureBoundaryCondition", "structmfem__mgis_1_1_uniform_imposed_pressure_boundary_condition.html#a6908031504cc225528a2db88b14ec8cb", null ],
-    [ "UniformImposedPressureBoundaryCondition", "structmfem__mgis_1_1_uniform_imposed_pressure_boundary_condition.html#ab699d761aa7b39ef79b2d5629b6d7657", null ],
-    [ "UniformImposedPressureBoundaryCondition", "structmfem__mgis_1_1_uniform_imposed_pressure_boundary_condition.html#ac9936a558598ec8726db74f4e4ca738c", null ],
-    [ "UniformImposedPressureBoundaryCondition", "structmfem__mgis_1_1_uniform_imposed_pressure_boundary_condition.html#a05af627fd33b538b74572d77b6d5156f", null ],
+    [ "UniformImposedPressureBoundaryCondition", "structmfem__mgis_1_1_uniform_imposed_pressure_boundary_condition.html#a523be0239a2abee43e93591fb9ff5720", null ],
+    [ "UniformImposedPressureBoundaryCondition", "structmfem__mgis_1_1_uniform_imposed_pressure_boundary_condition.html#a721c17c08c305720bab554d08ea33e01", null ],
+    [ "UniformImposedPressureBoundaryCondition", "structmfem__mgis_1_1_uniform_imposed_pressure_boundary_condition.html#abaab900b09aa42e38b3ca57be7bc25eb", null ],
+    [ "UniformImposedPressureBoundaryCondition", "structmfem__mgis_1_1_uniform_imposed_pressure_boundary_condition.html#ae53f89dd20a5150f1637179674f45b72", null ],
     [ "UniformImposedPressureBoundaryCondition", "structmfem__mgis_1_1_uniform_imposed_pressure_boundary_condition.html#aac1a06f99fd77ef9d3a05dc36057df67", null ],
     [ "UniformImposedPressureBoundaryCondition", "structmfem__mgis_1_1_uniform_imposed_pressure_boundary_condition.html#a80f513b84f8348852e603c252263e33f", null ],
     [ "~UniformImposedPressureBoundaryCondition", "structmfem__mgis_1_1_uniform_imposed_pressure_boundary_condition.html#a87e1edb314d0815509e61cd04933731c", null ],
@@ -21,5 +21,6 @@ var structmfem__mgis_1_1_uniform_imposed_pressure_boundary_condition =
     [ "finiteElementDiscretization", "structmfem__mgis_1_1_uniform_imposed_pressure_boundary_condition.html#a69b195815971f890b3f88ac6eab74e09", null ],
     [ "loading_evolution", "structmfem__mgis_1_1_uniform_imposed_pressure_boundary_condition.html#ab676f40cf02cc2974f71fab0291792b9", null ],
     [ "nfi", "structmfem__mgis_1_1_uniform_imposed_pressure_boundary_condition.html#aeee1dcada64e5497ddbb17c60cfe1faa", null ],
-    [ "shallFreeIntegrator", "structmfem__mgis_1_1_uniform_imposed_pressure_boundary_condition.html#aae16990be0eb9c924d559ded4bae8723", null ]
+    [ "shallFreeIntegrator", "structmfem__mgis_1_1_uniform_imposed_pressure_boundary_condition.html#aae16990be0eb9c924d559ded4bae8723", null ],
+    [ "small_strain_hypothesis", "structmfem__mgis_1_1_uniform_imposed_pressure_boundary_condition.html#a62daef433d8a9f56a8aa738f403201a4", null ]
 ];

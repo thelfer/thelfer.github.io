@@ -35,6 +35,7 @@ var structmfem__mgis_1_1_non_linear_evolution_problem =
     [ "getDirichletBoundaryConditions", "structmfem__mgis_1_1_non_linear_evolution_problem.html#a04db7980ac171d49a3c020c7d62a92e4", null ],
     [ "getEssentialDegreesOfFreedom", "structmfem__mgis_1_1_non_linear_evolution_problem.html#a480f24ccb25a37936cb2e4baf98959b2", null ],
     [ "getFiniteElementDiscretization", "structmfem__mgis_1_1_non_linear_evolution_problem.html#ac8d64d10b6ddf70b2f7ee3c30e8f22d0", null ],
+    [ "getHypothesis", "structmfem__mgis_1_1_non_linear_evolution_problem.html#ae45a4ce7a50a0274bbf3ae9e8c191dd0", null ],
     [ "getImplementation", "structmfem__mgis_1_1_non_linear_evolution_problem.html#a103f66194714e5882e939389611e4e1a", null ],
     [ "getImplementation", "structmfem__mgis_1_1_non_linear_evolution_problem.html#a0bfc1a2087b89f9804e565269a00a5bf", null ],
     [ "getImplementation", "structmfem__mgis_1_1_non_linear_evolution_problem.html#ac9810f699c44ce401061a6d1dd0ac93c", null ],

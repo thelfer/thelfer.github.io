@@ -134,6 +134,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:aa71b935e8079c2405b7a215be99c458f" id="r_aa71b935e8079c2405b7a215be99c458f"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa71b935e8079c2405b7a215be99c458f">setBoundariesNames</a> (Context &amp;ctx, const std::map&lt; <a class="el" href="namespacemfem__mgis.html#affd82860eb5258cfcec20de1083b1495">size_type</a>, std::string &gt; &amp;ids) noexcept=0</td></tr>
 <tr class="memdesc:aa71b935e8079c2405b7a215be99c458f"><td class="mdescLeft">&#160;</td><td class="mdescRight">set the names of the boundaries  <br /></td></tr>
 <tr class="memitem:a04964a60aeff8d1de37e3fa8b8b9089a" id="r_a04964a60aeff8d1de37e3fa8b8b9089a"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="structmfem__mgis_1_1_finite_element_discretization.html">FiniteElementDiscretization</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a04964a60aeff8d1de37e3fa8b8b9089a">getFiniteElementDiscretization</a> () const noexcept=0</td></tr>
+<tr class="memitem:a6bdfaef95001fb12f54868d6a54fcb39" id="r_a6bdfaef95001fb12f54868d6a54fcb39"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="namespacemfem__mgis.html#adcf17c7393fefe98fbad259f324b6799">Hypothesis</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6bdfaef95001fb12f54868d6a54fcb39">getHypothesis</a> () const noexcept=0</td></tr>
 <tr class="memitem:a1a7bcd1e57ecd79721b58e1b01aea410" id="r_a1a7bcd1e57ecd79721b58e1b01aea410"><td class="memItemLeft" align="right" valign="top">virtual mfem::Vector &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1a7bcd1e57ecd79721b58e1b01aea410">getUnknowns</a> (const TimeStepStage ts) noexcept=0</td></tr>
 <tr class="memdesc:a1a7bcd1e57ecd79721b58e1b01aea410"><td class="mdescLeft">&#160;</td><td class="mdescRight">return the unknowns at the given time step stage  <br /></td></tr>
 <tr class="memitem:a8d90dd20dcd1d6c3e3f184f065ff96fd" id="r_a8d90dd20dcd1d6c3e3f184f065ff96fd"><td class="memItemLeft" align="right" valign="top">virtual const mfem::Vector &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8d90dd20dcd1d6c3e3f184f065ff96fd">getUnknowns</a> (const TimeStepStage ts) const noexcept=0</td></tr>
@@ -1288,6 +1289,34 @@ in parallel computations, this method must be called by all the processes </dd><
 <dl class="section return"><dt>Returns</dt><dd>the underlying finite element discretization </dd></dl>
 
 <p>Implemented in <a class="el" href="structmfem__mgis_1_1_non_linear_evolution_problem.html#ac8d64d10b6ddf70b2f7ee3c30e8f22d0">mfem_mgis::NonLinearEvolutionProblem</a>, and <a class="el" href="structmfem__mgis_1_1_non_linear_evolution_problem_implementation_base.html#aaa05ffa091863a90aeda568db9b5e03a">mfem_mgis::NonLinearEvolutionProblemImplementationBase</a>.</p>
+
+</div>
+</div>
+<a id="a6bdfaef95001fb12f54868d6a54fcb39" name="a6bdfaef95001fb12f54868d6a54fcb39"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6bdfaef95001fb12f54868d6a54fcb39">&#9670;&#160;</a></span>getHypothesis()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="namespacemfem__mgis.html#adcf17c7393fefe98fbad259f324b6799">Hypothesis</a> mfem_mgis::AbstractNonLinearEvolutionProblem::getHypothesis </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel pure-virtual">pure virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<dl class="section return"><dt>Returns</dt><dd>the modelling hypothesis </dd></dl>
+
+<p>Implemented in <a class="el" href="structmfem__mgis_1_1_non_linear_evolution_problem.html#ae45a4ce7a50a0274bbf3ae9e8c191dd0">mfem_mgis::NonLinearEvolutionProblem</a>, and <a class="el" href="structmfem__mgis_1_1_non_linear_evolution_problem_implementation_base.html#a16e74be21a81d827aee51f1288a4d8ca">mfem_mgis::NonLinearEvolutionProblemImplementationBase</a>.</p>
 
 </div>
 </div>

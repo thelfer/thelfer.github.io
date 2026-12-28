@@ -1,5 +1,7 @@
 var NAVTREEINDEX10 =
 {
+"structmfem__mgis_1_1_finite_element_spaces_manager.html#ab22d8c5c4a3152b8088b6c6465d89b09":[3,0,0,93,11],
+"structmfem__mgis_1_1_finite_element_spaces_manager.html#ace6d3923cc8598d3b012d8ce7d2cd0db":[1,0,0,91,16],
 "structmfem__mgis_1_1_finite_element_spaces_manager.html#ace6d3923cc8598d3b012d8ce7d2cd0db":[3,0,0,93,16],
 "structmfem__mgis_1_1_finite_element_spaces_manager.html#af10fe98d6d72e3c9e6b43dd693924db2":[1,0,0,91,2],
 "structmfem__mgis_1_1_finite_element_spaces_manager.html#af10fe98d6d72e3c9e6b43dd693924db2":[3,0,0,93,2],
@@ -247,7 +249,5 @@ var NAVTREEINDEX10 =
 "structmfem__mgis_1_1_imposed_dirichlet_boundary_condition_at_closest_node.html#ad5f18533805612aa096314d714df928b":[3,0,0,29,2],
 "structmfem__mgis_1_1_imposed_dirichlet_boundary_condition_at_closest_node.html#ae0e88248c9c84ec4885c90c94062f58a":[1,0,0,27,10],
 "structmfem__mgis_1_1_imposed_dirichlet_boundary_condition_at_closest_node.html#ae0e88248c9c84ec4885c90c94062f58a":[3,0,0,29,10],
-"structmfem__mgis_1_1_imposed_dirichlet_boundary_condition_at_closest_node.html#aed1ceb7b7b41f87146b6ff155c929953":[1,0,0,27,3],
-"structmfem__mgis_1_1_imposed_dirichlet_boundary_condition_at_closest_node.html#aed1ceb7b7b41f87146b6ff155c929953":[3,0,0,29,3],
-"structmfem__mgis_1_1_imposed_dirichlet_boundary_condition_at_closest_node.html#aee0fac789467d3f5e9526d248f517521":[1,0,0,27,5]
+"structmfem__mgis_1_1_imposed_dirichlet_boundary_condition_at_closest_node.html#aed1ceb7b7b41f87146b6ff155c929953":[1,0,0,27,3]
 };

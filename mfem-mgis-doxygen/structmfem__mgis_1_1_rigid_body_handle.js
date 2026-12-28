@@ -7,6 +7,8 @@ var structmfem__mgis_1_1_rigid_body_handle =
     [ "dimension", "structmfem__mgis_1_1_rigid_body_handle.html#ad2b389c9a3f41f89433216185328c26b", null ],
     [ "distance", "structmfem__mgis_1_1_rigid_body_handle.html#a35a35383f40921c6d779b3169c8fa40e", null ],
     [ "distance", "structmfem__mgis_1_1_rigid_body_handle.html#a0e319327f58c02caaa47e4d4680ca542", null ],
+    [ "distanceHessian", "structmfem__mgis_1_1_rigid_body_handle.html#a584ed24c2fb1dcbaa898768a437004a1", null ],
+    [ "distanceHessian", "structmfem__mgis_1_1_rigid_body_handle.html#afae9456e5c5b5dfa526c9caa6a091e64", null ],
     [ "hasMotion", "structmfem__mgis_1_1_rigid_body_handle.html#a1e7d050d77f35e1c3e9d892154beb6ec", null ],
     [ "motionVersion", "structmfem__mgis_1_1_rigid_body_handle.html#aae85fa64a71e05444a6ffa411f61ed5a", null ],
     [ "normal", "structmfem__mgis_1_1_rigid_body_handle.html#a8a7c04c07aab705ad0d7b7aa6bb5d368", null ],

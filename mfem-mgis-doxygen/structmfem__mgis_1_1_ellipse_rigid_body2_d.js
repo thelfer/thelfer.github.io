@@ -6,6 +6,7 @@ var structmfem__mgis_1_1_ellipse_rigid_body2_d =
     [ "EllipseRigidBody2D", "structmfem__mgis_1_1_ellipse_rigid_body2_d.html#a8271cb42e56a3524f9204c63836bae1c", null ],
     [ "addMotion", "structmfem__mgis_1_1_ellipse_rigid_body2_d.html#a46a147df56f9c7c166d5105de2a2e820", null ],
     [ "distance", "structmfem__mgis_1_1_ellipse_rigid_body2_d.html#ad7e5872b6987edeeebb59dae9627642f", null ],
+    [ "distanceHessian", "structmfem__mgis_1_1_ellipse_rigid_body2_d.html#a2f2c57e1e57966891eaea2310f167952", null ],
     [ "hasMotion", "structmfem__mgis_1_1_ellipse_rigid_body2_d.html#abf2dd077152880675b8f43826f01c053", null ],
     [ "normal", "structmfem__mgis_1_1_ellipse_rigid_body2_d.html#a09182791aaf127da3ae44b0e2ebc841e", null ],
     [ "velocity", "structmfem__mgis_1_1_ellipse_rigid_body2_d.html#acaafaaeb6e39963484fc2075386662b2", null ],

@@ -121,8 +121,9 @@ Inheritance diagram for mfem_mgis::AbstractRigidBody3D:</div>
   <map id="mfem_5Fmgis_3A_3AAbstractRigidBody3D_map" name="mfem_5Fmgis_3A_3AAbstractRigidBody3D_map">
 <area href="structmfem__mgis_1_1_ellipsoid_rigid_body3_d.html" title="a rigid body whose outer surface is an ellipsoid" alt="mfem_mgis::EllipsoidRigidBody3D" shape="rect" coords="0,56,199,80"/>
 <area href="structmfem__mgis_1_1_general_rigid_body3_d.html" title="a rigid body of arbitrary shape defined by an implicit surface" alt="mfem_mgis::GeneralRigidBody3D" shape="rect" coords="209,56,408,80"/>
-<area href="structmfem__mgis_1_1_plane_rigid_body3_d.html" title="a rigid body whose outer surface is a plane" alt="mfem_mgis::PlaneRigidBody3D" shape="rect" coords="418,56,617,80"/>
-<area href="structmfem__mgis_1_1_sphere_rigid_body3_d.html" title="a rigid body whose outer surface is a sphere" alt="mfem_mgis::SphereRigidBody3D" shape="rect" coords="627,56,826,80"/>
+<area href="structmfem__mgis_1_1_mesh_rigid_body3_d.html" title="a rigid body whose outer surface is the boundary of a mesh" alt="mfem_mgis::MeshRigidBody3D" shape="rect" coords="418,56,617,80"/>
+<area href="structmfem__mgis_1_1_plane_rigid_body3_d.html" title="a rigid body whose outer surface is a plane" alt="mfem_mgis::PlaneRigidBody3D" shape="rect" coords="627,56,826,80"/>
+<area href="structmfem__mgis_1_1_sphere_rigid_body3_d.html" title="a rigid body whose outer surface is a sphere" alt="mfem_mgis::SphereRigidBody3D" shape="rect" coords="836,56,1035,80"/>
   </map>
 </div></div>
 <table class="memberdecls">
@@ -132,10 +133,12 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:aa5bced102a946d7889e8f2a15ad0ed0f"><td class="mdescLeft">&#160;</td><td class="mdescRight">signed distance from the point <span class="tt">x</span> to the outer surface at time <span class="tt">t</span>; positive as long as <span class="tt">x</span> does not penetrate the body  <br /></td></tr>
 <tr class="memitem:a84e7d5ed8c24c8157b4c67d5049fb1e1" id="r_a84e7d5ed8c24c8157b4c67d5049fb1e1"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="namespacemfem__mgis.html#a52a05d9998193eb43ca05316424fd74d">Point</a>&lt; 3 &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a84e7d5ed8c24c8157b4c67d5049fb1e1">normal</a> (const <a class="el" href="namespacemfem__mgis.html#a52a05d9998193eb43ca05316424fd74d">Point</a>&lt; 3 &gt; &amp;x, <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a> t) const noexcept=0</td></tr>
 <tr class="memdesc:a84e7d5ed8c24c8157b4c67d5049fb1e1"><td class="mdescLeft">&#160;</td><td class="mdescRight">outward unit normal of the outer surface at the point closest to <span class="tt">x</span>, at time <span class="tt">t</span>  <br /></td></tr>
+<tr class="memitem:af2cfb3cfeaa26d1ac17068fcfa82bf54" id="r_af2cfb3cfeaa26d1ac17068fcfa82bf54"><td class="memItemLeft" align="right" valign="top">virtual std::optional&lt; tfel::math::tmatrix&lt; 3, 3, <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a> &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af2cfb3cfeaa26d1ac17068fcfa82bf54">distanceHessian</a> (const <a class="el" href="namespacemfem__mgis.html#a52a05d9998193eb43ca05316424fd74d">Point</a>&lt; 3 &gt; &amp;x, <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a> t) const noexcept</td></tr>
+<tr class="memdesc:af2cfb3cfeaa26d1ac17068fcfa82bf54"><td class="mdescLeft">&#160;</td><td class="mdescRight">Hessian of the signed distance to the outer surface at the point <span class="tt">x</span>, at time <span class="tt">t</span>: the linearization of the outward unit normal with respect to <span class="tt">x</span>, which drives the curvature term of the consistent linearization of the contact constraint, see <a class="el" href="structmfem__mgis_1_1_rigid_body_unilateral_contact.html" title="a unilateral multi-point constraint describing the contact of a boundary on a rigid body">RigidBodyUnilateralContact</a>. An empty optional is returned when the curvature vanishes (flat bodies) or is not available (edges and corners of the bodies built from a mesh). In the second case, the linearization of the contact constraint is incomplete (quasi-Newton): the contact normal still follows the deformed position of the nodes, but the iterations converge linearly, or diverge if the surface is concave.  <br /></td></tr>
 <tr class="memitem:aab8d0576cc12c94529c520abaf0c20ff" id="r_aab8d0576cc12c94529c520abaf0c20ff"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="namespacemfem__mgis.html#a52a05d9998193eb43ca05316424fd74d">Point</a>&lt; 3 &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aab8d0576cc12c94529c520abaf0c20ff">velocity</a> (const <a class="el" href="namespacemfem__mgis.html#a52a05d9998193eb43ca05316424fd74d">Point</a>&lt; 3 &gt; &amp;x, <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a> t) const noexcept=0</td></tr>
 <tr class="memdesc:aab8d0576cc12c94529c520abaf0c20ff"><td class="mdescLeft">&#160;</td><td class="mdescRight">velocity of the body material point at the contact, at time <span class="tt">t</span>  <br /></td></tr>
 <tr class="memitem:a8acbf287bfe3dadcce1750319b78b998" id="r_a8acbf287bfe3dadcce1750319b78b998"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8acbf287bfe3dadcce1750319b78b998">hasMotion</a> () const noexcept=0</td></tr>
-<tr class="memdesc:a8acbf287bfe3dadcce1750319b78b998"><td class="mdescLeft">&#160;</td><td class="mdescRight">declares whether the body carries a prescribed rigid-body motion; the friction models rely on it to skip the rigid-body velocity when there is none  <br /></td></tr>
+<tr class="memdesc:a8acbf287bfe3dadcce1750319b78b998"><td class="mdescLeft">&#160;</td><td class="mdescRight">declares whether the body carries a prescribed rigid-body motion. The slip of the friction models is relative to the body: its velocity is not evaluated when there is no motion  <br /></td></tr>
 <tr class="memitem:a578a859cff3c0c61b0f37d32e40eadc8" id="r_a578a859cff3c0c61b0f37d32e40eadc8"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a578a859cff3c0c61b0f37d32e40eadc8">addMotion</a> (Context &amp;ctx, const <a class="el" href="structmfem__mgis_1_1_rigid_body_motion3_d.html">RigidBodyMotion3D</a> &amp;motion) noexcept=0</td></tr>
 <tr class="memdesc:a578a859cff3c0c61b0f37d32e40eadc8"><td class="mdescLeft">&#160;</td><td class="mdescRight">set the rigid body motion  <br /></td></tr>
 <tr class="memitem:a2f943c77836e8573a94559022c382364" id="r_a2f943c77836e8573a94559022c382364"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespacemfem__mgis.html#affd82860eb5258cfcec20de1083b1495">size_type</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2f943c77836e8573a94559022c382364">motionVersion</a> () const noexcept</td></tr>
@@ -195,7 +198,7 @@ Protected Attributes</h2></td></tr>
 <dl class="section return"><dt>Returns</dt><dd>true on success, false on failure </dd></dl>
 <dl class="section note"><dt>Note</dt><dd>this method makes it possible to define the motion after the construction of the body; it is how the bodies built by the body factory are given their motion. It fails and a message is registered in the context if the body cannot carry a motion </dd></dl>
 
-<p>Implemented in <a class="el" href="structmfem__mgis_1_1_ellipsoid_rigid_body3_d.html#aa5595916b0cf9dd3c9c74e0d9ac7f49e">mfem_mgis::EllipsoidRigidBody3D</a>, <a class="el" href="structmfem__mgis_1_1_general_rigid_body3_d.html#af719c0b208d3d6850d1c6b7a64779af3">mfem_mgis::GeneralRigidBody3D</a>, <a class="el" href="structmfem__mgis_1_1_plane_rigid_body3_d.html#a1e77523f526f014b9b6e9c6592948680">mfem_mgis::PlaneRigidBody3D</a>, and <a class="el" href="structmfem__mgis_1_1_sphere_rigid_body3_d.html#ac9d6f031c69b3acd29817cc5dabfb1b3">mfem_mgis::SphereRigidBody3D</a>.</p>
+<p>Implemented in <a class="el" href="structmfem__mgis_1_1_ellipsoid_rigid_body3_d.html#aa5595916b0cf9dd3c9c74e0d9ac7f49e">mfem_mgis::EllipsoidRigidBody3D</a>, <a class="el" href="structmfem__mgis_1_1_general_rigid_body3_d.html#af719c0b208d3d6850d1c6b7a64779af3">mfem_mgis::GeneralRigidBody3D</a>, <a class="el" href="structmfem__mgis_1_1_mesh_rigid_body3_d.html#aa49f999ecd5e2711edb2f6c624926ecc">mfem_mgis::MeshRigidBody3D</a>, <a class="el" href="structmfem__mgis_1_1_plane_rigid_body3_d.html#a1e77523f526f014b9b6e9c6592948680">mfem_mgis::PlaneRigidBody3D</a>, and <a class="el" href="structmfem__mgis_1_1_sphere_rigid_body3_d.html#ac9d6f031c69b3acd29817cc5dabfb1b3">mfem_mgis::SphereRigidBody3D</a>.</p>
 
 </div>
 </div>
@@ -228,7 +231,40 @@ Protected Attributes</h2></td></tr>
 
 <p>signed distance from the point <span class="tt">x</span> to the outer surface at time <span class="tt">t</span>; positive as long as <span class="tt">x</span> does not penetrate the body </p>
 
-<p>Implemented in <a class="el" href="structmfem__mgis_1_1_ellipsoid_rigid_body3_d.html#a89858c839ffa44b6832acf8bcc2dfc35">mfem_mgis::EllipsoidRigidBody3D</a>, <a class="el" href="structmfem__mgis_1_1_general_rigid_body3_d.html#a29e254371662e030cbf0c1ac46bd5fab">mfem_mgis::GeneralRigidBody3D</a>, <a class="el" href="structmfem__mgis_1_1_plane_rigid_body3_d.html#ab3d31faee2989defb4d02b18c40d9b9b">mfem_mgis::PlaneRigidBody3D</a>, and <a class="el" href="structmfem__mgis_1_1_sphere_rigid_body3_d.html#a6eb3e18ba2c2dbfb060ace06cda17797">mfem_mgis::SphereRigidBody3D</a>.</p>
+<p>Implemented in <a class="el" href="structmfem__mgis_1_1_ellipsoid_rigid_body3_d.html#a89858c839ffa44b6832acf8bcc2dfc35">mfem_mgis::EllipsoidRigidBody3D</a>, <a class="el" href="structmfem__mgis_1_1_general_rigid_body3_d.html#a29e254371662e030cbf0c1ac46bd5fab">mfem_mgis::GeneralRigidBody3D</a>, <a class="el" href="structmfem__mgis_1_1_mesh_rigid_body3_d.html#a7f34ef559c6f18907bff29df2fe6f5e7">mfem_mgis::MeshRigidBody3D</a>, <a class="el" href="structmfem__mgis_1_1_plane_rigid_body3_d.html#ab3d31faee2989defb4d02b18c40d9b9b">mfem_mgis::PlaneRigidBody3D</a>, and <a class="el" href="structmfem__mgis_1_1_sphere_rigid_body3_d.html#a6eb3e18ba2c2dbfb060ace06cda17797">mfem_mgis::SphereRigidBody3D</a>.</p>
+
+</div>
+</div>
+<a id="af2cfb3cfeaa26d1ac17068fcfa82bf54" name="af2cfb3cfeaa26d1ac17068fcfa82bf54"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af2cfb3cfeaa26d1ac17068fcfa82bf54">&#9670;&#160;</a></span>distanceHessian()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual std::optional&lt; tfel::math::tmatrix&lt; 3, 3, <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a> &gt; &gt; mfem_mgis::AbstractRigidBody3D::distanceHessian </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="namespacemfem__mgis.html#a52a05d9998193eb43ca05316424fd74d">Point</a>&lt; 3 &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>x</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a></td>          <td class="paramname"><span class="paramname"><em>t</em></span>&#160;) const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel virtual">virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Hessian of the signed distance to the outer surface at the point <span class="tt">x</span>, at time <span class="tt">t</span>: the linearization of the outward unit normal with respect to <span class="tt">x</span>, which drives the curvature term of the consistent linearization of the contact constraint, see <a class="el" href="structmfem__mgis_1_1_rigid_body_unilateral_contact.html" title="a unilateral multi-point constraint describing the contact of a boundary on a rigid body">RigidBodyUnilateralContact</a>. An empty optional is returned when the curvature vanishes (flat bodies) or is not available (edges and corners of the bodies built from a mesh). In the second case, the linearization of the contact constraint is incomplete (quasi-Newton): the contact normal still follows the deformed position of the nodes, but the iterations converge linearly, or diverge if the surface is concave. </p>
+
+<p>Reimplemented in <a class="el" href="structmfem__mgis_1_1_ellipsoid_rigid_body3_d.html#a1af5487c28fce8b35b30e04a260ff79a">mfem_mgis::EllipsoidRigidBody3D</a>, <a class="el" href="structmfem__mgis_1_1_general_rigid_body3_d.html#ad408faf4d19eb757c8fb933bfcdcb349">mfem_mgis::GeneralRigidBody3D</a>, <a class="el" href="structmfem__mgis_1_1_mesh_rigid_body3_d.html#a251244a740a4ecde64dc5240cd0429f2">mfem_mgis::MeshRigidBody3D</a>, and <a class="el" href="structmfem__mgis_1_1_sphere_rigid_body3_d.html#a5f661f1071174d1ab32300367eef1233">mfem_mgis::SphereRigidBody3D</a>.</p>
 
 </div>
 </div>
@@ -255,9 +291,9 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>declares whether the body carries a prescribed rigid-body motion; the friction models rely on it to skip the rigid-body velocity when there is none </p>
+<p>declares whether the body carries a prescribed rigid-body motion. The slip of the friction models is relative to the body: its velocity is not evaluated when there is no motion </p>
 
-<p>Implemented in <a class="el" href="structmfem__mgis_1_1_ellipsoid_rigid_body3_d.html#ab58c555df17ff194b75a39f3b8467d3e">mfem_mgis::EllipsoidRigidBody3D</a>, <a class="el" href="structmfem__mgis_1_1_general_rigid_body3_d.html#a4abbca61f159d5ef2503b29374a3fdf0">mfem_mgis::GeneralRigidBody3D</a>, <a class="el" href="structmfem__mgis_1_1_plane_rigid_body3_d.html#adaf03c135f5b4479f013497c43964f3c">mfem_mgis::PlaneRigidBody3D</a>, and <a class="el" href="structmfem__mgis_1_1_sphere_rigid_body3_d.html#a8626e24a10dbb0e74251ac6f88d975b1">mfem_mgis::SphereRigidBody3D</a>.</p>
+<p>Implemented in <a class="el" href="structmfem__mgis_1_1_ellipsoid_rigid_body3_d.html#ab58c555df17ff194b75a39f3b8467d3e">mfem_mgis::EllipsoidRigidBody3D</a>, <a class="el" href="structmfem__mgis_1_1_general_rigid_body3_d.html#a4abbca61f159d5ef2503b29374a3fdf0">mfem_mgis::GeneralRigidBody3D</a>, <a class="el" href="structmfem__mgis_1_1_mesh_rigid_body3_d.html#a9b3126113d5243a32640dd22905a2878">mfem_mgis::MeshRigidBody3D</a>, <a class="el" href="structmfem__mgis_1_1_plane_rigid_body3_d.html#adaf03c135f5b4479f013497c43964f3c">mfem_mgis::PlaneRigidBody3D</a>, and <a class="el" href="structmfem__mgis_1_1_sphere_rigid_body3_d.html#a8626e24a10dbb0e74251ac6f88d975b1">mfem_mgis::SphereRigidBody3D</a>.</p>
 
 </div>
 </div>
@@ -319,7 +355,7 @@ Protected Attributes</h2></td></tr>
 
 <p>outward unit normal of the outer surface at the point closest to <span class="tt">x</span>, at time <span class="tt">t</span> </p>
 
-<p>Implemented in <a class="el" href="structmfem__mgis_1_1_ellipsoid_rigid_body3_d.html#a4fb33d93cc1ad9a84838503aca1b3d62">mfem_mgis::EllipsoidRigidBody3D</a>, <a class="el" href="structmfem__mgis_1_1_general_rigid_body3_d.html#af6d766c1403aad1cfc38ccc9c764f7cc">mfem_mgis::GeneralRigidBody3D</a>, <a class="el" href="structmfem__mgis_1_1_plane_rigid_body3_d.html#a7e5381e7f23f8ddb3cd260543a9b2c22">mfem_mgis::PlaneRigidBody3D</a>, and <a class="el" href="structmfem__mgis_1_1_sphere_rigid_body3_d.html#a47a30a279e3593939f99f29d23d4734b">mfem_mgis::SphereRigidBody3D</a>.</p>
+<p>Implemented in <a class="el" href="structmfem__mgis_1_1_ellipsoid_rigid_body3_d.html#a4fb33d93cc1ad9a84838503aca1b3d62">mfem_mgis::EllipsoidRigidBody3D</a>, <a class="el" href="structmfem__mgis_1_1_general_rigid_body3_d.html#af6d766c1403aad1cfc38ccc9c764f7cc">mfem_mgis::GeneralRigidBody3D</a>, <a class="el" href="structmfem__mgis_1_1_mesh_rigid_body3_d.html#ab8b929472fdf0aa60945b34ad4ab4e89">mfem_mgis::MeshRigidBody3D</a>, <a class="el" href="structmfem__mgis_1_1_plane_rigid_body3_d.html#a7e5381e7f23f8ddb3cd260543a9b2c22">mfem_mgis::PlaneRigidBody3D</a>, and <a class="el" href="structmfem__mgis_1_1_sphere_rigid_body3_d.html#a47a30a279e3593939f99f29d23d4734b">mfem_mgis::SphereRigidBody3D</a>.</p>
 
 </div>
 </div>
@@ -352,7 +388,7 @@ Protected Attributes</h2></td></tr>
 
 <p>velocity of the body material point at the contact, at time <span class="tt">t</span> </p>
 
-<p>Implemented in <a class="el" href="structmfem__mgis_1_1_ellipsoid_rigid_body3_d.html#a280321449e179a02ea3bfab071e754e8">mfem_mgis::EllipsoidRigidBody3D</a>, <a class="el" href="structmfem__mgis_1_1_general_rigid_body3_d.html#ad70a68fa8414ba81a6b506ffaf22942a">mfem_mgis::GeneralRigidBody3D</a>, <a class="el" href="structmfem__mgis_1_1_plane_rigid_body3_d.html#a267ef9edab84ca818cd1c46721ea2bd4">mfem_mgis::PlaneRigidBody3D</a>, and <a class="el" href="structmfem__mgis_1_1_sphere_rigid_body3_d.html#a76786fc6805fee0569bd943e05e85673">mfem_mgis::SphereRigidBody3D</a>.</p>
+<p>Implemented in <a class="el" href="structmfem__mgis_1_1_ellipsoid_rigid_body3_d.html#a280321449e179a02ea3bfab071e754e8">mfem_mgis::EllipsoidRigidBody3D</a>, <a class="el" href="structmfem__mgis_1_1_general_rigid_body3_d.html#ad70a68fa8414ba81a6b506ffaf22942a">mfem_mgis::GeneralRigidBody3D</a>, <a class="el" href="structmfem__mgis_1_1_mesh_rigid_body3_d.html#ae9c291e399a009f0e57f609de362be69">mfem_mgis::MeshRigidBody3D</a>, <a class="el" href="structmfem__mgis_1_1_plane_rigid_body3_d.html#a267ef9edab84ca818cd1c46721ea2bd4">mfem_mgis::PlaneRigidBody3D</a>, and <a class="el" href="structmfem__mgis_1_1_sphere_rigid_body3_d.html#a76786fc6805fee0569bd943e05e85673">mfem_mgis::SphereRigidBody3D</a>.</p>
 
 </div>
 </div>

@@ -8,7 +8,9 @@ var structmfem__mgis_1_1unit__tests_1_1_test_parameters =
     [ "linearsolver", "structmfem__mgis_1_1unit__tests_1_1_test_parameters.html#a4a2bdd239c5ec1a40d17b25c7711ae6f", null ],
     [ "mesh_file", "structmfem__mgis_1_1unit__tests_1_1_test_parameters.html#adba97fe21832cfdf65dbceb1de22e258", null ],
     [ "nonlinear_solver", "structmfem__mgis_1_1unit__tests_1_1_test_parameters.html#a882eabcb2d23adb64aaf37bfa24e8c9e", null ],
+    [ "number_of_steps", "structmfem__mgis_1_1unit__tests_1_1_test_parameters.html#a49f8db6e8dcec2aaff500cfc287d2359", null ],
     [ "order", "structmfem__mgis_1_1unit__tests_1_1_test_parameters.html#a7dea92375c0fd4bf514440f0138c36ca", null ],
     [ "parallel", "structmfem__mgis_1_1unit__tests_1_1_test_parameters.html#a553d298d8b6ff821285961b7e17d2c68", null ],
-    [ "reference_file", "structmfem__mgis_1_1unit__tests_1_1_test_parameters.html#a61b35811bf67939b763b16014330374f", null ]
+    [ "reference_file", "structmfem__mgis_1_1unit__tests_1_1_test_parameters.html#a61b35811bf67939b763b16014330374f", null ],
+    [ "relative_tolerance", "structmfem__mgis_1_1unit__tests_1_1_test_parameters.html#a35fd3cdea13c6e7102c2d8c482cda1bc", null ]
 ];

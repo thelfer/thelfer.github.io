@@ -140,6 +140,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:ad7e5872b6987edeeebb59dae9627642f"><td class="mdescLeft">&#160;</td><td class="mdescRight">signed distance from <span class="tt">x</span> to the ellipse at time <span class="tt">t</span>  <br /></td></tr>
 <tr class="memitem:a09182791aaf127da3ae44b0e2ebc841e" id="r_a09182791aaf127da3ae44b0e2ebc841e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespacemfem__mgis.html#a52a05d9998193eb43ca05316424fd74d">Point</a>&lt; 2 &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a09182791aaf127da3ae44b0e2ebc841e">normal</a> (const <a class="el" href="namespacemfem__mgis.html#a52a05d9998193eb43ca05316424fd74d">Point</a>&lt; 2 &gt; &amp;x, const <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a> t) const noexcept override</td></tr>
 <tr class="memdesc:a09182791aaf127da3ae44b0e2ebc841e"><td class="mdescLeft">&#160;</td><td class="mdescRight">outward unit normal of the ellipse at time <span class="tt">t</span>  <br /></td></tr>
+<tr class="memitem:a2f2c57e1e57966891eaea2310f167952" id="r_a2f2c57e1e57966891eaea2310f167952"><td class="memItemLeft" align="right" valign="top">std::optional&lt; tfel::math::tmatrix&lt; 2, 2, <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a> &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2f2c57e1e57966891eaea2310f167952">distanceHessian</a> (const <a class="el" href="namespacemfem__mgis.html#a52a05d9998193eb43ca05316424fd74d">Point</a>&lt; 2 &gt; &amp;x, const <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a> t) const noexcept override</td></tr>
+<tr class="memdesc:a2f2c57e1e57966891eaea2310f167952"><td class="mdescLeft">&#160;</td><td class="mdescRight">Hessian of the signed distance to the ellipse at time <span class="tt">t</span>: <span class="tt">kappa / (1 + d kappa) e ⊗ e</span>, mapped to the global frame, where <span class="tt">kappa</span> is the curvature of the ellipse at the point <span class="tt">q</span> closest to <span class="tt">x</span>, <span class="tt">e</span> the unit tangent there and <span class="tt">d</span> the signed distance. This is the shape operator of the parallel surface at distance <span class="tt">d</span>: it is exact for the points lying outside the ellipse and, for the interior points, as long as <span class="tt">x</span> does not reach the centre of curvature along the normal, an empty optional being returned otherwise. See <a class="el" href="structmfem__mgis_1_1_abstract_rigid_body2_d.html#a5293760eabe711edf0edb6c3334cbebd" title="Hessian of the signed distance to the outer surface at the point x, at time t: the linearization of t...">AbstractRigidBody2D::distanceHessian</a>.  <br /></td></tr>
 <tr class="memitem:acaafaaeb6e39963484fc2075386662b2" id="r_acaafaaeb6e39963484fc2075386662b2"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespacemfem__mgis.html#a52a05d9998193eb43ca05316424fd74d">Point</a>&lt; 2 &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acaafaaeb6e39963484fc2075386662b2">velocity</a> (const <a class="el" href="namespacemfem__mgis.html#a52a05d9998193eb43ca05316424fd74d">Point</a>&lt; 2 &gt; &amp;x, const <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a> t) const noexcept override</td></tr>
 <tr class="memdesc:acaafaaeb6e39963484fc2075386662b2"><td class="mdescLeft">&#160;</td><td class="mdescRight">velocity of the body material point at the contact at time <span class="tt">t</span>  <br /></td></tr>
 <tr class="memitem:abf2dd077152880675b8f43826f01c053" id="r_abf2dd077152880675b8f43826f01c053"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abf2dd077152880675b8f43826f01c053">hasMotion</a> () const noexcept override</td></tr>
@@ -178,8 +180,8 @@ Additional Inherited Members</h2></td></tr>
 <div class="fragment"><div class="line">d(x, t)  = <span class="keywordtype">signed</span> <a class="code hl_function" href="#ad7e5872b6987edeeebb59dae9627642f">distance</a> from toLocal(x, t) to the ellipse</div>
 <div class="line">n(x, t)  = orientation(t) . <a class="code hl_variable" href="#acd04cc3afb591651fe931b4bc4c64f82">axes</a> . normal_at_closest_point</div>
 <div class="line">v(x, t)  = <a class="code hl_variable" href="#ac84079f00eac0f9e67d511f2fd42c6fc">motion</a>.velocity(x, t)</div>
-<div class="ttc" id="astructmfem__mgis_1_1_ellipse_rigid_body2_d_html_ac84079f00eac0f9e67d511f2fd42c6fc"><div class="ttname"><a href="#ac84079f00eac0f9e67d511f2fd42c6fc">mfem_mgis::EllipseRigidBody2D::motion</a></div><div class="ttdeci">std::optional&lt; RigidBodyMotion2D &gt; motion</div><div class="ttdoc">the rigid body motion, if the ellipse is moving</div><div class="ttdef"><b>Definition</b> EllipseRigidBody2D.hxx:102</div></div>
-<div class="ttc" id="astructmfem__mgis_1_1_ellipse_rigid_body2_d_html_acd04cc3afb591651fe931b4bc4c64f82"><div class="ttname"><a href="#acd04cc3afb591651fe931b4bc4c64f82">mfem_mgis::EllipseRigidBody2D::axes</a></div><div class="ttdeci">RigidBodyOrientation2D axes</div><div class="ttdoc">the orientation of the semi-axes, in the body frame</div><div class="ttdef"><b>Definition</b> EllipseRigidBody2D.hxx:100</div></div>
+<div class="ttc" id="astructmfem__mgis_1_1_ellipse_rigid_body2_d_html_ac84079f00eac0f9e67d511f2fd42c6fc"><div class="ttname"><a href="#ac84079f00eac0f9e67d511f2fd42c6fc">mfem_mgis::EllipseRigidBody2D::motion</a></div><div class="ttdeci">std::optional&lt; RigidBodyMotion2D &gt; motion</div><div class="ttdoc">the rigid body motion, if the ellipse is moving</div><div class="ttdef"><b>Definition</b> EllipseRigidBody2D.hxx:113</div></div>
+<div class="ttc" id="astructmfem__mgis_1_1_ellipse_rigid_body2_d_html_acd04cc3afb591651fe931b4bc4c64f82"><div class="ttname"><a href="#acd04cc3afb591651fe931b4bc4c64f82">mfem_mgis::EllipseRigidBody2D::axes</a></div><div class="ttdeci">RigidBodyOrientation2D axes</div><div class="ttdoc">the orientation of the semi-axes, in the body frame</div><div class="ttdef"><b>Definition</b> EllipseRigidBody2D.hxx:111</div></div>
 <div class="ttc" id="astructmfem__mgis_1_1_ellipse_rigid_body2_d_html_ad7e5872b6987edeeebb59dae9627642f"><div class="ttname"><a href="#ad7e5872b6987edeeebb59dae9627642f">mfem_mgis::EllipseRigidBody2D::distance</a></div><div class="ttdeci">real distance(const Point&lt; 2 &gt; &amp;x, const real t) const noexcept override</div><div class="ttdoc">signed distance from x to the ellipse at time t</div></div>
 </div><!-- fragment --><p>When no motion is provided the ellipse is fixed, but it keeps the orientation <span class="tt"><a class="el" href="#acd04cc3afb591651fe931b4bc4c64f82" title="the orientation of the semi-axes, in the body frame">axes</a></span>.</p>
 <dl class="section note"><dt>Note</dt><dd>unlike the line and the circle, here the normal is evaluated at the point of the ellipse closest to <span class="tt">x</span>, not at <span class="tt">x</span> itself. </dd></dl>
@@ -346,6 +348,39 @@ Additional Inherited Members</h2></td></tr>
 <p>signed distance from <span class="tt">x</span> to the ellipse at time <span class="tt">t</span> </p>
 
 <p>Implements <a class="el" href="structmfem__mgis_1_1_abstract_rigid_body2_d.html#aa5bdc62ea09cd16ecec26e623fcc9eb3">mfem_mgis::AbstractRigidBody2D</a>.</p>
+
+</div>
+</div>
+<a id="a2f2c57e1e57966891eaea2310f167952" name="a2f2c57e1e57966891eaea2310f167952"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2f2c57e1e57966891eaea2310f167952">&#9670;&#160;</a></span>distanceHessian()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::optional&lt; tfel::math::tmatrix&lt; 2, 2, <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a> &gt; &gt; mfem_mgis::EllipseRigidBody2D::distanceHessian </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="namespacemfem__mgis.html#a52a05d9998193eb43ca05316424fd74d">Point</a>&lt; 2 &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>x</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a></td>          <td class="paramname"><span class="paramname"><em>t</em></span>&#160;) const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Hessian of the signed distance to the ellipse at time <span class="tt">t</span>: <span class="tt">kappa / (1 + d kappa) e ⊗ e</span>, mapped to the global frame, where <span class="tt">kappa</span> is the curvature of the ellipse at the point <span class="tt">q</span> closest to <span class="tt">x</span>, <span class="tt">e</span> the unit tangent there and <span class="tt">d</span> the signed distance. This is the shape operator of the parallel surface at distance <span class="tt">d</span>: it is exact for the points lying outside the ellipse and, for the interior points, as long as <span class="tt">x</span> does not reach the centre of curvature along the normal, an empty optional being returned otherwise. See <a class="el" href="structmfem__mgis_1_1_abstract_rigid_body2_d.html#a5293760eabe711edf0edb6c3334cbebd" title="Hessian of the signed distance to the outer surface at the point x, at time t: the linearization of t...">AbstractRigidBody2D::distanceHessian</a>. </p>
+
+<p>Reimplemented from <a class="el" href="structmfem__mgis_1_1_abstract_rigid_body2_d.html#a5293760eabe711edf0edb6c3334cbebd">mfem_mgis::AbstractRigidBody2D</a>.</p>
 
 </div>
 </div>

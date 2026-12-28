@@ -1,6 +1,7 @@
 var structmfem__mgis_1_1_abstract_constraint =
 [
     [ "~AbstractConstraint", "structmfem__mgis_1_1_abstract_constraint.html#a7ff979a720add66ab06041b523c3da74", null ],
+    [ "accumulateCurvatureHessian", "structmfem__mgis_1_1_abstract_constraint.html#a7a056020327141413b626a168b71a65b", null ],
     [ "getCandidateConstraintMatrix", "structmfem__mgis_1_1_abstract_constraint.html#a5cfc54005cd07ccd0e26069d218ac3a0", null ],
     [ "getCoarseRow", "structmfem__mgis_1_1_abstract_constraint.html#a9ef0b35fb582fc613500a04af0ac32b2", null ],
     [ "getConstraintMatrix", "structmfem__mgis_1_1_abstract_constraint.html#ad459014d14c4464db053c407fb9c3647", null ],
@@ -12,6 +13,7 @@ var structmfem__mgis_1_1_abstract_constraint =
     [ "getStrategyMethod", "structmfem__mgis_1_1_abstract_constraint.html#a446482a137ffd9ce4c69ad24d12c22cc", null ],
     [ "getStrategyMethodParameters", "structmfem__mgis_1_1_abstract_constraint.html#a1916d223a036a803a418f203252136d6", null ],
     [ "isUnilateral", "structmfem__mgis_1_1_abstract_constraint.html#a0afe82d23955cdde6a33d022eaeaae9e", null ],
+    [ "refreshConstraintRows", "structmfem__mgis_1_1_abstract_constraint.html#a8fddaebb9338b084e97969c1efc6d0ad", null ],
     [ "releaseTensileRows", "structmfem__mgis_1_1_abstract_constraint.html#abb491f7afdc7966e2422bcde0d78c2c5", null ],
     [ "revert", "structmfem__mgis_1_1_abstract_constraint.html#a255d9c8be9c3fa0497f65aa7fc9212c8", null ],
     [ "setStrategy", "structmfem__mgis_1_1_abstract_constraint.html#ac319015ec3356ee0048379f8ef8207a6", null ],

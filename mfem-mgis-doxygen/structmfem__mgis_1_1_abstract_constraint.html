@@ -120,10 +120,11 @@ Inheritance diagram for mfem_mgis::AbstractConstraint:</div>
   <img src="structmfem__mgis_1_1_abstract_constraint.png" usemap="#mfem_5Fmgis_3A_3AAbstractConstraint_map" alt=""/>
   <map id="mfem_5Fmgis_3A_3AAbstractConstraint_map" name="mfem_5Fmgis_3A_3AAbstractConstraint_map">
 <area href="structmfem__mgis_1_1_constraint_base.html" title="base class for multi-point constraints" alt="mfem_mgis::ConstraintBase" shape="rect" coords="460,56,757,80"/>
-<area href="structmfem__mgis_1_1_fracture_surface_constraint.html" title="a unilateral multi-point constraint forbidding the interpenetration of a fracture surface" alt="mfem_mgis::FractureSurfaceConstraint" shape="rect" coords="0,112,297,136"/>
-<area href="structmfem__mgis_1_1_imposed_normal_displacement_constraint.html" title="a multi-point constraint constraining the normal displacement on a set of boundaries,..." alt="mfem_mgis::ImposedNormalDisplacementConstraint" shape="rect" coords="307,112,604,136"/>
-<area href="structmfem__mgis_1_1_rigid_body_unilateral_contact.html" title="a unilateral multi-point constraint describing the contact of a boundary on a rigid body" alt="mfem_mgis::RigidBodyUnilateralContact" shape="rect" coords="614,112,911,136"/>
+<area href="structmfem__mgis_1_1_contact_constraint_base.html" title="base class for contact constraints" alt="mfem_mgis::ContactConstraintBase" shape="rect" coords="0,112,297,136"/>
+<area href="structmfem__mgis_1_1_fracture_surface_constraint.html" title="a unilateral multi-point constraint forbidding the interpenetration of a fracture surface" alt="mfem_mgis::FractureSurfaceConstraint" shape="rect" coords="307,112,604,136"/>
+<area href="structmfem__mgis_1_1_imposed_normal_displacement_constraint.html" title="a multi-point constraint constraining the normal displacement on a set of boundaries,..." alt="mfem_mgis::ImposedNormalDisplacementConstraint" shape="rect" coords="614,112,911,136"/>
 <area href="structmfem__mgis_1_1_uniform_normal_displacement_constraint.html" title="a multi-point constraint imposing a uniform normal displacement on a set of boundaries,..." alt="mfem_mgis::UniformNormalDisplacementConstraint" shape="rect" coords="921,112,1218,136"/>
+<area href="structmfem__mgis_1_1_rigid_body_unilateral_contact.html" title="a unilateral multi-point constraint describing the contact of a boundary on a rigid body" alt="mfem_mgis::RigidBodyUnilateralContact" shape="rect" coords="0,168,297,192"/>
   </map>
 </div></div>
 <table class="memberdecls">
@@ -149,8 +150,12 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a5cfc54005cd07ccd0e26069d218ac3a0"><td class="mdescLeft">&#160;</td><td class="mdescRight">get the candidate rows of a unilateral constraint  <br /></td></tr>
 <tr class="memitem:a9388f86489b120454f3dba92062fb6e7" id="r_a9388f86489b120454f3dba92062fb6e7"><td class="memItemLeft" align="right" valign="top">virtual std::optional&lt; bool &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9388f86489b120454f3dba92062fb6e7">updateActiveSet</a> (Context &amp;ctx, const mfem::Vector &amp;u) noexcept=0</td></tr>
 <tr class="memdesc:a9388f86489b120454f3dba92062fb6e7"><td class="mdescLeft">&#160;</td><td class="mdescRight">update the active set of a unilateral constraint  <br /></td></tr>
+<tr class="memitem:a8fddaebb9338b084e97969c1efc6d0ad" id="r_a8fddaebb9338b084e97969c1efc6d0ad"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8fddaebb9338b084e97969c1efc6d0ad">refreshConstraintRows</a> (Context &amp;ctx, const mfem::Vector &amp;u) noexcept=0</td></tr>
+<tr class="memdesc:a8fddaebb9338b084e97969c1efc6d0ad"><td class="mdescLeft">&#160;</td><td class="mdescRight">refresh the rows of the constraint at the current estimate of the unknowns, without changing the active set  <br /></td></tr>
 <tr class="memitem:abb491f7afdc7966e2422bcde0d78c2c5" id="r_abb491f7afdc7966e2422bcde0d78c2c5"><td class="memItemLeft" align="right" valign="top">virtual std::optional&lt; bool &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abb491f7afdc7966e2422bcde0d78c2c5">releaseTensileRows</a> (Context &amp;ctx, const mfem::Vector &amp;row_multipliers, const <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a> tolerance) noexcept=0</td></tr>
 <tr class="memdesc:abb491f7afdc7966e2422bcde0d78c2c5"><td class="mdescLeft">&#160;</td><td class="mdescRight">release the active rows of a unilateral constraint which are in traction  <br /></td></tr>
+<tr class="memitem:a7a056020327141413b626a168b71a65b" id="r_a7a056020327141413b626a168b71a65b"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7a056020327141413b626a168b71a65b">accumulateCurvatureHessian</a> (mfem::SparseMatrix &amp;hessian, const mfem::Vector &amp;row_multipliers, const mfem::Vector &amp;u) const noexcept=0</td></tr>
+<tr class="memdesc:a7a056020327141413b626a168b71a65b"><td class="mdescLeft">&#160;</td><td class="mdescRight">accumulate the curvature term of the consistent linearization of the rows of the constraint into a matrix  <br /></td></tr>
 <tr class="memitem:a255d9c8be9c3fa0497f65aa7fc9212c8" id="r_a255d9c8be9c3fa0497f65aa7fc9212c8"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a255d9c8be9c3fa0497f65aa7fc9212c8">revert</a> ()=0</td></tr>
 <tr class="memdesc:a255d9c8be9c3fa0497f65aa7fc9212c8"><td class="mdescLeft">&#160;</td><td class="mdescRight">revert the internal state of the constraint to the beginning of the time step  <br /></td></tr>
 <tr class="memitem:a0bcf1fa00a76649cbc59002c7631543b" id="r_a0bcf1fa00a76649cbc59002c7631543b"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0bcf1fa00a76649cbc59002c7631543b">update</a> ()=0</td></tr>
@@ -176,6 +181,54 @@ virtual&#160;</td><td class="memItemRight" valign="bottom"><b>~AbstractConstrain
 <p>This class is a pure interface: it defines the contract a constraint shall fulfil, without providing any implementation. Default implementations of the optional features are provided by <span class="tt"><a class="el" href="structmfem__mgis_1_1_constraint_base.html" title="base class for multi-point constraints">ConstraintBase</a></span>.</p>
 <dl class="section see"><dt>See also</dt><dd><a class="el" href="structmfem__mgis_1_1_constraint_base.html" title="base class for multi-point constraints">ConstraintBase</a>, <a class="el" href="structmfem__mgis_1_1_imposed_normal_displacement_constraint.html" title="a multi-point constraint constraining the normal displacement on a set of boundaries,...">ImposedNormalDisplacementConstraint</a> </dd></dl>
 </div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
+<a id="a7a056020327141413b626a168b71a65b" name="a7a056020327141413b626a168b71a65b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7a056020327141413b626a168b71a65b">&#9670;&#160;</a></span>accumulateCurvatureHessian()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void mfem_mgis::AbstractConstraint::accumulateCurvatureHessian </td>
+          <td>(</td>
+          <td class="paramtype">mfem::SparseMatrix &amp;</td>          <td class="paramname"><span class="paramname"><em>hessian</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const mfem::Vector &amp;</td>          <td class="paramname"><span class="paramname"><em>row_multipliers</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const mfem::Vector &amp;</td>          <td class="paramname"><span class="paramname"><em>u</em></span>&#160;) const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel pure-virtual">pure virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>accumulate the curvature term of the consistent linearization of the rows of the constraint into a matrix </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">hessian</td><td>the matrix is accumulated as <span class="tt">hessian += sum_i lambda_i grad^2 c_i</span>, where <span class="tt">c_i(u)</span> is the residual of the <span class="tt">i</span>-th row of <span class="tt"><a class="el" href="#ad459014d14c4464db053c407fb9c3647" title="get the constraint matrix">getConstraintMatrix</a></span> as a function of the unknowns <span class="tt">u</span>, <span class="tt">lambda_i</span> the Lagrange multiplier of the row and <span class="tt">grad^2 c_i</span> its Hessian with respect to <span class="tt">u</span> </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">row_multipliers</td><td>Lagrange multipliers of the rows of <span class="tt"><a class="el" href="#ad459014d14c4464db053c407fb9c3647" title="get the constraint matrix">getConstraintMatrix</a></span>, in the order of the rows, in physical units, as returned by <span class="tt"><a class="el" href="structmfem__mgis_1_1_constrained_newton_solver.html#a7ef92eb8062d58b7247e7523cd9937e8" title="get the Lagrange multipliers associated with the multi-point constraints">ConstrainedNewtonSolver::getLagrangeMultipliers</a></span> </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">u</td><td>current estimate of the unknowns </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section note"><dt>Note</dt><dd>this term makes the Newton iteration on the coupled KKT system consistent with the dependence of the constraint rows on the unknowns: it is the Hessian of the Lagrangian of the constraint part. The term is optional: the default implementation provided by <span class="tt"><a class="el" href="structmfem__mgis_1_1_constraint_base.html" title="base class for multi-point constraints">ConstraintBase</a></span> does nothing, so that the linearization is then incomplete (quasi-Newton) and the enforcement falls back on the rows of the constraint matrix, which are refreshed at each active-set iteration by unilateral constraints, see <span class="tt"><a class="el" href="#a9388f86489b120454f3dba92062fb6e7" title="update the active set of a unilateral constraint">updateActiveSet</a></span>. The implementation shall not perform collective operations: it is called by all the processes, which may not own the same rows </dd></dl>
+<dl class="section see"><dt>See also</dt><dd><a class="el" href="structmfem__mgis_1_1_constraint_enforcement.html#aaedac0b1dc5cb2b713e9eeffc97204a0" title="assemble the coupled KKT system">ConstraintEnforcement::assembleCoupledSystem</a> </dd></dl>
+
+<p>Implemented in <a class="el" href="structmfem__mgis_1_1_constraint_base.html#ab6b1b505b9d9d2b03f8900c179da3c3f">mfem_mgis::ConstraintBase</a>, and <a class="el" href="structmfem__mgis_1_1_rigid_body_unilateral_contact.html#ac0ea3fd725f3afa5158f84224b4e9098">mfem_mgis::RigidBodyUnilateralContact</a>.</p>
+
+</div>
+</div>
 <a id="a5cfc54005cd07ccd0e26069d218ac3a0" name="a5cfc54005cd07ccd0e26069d218ac3a0"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a5cfc54005cd07ccd0e26069d218ac3a0">&#9670;&#160;</a></span>getCandidateConstraintMatrix()</h2>
 
@@ -517,6 +570,49 @@ virtual&#160;</td><td class="memItemRight" valign="bottom"><b>~AbstractConstrain
 
 </div>
 </div>
+<a id="a8fddaebb9338b084e97969c1efc6d0ad" name="a8fddaebb9338b084e97969c1efc6d0ad"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8fddaebb9338b084e97969c1efc6d0ad">&#9670;&#160;</a></span>refreshConstraintRows()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool mfem_mgis::AbstractConstraint::refreshConstraintRows </td>
+          <td>(</td>
+          <td class="paramtype">Context &amp;</td>          <td class="paramname"><span class="paramname"><em>ctx</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const mfem::Vector &amp;</td>          <td class="paramname"><span class="paramname"><em>u</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel pure-virtual">pure virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>refresh the rows of the constraint at the current estimate of the unknowns, without changing the active set </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">ctx</td><td>execution context </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">u</td><td>current estimate of the unknowns </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>true on success </dd></dl>
+<dl class="section note"><dt>Note</dt><dd>for a unilateral constraint whose rows depend on the unknowns, e.g. a contact normal evaluated at the deformed position of the nodes: the rows and the right-hand side are re-evaluated at <span class="tt">u</span>, so that the residual driven to zero by the Newton iteration is the residual of the continuous constraint and the consistent tangent assembled by the enforcement, see <span class="tt"><a class="el" href="#a7a056020327141413b626a168b71a65b" title="accumulate the curvature term of the consistent linearization of the rows of the constraint into a ma...">accumulateCurvatureHessian</a></span>, is its exact tangent. The active set is left untouched: it is decided by <span class="tt"><a class="el" href="#a9388f86489b120454f3dba92062fb6e7" title="update the active set of a unilateral constraint">updateActiveSet</a></span> at the active-set iterations. This method is called at each Newton iteration by <span class="tt"><a class="el" href="structmfem__mgis_1_1_constrained_newton_solver.html" title="implementation of the Newton solver accounting for multi-point constraints">ConstrainedNewtonSolver</a></span>, for the constraints enforced by Lagrange multipliers. The default implementation provided by <span class="tt"><a class="el" href="structmfem__mgis_1_1_constraint_base.html" title="base class for multi-point constraints">ConstraintBase</a></span> does nothing, which suits the constraints whose rows do not depend on the unknowns </dd></dl>
+<dl class="section see"><dt>See also</dt><dd><a class="el" href="#a9388f86489b120454f3dba92062fb6e7" title="update the active set of a unilateral constraint">updateActiveSet</a>, <a class="el" href="#a7a056020327141413b626a168b71a65b" title="accumulate the curvature term of the consistent linearization of the rows of the constraint into a ma...">accumulateCurvatureHessian</a> </dd></dl>
+
+<p>Implemented in <a class="el" href="structmfem__mgis_1_1_constraint_base.html#af7c6ddef8bda9cfba9df486dc41b6fc1">mfem_mgis::ConstraintBase</a>, and <a class="el" href="structmfem__mgis_1_1_rigid_body_unilateral_contact.html#a29faaffaaf5371050a5b9841e8bbdad2">mfem_mgis::RigidBodyUnilateralContact</a>.</p>
+
+</div>
+</div>
 <a id="abb491f7afdc7966e2422bcde0d78c2c5" name="abb491f7afdc7966e2422bcde0d78c2c5"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#abb491f7afdc7966e2422bcde0d78c2c5">&#9670;&#160;</a></span>releaseTensileRows()</h2>
 
@@ -589,7 +685,7 @@ virtual&#160;</td><td class="memItemRight" valign="bottom"><b>~AbstractConstrain
 </div><div class="memdoc">
 
 <p>revert the internal state of the constraint to the beginning of the time step </p>
-<dl class="section note"><dt>Note</dt><dd>this method is called by <span class="tt"><a class="el" href="structmfem__mgis_1_1_non_linear_evolution_problem_implementation_base.html#a421eedd0d5105f4d11cafef137839f19" title="revert the state to the beginning of the time step.">NonLinearEvolutionProblemImplementationBase::revert</a></span> when a time step is discarded, e.g. by substepping. The default implementation provided by <span class="tt"><a class="el" href="structmfem__mgis_1_1_constraint_base.html" title="base class for multi-point constraints">ConstraintBase</a></span> does nothing, which suits the constraints whose exposed data do not depend on the solution. Unilateral constraints override it to restore the active set saved by the last call to <span class="tt"><a class="el" href="#a0bcf1fa00a76649cbc59002c7631543b" title="save the internal state of the constraint at the end of a time step which is accepted">update</a></span>, so that the retry starts from the state of the beginning of the time step, and to discard the row gaps and the cached time, which are recomputed during the next resolution. The active set computed during the discarded resolution must not survive into the retry. </dd>
+<dl class="section note"><dt>Note</dt><dd>this method is called by <span class="tt"><a class="el" href="structmfem__mgis_1_1_non_linear_evolution_problem_implementation_base.html#a421eedd0d5105f4d11cafef137839f19" title="revert the state to the beginning of the time step.">NonLinearEvolutionProblemImplementationBase::revert</a></span> when a time step is discarded, e.g. by substepping. The default implementation provided by <span class="tt"><a class="el" href="structmfem__mgis_1_1_constraint_base.html" title="base class for multi-point constraints">ConstraintBase</a></span> does nothing, which suits the constraints whose exposed data do not depend on the solution. Unilateral constraints override it to restore the active set saved by the last call to <span class="tt"><a class="el" href="#a0bcf1fa00a76649cbc59002c7631543b" title="save the internal state of the constraint at the end of a time step which is accepted">update</a></span>, so that the retry starts from the state of the beginning of the time step, and to discard the row gaps and the cached time, which are recomputed during the next resolution. The frictional unilateral constraints restore the friction state saved by the last call to <span class="tt"><a class="el" href="#a0bcf1fa00a76649cbc59002c7631543b" title="save the internal state of the constraint at the end of a time step which is accepted">update</a></span> as well, so that the retry does not warm-start the friction from the unconverged iterate of the discarded resolution. The active set computed during the discarded resolution must not survive into the retry. </dd>
 <dd>
 this method is not marked <span class="tt">noexcept</span>: the unilateral overrides rebuild the exposed data, which allocates, and an allocation failure shall be reported by the <span class="tt">catch (...)</span> handler of the caller instead of terminating the process, see the A34 audit finding </dd></dl>
 

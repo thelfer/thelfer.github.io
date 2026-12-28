@@ -140,6 +140,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a6eb3e18ba2c2dbfb060ace06cda17797"><td class="mdescLeft">&#160;</td><td class="mdescRight">signed distance from <span class="tt">x</span> to the sphere at time <span class="tt">t</span>  <br /></td></tr>
 <tr class="memitem:a47a30a279e3593939f99f29d23d4734b" id="r_a47a30a279e3593939f99f29d23d4734b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespacemfem__mgis.html#a52a05d9998193eb43ca05316424fd74d">Point</a>&lt; 3 &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a47a30a279e3593939f99f29d23d4734b">normal</a> (const <a class="el" href="namespacemfem__mgis.html#a52a05d9998193eb43ca05316424fd74d">Point</a>&lt; 3 &gt; &amp;x, const <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a> t) const noexcept override</td></tr>
 <tr class="memdesc:a47a30a279e3593939f99f29d23d4734b"><td class="mdescLeft">&#160;</td><td class="mdescRight">outward unit normal of the sphere at time <span class="tt">t</span>  <br /></td></tr>
+<tr class="memitem:a5f661f1071174d1ab32300367eef1233" id="r_a5f661f1071174d1ab32300367eef1233"><td class="memItemLeft" align="right" valign="top">std::optional&lt; tfel::math::tmatrix&lt; 3, 3, <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a> &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5f661f1071174d1ab32300367eef1233">distanceHessian</a> (const <a class="el" href="namespacemfem__mgis.html#a52a05d9998193eb43ca05316424fd74d">Point</a>&lt; 3 &gt; &amp;x, const <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a> t) const noexcept override</td></tr>
+<tr class="memdesc:a5f661f1071174d1ab32300367eef1233"><td class="mdescLeft">&#160;</td><td class="mdescRight">Hessian of the signed distance to the sphere at time <span class="tt">t</span>: <span class="tt">(I - n ⊗ n) / |x_l - center|</span>, where <span class="tt">n</span> is the outward unit normal of the sphere at <span class="tt">x</span> and <span class="tt">x_l</span> is <span class="tt">x</span> in the body frame; on the outer surface <span class="tt">|x_l - center|</span> is the radius. See <a class="el" href="structmfem__mgis_1_1_abstract_rigid_body3_d.html#af2cfb3cfeaa26d1ac17068fcfa82bf54" title="Hessian of the signed distance to the outer surface at the point x, at time t: the linearization of t...">AbstractRigidBody3D::distanceHessian</a>. An empty optional is returned at the centre of the sphere, where the normal is undefined.  <br /></td></tr>
 <tr class="memitem:a76786fc6805fee0569bd943e05e85673" id="r_a76786fc6805fee0569bd943e05e85673"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespacemfem__mgis.html#a52a05d9998193eb43ca05316424fd74d">Point</a>&lt; 3 &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a76786fc6805fee0569bd943e05e85673">velocity</a> (const <a class="el" href="namespacemfem__mgis.html#a52a05d9998193eb43ca05316424fd74d">Point</a>&lt; 3 &gt; &amp;x, const <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a> t) const noexcept override</td></tr>
 <tr class="memdesc:a76786fc6805fee0569bd943e05e85673"><td class="mdescLeft">&#160;</td><td class="mdescRight">velocity of the body material point at the contact at time <span class="tt">t</span>  <br /></td></tr>
 <tr class="memitem:a8626e24a10dbb0e74251ac6f88d975b1" id="r_a8626e24a10dbb0e74251ac6f88d975b1"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8626e24a10dbb0e74251ac6f88d975b1">hasMotion</a> () const noexcept override</td></tr>
@@ -175,9 +177,9 @@ Additional Inherited Members</h2></td></tr>
 <div class="fragment"><div class="line">d(x, t)  = |x_l - <a class="code hl_variable" href="#ab3571e312ed781819fb0f17bd0989435">center</a>| - <a class="code hl_variable" href="#a58acb5cb6edf554aeff58ebea7055ee8">radius</a></div>
 <div class="line">n(x, t)  = orientation(t) . (x_l - <a class="code hl_variable" href="#ab3571e312ed781819fb0f17bd0989435">center</a>) / |x_l - <a class="code hl_variable" href="#ab3571e312ed781819fb0f17bd0989435">center</a>|</div>
 <div class="line">v(x, t)  = <a class="code hl_variable" href="#a6f285e47240014d05127e2e0b34ee05a">motion</a>.velocity(x, t)</div>
-<div class="ttc" id="astructmfem__mgis_1_1_sphere_rigid_body3_d_html_a58acb5cb6edf554aeff58ebea7055ee8"><div class="ttname"><a href="#a58acb5cb6edf554aeff58ebea7055ee8">mfem_mgis::SphereRigidBody3D::radius</a></div><div class="ttdeci">real radius</div><div class="ttdoc">the radius of the sphere</div><div class="ttdef"><b>Definition</b> SphereRigidBody3D.hxx:86</div></div>
-<div class="ttc" id="astructmfem__mgis_1_1_sphere_rigid_body3_d_html_a6f285e47240014d05127e2e0b34ee05a"><div class="ttname"><a href="#a6f285e47240014d05127e2e0b34ee05a">mfem_mgis::SphereRigidBody3D::motion</a></div><div class="ttdeci">std::optional&lt; RigidBodyMotion3D &gt; motion</div><div class="ttdoc">the rigid body motion, if the sphere is moving</div><div class="ttdef"><b>Definition</b> SphereRigidBody3D.hxx:88</div></div>
-<div class="ttc" id="astructmfem__mgis_1_1_sphere_rigid_body3_d_html_ab3571e312ed781819fb0f17bd0989435"><div class="ttname"><a href="#ab3571e312ed781819fb0f17bd0989435">mfem_mgis::SphereRigidBody3D::center</a></div><div class="ttdeci">Point&lt; 3 &gt; center</div><div class="ttdoc">the center of the sphere, in the body frame</div><div class="ttdef"><b>Definition</b> SphereRigidBody3D.hxx:84</div></div>
+<div class="ttc" id="astructmfem__mgis_1_1_sphere_rigid_body3_d_html_a58acb5cb6edf554aeff58ebea7055ee8"><div class="ttname"><a href="#a58acb5cb6edf554aeff58ebea7055ee8">mfem_mgis::SphereRigidBody3D::radius</a></div><div class="ttdeci">real radius</div><div class="ttdoc">the radius of the sphere</div><div class="ttdef"><b>Definition</b> SphereRigidBody3D.hxx:94</div></div>
+<div class="ttc" id="astructmfem__mgis_1_1_sphere_rigid_body3_d_html_a6f285e47240014d05127e2e0b34ee05a"><div class="ttname"><a href="#a6f285e47240014d05127e2e0b34ee05a">mfem_mgis::SphereRigidBody3D::motion</a></div><div class="ttdeci">std::optional&lt; RigidBodyMotion3D &gt; motion</div><div class="ttdoc">the rigid body motion, if the sphere is moving</div><div class="ttdef"><b>Definition</b> SphereRigidBody3D.hxx:96</div></div>
+<div class="ttc" id="astructmfem__mgis_1_1_sphere_rigid_body3_d_html_ab3571e312ed781819fb0f17bd0989435"><div class="ttname"><a href="#ab3571e312ed781819fb0f17bd0989435">mfem_mgis::SphereRigidBody3D::center</a></div><div class="ttdeci">Point&lt; 3 &gt; center</div><div class="ttdoc">the center of the sphere, in the body frame</div><div class="ttdef"><b>Definition</b> SphereRigidBody3D.hxx:92</div></div>
 </div><!-- fragment --><p>When no motion is provided the sphere is fixed: its body frame coincides with the global frame and its velocity vanishes.</p>
 <dl class="section note"><dt>Note</dt><dd>the normal is evaluated at the point of the sphere closest to <span class="tt">x</span>; for a sphere this is the radial direction. </dd></dl>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
@@ -337,6 +339,39 @@ Additional Inherited Members</h2></td></tr>
 <p>signed distance from <span class="tt">x</span> to the sphere at time <span class="tt">t</span> </p>
 
 <p>Implements <a class="el" href="structmfem__mgis_1_1_abstract_rigid_body3_d.html#aa5bced102a946d7889e8f2a15ad0ed0f">mfem_mgis::AbstractRigidBody3D</a>.</p>
+
+</div>
+</div>
+<a id="a5f661f1071174d1ab32300367eef1233" name="a5f661f1071174d1ab32300367eef1233"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5f661f1071174d1ab32300367eef1233">&#9670;&#160;</a></span>distanceHessian()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::optional&lt; tfel::math::tmatrix&lt; 3, 3, <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a> &gt; &gt; mfem_mgis::SphereRigidBody3D::distanceHessian </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="namespacemfem__mgis.html#a52a05d9998193eb43ca05316424fd74d">Point</a>&lt; 3 &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>x</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a></td>          <td class="paramname"><span class="paramname"><em>t</em></span>&#160;) const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Hessian of the signed distance to the sphere at time <span class="tt">t</span>: <span class="tt">(I - n ⊗ n) / |x_l - center|</span>, where <span class="tt">n</span> is the outward unit normal of the sphere at <span class="tt">x</span> and <span class="tt">x_l</span> is <span class="tt">x</span> in the body frame; on the outer surface <span class="tt">|x_l - center|</span> is the radius. See <a class="el" href="structmfem__mgis_1_1_abstract_rigid_body3_d.html#af2cfb3cfeaa26d1ac17068fcfa82bf54" title="Hessian of the signed distance to the outer surface at the point x, at time t: the linearization of t...">AbstractRigidBody3D::distanceHessian</a>. An empty optional is returned at the centre of the sphere, where the normal is undefined. </p>
+
+<p>Reimplemented from <a class="el" href="structmfem__mgis_1_1_abstract_rigid_body3_d.html#af2cfb3cfeaa26d1ac17068fcfa82bf54">mfem_mgis::AbstractRigidBody3D</a>.</p>
 
 </div>
 </div>

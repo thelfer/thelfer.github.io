@@ -3,7 +3,7 @@ var searchData=
   ['rawlocationidentifier_0',['RawLocationIdentifier',['../structmfem__mgis_1_1_mesh_discretization_1_1_raw_location_identifier.html',1,'mfem_mgis::MeshDiscretization']]],
   ['rawlocationidentifier_3c_20meshdiscretization_3a_3alocation_3a_3aon_5fboundaries_20_3e_1',['RawLocationIdentifier&lt; MeshDiscretization::Location::ON_BOUNDARIES &gt;',['../structmfem__mgis_1_1_mesh_discretization_1_1_raw_location_identifier.html',1,'mfem_mgis::MeshDiscretization']]],
   ['rawlocationidentifier_3c_20meshdiscretization_3a_3alocation_3a_3aon_5fmaterials_20_3e_2',['RawLocationIdentifier&lt; MeshDiscretization::Location::ON_MATERIALS &gt;',['../structmfem__mgis_1_1_mesh_discretization_1_1_raw_location_identifier.html',1,'mfem_mgis::MeshDiscretization']]],
-  ['result_3',['Result',['../structmfem__mgis_1_1_abstract_time_step_validator_1_1_result.html',1,'mfem_mgis::AbstractTimeStepValidator']]],
+  ['result_3',['Result',['../structmfem__mgis_1_1_abstract_time_step_validator_1_1_result.html',1,'mfem_mgis::AbstractTimeStepValidator::Result'],['../structmfem__mgis_1_1_mesh_facet_tree_1_1_result.html',1,'mfem_mgis::MeshFacetTree&lt; Facet &gt;::Result']]],
   ['rigidbodyfactory_4',['RigidBodyFactory',['../structmfem__mgis_1_1_rigid_body_factory.html',1,'mfem_mgis']]],
   ['rigidbodygenerator_5',['RigidBodyGenerator',['../structmfem__mgis_1_1_rigid_body_generator.html',1,'mfem_mgis']]],
   ['rigidbodyhandle_6',['RigidBodyHandle',['../structmfem__mgis_1_1_rigid_body_handle.html',1,'mfem_mgis']]],

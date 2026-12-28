@@ -123,6 +123,7 @@ Inheritance diagram for mfem_mgis::AbstractRigidBody2D:</div>
 <area href="structmfem__mgis_1_1_ellipse_rigid_body2_d.html" title="a rigid body whose outer surface is an ellipse" alt="mfem_mgis::EllipseRigidBody2D" shape="rect" coords="209,56,408,80"/>
 <area href="structmfem__mgis_1_1_general_rigid_body2_d.html" title="a rigid body of arbitrary shape defined by an implicit surface" alt="mfem_mgis::GeneralRigidBody2D" shape="rect" coords="418,56,617,80"/>
 <area href="structmfem__mgis_1_1_line_rigid_body2_d.html" title="a rigid body whose outer surface is a line" alt="mfem_mgis::LineRigidBody2D" shape="rect" coords="627,56,826,80"/>
+<area href="structmfem__mgis_1_1_mesh_rigid_body2_d.html" title="a rigid body whose outer surface is the boundary of a mesh" alt="mfem_mgis::MeshRigidBody2D" shape="rect" coords="836,56,1035,80"/>
   </map>
 </div></div>
 <table class="memberdecls">
@@ -132,10 +133,12 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:aa5bdc62ea09cd16ecec26e623fcc9eb3"><td class="mdescLeft">&#160;</td><td class="mdescRight">signed distance from the point <span class="tt">x</span> to the outer surface at time <span class="tt">t</span>; positive as long as <span class="tt">x</span> does not penetrate the body  <br /></td></tr>
 <tr class="memitem:ad9badf236cc70f4ef7ac38c251733ecb" id="r_ad9badf236cc70f4ef7ac38c251733ecb"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="namespacemfem__mgis.html#a52a05d9998193eb43ca05316424fd74d">Point</a>&lt; 2 &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad9badf236cc70f4ef7ac38c251733ecb">normal</a> (const <a class="el" href="namespacemfem__mgis.html#a52a05d9998193eb43ca05316424fd74d">Point</a>&lt; 2 &gt; &amp;x, <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a> t) const noexcept=0</td></tr>
 <tr class="memdesc:ad9badf236cc70f4ef7ac38c251733ecb"><td class="mdescLeft">&#160;</td><td class="mdescRight">outward unit normal of the outer surface at the point closest to <span class="tt">x</span>, at time <span class="tt">t</span>  <br /></td></tr>
+<tr class="memitem:a5293760eabe711edf0edb6c3334cbebd" id="r_a5293760eabe711edf0edb6c3334cbebd"><td class="memItemLeft" align="right" valign="top">virtual std::optional&lt; tfel::math::tmatrix&lt; 2, 2, <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a> &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5293760eabe711edf0edb6c3334cbebd">distanceHessian</a> (const <a class="el" href="namespacemfem__mgis.html#a52a05d9998193eb43ca05316424fd74d">Point</a>&lt; 2 &gt; &amp;x, <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a> t) const noexcept</td></tr>
+<tr class="memdesc:a5293760eabe711edf0edb6c3334cbebd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Hessian of the signed distance to the outer surface at the point <span class="tt">x</span>, at time <span class="tt">t</span>: the linearization of the outward unit normal with respect to <span class="tt">x</span>, which drives the curvature term of the consistent linearization of the contact constraint, see <a class="el" href="structmfem__mgis_1_1_rigid_body_unilateral_contact.html" title="a unilateral multi-point constraint describing the contact of a boundary on a rigid body">RigidBodyUnilateralContact</a>. An empty optional is returned when the curvature vanishes (flat bodies) or is not available (edges and corners of the bodies built from a mesh). In the second case, the linearization of the contact constraint is incomplete (quasi-Newton): the contact normal still follows the deformed position of the nodes, but the iterations converge linearly, or diverge if the surface is concave.  <br /></td></tr>
 <tr class="memitem:a6acb8ab33de6ae7ffb89d2be62844658" id="r_a6acb8ab33de6ae7ffb89d2be62844658"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="namespacemfem__mgis.html#a52a05d9998193eb43ca05316424fd74d">Point</a>&lt; 2 &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6acb8ab33de6ae7ffb89d2be62844658">velocity</a> (const <a class="el" href="namespacemfem__mgis.html#a52a05d9998193eb43ca05316424fd74d">Point</a>&lt; 2 &gt; &amp;x, <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a> t) const noexcept=0</td></tr>
 <tr class="memdesc:a6acb8ab33de6ae7ffb89d2be62844658"><td class="mdescLeft">&#160;</td><td class="mdescRight">velocity of the body material point at the contact, at time <span class="tt">t</span>  <br /></td></tr>
 <tr class="memitem:aa95839b49d06cae588e5632e99612add" id="r_aa95839b49d06cae588e5632e99612add"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa95839b49d06cae588e5632e99612add">hasMotion</a> () const noexcept=0</td></tr>
-<tr class="memdesc:aa95839b49d06cae588e5632e99612add"><td class="mdescLeft">&#160;</td><td class="mdescRight">declares whether the body carries a prescribed rigid-body motion; the friction models rely on it to skip the rigid-body velocity when there is none  <br /></td></tr>
+<tr class="memdesc:aa95839b49d06cae588e5632e99612add"><td class="mdescLeft">&#160;</td><td class="mdescRight">declares whether the body carries a prescribed rigid-body motion. The slip of the friction models is relative to the body: its velocity is not evaluated when there is no motion  <br /></td></tr>
 <tr class="memitem:a31b6cf32fb80a127310f77dc7db63b35" id="r_a31b6cf32fb80a127310f77dc7db63b35"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a31b6cf32fb80a127310f77dc7db63b35">addMotion</a> (Context &amp;ctx, const <a class="el" href="structmfem__mgis_1_1_rigid_body_motion2_d.html">RigidBodyMotion2D</a> &amp;motion) noexcept=0</td></tr>
 <tr class="memdesc:a31b6cf32fb80a127310f77dc7db63b35"><td class="mdescLeft">&#160;</td><td class="mdescRight">set the rigid body motion  <br /></td></tr>
 <tr class="memitem:a6ae18660c0e9df517f0d4d59716d04a5" id="r_a6ae18660c0e9df517f0d4d59716d04a5"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespacemfem__mgis.html#affd82860eb5258cfcec20de1083b1495">size_type</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6ae18660c0e9df517f0d4d59716d04a5">motionVersion</a> () const noexcept</td></tr>
@@ -190,7 +193,7 @@ Protected Attributes</h2></td></tr>
 <dl class="section return"><dt>Returns</dt><dd>true on success, false on failure </dd></dl>
 <dl class="section note"><dt>Note</dt><dd>this method makes it possible to define the motion after the construction of the body; it is how the bodies built by the body factory are given their motion. It fails and a message is registered in the context if the body cannot carry a motion </dd></dl>
 
-<p>Implemented in <a class="el" href="structmfem__mgis_1_1_circle_rigid_body2_d.html#a128398afea06d4e4796dfe80d6fa5789">mfem_mgis::CircleRigidBody2D</a>, <a class="el" href="structmfem__mgis_1_1_ellipse_rigid_body2_d.html#a46a147df56f9c7c166d5105de2a2e820">mfem_mgis::EllipseRigidBody2D</a>, <a class="el" href="structmfem__mgis_1_1_general_rigid_body2_d.html#a5e6a38df18bb416ba89949c1414a2a1d">mfem_mgis::GeneralRigidBody2D</a>, and <a class="el" href="structmfem__mgis_1_1_line_rigid_body2_d.html#a3826bd4a7ab17aa41dc32d6f0a6e1710">mfem_mgis::LineRigidBody2D</a>.</p>
+<p>Implemented in <a class="el" href="structmfem__mgis_1_1_circle_rigid_body2_d.html#a128398afea06d4e4796dfe80d6fa5789">mfem_mgis::CircleRigidBody2D</a>, <a class="el" href="structmfem__mgis_1_1_ellipse_rigid_body2_d.html#a46a147df56f9c7c166d5105de2a2e820">mfem_mgis::EllipseRigidBody2D</a>, <a class="el" href="structmfem__mgis_1_1_general_rigid_body2_d.html#a5e6a38df18bb416ba89949c1414a2a1d">mfem_mgis::GeneralRigidBody2D</a>, <a class="el" href="structmfem__mgis_1_1_line_rigid_body2_d.html#a3826bd4a7ab17aa41dc32d6f0a6e1710">mfem_mgis::LineRigidBody2D</a>, and <a class="el" href="structmfem__mgis_1_1_mesh_rigid_body2_d.html#a8809b84593afd567d3412af81ddf6c54">mfem_mgis::MeshRigidBody2D</a>.</p>
 
 </div>
 </div>
@@ -223,7 +226,40 @@ Protected Attributes</h2></td></tr>
 
 <p>signed distance from the point <span class="tt">x</span> to the outer surface at time <span class="tt">t</span>; positive as long as <span class="tt">x</span> does not penetrate the body </p>
 
-<p>Implemented in <a class="el" href="structmfem__mgis_1_1_circle_rigid_body2_d.html#a2d8565872d558208879914cf40fcda0e">mfem_mgis::CircleRigidBody2D</a>, <a class="el" href="structmfem__mgis_1_1_ellipse_rigid_body2_d.html#ad7e5872b6987edeeebb59dae9627642f">mfem_mgis::EllipseRigidBody2D</a>, <a class="el" href="structmfem__mgis_1_1_general_rigid_body2_d.html#a8068f1e9cd180ceb8913c4a421f4c793">mfem_mgis::GeneralRigidBody2D</a>, and <a class="el" href="structmfem__mgis_1_1_line_rigid_body2_d.html#ada3548b91842923674d723695d6b1a42">mfem_mgis::LineRigidBody2D</a>.</p>
+<p>Implemented in <a class="el" href="structmfem__mgis_1_1_circle_rigid_body2_d.html#a2d8565872d558208879914cf40fcda0e">mfem_mgis::CircleRigidBody2D</a>, <a class="el" href="structmfem__mgis_1_1_ellipse_rigid_body2_d.html#ad7e5872b6987edeeebb59dae9627642f">mfem_mgis::EllipseRigidBody2D</a>, <a class="el" href="structmfem__mgis_1_1_general_rigid_body2_d.html#a8068f1e9cd180ceb8913c4a421f4c793">mfem_mgis::GeneralRigidBody2D</a>, <a class="el" href="structmfem__mgis_1_1_line_rigid_body2_d.html#ada3548b91842923674d723695d6b1a42">mfem_mgis::LineRigidBody2D</a>, and <a class="el" href="structmfem__mgis_1_1_mesh_rigid_body2_d.html#aa48089afc205325d877fdfcb35964d85">mfem_mgis::MeshRigidBody2D</a>.</p>
+
+</div>
+</div>
+<a id="a5293760eabe711edf0edb6c3334cbebd" name="a5293760eabe711edf0edb6c3334cbebd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5293760eabe711edf0edb6c3334cbebd">&#9670;&#160;</a></span>distanceHessian()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual std::optional&lt; tfel::math::tmatrix&lt; 2, 2, <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a> &gt; &gt; mfem_mgis::AbstractRigidBody2D::distanceHessian </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="namespacemfem__mgis.html#a52a05d9998193eb43ca05316424fd74d">Point</a>&lt; 2 &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>x</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a></td>          <td class="paramname"><span class="paramname"><em>t</em></span>&#160;) const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel virtual">virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Hessian of the signed distance to the outer surface at the point <span class="tt">x</span>, at time <span class="tt">t</span>: the linearization of the outward unit normal with respect to <span class="tt">x</span>, which drives the curvature term of the consistent linearization of the contact constraint, see <a class="el" href="structmfem__mgis_1_1_rigid_body_unilateral_contact.html" title="a unilateral multi-point constraint describing the contact of a boundary on a rigid body">RigidBodyUnilateralContact</a>. An empty optional is returned when the curvature vanishes (flat bodies) or is not available (edges and corners of the bodies built from a mesh). In the second case, the linearization of the contact constraint is incomplete (quasi-Newton): the contact normal still follows the deformed position of the nodes, but the iterations converge linearly, or diverge if the surface is concave. </p>
+
+<p>Reimplemented in <a class="el" href="structmfem__mgis_1_1_circle_rigid_body2_d.html#aee9bf5832acbc5b5b30e6c72b792b2ff">mfem_mgis::CircleRigidBody2D</a>, <a class="el" href="structmfem__mgis_1_1_ellipse_rigid_body2_d.html#a2f2c57e1e57966891eaea2310f167952">mfem_mgis::EllipseRigidBody2D</a>, <a class="el" href="structmfem__mgis_1_1_general_rigid_body2_d.html#a55075bb5db6b566304b62d40d5fc5155">mfem_mgis::GeneralRigidBody2D</a>, and <a class="el" href="structmfem__mgis_1_1_mesh_rigid_body2_d.html#a0f8af18646eb18ef15b28938b3bc6f1c">mfem_mgis::MeshRigidBody2D</a>.</p>
 
 </div>
 </div>
@@ -250,9 +286,9 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>declares whether the body carries a prescribed rigid-body motion; the friction models rely on it to skip the rigid-body velocity when there is none </p>
+<p>declares whether the body carries a prescribed rigid-body motion. The slip of the friction models is relative to the body: its velocity is not evaluated when there is no motion </p>
 
-<p>Implemented in <a class="el" href="structmfem__mgis_1_1_circle_rigid_body2_d.html#ac7f63fa7f20539c3183afb0c91a4f5ad">mfem_mgis::CircleRigidBody2D</a>, <a class="el" href="structmfem__mgis_1_1_ellipse_rigid_body2_d.html#abf2dd077152880675b8f43826f01c053">mfem_mgis::EllipseRigidBody2D</a>, <a class="el" href="structmfem__mgis_1_1_general_rigid_body2_d.html#a23fe5b648214ddfe8dcfb138f65a6004">mfem_mgis::GeneralRigidBody2D</a>, and <a class="el" href="structmfem__mgis_1_1_line_rigid_body2_d.html#a36550a73dcf707d0b7473507cac1b897">mfem_mgis::LineRigidBody2D</a>.</p>
+<p>Implemented in <a class="el" href="structmfem__mgis_1_1_circle_rigid_body2_d.html#ac7f63fa7f20539c3183afb0c91a4f5ad">mfem_mgis::CircleRigidBody2D</a>, <a class="el" href="structmfem__mgis_1_1_ellipse_rigid_body2_d.html#abf2dd077152880675b8f43826f01c053">mfem_mgis::EllipseRigidBody2D</a>, <a class="el" href="structmfem__mgis_1_1_general_rigid_body2_d.html#a23fe5b648214ddfe8dcfb138f65a6004">mfem_mgis::GeneralRigidBody2D</a>, <a class="el" href="structmfem__mgis_1_1_line_rigid_body2_d.html#a36550a73dcf707d0b7473507cac1b897">mfem_mgis::LineRigidBody2D</a>, and <a class="el" href="structmfem__mgis_1_1_mesh_rigid_body2_d.html#a51e81e8793dcce30a22ecee0d499bd20">mfem_mgis::MeshRigidBody2D</a>.</p>
 
 </div>
 </div>
@@ -314,7 +350,7 @@ Protected Attributes</h2></td></tr>
 
 <p>outward unit normal of the outer surface at the point closest to <span class="tt">x</span>, at time <span class="tt">t</span> </p>
 
-<p>Implemented in <a class="el" href="structmfem__mgis_1_1_circle_rigid_body2_d.html#a735a9929bbca88141caa4403c6005518">mfem_mgis::CircleRigidBody2D</a>, <a class="el" href="structmfem__mgis_1_1_ellipse_rigid_body2_d.html#a09182791aaf127da3ae44b0e2ebc841e">mfem_mgis::EllipseRigidBody2D</a>, <a class="el" href="structmfem__mgis_1_1_general_rigid_body2_d.html#ae22d2a777cd5d3a5909f15a116613df3">mfem_mgis::GeneralRigidBody2D</a>, and <a class="el" href="structmfem__mgis_1_1_line_rigid_body2_d.html#a48b9a42d3a7234ce53292b5da2973866">mfem_mgis::LineRigidBody2D</a>.</p>
+<p>Implemented in <a class="el" href="structmfem__mgis_1_1_circle_rigid_body2_d.html#a735a9929bbca88141caa4403c6005518">mfem_mgis::CircleRigidBody2D</a>, <a class="el" href="structmfem__mgis_1_1_ellipse_rigid_body2_d.html#a09182791aaf127da3ae44b0e2ebc841e">mfem_mgis::EllipseRigidBody2D</a>, <a class="el" href="structmfem__mgis_1_1_general_rigid_body2_d.html#ae22d2a777cd5d3a5909f15a116613df3">mfem_mgis::GeneralRigidBody2D</a>, <a class="el" href="structmfem__mgis_1_1_line_rigid_body2_d.html#a48b9a42d3a7234ce53292b5da2973866">mfem_mgis::LineRigidBody2D</a>, and <a class="el" href="structmfem__mgis_1_1_mesh_rigid_body2_d.html#a1007adc91c8ed4db537a3bb10e731b50">mfem_mgis::MeshRigidBody2D</a>.</p>
 
 </div>
 </div>
@@ -347,7 +383,7 @@ Protected Attributes</h2></td></tr>
 
 <p>velocity of the body material point at the contact, at time <span class="tt">t</span> </p>
 
-<p>Implemented in <a class="el" href="structmfem__mgis_1_1_circle_rigid_body2_d.html#a1942cd0222a6b2abf9e5e260286e0d1c">mfem_mgis::CircleRigidBody2D</a>, <a class="el" href="structmfem__mgis_1_1_ellipse_rigid_body2_d.html#acaafaaeb6e39963484fc2075386662b2">mfem_mgis::EllipseRigidBody2D</a>, <a class="el" href="structmfem__mgis_1_1_general_rigid_body2_d.html#ae92dc13a36f09c81adf8cb344c5a8df6">mfem_mgis::GeneralRigidBody2D</a>, and <a class="el" href="structmfem__mgis_1_1_line_rigid_body2_d.html#a7829e7d9e785a92bbb901fed3076ecdb">mfem_mgis::LineRigidBody2D</a>.</p>
+<p>Implemented in <a class="el" href="structmfem__mgis_1_1_circle_rigid_body2_d.html#a1942cd0222a6b2abf9e5e260286e0d1c">mfem_mgis::CircleRigidBody2D</a>, <a class="el" href="structmfem__mgis_1_1_ellipse_rigid_body2_d.html#acaafaaeb6e39963484fc2075386662b2">mfem_mgis::EllipseRigidBody2D</a>, <a class="el" href="structmfem__mgis_1_1_general_rigid_body2_d.html#ae92dc13a36f09c81adf8cb344c5a8df6">mfem_mgis::GeneralRigidBody2D</a>, <a class="el" href="structmfem__mgis_1_1_line_rigid_body2_d.html#a7829e7d9e785a92bbb901fed3076ecdb">mfem_mgis::LineRigidBody2D</a>, and <a class="el" href="structmfem__mgis_1_1_mesh_rigid_body2_d.html#adbe54555764bf4cc923057c2310b030e">mfem_mgis::MeshRigidBody2D</a>.</p>
 
 </div>
 </div>

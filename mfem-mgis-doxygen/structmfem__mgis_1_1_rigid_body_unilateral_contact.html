@@ -119,6 +119,7 @@ Inheritance diagram for mfem_mgis::RigidBodyUnilateralContact:</div>
  <div class="center">
   <img src="structmfem__mgis_1_1_rigid_body_unilateral_contact.png" usemap="#mfem_5Fmgis_3A_3ARigidBodyUnilateralContact_map" alt=""/>
   <map id="mfem_5Fmgis_3A_3ARigidBodyUnilateralContact_map" name="mfem_5Fmgis_3A_3ARigidBodyUnilateralContact_map">
+<area href="structmfem__mgis_1_1_contact_constraint_base.html" title="base class for contact constraints" alt="mfem_mgis::ContactConstraintBase" shape="rect" coords="0,112,232,136"/>
 <area href="structmfem__mgis_1_1_constraint_base.html" title="base class for multi-point constraints" alt="mfem_mgis::ConstraintBase" shape="rect" coords="0,56,232,80"/>
 <area href="structmfem__mgis_1_1_abstract_constraint.html" title="abstract base class for multi-point constraints" alt="mfem_mgis::AbstractConstraint" shape="rect" coords="0,0,232,24"/>
   </map>
@@ -136,8 +137,12 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a16150a08caab4d05e2e04beb69b8bdc3"><td class="mdescLeft">&#160;</td><td class="mdescRight">define the rigid body on which the contact is prescribed, in 3D  <br /></td></tr>
 <tr class="memitem:a7106a904b8cfd8d898a968cc6c804918" id="r_a7106a904b8cfd8d898a968cc6c804918"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7106a904b8cfd8d898a968cc6c804918">defineRigidBody</a> (Context &amp;ctx, <a class="el" href="structmfem__mgis_1_1_rigid_body_handle.html">RigidBodyHandle</a> b) noexcept</td></tr>
 <tr class="memdesc:a7106a904b8cfd8d898a968cc6c804918"><td class="mdescLeft">&#160;</td><td class="mdescRight">define the rigid body on which the contact is prescribed, from a handle built by the <span class="tt"><a class="el" href="structmfem__mgis_1_1_rigid_body_factory.html" title="abstract factory for rigid bodies">RigidBodyFactory</a></span>  <br /></td></tr>
+<tr class="memitem:a1789f0657e60f7a4b3f6c3abb075067f" id="r_a1789f0657e60f7a4b3f6c3abb075067f"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1789f0657e60f7a4b3f6c3abb075067f">defineRigidBody</a> (Context &amp;ctx, const mfem::Mesh &amp;mesh, std::vector&lt; <a class="el" href="namespacemfem__mgis.html#affd82860eb5258cfcec20de1083b1495">size_type</a> &gt; boundary_attributes, const bool reverse_normals=false) noexcept</td></tr>
+<tr class="memdesc:a1789f0657e60f7a4b3f6c3abb075067f"><td class="mdescLeft">&#160;</td><td class="mdescRight">define the rigid body on which the contact is prescribed, from the boundary facets of a mesh  <br /></td></tr>
 <tr class="memitem:a1df2eb785cebec0b1861dba87dd6969a" id="r_a1df2eb785cebec0b1861dba87dd6969a"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1df2eb785cebec0b1861dba87dd6969a">setSmallStrainHypothesis</a> (const bool b)</td></tr>
 <tr class="memdesc:a1df2eb785cebec0b1861dba87dd6969a"><td class="mdescLeft">&#160;</td><td class="mdescRight">set the small strain hypothesis  <br /></td></tr>
+<tr class="memitem:a39d7224d5ee583de911b30c2d64f9032" id="r_a39d7224d5ee583de911b30c2d64f9032"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a39d7224d5ee583de911b30c2d64f9032">setFrictionModel</a> (Context &amp;ctx, const <a class="el" href="structmfem__mgis_1_1_parameters.html">Parameters</a> &amp;fm) noexcept</td></tr>
+<tr class="memdesc:a39d7224d5ee583de911b30c2d64f9032"><td class="mdescLeft">&#160;</td><td class="mdescRight">set the friction model of the contact  <br /></td></tr>
 <tr class="memitem:a4a30c667b5e5b9ed324b2642a249a656" id="r_a4a30c667b5e5b9ed324b2642a249a656"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4a30c667b5e5b9ed324b2642a249a656">defineRigidBodyOuterSurface</a> (Context &amp;ctx, std::function&lt; <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a>(<a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a>, <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a>, <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a>)&gt; f, std::function&lt; <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a>(<a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a>, <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a>, <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a>)&gt; df_dx, std::function&lt; <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a>(<a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a>, <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a>, <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a>)&gt; df_dy) noexcept</td></tr>
 <tr class="memdesc:a4a30c667b5e5b9ed324b2642a249a656"><td class="mdescLeft">&#160;</td><td class="mdescRight">define the outer surface of the rigid body in 2D  <br /></td></tr>
 <tr class="memitem:a7c777f9934b4a1276ec8b89093ee2888" id="r_a7c777f9934b4a1276ec8b89093ee2888"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7c777f9934b4a1276ec8b89093ee2888">defineRigidBodyOuterSurface</a> (Context &amp;ctx, std::function&lt; <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a>(<a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a>, <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a>, <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a>, <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a>)&gt; f, std::function&lt; <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a>(<a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a>, <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a>, <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a>, <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a>)&gt; df_dx, std::function&lt; <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a>(<a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a>, <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a>, <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a>, <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a>)&gt; df_dy, std::function&lt; <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a>(<a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a>, <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a>, <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a>, <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a>)&gt; df_dz) noexcept</td></tr>
@@ -168,15 +173,55 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:ae736fab8280664d1cc0aa46dfdfb4885"><td class="mdescLeft">&#160;</td><td class="mdescRight">update the value of the constraints  <br /></td></tr>
 <tr class="memitem:aa190f86afe332c2fb4879f3a3763cb14" id="r_aa190f86afe332c2fb4879f3a3763cb14"><td class="memItemLeft" align="right" valign="top">std::optional&lt; bool &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa190f86afe332c2fb4879f3a3763cb14">updateActiveSet</a> (Context &amp;ctx, const mfem::Vector &amp;u) noexcept override</td></tr>
 <tr class="memdesc:aa190f86afe332c2fb4879f3a3763cb14"><td class="mdescLeft">&#160;</td><td class="mdescRight">update the active set of a unilateral constraint  <br /></td></tr>
+<tr class="memitem:a29faaffaaf5371050a5b9841e8bbdad2" id="r_a29faaffaaf5371050a5b9841e8bbdad2"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a29faaffaaf5371050a5b9841e8bbdad2">refreshConstraintRows</a> (Context &amp;ctx, const mfem::Vector &amp;u) noexcept override</td></tr>
+<tr class="memdesc:a29faaffaaf5371050a5b9841e8bbdad2"><td class="mdescLeft">&#160;</td><td class="mdescRight">refresh the rows of the constraint at the current estimate of the unknowns, without changing the active set  <br /></td></tr>
 <tr class="memitem:a4169b321d026b2e8257698701a2a78da" id="r_a4169b321d026b2e8257698701a2a78da"><td class="memItemLeft" align="right" valign="top">std::optional&lt; bool &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4169b321d026b2e8257698701a2a78da">releaseTensileRows</a> (Context &amp;ctx, const mfem::Vector &amp;row_multipliers, const <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a> tolerance) noexcept override</td></tr>
 <tr class="memdesc:a4169b321d026b2e8257698701a2a78da"><td class="mdescLeft">&#160;</td><td class="mdescRight">release the active rows of a unilateral constraint which are in traction  <br /></td></tr>
+<tr class="memitem:ac0ea3fd725f3afa5158f84224b4e9098" id="r_ac0ea3fd725f3afa5158f84224b4e9098"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac0ea3fd725f3afa5158f84224b4e9098">accumulateCurvatureHessian</a> (mfem::SparseMatrix &amp;hessian, const mfem::Vector &amp;row_multipliers, const mfem::Vector &amp;u) const noexcept override</td></tr>
+<tr class="memdesc:ac0ea3fd725f3afa5158f84224b4e9098"><td class="mdescLeft">&#160;</td><td class="mdescRight">accumulate the curvature term of the consistent linearization of the active contact rows into a matrix  <br /></td></tr>
+<tr class="memitem:ac73057708ac1dc9740d41196003c2e70" id="r_ac73057708ac1dc9740d41196003c2e70"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac73057708ac1dc9740d41196003c2e70">hasFriction</a> () const noexcept override</td></tr>
+<tr class="memdesc:ac73057708ac1dc9740d41196003c2e70"><td class="mdescLeft">&#160;</td><td class="mdescRight">returns true if the contact involves friction  <br /></td></tr>
+<tr class="memitem:a561dd776fb7a9eafc35683e405595f7c" id="r_a561dd776fb7a9eafc35683e405595f7c"><td class="memItemLeft" align="right" valign="top">const std::string &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a561dd776fb7a9eafc35683e405595f7c">getFrictionModel</a> () const noexcept</td></tr>
+<tr class="memdesc:a561dd776fb7a9eafc35683e405595f7c"><td class="mdescLeft">&#160;</td><td class="mdescRight">get the name of the friction model  <br /></td></tr>
+<tr class="memitem:a5763e4f27a8c6b9d339f7ab662843652" id="r_a5763e4f27a8c6b9d339f7ab662843652"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5763e4f27a8c6b9d339f7ab662843652">getFrictionCoefficient</a> () const noexcept</td></tr>
+<tr class="memdesc:a5763e4f27a8c6b9d339f7ab662843652"><td class="mdescLeft">&#160;</td><td class="mdescRight">get the friction coefficient of the Coulomb model  <br /></td></tr>
+<tr class="memitem:a134073f2c982beee28f2ef98908ffdb8" id="r_a134073f2c982beee28f2ef98908ffdb8"><td class="memItemLeft" align="right" valign="top">const std::string &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a134073f2c982beee28f2ef98908ffdb8">getFrictionMethod</a> () const noexcept override</td></tr>
+<tr class="memdesc:a134073f2c982beee28f2ef98908ffdb8"><td class="mdescLeft">&#160;</td><td class="mdescRight">get the name of the friction resolution method  <br /></td></tr>
+<tr class="memitem:aca70f61c0ee8d08b2ba76165a10f3f0d" id="r_aca70f61c0ee8d08b2ba76165a10f3f0d"><td class="memItemLeft" align="right" valign="top">const std::string &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aca70f61c0ee8d08b2ba76165a10f3f0d">getAcceleration</a> () const noexcept</td></tr>
+<tr class="memdesc:aca70f61c0ee8d08b2ba76165a10f3f0d"><td class="mdescLeft">&#160;</td><td class="mdescRight">get the fixed-point acceleration of the outer iteration of the augmented Lagrangian friction method  <br /></td></tr>
+<tr class="memitem:a3613fd9dd797a8a4919fee650f5d7faf" id="r_a3613fd9dd797a8a4919fee650f5d7faf"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3613fd9dd797a8a4919fee650f5d7faf">getUzawaTolerance</a> () const noexcept</td></tr>
+<tr class="memdesc:a3613fd9dd797a8a4919fee650f5d7faf"><td class="mdescLeft">&#160;</td><td class="mdescRight">get the tolerance of the acceleration of the friction directions  <br /></td></tr>
+<tr class="memitem:ab54ba489b140e8606c99ec930192c5be" id="r_ab54ba489b140e8606c99ec930192c5be"><td class="memItemLeft" align="right" valign="top">const std::vector&lt; int &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab54ba489b140e8606c99ec930192c5be">getExposedNormalRows</a> () const noexcept</td></tr>
+<tr class="memdesc:ab54ba489b140e8606c99ec930192c5be"><td class="mdescLeft">&#160;</td><td class="mdescRight">index of the exposed row of each candidate row, or -1 if the candidate row is not exposed: the exposed rows are the active rows, one normal row per active node, ordered as the candidate rows  <br /></td></tr>
+<tr class="memitem:ae3a5bf8381cf0ca4f3a62dcb385c5bf1" id="r_ae3a5bf8381cf0ca4f3a62dcb385c5bf1"><td class="memItemLeft" align="right" valign="top">const std::vector&lt; int &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae3a5bf8381cf0ca4f3a62dcb385c5bf1">getExposedTangentRows</a> () const noexcept</td></tr>
+<tr class="memdesc:ae3a5bf8381cf0ca4f3a62dcb385c5bf1"><td class="mdescLeft">&#160;</td><td class="mdescRight">index of the first exposed tangential row of each candidate row, or -1: a sticking active node exposes <span class="tt">mesh_dimension - 1</span> contiguous tangential rows after its normal row, see rebuildExposedData  <br /></td></tr>
+<tr class="memitem:ade0c17cba5fa1cbd911e72b94c17828e" id="r_ade0c17cba5fa1cbd911e72b94c17828e"><td class="memItemLeft" align="right" valign="top">mfem::Vector&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ade0c17cba5fa1cbd911e72b94c17828e">computeContactReaction</a> (const mfem::Vector &amp;row_multipliers, const mfem::Vector &amp;u) const noexcept</td></tr>
+<tr class="memdesc:ade0c17cba5fa1cbd911e72b94c17828e"><td class="mdescLeft">&#160;</td><td class="mdescRight">total force exerted on the structure by the rigid body through the contact at the current state: the sum, over the contacted nodes, of the normal force carried by the normal rows, of the tangential constraint force carried by the tangential rows of the sticking nodes, and of the saturated friction force mu P tau of the slipping nodes, where tau is the slip direction at the current estimate of the unknowns, see addFrictionContribution  <br /></td></tr>
+<tr class="memitem:af78c5876475d0d4651d938aab8ebdc77" id="r_af78c5876475d0d4651d938aab8ebdc77"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af78c5876475d0d4651d938aab8ebdc77">addFrictionContribution</a> (Context &amp;ctx, const mfem::Vector &amp;u, const mfem::Vector &amp;normal_multipliers, mfem::Vector &amp;residual, mfem::SparseMatrix &amp;jacobian) noexcept override</td></tr>
+<tr class="memdesc:af78c5876475d0d4651d938aab8ebdc77"><td class="mdescLeft">&#160;</td><td class="mdescRight">add the friction contribution of the contact to the residual and to the jacobian  <br /></td></tr>
+<tr class="memitem:a7c988374792c0bc1a0a52ea97fb6c21a" id="r_a7c988374792c0bc1a0a52ea97fb6c21a"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7c988374792c0bc1a0a52ea97fb6c21a">initializeActiveSet</a> (Context &amp;ctx, const mfem::Vector &amp;u0) noexcept override</td></tr>
+<tr class="memdesc:a7c988374792c0bc1a0a52ea97fb6c21a"><td class="mdescLeft">&#160;</td><td class="mdescRight">initialize the active set at the beginning of a time step  <br /></td></tr>
+<tr class="memitem:ac1762fb37cee08dece23a021f3e3644e" id="r_ac1762fb37cee08dece23a021f3e3644e"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac1762fb37cee08dece23a021f3e3644e">initializeFrictionState</a> (Context &amp;ctx, const mfem::Vector &amp;u0) noexcept override</td></tr>
+<tr class="memdesc:ac1762fb37cee08dece23a021f3e3644e"><td class="mdescLeft">&#160;</td><td class="mdescRight">initialize the friction state at the beginning of a resolution  <br /></td></tr>
+<tr class="memitem:ab5b2745da79db482e65191d8ac027a34" id="r_ab5b2745da79db482e65191d8ac027a34"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab5b2745da79db482e65191d8ac027a34">updateFrictionState</a> (Context &amp;ctx, const mfem::Vector &amp;u, const mfem::Vector &amp;forces, const mfem::Vector &amp;stiffnesses, const <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a> force_tolerance, const <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a> slip_tolerance, bool &amp;changed, <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a> &amp;variation) noexcept override</td></tr>
+<tr class="memdesc:ab5b2745da79db482e65191d8ac027a34"><td class="mdescLeft">&#160;</td><td class="mdescRight">update the friction state from the solution provided by the last internal solve  <br /></td></tr>
+<tr class="memitem:aefcbe86b1ede593739cec4b7a3378db8" id="r_aefcbe86b1ede593739cec4b7a3378db8"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aefcbe86b1ede593739cec4b7a3378db8">accumulateFrictionCoupling</a> (mfem::SparseMatrix &amp;coupling, const mfem::Vector &amp;row_multipliers, const mfem::Vector &amp;u) const noexcept override</td></tr>
+<tr class="memdesc:aefcbe86b1ede593739cec4b7a3378db8"><td class="mdescLeft">&#160;</td><td class="mdescRight">accumulate the coupling of the friction loads to the normal contact multipliers, see <a class="el" href="structmfem__mgis_1_1_contact_constraint_base.html" title="base class for contact constraints">ContactConstraintBase</a>  <br /></td></tr>
+<tr class="memitem:af61077d5aad0b9530008da12fe76d50d" id="r_af61077d5aad0b9530008da12fe76d50d"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af61077d5aad0b9530008da12fe76d50d">notifyEssentialContactDofs</a> (const std::vector&lt; <a class="el" href="namespacemfem__mgis.html#affd82860eb5258cfcec20de1083b1495">size_type</a> &gt; &amp;dofs) noexcept override</td></tr>
+<tr class="memdesc:af61077d5aad0b9530008da12fe76d50d"><td class="mdescLeft">&#160;</td><td class="mdescRight">store the essential degrees of freedom and rebuild the exposed data, see <a class="el" href="structmfem__mgis_1_1_contact_constraint_base.html#ad2ac6e3f76896ae93a7bfe0567857466" title="notify the contact constraint of the degrees of freedom handled by the Dirichlet boundary conditions">ContactConstraintBase::notifyEssentialContactDofs</a>  <br /></td></tr>
 <tr class="memitem:a262619db8323216956bcc874ead1fb47" id="r_a262619db8323216956bcc874ead1fb47"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a262619db8323216956bcc874ead1fb47">revert</a> () override</td></tr>
-<tr class="memdesc:a262619db8323216956bcc874ead1fb47"><td class="mdescLeft">&#160;</td><td class="mdescRight">restore the active set of the beginning of the time step and discard the row gaps and the cached time, which are recomputed during the next resolution, see <span class="tt"><a class="el" href="structmfem__mgis_1_1_abstract_constraint.html#a255d9c8be9c3fa0497f65aa7fc9212c8" title="revert the internal state of the constraint to the beginning of the time step">AbstractConstraint::revert</a></span>  <br /></td></tr>
+<tr class="memdesc:a262619db8323216956bcc874ead1fb47"><td class="mdescLeft">&#160;</td><td class="mdescRight">restore the active set and the friction state of the beginning of the time step and discard the row gaps and the cached time, which are recomputed during the next resolution, see <span class="tt"><a class="el" href="structmfem__mgis_1_1_abstract_constraint.html#a255d9c8be9c3fa0497f65aa7fc9212c8" title="revert the internal state of the constraint to the beginning of the time step">AbstractConstraint::revert</a></span>  <br /></td></tr>
 <tr class="memitem:a125b98e1cb0f109fbbb353e42a659220" id="r_a125b98e1cb0f109fbbb353e42a659220"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a125b98e1cb0f109fbbb353e42a659220">update</a> () override</td></tr>
-<tr class="memdesc:a125b98e1cb0f109fbbb353e42a659220"><td class="mdescLeft">&#160;</td><td class="mdescRight">save the active set, which is restored by <span class="tt"><a class="el" href="#a262619db8323216956bcc874ead1fb47" title="restore the active set of the beginning of the time step and discard the row gaps and the cached time...">revert</a></span>  <br /></td></tr>
+<tr class="memdesc:a125b98e1cb0f109fbbb353e42a659220"><td class="mdescLeft">&#160;</td><td class="mdescRight">save the active set and the friction state, which are restored by <span class="tt"><a class="el" href="#a262619db8323216956bcc874ead1fb47" title="restore the active set and the friction state of the beginning of the time step and discard the row g...">revert</a></span>  <br /></td></tr>
 <tr class="memitem:a570db5f5dd07f79d70b431130822fcda" id="r_a570db5f5dd07f79d70b431130822fcda"><td class="memItemLeft" align="right" valign="top"><a id="a570db5f5dd07f79d70b431130822fcda" name="a570db5f5dd07f79d70b431130822fcda"></a>
 &#160;</td><td class="memItemRight" valign="bottom"><b>~RigidBodyUnilateralContact</b> () override</td></tr>
 <tr class="memdesc:a570db5f5dd07f79d70b431130822fcda"><td class="mdescLeft">&#160;</td><td class="mdescRight">destructor <br /></td></tr>
+<tr class="inherit_header pub_methods_structmfem__mgis_1_1_contact_constraint_base"><td colspan="2" onclick="javascript:dynsection.toggleInherit('pub_methods_structmfem__mgis_1_1_contact_constraint_base')"><span class="dynarrow"><span class="arrowhead closed"></span></span>Public Member Functions inherited from <a class="el" href="structmfem__mgis_1_1_contact_constraint_base.html">mfem_mgis::ContactConstraintBase</a></td></tr>
+<tr class="memitem:a063c13c863d5e5196d7aa7a491d8e5e1 inherit pub_methods_structmfem__mgis_1_1_contact_constraint_base" id="r_a063c13c863d5e5196d7aa7a491d8e5e1"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structmfem__mgis_1_1_contact_constraint_base.html#a063c13c863d5e5196d7aa7a491d8e5e1">setTimeIncrement</a> (const <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a> dt) noexcept</td></tr>
+<tr class="memdesc:a063c13c863d5e5196d7aa7a491d8e5e1 inherit pub_methods_structmfem__mgis_1_1_contact_constraint_base"><td class="mdescLeft">&#160;</td><td class="mdescRight">set the time increment of the current time step  <br /></td></tr>
+<tr class="memitem:ae61268af94210cc912ae9a4bf1093a01 inherit pub_methods_structmfem__mgis_1_1_contact_constraint_base" id="r_ae61268af94210cc912ae9a4bf1093a01"><td class="memItemLeft" align="right" valign="top">
+&#160;</td><td class="memItemRight" valign="bottom"><b>~ContactConstraintBase</b> () override</td></tr>
+<tr class="memdesc:ae61268af94210cc912ae9a4bf1093a01 inherit pub_methods_structmfem__mgis_1_1_contact_constraint_base"><td class="mdescLeft">&#160;</td><td class="mdescRight">destructor <br /></td></tr>
 <tr class="inherit_header pub_methods_structmfem__mgis_1_1_constraint_base"><td colspan="2" onclick="javascript:dynsection.toggleInherit('pub_methods_structmfem__mgis_1_1_constraint_base')"><span class="dynarrow"><span class="arrowhead closed"></span></span>Public Member Functions inherited from <a class="el" href="structmfem__mgis_1_1_constraint_base.html">mfem_mgis::ConstraintBase</a></td></tr>
 <tr class="memitem:aeceeb9f78aeb8ee5acc38365e5cc2d2f inherit pub_methods_structmfem__mgis_1_1_constraint_base" id="r_aeceeb9f78aeb8ee5acc38365e5cc2d2f"><td class="memItemLeft" align="right" valign="top">OptionalReference&lt; const mfem::SparseMatrix &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structmfem__mgis_1_1_constraint_base.html#aeceeb9f78aeb8ee5acc38365e5cc2d2f">getCoarseRow</a> () const noexcept override</td></tr>
 <tr class="memdesc:aeceeb9f78aeb8ee5acc38365e5cc2d2f inherit pub_methods_structmfem__mgis_1_1_constraint_base"><td class="mdescLeft">&#160;</td><td class="mdescRight">get the local row defining the coarse coupling of the constraint  <br /></td></tr>
@@ -204,6 +249,10 @@ virtual&#160;</td><td class="memItemRight" valign="bottom"><b>~AbstractConstrain
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-inherited" class="groupheader"><a id="inherited" name="inherited"></a>
 Additional Inherited Members</h2></td></tr>
+<tr class="inherit_header pro_attribs_structmfem__mgis_1_1_contact_constraint_base"><td colspan="2" onclick="javascript:dynsection.toggleInherit('pro_attribs_structmfem__mgis_1_1_contact_constraint_base')"><span class="dynarrow"><span class="arrowhead closed"></span></span>Protected Attributes inherited from <a class="el" href="structmfem__mgis_1_1_contact_constraint_base.html">mfem_mgis::ContactConstraintBase</a></td></tr>
+<tr class="memitem:ac41848bc4d938916574656037f84f7f7 inherit pro_attribs_structmfem__mgis_1_1_contact_constraint_base" id="r_ac41848bc4d938916574656037f84f7f7"><td class="memItemLeft" align="right" valign="top">
+<a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a>&#160;</td><td class="memItemRight" valign="bottom"><b>time_increment</b> = <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a>{}</td></tr>
+<tr class="memdesc:ac41848bc4d938916574656037f84f7f7 inherit pro_attribs_structmfem__mgis_1_1_contact_constraint_base"><td class="mdescLeft">&#160;</td><td class="mdescRight">time increment of the current time step <br /></td></tr>
 <tr class="inherit_header pro_attribs_structmfem__mgis_1_1_constraint_base"><td colspan="2" onclick="javascript:dynsection.toggleInherit('pro_attribs_structmfem__mgis_1_1_constraint_base')"><span class="dynarrow"><span class="arrowhead closed"></span></span>Protected Attributes inherited from <a class="el" href="structmfem__mgis_1_1_constraint_base.html">mfem_mgis::ConstraintBase</a></td></tr>
 <tr class="memitem:a64c84e800859644fb83c4e700b91133d inherit pro_attribs_structmfem__mgis_1_1_constraint_base" id="r_a64c84e800859644fb83c4e700b91133d"><td class="memItemLeft" align="right" valign="top">
 <a class="el" href="namespacemfem__mgis.html#ad1f75ddda887a0649dfb4423867dc559">Strategy</a>&#160;</td><td class="memItemRight" valign="bottom"><b>strategy</b> = <a class="el" href="namespacemfem__mgis.html#ad1f75ddda887a0649dfb4423867dc559a37ce2a99728857da54756961009fe633">Strategy::Elimination</a></td></tr>
@@ -217,7 +266,7 @@ std::string&#160;</td><td class="memItemRight" valign="bottom"><b>strategy_metho
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>a unilateral multi-point constraint describing the contact of a boundary on a rigid body </p>
-<p>The rigid body is described by a body deriving from <a class="el" href="structmfem__mgis_1_1_abstract_rigid_body2_d.html" title="base class of the two-dimensional rigid bodies">AbstractRigidBody2D</a> or <a class="el" href="structmfem__mgis_1_1_abstract_rigid_body3_d.html" title="base class of the three-dimensional rigid bodies">AbstractRigidBody3D</a>, provided with the <span class="tt"><a class="el" href="#ae31d3b519275a92a89cfe77d410b3633" title="define the rigid body on which the contact is prescribed, in 2D">defineRigidBody</a></span> method: analytic bodies (line, circle and ellipse in 2D, plane, sphere and ellipsoid in 3D), which may carry a prescribed rigid-body motion (<a class="el" href="structmfem__mgis_1_1_rigid_body_motion2_d.html" title="a rigid body motion in two dimensions">RigidBodyMotion2D</a> and <a class="el" href="structmfem__mgis_1_1_rigid_body_motion3_d.html" title="a rigid body motion in three dimensions">RigidBodyMotion3D</a>), and the general fallback defined by an implicit surface (<a class="el" href="structmfem__mgis_1_1_general_rigid_body2_d.html" title="a rigid body of arbitrary shape defined by an implicit surface">GeneralRigidBody2D</a> and <a class="el" href="structmfem__mgis_1_1_general_rigid_body3_d.html" title="a rigid body of arbitrary shape defined by an implicit surface">GeneralRigidBody3D</a>), which is built by the <span class="tt"><a class="el" href="#a4a30c667b5e5b9ed324b2642a249a656" title="define the outer surface of the rigid body in 2D">defineRigidBodyOuterSurface</a></span> method and preserves the behaviour of the first versions of this constraint. The body provides, for a point <span class="tt">x</span> of the global frame and a time <span class="tt">t</span>, the signed distance <span class="tt">d(x, t)</span> to its outer surface, positive as long as <span class="tt">x</span> does not penetrate the body, and the outward unit normal <span class="tt">n(x, t)</span> of the outer surface.</p>
+<p>The rigid body is described by a body deriving from <a class="el" href="structmfem__mgis_1_1_abstract_rigid_body2_d.html" title="base class of the two-dimensional rigid bodies">AbstractRigidBody2D</a> or <a class="el" href="structmfem__mgis_1_1_abstract_rigid_body3_d.html" title="base class of the three-dimensional rigid bodies">AbstractRigidBody3D</a>, provided with the <span class="tt"><a class="el" href="#ae31d3b519275a92a89cfe77d410b3633" title="define the rigid body on which the contact is prescribed, in 2D">defineRigidBody</a></span> method: analytic bodies (line, circle and ellipse in 2D, plane, sphere and ellipsoid in 3D), which may carry a prescribed rigid-body motion (<a class="el" href="structmfem__mgis_1_1_rigid_body_motion2_d.html" title="a rigid body motion in two dimensions">RigidBodyMotion2D</a> and <a class="el" href="structmfem__mgis_1_1_rigid_body_motion3_d.html" title="a rigid body motion in three dimensions">RigidBodyMotion3D</a>), the general fallback defined by an implicit surface (<a class="el" href="structmfem__mgis_1_1_general_rigid_body2_d.html" title="a rigid body of arbitrary shape defined by an implicit surface">GeneralRigidBody2D</a> and <a class="el" href="structmfem__mgis_1_1_general_rigid_body3_d.html" title="a rigid body of arbitrary shape defined by an implicit surface">GeneralRigidBody3D</a>), which is built by the <span class="tt"><a class="el" href="#a4a30c667b5e5b9ed324b2642a249a656" title="define the outer surface of the rigid body in 2D">defineRigidBodyOuterSurface</a></span> method and preserves the behaviour of the first versions of this constraint, and the mesh-based bodies (<a class="el" href="structmfem__mgis_1_1_mesh_rigid_body2_d.html" title="a rigid body whose outer surface is the boundary of a mesh">MeshRigidBody2D</a> and <a class="el" href="structmfem__mgis_1_1_mesh_rigid_body3_d.html" title="a rigid body whose outer surface is the boundary of a mesh">MeshRigidBody3D</a>), whose outer surface is the boundary of a mesh: the signed distance is the signed minimum distance to the facets and the normal is the facet normal at the closest point, piecewise constant and exact within a facet, the Hessian of the signed distance vanishing within a facet and being unavailable at the edges and at the corners, see <a class="el" href="structmfem__mgis_1_1_mesh_rigid_body2_d.html" title="a rigid body whose outer surface is the boundary of a mesh">MeshRigidBody2D</a> and <a class="el" href="structmfem__mgis_1_1_mesh_rigid_body3_d.html" title="a rigid body whose outer surface is the boundary of a mesh">MeshRigidBody3D</a>. The body provides, for a point <span class="tt">x</span> of the global frame and a time <span class="tt">t</span>, the signed distance <span class="tt">d(x, t)</span> to its outer surface, positive as long as <span class="tt">x</span> does not penetrate the body, and the outward unit normal <span class="tt">n(x, t)</span> of the outer surface.</p>
 <p>For each node <span class="tt">i</span> of the contacted boundary, with <span class="tt">x_i</span> the reference position of the node, the contact normal is</p>
 <div class="fragment"><div class="line">n_r,i = sigma_i n(x_i, t_n)</div>
 </div><!-- fragment --><p>where <span class="tt">sigma_i</span> is -1, as the normal of a body points outward, and <span class="tt">t_n</span> is the initial time under the small strain hypothesis and the time at the end of the time step under the finite strain hypothesis, which is the default: the normal is then evaluated again at the beginning of each resolution, as the gap, see the warning below. The sign of the function given to <span class="tt"><a class="el" href="#a4a30c667b5e5b9ed324b2642a249a656" title="define the outer surface of the rigid body in 2D">defineRigidBodyOuterSurface</a></span> is free. In this case, <span class="tt">sigma_i</span> is the sign of <span class="tt">n(x_i, 0) . n_b,i</span>, with <span class="tt">n_b,i</span> the outward unit normal of the elastic boundary: the contacted boundary must then face the rigid body. The gap between the node and the rigid body outer surface at time <span class="tt">t</span> is</p>
@@ -225,12 +274,21 @@ std::string&#160;</td><td class="memItemRight" valign="bottom"><b>strategy_metho
 </div><!-- fragment --><p>which is positive as long as the node does not penetrate the body. The constraint reads</p>
 <div class="fragment"><div class="line">n_r,i . u_i &lt;= g_i(t, u_i)</div>
 </div><!-- fragment --><p>: the node may move away from the rigid body freely, but it cannot penetrate it. By default the gap is measured at the deformed position of the node, <span class="tt">g_i(t, u_i) = n_r,i . u_i - sigma_i d(x_i + u_i, t)</span>, so that the nodes of the active set lie on the rigid body outer surface at the end of the time step, which is consistent with finite strains; the small strain hypothesis, under which the gap is measured at the reference position of the node, <span class="tt">g_i(t, u_i) = g_i(t)</span>, is an option set with the <span class="tt"><a class="el" href="#a1df2eb785cebec0b1861dba87dd6969a" title="set the small strain hypothesis">setSmallStrainHypothesis</a></span> method. The constraint is handled by the same active-set method as <span class="tt"><a class="el" href="structmfem__mgis_1_1_fracture_surface_constraint.html" title="a unilateral multi-point constraint forbidding the interpenetration of a fracture surface">FractureSurfaceConstraint</a></span>: the rows of the active set are exposed to the solver as equalities <span class="tt">h_i n_r,i . u_i = h_i g_i(t, u_i)</span>, where <span class="tt">h_i</span> is the boundary element scale of the node, the gap being refreshed at each active-set iteration until the nodes lie on the rigid body outer surface. If <span class="tt">lambda_i</span> is the multiplier of an active row, the contact force on the node is <span class="tt">h_i lambda_i</span>.</p>
-<dl class="section warning"><dt>Warning</dt><dd>the direction of the contact normal depends on the strain hypothesis: under the small strain hypothesis, it is frozen: it is evaluated once, at the reference position of each node and at the initial time. Under the finite strain hypothesis, which is the default, it follows the motion of the rigid body: it is evaluated again at the beginning of each resolution, at the reference position of the nodes and at the time at the end of the time step, as the gap. In both cases the normal corresponds to a small sliding linearization: it is not evaluated at the deformed position of the contact, which is however taken into account by the gap. The normal is exact for a flat punch translating without rotating. Under the small strain hypothesis, if the rigid body starts far from its final position, e.g. if it translates or rotates toward the structure, the frozen normal can differ from the normal of the outer surface at the contact point and the result can be significantly wrong </dd></dl>
+<p>Coulomb friction is selected by the optional <span class="tt">FrictionModel</span> parameter. The friction law is the augmented Lagrangian law of the stabilized Lagrangian formulation of the contact-friction problem, as described in the Code_Aster reference R5.03.52. For each active node, with <span class="tt">n_r,i</span> the contact normal at the deformed position of the node, <span class="tt">P_i &gt;= 0</span> the normal contact force, <span class="tt">mu</span> the friction coefficient and <span class="tt">rho_t_bar</span> the augmentation parameter, the law reads, with <span class="tt">s_i</span> the slip, i.e. the tangential component, with respect to <span class="tt">n_r,i</span>, of the displacement since the beginning of the time step relative to the rigid body, <span class="tt">Lambda_i</span> the friction semi-multiplier, lagged across the internal solves, and <span class="tt">h_i = Lambda_i + rho_t_bar s_i</span> the augmented tangential semi-multiplier:</p>
+<ul>
+<li>a sticking node slips when its tangential force exceeds <span class="tt">mu P_i</span>, and a slipping node sticks when it moves backward, see <span class="tt"><a class="el" href="#ab5b2745da79db482e65191d8ac027a34" title="update the friction state from the solution provided by the last internal solve">updateFrictionState</a></span>: a sticking node exposes its <span class="tt">dim - 1</span> tangential rows <span class="tt">t_k . u = t_k . (u_ref + v dt)</span>, <span class="tt">v</span> being the velocity of the rigid body, whose multipliers are the tangential constraint forces, the monolithic stick friction force of R5.03.52; a slipping node carries the saturated friction force <span class="tt">mu P_i h_i / |h_i|</span>, added to the residual, with the direction evaluated LIVE at the current estimate of the unknowns, as in the production mode of R5.03.52 (ALGO_RESO_FROT='NEWTON'): the friction force opposes the slip and saturates at the Coulomb bound <span class="tt">mu P_i</span>;</li>
+<li>the semi-multiplier of a slipping node is updated by <span class="tt">Lambda_i &lt;- h_i / |h_i|</span> after each internal solve, which is the fixed point of the augmented Lagrangian iteration: at the fixed point the slip vanishes in stick and the friction force saturates at the bound, opposite to the slip, in slip, so that the Coulomb law is exact; the stick semi-multiplier is read from the tangential multipliers of the coupled system, not lagged;</li>
+<li>the consistent tangent of the friction force of a slipping node, added to the jacobian, reads <span class="tt">mu P_i rho_t_bar (P_i^tau - tau_i (x) tau_i) / |h_i|</span>, <span class="tt">P_i^tau = I - n_r,i (x) n_r,i^T</span> the tangent plane projector and <span class="tt">tau_i = h_i / |h_i|</span>: it is positive semi-definite. A sticking node adds nothing, its friction force being carried by its tangential rows. The rotation of the tangent plane with the displacement is neglected, as in R5.03.52, and the stick/slip status is updated at the active-set iterations, like the contact status; see <span class="tt"><a class="el" href="structmfem__mgis_1_1_constrained_newton_solver.html" title="implementation of the Newton solver accounting for multi-point constraints">ConstrainedNewtonSolver</a></span> and issue #582.</li>
+</ul>
+<p>The normal force <span class="tt">P_i</span> is an unknown of the coupled system when the constraint is enforced by Lagrange multipliers. When it is enforced by elimination, it is recovered from the residual at each Newton step, so that the estimate used by the friction law is self-consistent with the load it generates.</p>
+<dl class="section warning"><dt>Warning</dt><dd>the direction of the contact normal depends on the strain hypothesis: under the small strain hypothesis, it is frozen: it is evaluated once, at the reference position of each node and at the initial time. Under the finite strain hypothesis, which is the default, it follows the motion of the rigid body and the deformation of the structure: it is evaluated again at the beginning of each resolution, at the reference position of the nodes and at the time at the end of the time step, as the gap, then refreshed at the deformed position of the contact at each active-set iteration and, when the constraint is enforced by Lagrange multipliers, at each Newton iteration, until the direction of the constraint is consistent with the position of the contact point (consistent linearization, issue #582): the residual driven to zero by the Newton iteration is then the residual of the continuous constraint, whose tangent contains the curvature term assembled by the enforcement, see <span class="tt"><a class="el" href="structmfem__mgis_1_1_abstract_constraint.html#a7a056020327141413b626a168b71a65b" title="accumulate the curvature term of the consistent linearization of the rows of the constraint into a ma...">AbstractConstraint::accumulateCurvatureHessian</a></span>. The normal is then exact for a flat punch translating without rotating, for which the deformed and reference normals coincide, and the evolution of the normal within the time step remains a small sliding linearization: the body configuration is evaluated at the time at the end of the time step. Under the small strain hypothesis, if the rigid body starts far from its final position, e.g. if it translates or rotates toward the structure, the frozen normal can differ from the normal of the outer surface at the contact point and the result can be significantly wrong </dd></dl>
 <dl class="section note"><dt>Note</dt><dd>the motion of the rigid body can be added after the rigid body has been given to the constraint, with the addMotion method of any handle sharing the body: the normal is then evaluated again, still at the reference position of the nodes and at the initial time, at the beginning of the next time step </dd></dl>
 <dl class="section warning"><dt>Warning</dt><dd>the contacted boundary shall be a true boundary whose normals point outward, as the orientation of the rigid body normal presumes that the boundary normals are oriented outward; an exception is thrown otherwise </dd></dl>
 <dl class="section note"><dt>Note</dt><dd>the vector dimension of the finite element space must be equal to the spatial dimension of the mesh; an exception is thrown otherwise </dd>
 <dd>
-the rigid body can be provided with the <span class="tt"><a class="el" href="#ae31d3b519275a92a89cfe77d410b3633" title="define the rigid body on which the contact is prescribed, in 2D">defineRigidBody</a></span> or <span class="tt"><a class="el" href="#a4a30c667b5e5b9ed324b2642a249a656" title="define the outer surface of the rigid body in 2D">defineRigidBodyOuterSurface</a></span> method, or built by the constructor taking the parameters of the constraint, which supports the rigid bodies registered in the <a class="el" href="structmfem__mgis_1_1_rigid_body_factory.html" title="abstract factory for rigid bodies">RigidBodyFactory</a> and the rigid bodies registered in the mesh discretization with <a class="el" href="structmfem__mgis_1_1_mesh_discretization.html#aab98e21ba46de73d252418810b67ad9f" title="add a rigid body">MeshDiscretization::addRigidBody</a>; the rigid bodies built by an implicit surface depending on the coordinates can only be provided with <span class="tt"><a class="el" href="#ae31d3b519275a92a89cfe77d410b3633" title="define the rigid body on which the contact is prescribed, in 2D">defineRigidBody</a></span> or <span class="tt"><a class="el" href="#a4a30c667b5e5b9ed324b2642a249a656" title="define the outer surface of the rigid body in 2D">defineRigidBodyOuterSurface</a></span> </dd></dl>
+the rigid body can be provided with the <span class="tt"><a class="el" href="#ae31d3b519275a92a89cfe77d410b3633" title="define the rigid body on which the contact is prescribed, in 2D">defineRigidBody</a></span> or <span class="tt"><a class="el" href="#a4a30c667b5e5b9ed324b2642a249a656" title="define the outer surface of the rigid body in 2D">defineRigidBodyOuterSurface</a></span> method, or built by the constructor taking the parameters of the constraint, which supports the rigid bodies registered in the <a class="el" href="structmfem__mgis_1_1_rigid_body_factory.html" title="abstract factory for rigid bodies">RigidBodyFactory</a> and the rigid bodies registered in the mesh discretization with <a class="el" href="structmfem__mgis_1_1_mesh_discretization.html#aab98e21ba46de73d252418810b67ad9f" title="add a rigid body">MeshDiscretization::addRigidBody</a>; the rigid bodies built by an implicit surface depending on the coordinates can only be provided with <span class="tt"><a class="el" href="#ae31d3b519275a92a89cfe77d410b3633" title="define the rigid body on which the contact is prescribed, in 2D">defineRigidBody</a></span> or <span class="tt"><a class="el" href="#a4a30c667b5e5b9ed324b2642a249a656" title="define the outer surface of the rigid body in 2D">defineRigidBodyOuterSurface</a></span> </dd>
+<dd>
+a contact row acting wholly on the degrees of freedom handled by the Dirichlet boundary conditions is withheld: it is determined by the boundary condition itself and its contact force is the boundary reaction. A row acting partially on them is not withheld yet: it hits the enforcement guard, which reports an error naming the constraint, the row and the degree of freedom, see rebuildExposedData and finding 3.2 of the audit of the RigidBodyContact code </dd></dl>
 <dl class="section see"><dt>See also</dt><dd><a class="el" href="structmfem__mgis_1_1_fracture_surface_constraint.html" title="a unilateral multi-point constraint forbidding the interpenetration of a fracture surface">FractureSurfaceConstraint</a> </dd></dl>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a2a4fecba610bc5077bc3b4c9bc817e5d" name="a2a4fecba610bc5077bc3b4c9bc817e5d"></a>
@@ -297,21 +355,270 @@ the rigid body can be provided with the <span class="tt"><a class="el" href="#ae
 <li><span class="tt">Body</span>: the rigid body on which the contact is prescribed. It shall be a dictionary with a unique entry, whose key is the name of a rigid body registered in the <a class="el" href="structmfem__mgis_1_1_rigid_body_factory.html" title="abstract factory for rigid bodies">RigidBodyFactory</a> and whose value is the dictionary of the parameters of this rigid body, e.g. <span class="tt">{"Circle", {{"Center", {0.0, 0.0}}, {"Radius", 1.0}}}</span>, or the name of a rigid body previously registered in the mesh discretization with <a class="el" href="structmfem__mgis_1_1_mesh_discretization.html#aab98e21ba46de73d252418810b67ad9f" title="add a rigid body">MeshDiscretization::addRigidBody</a>, e.g. <span class="tt">"punch"</span>;</li>
 <li><span class="tt">Boundary</span> or <span class="tt">Boundaries</span>: identifiers or names of the boundaries on which the unilateral contact is prescribed. Integers are interpreted as boundary identifiers and strings as regular expressions selecting boundaries by names. Both parameters are mutually exclusive.</li>
 <li><span class="tt">SmallStrainHypothesis</span> (optional, boolean): if true, the gap is measured at the reference position of the boundary nodes and the contact normal is frozen at its initial evaluation; if false, the default, the gap is measured at the deformed position of the nodes and the contact normal follows the motion of the rigid body, see the class documentation</li>
+<li><span class="tt">FrictionModel</span> (optional): the friction model, whose value is a dictionary with a single entry, the name of the model, associated with a dictionary of the parameters of the model, e.g. <span class="tt">{"FrictionModel", <a class="el" href="namespacemfem__mgis.html#aa3b1fdc61920f06ad58721b55b92944b" title="equivalent of the python dict">mfem_mgis::dict</a>{{"Coulomb",
+<a class="el" href="namespacemfem__mgis.html#aa3b1fdc61920f06ad58721b55b92944b" title="equivalent of the python dict">mfem_mgis::dict</a>{{"FrictionCoefficient", 0.7}}}}}</span>. The only valid model is <span class="tt">Coulomb</span>, whose dictionary accepts the required <span class="tt">FrictionCoefficient</span> key, associated with a strictly positive value, and the optional <span class="tt">Method</span> key, selecting the friction resolution method, <span class="tt">AugmentedLagrangian</span> by default. The augmentation parameter of the friction law is deduced from the stiffness of the contacted nodes and of their Coulomb bound, see <span class="tt"><a class="el" href="#ab5b2745da79db482e65191d8ac027a34" title="update the friction state from the solution provided by the last internal solve">updateFrictionState</a></span>. Any other form is rejected when the constraint is created. The contact is frictionless when the parameter is absent</li>
 <li><span class="tt"><a class="el" href="namespacemfem__mgis.html#ad1f75ddda887a0649dfb4423867dc559" title="strategy used to enforce a multi-point constraint">Strategy</a></span>: enforcement strategy, <span class="tt">Elimination</span> (the default) or <span class="tt">LagrangeMultipliers</span>, see <span class="tt"><a class="el" href="structmfem__mgis_1_1_abstract_constraint.html#ad6481b6e98efbc1b1de1d70296dd2d1a" title="get the strategy used to enforce the constraint">AbstractConstraint::getStrategy</a></span>. </li>
 </ul>
 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section warning"><dt>Warning</dt><dd>an exception is thrown if the <span class="tt">Body</span> parameter is missing, if it is neither a dictionary nor a string, if the rigid body cannot be built or found in the mesh discretization, if its spatial dimension differs from the spatial dimension of the mesh, or if no boundary is selected </dd></dl>
+<dl class="section warning"><dt>Warning</dt><dd>an exception is thrown if the <span class="tt">Body</span> parameter is missing, if it is neither a dictionary nor a string, if the rigid body cannot be built or found in the mesh discretization, if its spatial dimension differs from the spatial dimension of the mesh, if no boundary is selected, or if the <span class="tt">FrictionModel</span> parameter is invalid </dd></dl>
 <dl class="section note"><dt>Note</dt><dd>the rigid body built by an implicit surface depending on the coordinates cannot be described by the parameters of the <a class="el" href="structmfem__mgis_1_1_constraint_factory.html" title="abstract factory for multi-point constraints">ConstraintFactory</a>; it shall be defined with <span class="tt"><a class="el" href="#ae31d3b519275a92a89cfe77d410b3633" title="define the rigid body on which the contact is prescribed, in 2D">defineRigidBody</a></span> or <span class="tt"><a class="el" href="#a4a30c667b5e5b9ed324b2642a249a656" title="define the outer surface of the rigid body in 2D">defineRigidBodyOuterSurface</a></span> </dd></dl>
 <dl class="section see"><dt>See also</dt><dd><a class="el" href="structmfem__mgis_1_1_constraint_factory.html" title="abstract factory for multi-point constraints">ConstraintFactory</a> </dd></dl>
 
 </div>
 </div>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
+<a id="ac0ea3fd725f3afa5158f84224b4e9098" name="ac0ea3fd725f3afa5158f84224b4e9098"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac0ea3fd725f3afa5158f84224b4e9098">&#9670;&#160;</a></span>accumulateCurvatureHessian()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void mfem_mgis::RigidBodyUnilateralContact::accumulateCurvatureHessian </td>
+          <td>(</td>
+          <td class="paramtype">mfem::SparseMatrix &amp;</td>          <td class="paramname"><span class="paramname"><em>hessian</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const mfem::Vector &amp;</td>          <td class="paramname"><span class="paramname"><em>row_multipliers</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const mfem::Vector &amp;</td>          <td class="paramname"><span class="paramname"><em>u</em></span>&#160;) const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>accumulate the curvature term of the consistent linearization of the active contact rows into a matrix </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">hessian</td><td>the matrix is accumulated as <span class="tt">hessian += sum_i lambda_i h_i sigma_i Hess d(x_i + u_i, t)</span>, where <span class="tt">d(x, t)</span> is the signed distance to the rigid body outer surface, <span class="tt">lambda_i</span> the multiplier of the <span class="tt">i</span>-th active row, <span class="tt">h_i</span> its scale and <span class="tt">sigma_i</span> its orientation factor, see the class documentation </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">row_multipliers</td><td>Lagrange multipliers of the active rows, in the order of the rows of <span class="tt"><a class="el" href="#abc9c37761cbc29a5bc319c5b2aeb8c9c" title="get the constraint matrix">getConstraintMatrix</a></span> </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">u</td><td>current estimate of the unknowns </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section note"><dt>Note</dt><dd>the term vanishes under the small strain hypothesis, the gap being measured at the reference position of the nodes, and for the flat bodies. The linearization is incomplete (quasi-Newton) if the curvature is not available, see <a class="el" href="structmfem__mgis_1_1_abstract_rigid_body2_d.html#a5293760eabe711edf0edb6c3334cbebd" title="Hessian of the signed distance to the outer surface at the point x, at time t: the linearization of t...">AbstractRigidBody2D::distanceHessian</a>. This term is only assembled for the constraints enforced by Lagrange multipliers </dd></dl>
+
+<p>Reimplemented from <a class="el" href="structmfem__mgis_1_1_constraint_base.html#ab6b1b505b9d9d2b03f8900c179da3c3f">mfem_mgis::ConstraintBase</a>.</p>
+
+</div>
+</div>
+<a id="aefcbe86b1ede593739cec4b7a3378db8" name="aefcbe86b1ede593739cec4b7a3378db8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aefcbe86b1ede593739cec4b7a3378db8">&#9670;&#160;</a></span>accumulateFrictionCoupling()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void mfem_mgis::RigidBodyUnilateralContact::accumulateFrictionCoupling </td>
+          <td>(</td>
+          <td class="paramtype">mfem::SparseMatrix &amp;</td>          <td class="paramname"><span class="paramname"><em>coupling</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const mfem::Vector &amp;</td>          <td class="paramname"><span class="paramname"><em>row_multipliers</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const mfem::Vector &amp;</td>          <td class="paramname"><span class="paramname"><em>u</em></span>&#160;) const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>accumulate the coupling of the friction loads to the normal contact multipliers, see <a class="el" href="structmfem__mgis_1_1_contact_constraint_base.html" title="base class for contact constraints">ContactConstraintBase</a> </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">coupling</td><td>accumulated as <span class="tt">mu tau</span> for the slipping active nodes which carry a friction load, tau the live slip direction at the current estimate of the unknowns, in the row of the exposed normal row of the node and without the row scale factor </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">row_multipliers</td><td>the physical normal forces conjugate to the exposed rows, in the exposed-row order </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">u</td><td>current estimate of the solution </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section note"><dt>Note</dt><dd>this is J_uc^f of the variant 5 linearization of R5.03.52: the friction load mu P tau of a slipping node depends on the normal multiplier P, and the coupled Newton iteration is consistent only if this dependence is linearized. The stick nodes carry their friction force in the tangential rows of the coupled system, which are already coupled by the enforcement, and the open nodes carry no friction </dd></dl>
+
+<p>Reimplemented from <a class="el" href="structmfem__mgis_1_1_contact_constraint_base.html#aa9b4d4e94c193693f972f35b124b2160">mfem_mgis::ContactConstraintBase</a>.</p>
+
+</div>
+</div>
+<a id="af78c5876475d0d4651d938aab8ebdc77" name="af78c5876475d0d4651d938aab8ebdc77"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af78c5876475d0d4651d938aab8ebdc77">&#9670;&#160;</a></span>addFrictionContribution()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool mfem_mgis::RigidBodyUnilateralContact::addFrictionContribution </td>
+          <td>(</td>
+          <td class="paramtype">Context &amp;</td>          <td class="paramname"><span class="paramname"><em>ctx</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const mfem::Vector &amp;</td>          <td class="paramname"><span class="paramname"><em>u</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const mfem::Vector &amp;</td>          <td class="paramname"><span class="paramname"><em>normal_multipliers</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">mfem::Vector &amp;</td>          <td class="paramname"><span class="paramname"><em>residual</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">mfem::SparseMatrix &amp;</td>          <td class="paramname"><span class="paramname"><em>jacobian</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>add the friction contribution of the contact to the residual and to the jacobian </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">ctx</td><td>execution context </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">u</td><td>current estimate of the solution </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">normal_multipliers</td><td>normal contact forces supported by the contacted nodes, associated with the exposed rows of the constraint, in physical units </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">residual</td><td>residual, to which the friction force is added </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">jacobian</td><td>jacobian, to which the consistent friction tangent is added </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>true on success </dd></dl>
+<dl class="section note"><dt>Note</dt><dd>the friction law is the augmented Lagrangian law of the Coulomb model, see the class documentation and <a class="el" href="structmfem__mgis_1_1_contact_constraint_base.html#a4cbf0f50f09c4552420e1e755f79f830" title="add the friction contribution of a contact constraint involving friction to the residual and to the j...">ContactConstraintBase::addFrictionContribution</a>. It contributes nothing when the contact is frictionless </dd></dl>
+
+<p>Reimplemented from <a class="el" href="structmfem__mgis_1_1_contact_constraint_base.html#a4cbf0f50f09c4552420e1e755f79f830">mfem_mgis::ContactConstraintBase</a>.</p>
+
+</div>
+</div>
+<a id="ade0c17cba5fa1cbd911e72b94c17828e" name="ade0c17cba5fa1cbd911e72b94c17828e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ade0c17cba5fa1cbd911e72b94c17828e">&#9670;&#160;</a></span>computeContactReaction()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">mfem::Vector mfem_mgis::RigidBodyUnilateralContact::computeContactReaction </td>
+          <td>(</td>
+          <td class="paramtype">const mfem::Vector &amp;</td>          <td class="paramname"><span class="paramname"><em>row_multipliers</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const mfem::Vector &amp;</td>          <td class="paramname"><span class="paramname"><em>u</em></span>&#160;) const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>total force exerted on the structure by the rigid body through the contact at the current state: the sum, over the contacted nodes, of the normal force carried by the normal rows, of the tangential constraint force carried by the tangential rows of the sticking nodes, and of the saturated friction force mu P tau of the slipping nodes, where tau is the slip direction at the current estimate of the unknowns, see addFrictionContribution </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">row_multipliers</td><td>multipliers conjugate to the exposed rows, in the order of the rows of <span class="tt"><a class="el" href="#abc9c37761cbc29a5bc319c5b2aeb8c9c" title="get the constraint matrix">getConstraintMatrix</a></span>, as returned by <span class="tt"><a class="el" href="structmfem__mgis_1_1_constrained_newton_solver.html#a7ef92eb8062d58b7247e7523cd9937e8" title="get the Lagrange multipliers associated with the multi-point constraints">ConstrainedNewtonSolver::getLagrangeMultipliers</a></span>: the physical force carried by a row is its multiplier multiplied by the norm of the row </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">u</td><td>current estimate of the unknowns </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>the total reaction, in physical units, of size <span class="tt">mesh_dimension</span>; in parallel computations the reaction is local to the process and shall be summed over the processes by the caller </dd></dl>
+
+</div>
+</div>
+<a id="a1789f0657e60f7a4b3f6c3abb075067f" name="a1789f0657e60f7a4b3f6c3abb075067f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1789f0657e60f7a4b3f6c3abb075067f">&#9670;&#160;</a></span>defineRigidBody() <span class="overload">[1/4]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool mfem_mgis::RigidBodyUnilateralContact::defineRigidBody </td>
+          <td>(</td>
+          <td class="paramtype">Context &amp;</td>          <td class="paramname"><span class="paramname"><em>ctx</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const mfem::Mesh &amp;</td>          <td class="paramname"><span class="paramname"><em>mesh</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::vector&lt; <a class="el" href="namespacemfem__mgis.html#affd82860eb5258cfcec20de1083b1495">size_type</a> &gt;</td>          <td class="paramname"><span class="paramname"><em>boundary_attributes</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const bool</td>          <td class="paramname"><span class="paramname"><em>reverse_normals</em></span><span class="paramdefsep"> = </span><span class="paramdefval">false</span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>define the rigid body on which the contact is prescribed, from the boundary facets of a mesh </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">ctx</td><td>execution context </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">mesh</td><td>the mesh whose boundary facets delimit the outer surface of the rigid body </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">boundary_attributes</td><td>identifiers of the boundary elements to extract; the whole boundary is extracted if the list is empty </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">reverse_normals</td><td>if true, the normal of each facet is reversed </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>true on success, false on failure </dd></dl>
+<dl class="section note"><dt>Note</dt><dd>this method is a convenience wrapper building a <a class="el" href="structmfem__mgis_1_1_mesh_rigid_body2_d.html" title="a rigid body whose outer surface is the boundary of a mesh">MeshRigidBody2D</a> or <a class="el" href="structmfem__mgis_1_1_mesh_rigid_body3_d.html" title="a rigid body whose outer surface is the boundary of a mesh">MeshRigidBody3D</a> from the mesh, depending on its spatial dimension; the rigid body may be defined with <span class="tt"><a class="el" href="#ae31d3b519275a92a89cfe77d410b3633" title="define the rigid body on which the contact is prescribed, in 2D">defineRigidBody</a></span> instead. The mesh shall be a sequential mesh: in parallel computations the body is built from the same sequential mesh on all the processes, see <a class="el" href="structmfem__mgis_1_1_mesh_rigid_body2_d.html" title="a rigid body whose outer surface is the boundary of a mesh">MeshRigidBody2D</a> and <a class="el" href="structmfem__mgis_1_1_mesh_rigid_body3_d.html" title="a rigid body whose outer surface is the boundary of a mesh">MeshRigidBody3D</a>. A moving body is built with the overload taking a unique pointer, so that the motion can be given at construction time </dd></dl>
+<dl class="section warning"><dt>Warning</dt><dd>it fails and a message is registered in the context if the spatial dimension of the mesh differs from the spatial dimension of the mesh of the constraint, if the mesh is a parallel mesh, if no facet can be extracted or if the normal of the rigid body vanishes or is orthogonal to the boundary normal at one of the constrained nodes </dd></dl>
+<dl class="section see"><dt>See also</dt><dd><a class="el" href="structmfem__mgis_1_1_mesh_rigid_body2_d.html" title="a rigid body whose outer surface is the boundary of a mesh">MeshRigidBody2D</a>, <a class="el" href="structmfem__mgis_1_1_mesh_rigid_body3_d.html" title="a rigid body whose outer surface is the boundary of a mesh">MeshRigidBody3D</a> </dd></dl>
+
+</div>
+</div>
 <a id="a7106a904b8cfd8d898a968cc6c804918" name="a7106a904b8cfd8d898a968cc6c804918"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a7106a904b8cfd8d898a968cc6c804918">&#9670;&#160;</a></span>defineRigidBody() <span class="overload">[1/3]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a7106a904b8cfd8d898a968cc6c804918">&#9670;&#160;</a></span>defineRigidBody() <span class="overload">[2/4]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -351,7 +658,7 @@ the rigid body can be provided with the <span class="tt"><a class="el" href="#ae
 </div>
 </div>
 <a id="ae31d3b519275a92a89cfe77d410b3633" name="ae31d3b519275a92a89cfe77d410b3633"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ae31d3b519275a92a89cfe77d410b3633">&#9670;&#160;</a></span>defineRigidBody() <span class="overload">[2/3]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ae31d3b519275a92a89cfe77d410b3633">&#9670;&#160;</a></span>defineRigidBody() <span class="overload">[3/4]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -391,7 +698,7 @@ the rigid body can be provided with the <span class="tt"><a class="el" href="#ae
 </div>
 </div>
 <a id="a16150a08caab4d05e2e04beb69b8bdc3" name="a16150a08caab4d05e2e04beb69b8bdc3"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a16150a08caab4d05e2e04beb69b8bdc3">&#9670;&#160;</a></span>defineRigidBody() <span class="overload">[3/3]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a16150a08caab4d05e2e04beb69b8bdc3">&#9670;&#160;</a></span>defineRigidBody() <span class="overload">[4/4]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -542,6 +849,35 @@ the rigid body can be provided with the <span class="tt"><a class="el" href="#ae
 
 </div>
 </div>
+<a id="aca70f61c0ee8d08b2ba76165a10f3f0d" name="aca70f61c0ee8d08b2ba76165a10f3f0d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aca70f61c0ee8d08b2ba76165a10f3f0d">&#9670;&#160;</a></span>getAcceleration()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const std::string &amp; mfem_mgis::RigidBodyUnilateralContact::getAcceleration </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel nodiscard">nodiscard</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>get the fixed-point acceleration of the outer iteration of the augmented Lagrangian friction method </p>
+<dl class="section return"><dt>Returns</dt><dd>the acceleration selected by the <span class="tt">Acceleration</span> parameter of the Coulomb friction model, <span class="tt">UAnderson</span> by default: <span class="tt">UAnderson</span> and <span class="tt">CrossSecant</span> extrapolate the sequence of lagged semi-multipliers toward the fixed point of the outer Uzawa iteration, <span class="tt">None</span> disables it </dd></dl>
+<dl class="section see"><dt>See also</dt><dd><a class="el" href="#a134073f2c982beee28f2ef98908ffdb8" title="get the name of the friction resolution method">getFrictionMethod</a> </dd></dl>
+
+</div>
+</div>
 <a id="a671640a6a98374342490109a356b74e3" name="a671640a6a98374342490109a356b74e3"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a671640a6a98374342490109a356b74e3">&#9670;&#160;</a></span>getCandidateConstraintMatrix()</h2>
 
@@ -633,6 +969,153 @@ the rigid body can be provided with the <span class="tt"><a class="el" href="#ae
 
 </div>
 </div>
+<a id="ab54ba489b140e8606c99ec930192c5be" name="ab54ba489b140e8606c99ec930192c5be"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab54ba489b140e8606c99ec930192c5be">&#9670;&#160;</a></span>getExposedNormalRows()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const std::vector&lt; int &gt; &amp; mfem_mgis::RigidBodyUnilateralContact::getExposedNormalRows </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel nodiscard">nodiscard</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>index of the exposed row of each candidate row, or -1 if the candidate row is not exposed: the exposed rows are the active rows, one normal row per active node, ordered as the candidate rows </p>
+<dl class="section return"><dt>Returns</dt><dd>the mapping from the candidate rows to the exposed rows </dd></dl>
+<dl class="section see"><dt>See also</dt><dd><a class="el" href="#ae3a5bf8381cf0ca4f3a62dcb385c5bf1" title="index of the first exposed tangential row of each candidate row, or -1: a sticking active node expose...">getExposedTangentRows</a> </dd></dl>
+
+</div>
+</div>
+<a id="ae3a5bf8381cf0ca4f3a62dcb385c5bf1" name="ae3a5bf8381cf0ca4f3a62dcb385c5bf1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae3a5bf8381cf0ca4f3a62dcb385c5bf1">&#9670;&#160;</a></span>getExposedTangentRows()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const std::vector&lt; int &gt; &amp; mfem_mgis::RigidBodyUnilateralContact::getExposedTangentRows </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel nodiscard">nodiscard</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>index of the first exposed tangential row of each candidate row, or -1: a sticking active node exposes <span class="tt">mesh_dimension - 1</span> contiguous tangential rows after its normal row, see rebuildExposedData </p>
+<dl class="section return"><dt>Returns</dt><dd>the mapping from the candidate rows to the first exposed tangential row </dd></dl>
+<dl class="section see"><dt>See also</dt><dd><a class="el" href="#ab54ba489b140e8606c99ec930192c5be" title="index of the exposed row of each candidate row, or -1 if the candidate row is not exposed: the expose...">getExposedNormalRows</a> </dd></dl>
+
+</div>
+</div>
+<a id="a5763e4f27a8c6b9d339f7ab662843652" name="a5763e4f27a8c6b9d339f7ab662843652"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5763e4f27a8c6b9d339f7ab662843652">&#9670;&#160;</a></span>getFrictionCoefficient()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a> mfem_mgis::RigidBodyUnilateralContact::getFrictionCoefficient </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel nodiscard">nodiscard</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>get the friction coefficient of the Coulomb model </p>
+<dl class="section return"><dt>Returns</dt><dd>the friction coefficient, zero when the contact is frictionless </dd></dl>
+<dl class="section see"><dt>See also</dt><dd><a class="el" href="#a561dd776fb7a9eafc35683e405595f7c" title="get the name of the friction model">getFrictionModel</a> </dd></dl>
+
+</div>
+</div>
+<a id="a134073f2c982beee28f2ef98908ffdb8" name="a134073f2c982beee28f2ef98908ffdb8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a134073f2c982beee28f2ef98908ffdb8">&#9670;&#160;</a></span>getFrictionMethod()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const std::string &amp; mfem_mgis::RigidBodyUnilateralContact::getFrictionMethod </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>get the name of the friction resolution method </p>
+<dl class="section return"><dt>Returns</dt><dd>the empty string when the contact is frictionless, the name of the method otherwise, e.g. <span class="tt">"AugmentedLagrangian"</span> </dd></dl>
+<dl class="section see"><dt>See also</dt><dd><a class="el" href="#a134073f2c982beee28f2ef98908ffdb8" title="get the name of the friction resolution method">getFrictionMethod</a> </dd></dl>
+
+<p>Reimplemented from <a class="el" href="structmfem__mgis_1_1_contact_constraint_base.html#a913963cd2836973f35286eb4b8dcb243">mfem_mgis::ContactConstraintBase</a>.</p>
+
+</div>
+</div>
+<a id="a561dd776fb7a9eafc35683e405595f7c" name="a561dd776fb7a9eafc35683e405595f7c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a561dd776fb7a9eafc35683e405595f7c">&#9670;&#160;</a></span>getFrictionModel()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const std::string &amp; mfem_mgis::RigidBodyUnilateralContact::getFrictionModel </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel nodiscard">nodiscard</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>get the name of the friction model </p>
+<dl class="section return"><dt>Returns</dt><dd>the empty string when the contact is frictionless, the name of the model otherwise, e.g. <span class="tt">"Coulomb"</span> </dd></dl>
+<dl class="section see"><dt>See also</dt><dd><a class="el" href="#a5763e4f27a8c6b9d339f7ab662843652" title="get the friction coefficient of the Coulomb model">getFrictionCoefficient</a> </dd></dl>
+
+</div>
+</div>
 <a id="a3d0936a5e98d29bfddcceec8a500a96e" name="a3d0936a5e98d29bfddcceec8a500a96e"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a3d0936a5e98d29bfddcceec8a500a96e">&#9670;&#160;</a></span>getRowStarts()</h2>
 
@@ -663,6 +1146,149 @@ the rigid body can be provided with the <span class="tt"><a class="el" href="#ae
 
 </div>
 </div>
+<a id="a3613fd9dd797a8a4919fee650f5d7faf" name="a3613fd9dd797a8a4919fee650f5d7faf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3613fd9dd797a8a4919fee650f5d7faf">&#9670;&#160;</a></span>getUzawaTolerance()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a> mfem_mgis::RigidBodyUnilateralContact::getUzawaTolerance </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel nodiscard">nodiscard</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>get the tolerance of the acceleration of the friction directions </p>
+<dl class="section return"><dt>Returns</dt><dd>the tolerance selected by the <span class="tt">UzawaTolerance</span> parameter of the Coulomb friction model, 1e-9 by default: change of the semi-multipliers under which they are no longer extrapolated. The convergence is decided by the change of the friction forces, see <span class="tt"><a class="el" href="#ab5b2745da79db482e65191d8ac027a34" title="update the friction state from the solution provided by the last internal solve">updateFrictionState</a></span> </dd></dl>
+<dl class="section see"><dt>See also</dt><dd><a class="el" href="#a134073f2c982beee28f2ef98908ffdb8" title="get the name of the friction resolution method">getFrictionMethod</a> </dd></dl>
+
+</div>
+</div>
+<a id="ac73057708ac1dc9740d41196003c2e70" name="ac73057708ac1dc9740d41196003c2e70"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac73057708ac1dc9740d41196003c2e70">&#9670;&#160;</a></span>hasFriction()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool mfem_mgis::RigidBodyUnilateralContact::hasFriction </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>returns true if the contact involves friction </p>
+<dl class="section return"><dt>Returns</dt><dd>true if the <span class="tt">FrictionModel</span> parameter was given when the constraint was built by the constructor taking the parameters </dd></dl>
+
+<p>Reimplemented from <a class="el" href="structmfem__mgis_1_1_contact_constraint_base.html#ace0915baf9600b8282bc6132f1588ad5">mfem_mgis::ContactConstraintBase</a>.</p>
+
+</div>
+</div>
+<a id="a7c988374792c0bc1a0a52ea97fb6c21a" name="a7c988374792c0bc1a0a52ea97fb6c21a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7c988374792c0bc1a0a52ea97fb6c21a">&#9670;&#160;</a></span>initializeActiveSet()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool mfem_mgis::RigidBodyUnilateralContact::initializeActiveSet </td>
+          <td>(</td>
+          <td class="paramtype">Context &amp;</td>          <td class="paramname"><span class="paramname"><em>ctx</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const mfem::Vector &amp;</td>          <td class="paramname"><span class="paramname"><em>u0</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>initialize the active set at the beginning of a time step </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">ctx</td><td>execution context </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">u0</td><td>solution at the beginning of the time step </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>true on success </dd></dl>
+<dl class="section note"><dt>Note</dt><dd>nothing is done if a node of any process is already in contact, or if the displacements vanish. Otherwise, the problem starts from the solution of another problem, whose active set is unknown: the nodes which touch or penetrate the rigid body are added to the active set. The first internal solve would otherwise see a structure without contact, which may be free to move. The nodes which should not be in contact are released by <span class="tt"><a class="el" href="#a4169b321d026b2e8257698701a2a78da" title="release the active rows of a unilateral constraint which are in traction">releaseTensileRows</a></span>, as usual </dd></dl>
+
+<p>Reimplemented from <a class="el" href="structmfem__mgis_1_1_contact_constraint_base.html#af00cce21629b66dc7195ba88ecd34682">mfem_mgis::ContactConstraintBase</a>.</p>
+
+</div>
+</div>
+<a id="ac1762fb37cee08dece23a021f3e3644e" name="ac1762fb37cee08dece23a021f3e3644e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac1762fb37cee08dece23a021f3e3644e">&#9670;&#160;</a></span>initializeFrictionState()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool mfem_mgis::RigidBodyUnilateralContact::initializeFrictionState </td>
+          <td>(</td>
+          <td class="paramtype">Context &amp;</td>          <td class="paramname"><span class="paramname"><em>ctx</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const mfem::Vector &amp;</td>          <td class="paramname"><span class="paramname"><em>u0</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>initialize the friction state at the beginning of a resolution </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">ctx</td><td>execution context </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">u0</td><td>solution at the beginning of the time step. The slip is the tangential displacement since this state </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>true on success </dd></dl>
+<dl class="section note"><dt>Note</dt><dd>the semi-multipliers of the nodes which are not in contact are reset, the others are kept, as a good initial guess of the friction state of the new time step. The degrees of freedom handled by the Dirichlet boundary conditions or by the other constraints are left to the constraint machinery: the friction entries of the essential degrees of freedom are removed by the solver, see <a class="el" href="structmfem__mgis_1_1_constrained_newton_solver.html#a1d12bfd66af3c7553fe1e61ea7ddb22f" title="compute the residual">ConstrainedNewtonSolver::computeResidual</a> (the residual) and ConstrainedNewtonSolver::finalizeFrictionTangent (the friction tangent) </dd></dl>
+
+<p>Reimplemented from <a class="el" href="structmfem__mgis_1_1_contact_constraint_base.html#a821cec822db48b23ff1ea42e54b8f07e">mfem_mgis::ContactConstraintBase</a>.</p>
+
+</div>
+</div>
 <a id="ab418eaf83d3f6b890dab0d7b03e8810d" name="ab418eaf83d3f6b890dab0d7b03e8810d"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ab418eaf83d3f6b890dab0d7b03e8810d">&#9670;&#160;</a></span>isUnilateral()</h2>
 
@@ -690,6 +1316,79 @@ the rigid body can be provided with the <span class="tt"><a class="el" href="#ae
 <dl class="section return"><dt>Returns</dt><dd>false, the constraint reading <span class="tt">C u = d</span> </dd></dl>
 
 <p>Reimplemented from <a class="el" href="structmfem__mgis_1_1_constraint_base.html#abf2e97216619c6ae628e1c668eeaeafe">mfem_mgis::ConstraintBase</a>.</p>
+
+</div>
+</div>
+<a id="af61077d5aad0b9530008da12fe76d50d" name="af61077d5aad0b9530008da12fe76d50d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af61077d5aad0b9530008da12fe76d50d">&#9670;&#160;</a></span>notifyEssentialContactDofs()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void mfem_mgis::RigidBodyUnilateralContact::notifyEssentialContactDofs </td>
+          <td>(</td>
+          <td class="paramtype">const std::vector&lt; <a class="el" href="namespacemfem__mgis.html#affd82860eb5258cfcec20de1083b1495">size_type</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>dofs</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>store the essential degrees of freedom and rebuild the exposed data, see <a class="el" href="structmfem__mgis_1_1_contact_constraint_base.html#ad2ac6e3f76896ae93a7bfe0567857466" title="notify the contact constraint of the degrees of freedom handled by the Dirichlet boundary conditions">ContactConstraintBase::notifyEssentialContactDofs</a> </p>
+<dl class="section note"><dt>Note</dt><dd>a candidate row whose acting columns are all essential is withheld from the exposed rows: it is wholly determined by the Dirichlet boundary conditions and the enforcement rejects multiplier rows acting on them. A node whose slip is prescribed has then no tangential row: its friction force is the boundary reaction, stripped from the essential degrees of freedom of the residual, see <a class="el" href="structmfem__mgis_1_1_constrained_newton_solver.html#a1d12bfd66af3c7553fe1e61ea7ddb22f" title="compute the residual">ConstrainedNewtonSolver::computeResidual</a>. The tangential rows of a node are exposed all-or-nothing: the consumers read them as a contiguous family of <span class="tt">mesh_dimension - 1</span> rows </dd></dl>
+
+<p>Reimplemented from <a class="el" href="structmfem__mgis_1_1_contact_constraint_base.html#ad2ac6e3f76896ae93a7bfe0567857466">mfem_mgis::ContactConstraintBase</a>.</p>
+
+</div>
+</div>
+<a id="a29faaffaaf5371050a5b9841e8bbdad2" name="a29faaffaaf5371050a5b9841e8bbdad2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a29faaffaaf5371050a5b9841e8bbdad2">&#9670;&#160;</a></span>refreshConstraintRows()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool mfem_mgis::RigidBodyUnilateralContact::refreshConstraintRows </td>
+          <td>(</td>
+          <td class="paramtype">Context &amp;</td>          <td class="paramname"><span class="paramname"><em>ctx</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const mfem::Vector &amp;</td>          <td class="paramname"><span class="paramname"><em>u</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>refresh the rows of the constraint at the current estimate of the unknowns, without changing the active set </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">ctx</td><td>execution context </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">u</td><td>current estimate of the unknowns </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>true on success </dd></dl>
+<dl class="section note"><dt>Note</dt><dd>under the finite strain hypothesis, the contact normal and the gap are refreshed at the deformed position of the nodes, so that the residual of the exposed rows is the residual of the continuous constraint: the Newton iteration on the coupled system is then consistent with the dependence of the rows on the unknowns, and the curvature term assembled by the enforcement is its exact tangent. This method is called at each Newton iteration by <span class="tt"><a class="el" href="structmfem__mgis_1_1_constrained_newton_solver.html" title="implementation of the Newton solver accounting for multi-point constraints">ConstrainedNewtonSolver</a></span>, for the constraints enforced by Lagrange multipliers; the active set is left untouched: it is decided by <span class="tt"><a class="el" href="#aa190f86afe332c2fb4879f3a3763cb14" title="update the active set of a unilateral constraint">updateActiveSet</a></span> at the active-set iterations. Under the small strain hypothesis the rows are constant with respect to the unknowns and this method does nothing. </dd></dl>
+<dl class="section see"><dt>See also</dt><dd><a class="el" href="structmfem__mgis_1_1_abstract_constraint.html#a8fddaebb9338b084e97969c1efc6d0ad" title="refresh the rows of the constraint at the current estimate of the unknowns, without changing the acti...">AbstractConstraint::refreshConstraintRows</a> </dd></dl>
+
+<p>Reimplemented from <a class="el" href="structmfem__mgis_1_1_constraint_base.html#af7c6ddef8bda9cfba9df486dc41b6fc1">mfem_mgis::ConstraintBase</a>.</p>
 
 </div>
 </div>
@@ -763,9 +1462,51 @@ the rigid body can be provided with the <span class="tt"><a class="el" href="#ae
 </table>
 </div><div class="memdoc">
 
-<p>restore the active set of the beginning of the time step and discard the row gaps and the cached time, which are recomputed during the next resolution, see <span class="tt"><a class="el" href="structmfem__mgis_1_1_abstract_constraint.html#a255d9c8be9c3fa0497f65aa7fc9212c8" title="revert the internal state of the constraint to the beginning of the time step">AbstractConstraint::revert</a></span> </p>
+<p>restore the active set and the friction state of the beginning of the time step and discard the row gaps and the cached time, which are recomputed during the next resolution, see <span class="tt"><a class="el" href="structmfem__mgis_1_1_abstract_constraint.html#a255d9c8be9c3fa0497f65aa7fc9212c8" title="revert the internal state of the constraint to the beginning of the time step">AbstractConstraint::revert</a></span> </p>
+<dl class="section note"><dt>Note</dt><dd>the reference displacements, from which the slip is measured, are not restored: they are set by <span class="tt"><a class="el" href="#ac1762fb37cee08dece23a021f3e3644e" title="initialize the friction state at the beginning of a resolution">initializeFrictionState</a></span> at the beginning of the next resolution. A prediction running between this <span class="tt"><a class="el" href="#a262619db8323216956bcc874ead1fb47" title="restore the active set and the friction state of the beginning of the time step and discard the row g...">revert</a></span> and that initialization, e.g. the friction-aware prediction of issue #593, reads the restored stick/slip statuses with a vanishing slip since the beginning of the time step: its friction loads are then the restored semi-multipliers at the Coulomb bound. The solver re-initializes the friction state immediately after, and the prediction is an initial guess only: the impact is limited to the predictor </dd></dl>
 
 <p>Reimplemented from <a class="el" href="structmfem__mgis_1_1_constraint_base.html#ac5b2ad8d805f8d8fdb07986eb95b4821">mfem_mgis::ConstraintBase</a>.</p>
+
+</div>
+</div>
+<a id="a39d7224d5ee583de911b30c2d64f9032" name="a39d7224d5ee583de911b30c2d64f9032"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a39d7224d5ee583de911b30c2d64f9032">&#9670;&#160;</a></span>setFrictionModel()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool mfem_mgis::RigidBodyUnilateralContact::setFrictionModel </td>
+          <td>(</td>
+          <td class="paramtype">Context &amp;</td>          <td class="paramname"><span class="paramname"><em>ctx</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structmfem__mgis_1_1_parameters.html">Parameters</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>fm</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>set the friction model of the contact </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">ctx</td><td>execution context </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">fm</td><td>the friction model, a dictionary with a single entry, the name of the model, associated with a dictionary of the parameters of the model, e.g. <span class="tt">{"Coulomb", {{"FrictionCoefficient", 0.7}}}</span>. This is the value of the <span class="tt">FrictionModel</span> parameter of the constructor taking the parameters of the constraint; it shall be called before the constraint is added to the problem </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>true on success </dd></dl>
+<dl class="section warning"><dt>Warning</dt><dd>an exception is registered in the context if the model name is not <span class="tt">Coulomb</span>, if the <span class="tt">FrictionCoefficient</span> parameter is missing or not strictly positive, or if the dictionary has an unexpected shape </dd></dl>
+<dl class="section see"><dt>See also</dt><dd><a class="el" href="#ac73057708ac1dc9740d41196003c2e70" title="returns true if the contact involves friction">hasFriction</a>, <a class="el" href="#a561dd776fb7a9eafc35683e405595f7c" title="get the name of the friction model">getFrictionModel</a> </dd></dl>
 
 </div>
 </div>
@@ -818,7 +1559,7 @@ the rigid body can be provided with the <span class="tt"><a class="el" href="#ae
 </table>
 </div><div class="memdoc">
 
-<p>save the active set, which is restored by <span class="tt"><a class="el" href="#a262619db8323216956bcc874ead1fb47" title="restore the active set of the beginning of the time step and discard the row gaps and the cached time...">revert</a></span> </p>
+<p>save the active set and the friction state, which are restored by <span class="tt"><a class="el" href="#a262619db8323216956bcc874ead1fb47" title="restore the active set and the friction state of the beginning of the time step and discard the row g...">revert</a></span> </p>
 
 <p>Reimplemented from <a class="el" href="structmfem__mgis_1_1_constraint_base.html#a8a2fe1fb3f0c6427ff8915597597c9e0">mfem_mgis::ConstraintBase</a>.</p>
 
@@ -904,6 +1645,84 @@ the rigid body can be provided with the <span class="tt"><a class="el" href="#ae
 <dl class="section note"><dt>Note</dt><dd>the default implementation does nothing, which means that the constraint values are fixed. Constraints whose value depends on the time shall override this method. </dd></dl>
 
 <p>Reimplemented from <a class="el" href="structmfem__mgis_1_1_constraint_base.html#a096ef4089a7da06651ddd8e963fef0ff">mfem_mgis::ConstraintBase</a>.</p>
+
+</div>
+</div>
+<a id="ab5b2745da79db482e65191d8ac027a34" name="ab5b2745da79db482e65191d8ac027a34"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab5b2745da79db482e65191d8ac027a34">&#9670;&#160;</a></span>updateFrictionState()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool mfem_mgis::RigidBodyUnilateralContact::updateFrictionState </td>
+          <td>(</td>
+          <td class="paramtype">Context &amp;</td>          <td class="paramname"><span class="paramname"><em>ctx</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const mfem::Vector &amp;</td>          <td class="paramname"><span class="paramname"><em>u</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const mfem::Vector &amp;</td>          <td class="paramname"><span class="paramname"><em>forces</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const mfem::Vector &amp;</td>          <td class="paramname"><span class="paramname"><em>stiffnesses</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a></td>          <td class="paramname"><span class="paramname"><em>force_tolerance</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a></td>          <td class="paramname"><span class="paramname"><em>slip_tolerance</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool &amp;</td>          <td class="paramname"><span class="paramname"><em>changed</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>variation</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>update the friction state from the solution provided by the last internal solve </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">ctx</td><td>execution context </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">u</td><td>solution provided by the last internal solve </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">forces</td><td>physical forces conjugate to the exposed rows, in the exposed-row order: the normal forces supported by the contacted nodes, then the tangential constraint forces of the sticking nodes. The augmented Lagrangian law reads the Coulomb bound from the normal forces and the stick semi-multiplier from the tangential ones </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">stiffnesses</td><td>diagonal of the jacobian of the problem, which gives the augmentation of each node, see <span class="tt">computeNodeStiffnesses</span> </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">force_tolerance</td><td>the forces smaller than this value are not significant: a node slips when its tangential force exceeds the Coulomb bound by more than this value </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">slip_tolerance</td><td>the slips smaller than this value are not significant: a node sticks when it moves backward by more than this value </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">changed</td><td>true when a stick/slip status flipped: the tangential rows of the flipping nodes will be exposed or removed by the next call to <span class="tt"><a class="el" href="#aa190f86afe332c2fb4879f3a3763cb14" title="update the active set of a unilateral constraint">updateActiveSet</a></span>, and the solver shall rebuild the enforcement data. The normal membership is not modified here, it is decided by <span class="tt"><a class="el" href="#aa190f86afe332c2fb4879f3a3763cb14" title="update the active set of a unilateral constraint">updateActiveSet</a></span> and <span class="tt"><a class="el" href="#a4169b321d026b2e8257698701a2a78da" title="release the active rows of a unilateral constraint which are in traction">releaseTensileRows</a></span> </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">variation</td><td>square of the norm of the variation of the friction forces due to the update of their directions, before any acceleration. It is local to the process in parallel computations </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>true on success </dd></dl>
+<dl class="section note"><dt>Note</dt><dd>the semi-multipliers are updated by the projection onto the unit ball of the augmented tangential semi-multipliers, which is the fixed point of the augmented Lagrangian iteration, see the class documentation </dd></dl>
+
+<p>Reimplemented from <a class="el" href="structmfem__mgis_1_1_contact_constraint_base.html#a7dc440427d3c966e4d79dea0302f2865">mfem_mgis::ContactConstraintBase</a>.</p>
 
 </div>
 </div>

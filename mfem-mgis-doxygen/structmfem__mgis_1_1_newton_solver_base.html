@@ -189,6 +189,7 @@ Protected Member Functions</h2></td></tr>
 <tr class="memitem:ac026c4b1e39d6f60d53e586aa011646f" id="r_ac026c4b1e39d6f60d53e586aa011646f"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac026c4b1e39d6f60d53e586aa011646f">computeNewtonCorrection</a> (mfem::Vector &amp;c, const mfem::Vector &amp;r, const mfem::Vector &amp;u) const noexcept</td></tr>
 <tr class="memdesc:ac026c4b1e39d6f60d53e586aa011646f"><td class="mdescLeft">&#160;</td><td class="mdescRight">compute the correction associated with the given residual  <br /></td></tr>
 <tr class="memitem:a4c9e466531fc9a4ec35b9cc60f7e2027" id="r_a4c9e466531fc9a4ec35b9cc60f7e2027"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="namespacemfem__mgis.html#a6dc64528af56390e8622cf46eee4cffc">LinearSolver</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4c9e466531fc9a4ec35b9cc60f7e2027">getCorrectionLinearSolver</a> () const noexcept</td></tr>
+<tr class="memitem:a340f287d9f9fe0856e63e19ff0a4ae0f" id="r_a340f287d9f9fe0856e63e19ff0a4ae0f"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a340f287d9f9fe0856e63e19ff0a4ae0f">getMinimalReferenceNorm</a> () const noexcept</td></tr>
 <tr class="inherit_header pro_methods_structmfem__mgis_1_1_non_linear_solver_base"><td colspan="2" onclick="javascript:dynsection.toggleInherit('pro_methods_structmfem__mgis_1_1_non_linear_solver_base')"><span class="dynarrow"><span class="arrowhead closed"></span></span>Protected Member Functions inherited from <a class="el" href="structmfem__mgis_1_1_non_linear_solver_base.html">mfem_mgis::NonLinearSolverBase</a></td></tr>
 <tr class="memitem:aaa6a4652044dafd88ef87651c138765e inherit pro_methods_structmfem__mgis_1_1_non_linear_solver_base" id="r_aaa6a4652044dafd88ef87651c138765e"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structmfem__mgis_1_1_non_linear_solver_base.html#aaa6a4652044dafd88ef87651c138765e">SetPreconditioner</a> (Solver &amp;s) override</td></tr>
 <tr class="memdesc:aaa6a4652044dafd88ef87651c138765e inherit pro_methods_structmfem__mgis_1_1_non_linear_solver_base"><td class="mdescLeft">&#160;</td><td class="mdescRight">not supported, throws an exception  <br /></td></tr>
@@ -370,6 +371,35 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>discardLinearSolverFa
 <dl class="section return"><dt>Returns</dt><dd>the linear solver used to compute the Newton correction </dd></dl>
 
 <p>Reimplemented in <a class="el" href="structmfem__mgis_1_1_constrained_newton_solver.html#a8257462912158d5df1d4446620fca64b">mfem_mgis::ConstrainedNewtonSolver</a>.</p>
+
+</div>
+</div>
+<a id="a340f287d9f9fe0856e63e19ff0a4ae0f" name="a340f287d9f9fe0856e63e19ff0a4ae0f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a340f287d9f9fe0856e63e19ff0a4ae0f">&#9670;&#160;</a></span>getMinimalReferenceNorm()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a> mfem_mgis::NewtonSolverBase::getMinimalReferenceNorm </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel protected">protected</span><span class="mlabel virtual">virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<dl class="section return"><dt>Returns</dt><dd>the smallest meaningful value of the reference norm of the residual: the relative tolerance multiplied by this value is the norm of the round-off errors on the residual at the current estimate </dd></dl>
+<dl class="section note"><dt>Note</dt><dd>the default implementation returns zero </dd></dl>
+
+<p>Reimplemented in <a class="el" href="structmfem__mgis_1_1_constrained_newton_solver.html#aba278173a9af6bb706e65a9baa16ccfa">mfem_mgis::ConstrainedNewtonSolver</a>.</p>
 
 </div>
 </div>

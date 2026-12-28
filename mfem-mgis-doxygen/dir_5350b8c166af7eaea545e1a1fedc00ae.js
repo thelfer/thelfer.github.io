@@ -1,5 +1,6 @@
 var dir_5350b8c166af7eaea545e1a1fedc00ae =
 [
+    [ "AccelerationAlgorithms", "dir_fadf4923b531f37d48f6d30d7bf8487a.html", "dir_fadf4923b531f37d48f6d30d7bf8487a" ],
     [ "AbstractNonLinearSolver.hxx", "_abstract_non_linear_solver_8hxx.html", "_abstract_non_linear_solver_8hxx" ],
     [ "AbstractNonLinearSolverConvergenceCriterion.hxx", "_abstract_non_linear_solver_convergence_criterion_8hxx.html", "_abstract_non_linear_solver_convergence_criterion_8hxx" ],
     [ "ConstrainedNewtonSolver.hxx", "_constrained_newton_solver_8hxx.html", "_constrained_newton_solver_8hxx" ],

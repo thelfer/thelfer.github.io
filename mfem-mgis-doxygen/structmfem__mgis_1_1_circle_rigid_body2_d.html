@@ -140,6 +140,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a2d8565872d558208879914cf40fcda0e"><td class="mdescLeft">&#160;</td><td class="mdescRight">signed distance from <span class="tt">x</span> to the circle at time <span class="tt">t</span>  <br /></td></tr>
 <tr class="memitem:a735a9929bbca88141caa4403c6005518" id="r_a735a9929bbca88141caa4403c6005518"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespacemfem__mgis.html#a52a05d9998193eb43ca05316424fd74d">Point</a>&lt; 2 &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a735a9929bbca88141caa4403c6005518">normal</a> (const <a class="el" href="namespacemfem__mgis.html#a52a05d9998193eb43ca05316424fd74d">Point</a>&lt; 2 &gt; &amp;x, const <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a> t) const noexcept override</td></tr>
 <tr class="memdesc:a735a9929bbca88141caa4403c6005518"><td class="mdescLeft">&#160;</td><td class="mdescRight">outward unit normal of the circle at time <span class="tt">t</span>  <br /></td></tr>
+<tr class="memitem:aee9bf5832acbc5b5b30e6c72b792b2ff" id="r_aee9bf5832acbc5b5b30e6c72b792b2ff"><td class="memItemLeft" align="right" valign="top">std::optional&lt; tfel::math::tmatrix&lt; 2, 2, <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a> &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aee9bf5832acbc5b5b30e6c72b792b2ff">distanceHessian</a> (const <a class="el" href="namespacemfem__mgis.html#a52a05d9998193eb43ca05316424fd74d">Point</a>&lt; 2 &gt; &amp;x, const <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a> t) const noexcept override</td></tr>
+<tr class="memdesc:aee9bf5832acbc5b5b30e6c72b792b2ff"><td class="mdescLeft">&#160;</td><td class="mdescRight">Hessian of the signed distance to the circle at time <span class="tt">t</span>: <span class="tt">(I - n ⊗ n) / |x_l - center|</span>, where <span class="tt">n</span> is the outward unit normal of the circle at <span class="tt">x</span> and <span class="tt">x_l</span> is <span class="tt">x</span> in the body frame; on the outer surface <span class="tt">|x_l - center|</span> is the radius. See <a class="el" href="structmfem__mgis_1_1_abstract_rigid_body2_d.html#a5293760eabe711edf0edb6c3334cbebd" title="Hessian of the signed distance to the outer surface at the point x, at time t: the linearization of t...">AbstractRigidBody2D::distanceHessian</a>. An empty optional is returned at the centre of the circle, where the normal is undefined.  <br /></td></tr>
 <tr class="memitem:a1942cd0222a6b2abf9e5e260286e0d1c" id="r_a1942cd0222a6b2abf9e5e260286e0d1c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespacemfem__mgis.html#a52a05d9998193eb43ca05316424fd74d">Point</a>&lt; 2 &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1942cd0222a6b2abf9e5e260286e0d1c">velocity</a> (const <a class="el" href="namespacemfem__mgis.html#a52a05d9998193eb43ca05316424fd74d">Point</a>&lt; 2 &gt; &amp;x, const <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a> t) const noexcept override</td></tr>
 <tr class="memdesc:a1942cd0222a6b2abf9e5e260286e0d1c"><td class="mdescLeft">&#160;</td><td class="mdescRight">velocity of the body material point at the contact at time <span class="tt">t</span>  <br /></td></tr>
 <tr class="memitem:ac7f63fa7f20539c3183afb0c91a4f5ad" id="r_ac7f63fa7f20539c3183afb0c91a4f5ad"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac7f63fa7f20539c3183afb0c91a4f5ad">hasMotion</a> () const noexcept override</td></tr>
@@ -175,9 +177,9 @@ Additional Inherited Members</h2></td></tr>
 <div class="fragment"><div class="line">d(x, t)  = |x_l - <a class="code hl_variable" href="#a1e697d90e9870b2c02eb17e0b89ece68">center</a>| - <a class="code hl_variable" href="#ae1d153441d07653defb3f5172c4ede62">radius</a></div>
 <div class="line">n(x, t)  = orientation(t) . (x_l - <a class="code hl_variable" href="#a1e697d90e9870b2c02eb17e0b89ece68">center</a>) / |x_l - <a class="code hl_variable" href="#a1e697d90e9870b2c02eb17e0b89ece68">center</a>|</div>
 <div class="line">v(x, t)  = <a class="code hl_variable" href="#abe0932c681f3b1dbc115c448907ae559">motion</a>.velocity(x, t)</div>
-<div class="ttc" id="astructmfem__mgis_1_1_circle_rigid_body2_d_html_a1e697d90e9870b2c02eb17e0b89ece68"><div class="ttname"><a href="#a1e697d90e9870b2c02eb17e0b89ece68">mfem_mgis::CircleRigidBody2D::center</a></div><div class="ttdeci">Point&lt; 2 &gt; center</div><div class="ttdoc">the center of the circle, in the body frame</div><div class="ttdef"><b>Definition</b> CircleRigidBody2D.hxx:85</div></div>
-<div class="ttc" id="astructmfem__mgis_1_1_circle_rigid_body2_d_html_abe0932c681f3b1dbc115c448907ae559"><div class="ttname"><a href="#abe0932c681f3b1dbc115c448907ae559">mfem_mgis::CircleRigidBody2D::motion</a></div><div class="ttdeci">std::optional&lt; RigidBodyMotion2D &gt; motion</div><div class="ttdoc">the rigid body motion, if the circle is moving</div><div class="ttdef"><b>Definition</b> CircleRigidBody2D.hxx:89</div></div>
-<div class="ttc" id="astructmfem__mgis_1_1_circle_rigid_body2_d_html_ae1d153441d07653defb3f5172c4ede62"><div class="ttname"><a href="#ae1d153441d07653defb3f5172c4ede62">mfem_mgis::CircleRigidBody2D::radius</a></div><div class="ttdeci">real radius</div><div class="ttdoc">the radius of the circle</div><div class="ttdef"><b>Definition</b> CircleRigidBody2D.hxx:87</div></div>
+<div class="ttc" id="astructmfem__mgis_1_1_circle_rigid_body2_d_html_a1e697d90e9870b2c02eb17e0b89ece68"><div class="ttname"><a href="#a1e697d90e9870b2c02eb17e0b89ece68">mfem_mgis::CircleRigidBody2D::center</a></div><div class="ttdeci">Point&lt; 2 &gt; center</div><div class="ttdoc">the center of the circle, in the body frame</div><div class="ttdef"><b>Definition</b> CircleRigidBody2D.hxx:93</div></div>
+<div class="ttc" id="astructmfem__mgis_1_1_circle_rigid_body2_d_html_abe0932c681f3b1dbc115c448907ae559"><div class="ttname"><a href="#abe0932c681f3b1dbc115c448907ae559">mfem_mgis::CircleRigidBody2D::motion</a></div><div class="ttdeci">std::optional&lt; RigidBodyMotion2D &gt; motion</div><div class="ttdoc">the rigid body motion, if the circle is moving</div><div class="ttdef"><b>Definition</b> CircleRigidBody2D.hxx:97</div></div>
+<div class="ttc" id="astructmfem__mgis_1_1_circle_rigid_body2_d_html_ae1d153441d07653defb3f5172c4ede62"><div class="ttname"><a href="#ae1d153441d07653defb3f5172c4ede62">mfem_mgis::CircleRigidBody2D::radius</a></div><div class="ttdeci">real radius</div><div class="ttdoc">the radius of the circle</div><div class="ttdef"><b>Definition</b> CircleRigidBody2D.hxx:95</div></div>
 </div><!-- fragment --><p>When no motion is provided the circle is fixed: its body frame coincides with the global frame and its velocity vanishes.</p>
 <dl class="section note"><dt>Note</dt><dd>the normal is evaluated at the point of the circle closest to <span class="tt">x</span>; for a circle this is the radial direction. </dd></dl>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
@@ -337,6 +339,39 @@ Additional Inherited Members</h2></td></tr>
 <p>signed distance from <span class="tt">x</span> to the circle at time <span class="tt">t</span> </p>
 
 <p>Implements <a class="el" href="structmfem__mgis_1_1_abstract_rigid_body2_d.html#aa5bdc62ea09cd16ecec26e623fcc9eb3">mfem_mgis::AbstractRigidBody2D</a>.</p>
+
+</div>
+</div>
+<a id="aee9bf5832acbc5b5b30e6c72b792b2ff" name="aee9bf5832acbc5b5b30e6c72b792b2ff"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aee9bf5832acbc5b5b30e6c72b792b2ff">&#9670;&#160;</a></span>distanceHessian()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::optional&lt; tfel::math::tmatrix&lt; 2, 2, <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a> &gt; &gt; mfem_mgis::CircleRigidBody2D::distanceHessian </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="namespacemfem__mgis.html#a52a05d9998193eb43ca05316424fd74d">Point</a>&lt; 2 &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>x</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a></td>          <td class="paramname"><span class="paramname"><em>t</em></span>&#160;) const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Hessian of the signed distance to the circle at time <span class="tt">t</span>: <span class="tt">(I - n ⊗ n) / |x_l - center|</span>, where <span class="tt">n</span> is the outward unit normal of the circle at <span class="tt">x</span> and <span class="tt">x_l</span> is <span class="tt">x</span> in the body frame; on the outer surface <span class="tt">|x_l - center|</span> is the radius. See <a class="el" href="structmfem__mgis_1_1_abstract_rigid_body2_d.html#a5293760eabe711edf0edb6c3334cbebd" title="Hessian of the signed distance to the outer surface at the point x, at time t: the linearization of t...">AbstractRigidBody2D::distanceHessian</a>. An empty optional is returned at the centre of the circle, where the normal is undefined. </p>
+
+<p>Reimplemented from <a class="el" href="structmfem__mgis_1_1_abstract_rigid_body2_d.html#a5293760eabe711edf0edb6c3334cbebd">mfem_mgis::AbstractRigidBody2D</a>.</p>
 
 </div>
 </div>

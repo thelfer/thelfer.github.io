@@ -23,8 +23,12 @@ var searchData=
   ['abstractsimulationmonitor_2ehxx_20',['AbstractSimulationMonitor.hxx',['../_abstract_simulation_monitor_8hxx.html',1,'']]],
   ['abstracttimeincrementcomputer_2ehxx_21',['AbstractTimeIncrementComputer.hxx',['../_abstract_time_increment_computer_8hxx.html',1,'']]],
   ['abstracttimestepvalidator_2ehxx_22',['AbstractTimeStepValidator.hxx',['../_abstract_time_step_validator_8hxx.html',1,'']]],
-  ['algorithms_2ehxx_23',['Algorithms.hxx',['../_algorithms_8hxx.html',1,'']]],
-  ['algorithms_2eixx_24',['Algorithms.ixx',['../_algorithms_8ixx.html',1,'']]],
-  ['analyticaltests_2ehxx_25',['AnalyticalTests.hxx',['../_analytical_tests_8hxx.html',1,'']]],
-  ['axisymmetricalutilities_2ehxx_26',['AxisymmetricalUtilities.hxx',['../_axisymmetrical_utilities_8hxx.html',1,'']]]
+  ['accelerationalgorithm_2ehxx_23',['AccelerationAlgorithm.hxx',['../_acceleration_algorithm_8hxx.html',1,'']]],
+  ['algorithms_2ehxx_24',['Algorithms.hxx',['../_algorithms_8hxx.html',1,'']]],
+  ['algorithms_2eixx_25',['Algorithms.ixx',['../_algorithms_8ixx.html',1,'']]],
+  ['alternate2deltaacceleration_2ehxx_26',['Alternate2DeltaAcceleration.hxx',['../_alternate2_delta_acceleration_8hxx.html',1,'']]],
+  ['alternatedelta2acceleration_2ehxx_27',['AlternateDelta2Acceleration.hxx',['../_alternate_delta2_acceleration_8hxx.html',1,'']]],
+  ['alternatesecantacceleration_2ehxx_28',['AlternateSecantAcceleration.hxx',['../_alternate_secant_acceleration_8hxx.html',1,'']]],
+  ['analyticaltests_2ehxx_29',['AnalyticalTests.hxx',['../_analytical_tests_8hxx.html',1,'']]],
+  ['axisymmetricalutilities_2ehxx_30',['AxisymmetricalUtilities.hxx',['../_axisymmetrical_utilities_8hxx.html',1,'']]]
 ];

@@ -9,7 +9,7 @@ var dir_05a36de257827fbc4bbcb0e8b90e9ea0 =
     [ "BackendExecutionPolicyBase.hxx", "_backend_execution_policy_base_8hxx.html", "_backend_execution_policy_base_8hxx" ],
     [ "BackendFactory.hxx", "_backend_factory_8hxx.html", "_backend_factory_8hxx" ],
     [ "BackendOptions.hxx", "_backend_options_8hxx.html", "_backend_options_8hxx" ],
-    [ "Batch.hxx", "mfront_2include_2_m_front_2_generic_parallel_2_batch_8hxx.html", "mfront_2include_2_m_front_2_generic_parallel_2_batch_8hxx" ],
+    [ "Batch.hxx", "mfront_2include_2_m_front_2_generic_parallel_2batch_8hxx.html", "mfront_2include_2_m_front_2_generic_parallel_2batch_8hxx" ],
     [ "CountingIterator.hxx", "_counting_iterator_8hxx.html", "_counting_iterator_8hxx" ],
     [ "CUDABackendExecutionPolicy.hxx", "_c_u_d_a_backend_execution_policy_8hxx.html", "_c_u_d_a_backend_execution_policy_8hxx" ],
     [ "DeviceStackSize.hxx", "_device_stack_size_8hxx.html", "_device_stack_size_8hxx" ],

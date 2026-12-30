@@ -1,5 +1,6 @@
 var NAVTREEINDEX18 =
 {
+"structmfem__mgis_1_1_newton_solver_base.html#af7c9c2fc622d24fdad919cd529c84af5":[1,0,0,180,2],
 "structmfem__mgis_1_1_newton_solver_base.html#af7c9c2fc622d24fdad919cd529c84af5":[3,0,0,183,2],
 "structmfem__mgis_1_1_non_linear_evolution_problem.html":[1,0,0,156],
 "structmfem__mgis_1_1_non_linear_evolution_problem.html":[3,0,0,159],
@@ -248,6 +249,5 @@ var NAVTREEINDEX18 =
 "structmfem__mgis_1_1_non_linear_evolution_problem_implementation_3_01true_01_4.html#aca51dcb4171fd6ccece28c2436d641db":[1,0,0,157,19],
 "structmfem__mgis_1_1_non_linear_evolution_problem_implementation_3_01true_01_4.html#aca51dcb4171fd6ccece28c2436d641db":[3,0,0,160,19],
 "structmfem__mgis_1_1_non_linear_evolution_problem_implementation_3_01true_01_4.html#ace0cabd339f5f086e076903872c601a8":[1,0,0,157,1],
-"structmfem__mgis_1_1_non_linear_evolution_problem_implementation_3_01true_01_4.html#ace0cabd339f5f086e076903872c601a8":[3,0,0,160,1],
-"structmfem__mgis_1_1_non_linear_evolution_problem_implementation_3_01true_01_4.html#ad6c411a984c752d66f4bc966592365c6":[1,0,0,157,7]
+"structmfem__mgis_1_1_non_linear_evolution_problem_implementation_3_01true_01_4.html#ace0cabd339f5f086e076903872c601a8":[3,0,0,160,1]
 };

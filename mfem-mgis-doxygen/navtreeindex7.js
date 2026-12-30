@@ -1,5 +1,6 @@
 var NAVTREEINDEX7 =
 {
+"structmfem__mgis_1_1_bidimensional_micromorphic_damage_behaviour_integrator.html#ad8b958b8add3e7ef3678b90400b47d4f":[1,0,0,21,3],
 "structmfem__mgis_1_1_bidimensional_micromorphic_damage_behaviour_integrator.html#ad8b958b8add3e7ef3678b90400b47d4f":[3,0,0,24,3],
 "structmfem__mgis_1_1_bidimensional_micromorphic_damage_behaviour_integrator.html#ae58da60d39fa5c140db86441af2fc552":[1,0,0,21,4],
 "structmfem__mgis_1_1_bidimensional_micromorphic_damage_behaviour_integrator.html#ae58da60d39fa5c140db86441af2fc552":[3,0,0,24,4],
@@ -248,6 +249,5 @@ var NAVTREEINDEX7 =
 "structmfem__mgis_1_1_constraint_base.html#abf2e97216619c6ae628e1c668eeaeafe":[1,0,0,40,9],
 "structmfem__mgis_1_1_constraint_base.html#abf2e97216619c6ae628e1c668eeaeafe":[3,0,0,43,9],
 "structmfem__mgis_1_1_constraint_base.html#ac5b2ad8d805f8d8fdb07986eb95b4821":[1,0,0,40,12],
-"structmfem__mgis_1_1_constraint_base.html#ac5b2ad8d805f8d8fdb07986eb95b4821":[3,0,0,43,12],
-"structmfem__mgis_1_1_constraint_base.html#ad6912479cf09ce227ceee0ae0c39af47":[1,0,0,40,16]
+"structmfem__mgis_1_1_constraint_base.html#ac5b2ad8d805f8d8fdb07986eb95b4821":[3,0,0,43,12]
 };

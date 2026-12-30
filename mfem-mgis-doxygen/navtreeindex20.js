@@ -1,5 +1,6 @@
 var NAVTREEINDEX20 =
 {
+"structmfem__mgis_1_1_non_linear_solver_base.html#a2bd54f444d779a1c113724bfdd7e74ac":[1,0,0,181,29],
 "structmfem__mgis_1_1_non_linear_solver_base.html#a2bd54f444d779a1c113724bfdd7e74ac":[3,0,0,184,29],
 "structmfem__mgis_1_1_non_linear_solver_base.html#a2d4bdeda186efb93da9eef0e23db9e74":[1,0,0,181,23],
 "structmfem__mgis_1_1_non_linear_solver_base.html#a2d4bdeda186efb93da9eef0e23db9e74":[3,0,0,184,23],
@@ -248,6 +249,5 @@ var NAVTREEINDEX20 =
 "structmfem__mgis_1_1_orthotropic_plane_stress_standard_finite_strain_mechanics_behaviour_integrator.html#aa0b4cbf9328267d390eb08339bdd69d7":[1,0,0,198,8],
 "structmfem__mgis_1_1_orthotropic_plane_stress_standard_finite_strain_mechanics_behaviour_integrator.html#aa0b4cbf9328267d390eb08339bdd69d7":[3,0,0,201,8],
 "structmfem__mgis_1_1_orthotropic_plane_stress_standard_finite_strain_mechanics_behaviour_integrator.html#aa68a9cfd0d86f4d4f625f294f294b60e":[1,0,0,198,7],
-"structmfem__mgis_1_1_orthotropic_plane_stress_standard_finite_strain_mechanics_behaviour_integrator.html#aa68a9cfd0d86f4d4f625f294f294b60e":[3,0,0,201,7],
-"structmfem__mgis_1_1_orthotropic_plane_stress_standard_finite_strain_mechanics_behaviour_integrator.html#aa7c078a6110f192e5583fd1dfed8b357":[1,0,0,198,12]
+"structmfem__mgis_1_1_orthotropic_plane_stress_standard_finite_strain_mechanics_behaviour_integrator.html#aa68a9cfd0d86f4d4f625f294f294b60e":[3,0,0,201,7]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX3 =
 {
+"namespacemfem__mgis.html#ac7c188323b85141440da398cf41c8fe5":[1,0,0,412],
 "namespacemfem__mgis.html#aca0434c7bacfab8f00e48c68677f9a99":[1,0,0,578],
 "namespacemfem__mgis.html#aca8b9c5690cef2fc5f37acb9e524468f":[1,0,0,372],
 "namespacemfem__mgis.html#acadc10a0ff1f3e25e9ddc4eb86f1a464":[1,0,0,426],
@@ -248,6 +249,5 @@ var NAVTREEINDEX3 =
 "structmfem__mgis_1_1_abstract_coupling_item.html#a8ec47ca08cb498ffdae1148d7a6cec52":[1,0,0,2,7],
 "structmfem__mgis_1_1_abstract_coupling_item.html#a8ec47ca08cb498ffdae1148d7a6cec52":[3,0,0,5,7],
 "structmfem__mgis_1_1_abstract_coupling_item.html#a925c21eb47114b882658666e6bbde719":[1,0,0,2,17],
-"structmfem__mgis_1_1_abstract_coupling_item.html#a925c21eb47114b882658666e6bbde719":[3,0,0,5,17],
-"structmfem__mgis_1_1_abstract_coupling_item.html#a9b9e3ec65f719c0c1e04fe285019c81a":[1,0,0,2,1]
+"structmfem__mgis_1_1_abstract_coupling_item.html#a925c21eb47114b882658666e6bbde719":[3,0,0,5,17]
 };

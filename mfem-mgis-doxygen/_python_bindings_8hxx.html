@@ -215,6 +215,7 @@ Variables</h2></td></tr>
 <p>Most functions of the MFEM/MGIS library take an execution context as first argument and return a result type carrying the information stating whether the call succeeded or failed. The <span class="tt">def</span> functions declared below bind such functions while hiding the context: a new context is created for each call and an exception carrying the registered error messages is raised if the call failed.</p>
 <p>The context of the MFEM/MGIS library is rich: it provides facilities to control the verbosity level, the profiling and the log stream. Hence the <span class="tt">Context</span> class itself is exposed to python and functions taking a context can also be bound as they are, keeping the context visible. Both approaches can thus be used side by side. </p><dl class="section author"><dt>Author</dt><dd>Thomas Helfer </dd></dl>
 <dl class="section date"><dt>Date</dt><dd>20/12/2026 </dd></dl>
+<dl class="section copyright"><dt>Copyright</dt><dd>Copyright (C) 2020-present CEA. Use, modification and distribution are subject to the GNU Lesser General Public License (LGPL), Version 3.0. (See accompanying file LICENSE) </dd></dl>
 </div><a name="doc-typedef-members" id="doc-typedef-members"></a><h2 id="header-doc-typedef-members" class="groupheader">Typedef Documentation</h2>
 <a id="ae0b766d1a04a53d4c578d65327266f3c" name="ae0b766d1a04a53d4c578d65327266f3c"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ae0b766d1a04a53d4c578d65327266f3c">&#9670;&#160;</a></span>convertArgumentForKwargsOverload</h2>
@@ -253,7 +254,7 @@ template&lt;typename T&gt; </div>
 <div class="line">        std::conditional_t&lt;std::is_same_v&lt;std::decay_t&lt;T&gt;, pybind11::kwargs&gt;,</div>
 <div class="line">                           <a class="code hl_struct" href="structmfem__mgis_1_1_parameters.html">mfem_mgis::Parameters</a>,</div>
 <div class="line">                           T&amp;&amp;&gt;</div>
-<div class="ttc" id="astructmfem__mgis_1_1_parameters_html"><div class="ttname"><a href="structmfem__mgis_1_1_parameters.html">mfem_mgis::Parameters</a></div><div class="ttdoc">a structure representing a map associating a name to a parameter.</div><div class="ttdef"><b>Definition</b> Parameters.hxx:30</div></div>
+<div class="ttc" id="astructmfem__mgis_1_1_parameters_html"><div class="ttname"><a href="structmfem__mgis_1_1_parameters.html">mfem_mgis::Parameters</a></div><div class="ttdoc">a structure representing a map associating a name to a parameter.</div><div class="ttdef"><b>Definition</b> Parameters.hxx:33</div></div>
 </div><!-- fragment -->
 <p>the return type of <span class="tt">forwardForKwargsOverload</span> </p>
 <p>A <span class="tt">pybind11::kwargs</span> argument is converted to <span class="tt">Parameters</span>; any other argument is forwarded as it is, preserving its value category. An explicit return type is required here: deducing it with <span class="tt">auto</span> would decay references and copy the forwarded arguments, which is impossible for non-copyable types such as the context or the bound object. </p>

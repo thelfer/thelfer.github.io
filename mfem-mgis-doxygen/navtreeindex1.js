@@ -118,6 +118,7 @@ var NAVTREEINDEX1 =
 "hierarchy.html":[3,2],
 "index.html":[],
 "index.html":[0],
+"index.html#autotoc_md0":[0,0],
 "mfem-mgis_8doxygen.html":[4,0,4],
 "namespacemembers.html":[1,1,0],
 "namespacemembers.html":[1,1,0,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX1 =
 "namespacemfem__mgis.html#a2de49bc2e91490440118332e1a71b97d":[1,0,0,520],
 "namespacemfem__mgis.html#a2e445e93d82f77cfa7c42074af98be31":[1,0,0,681],
 "namespacemfem__mgis.html#a2e750ce67f7de2ed671af0375db57461":[1,0,0,357],
-"namespacemfem__mgis.html#a2ecdb79cb07ecc9837ff525768880b78":[1,0,0,479],
-"namespacemfem__mgis.html#a2ff234b7ed15057835ba69522d66ffe6":[1,0,0,368]
+"namespacemfem__mgis.html#a2ecdb79cb07ecc9837ff525768880b78":[1,0,0,479]
 };

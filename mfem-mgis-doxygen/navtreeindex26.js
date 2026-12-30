@@ -1,5 +1,6 @@
 var NAVTREEINDEX26 =
 {
+"structmfem__mgis_1_1_secant_acceleration.html#abef39f1c6e2ba035cdba9e3ac4c3e1eb":[1,0,0,173,3],
 "structmfem__mgis_1_1_secant_acceleration.html#abef39f1c6e2ba035cdba9e3ac4c3e1eb":[3,0,0,176,3],
 "structmfem__mgis_1_1_secant_acceleration.html#ac302d4544a2cb144c9e69e53148c89d6":[1,0,0,173,4],
 "structmfem__mgis_1_1_secant_acceleration.html#ac302d4544a2cb144c9e69e53148c89d6":[3,0,0,176,4],
@@ -248,6 +249,5 @@ var NAVTREEINDEX26 =
 "structmfem__mgis_1_1_standard_non_linear_solver_convergence_criterion_generator.html#aabb62ed18f56e559261a97e66d9db583":[1,0,0,184,0],
 "structmfem__mgis_1_1_standard_non_linear_solver_convergence_criterion_generator.html#aabb62ed18f56e559261a97e66d9db583":[3,0,0,187,0],
 "structmfem__mgis_1_1_standard_non_linear_solver_convergence_criterion_generator.html#ae3cf7aa667f9629a055714045cf17ebd":[1,0,0,184,2],
-"structmfem__mgis_1_1_standard_non_linear_solver_convergence_criterion_generator.html#ae3cf7aa667f9629a055714045cf17ebd":[3,0,0,187,2],
-"structmfem__mgis_1_1_standard_non_linear_solver_generator.html":[1,0,0,187]
+"structmfem__mgis_1_1_standard_non_linear_solver_convergence_criterion_generator.html#ae3cf7aa667f9629a055714045cf17ebd":[3,0,0,187,2]
 };

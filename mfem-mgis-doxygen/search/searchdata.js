@@ -11,7 +11,7 @@ var indexSectionsWithContent =
   8: "abcdefgilmnoprst",
   9: "bfgos",
   10: "m",
-  11: "aimpt",
+  11: "ailmpt",
   12: "pq"
 };
 

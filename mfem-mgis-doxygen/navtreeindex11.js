@@ -1,5 +1,6 @@
 var NAVTREEINDEX11 =
 {
+"structmfem__mgis_1_1_energy_post_processing_base.html#a221a08dcca3046190bc4a5a7e331d1f1":[1,0,0,89,2],
 "structmfem__mgis_1_1_energy_post_processing_base.html#a221a08dcca3046190bc4a5a7e331d1f1":[3,0,0,92,2],
 "structmfem__mgis_1_1_energy_post_processing_base.html#a5b659400e258222413f1d87101607b97":[1,0,0,89,0],
 "structmfem__mgis_1_1_energy_post_processing_base.html#a5b659400e258222413f1d87101607b97":[3,0,0,92,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX11 =
 "structmfem__mgis_1_1_finite_element_discretization.html#aa98073b45221e5bf3628073f15f94626":[1,0,0,108,19],
 "structmfem__mgis_1_1_finite_element_discretization.html#aa98073b45221e5bf3628073f15f94626":[3,0,0,111,19],
 "structmfem__mgis_1_1_finite_element_discretization.html#aaf30d55f463077e87d18845380358beb":[1,0,0,108,10],
-"structmfem__mgis_1_1_finite_element_discretization.html#aaf30d55f463077e87d18845380358beb":[3,0,0,111,10],
-"structmfem__mgis_1_1_finite_element_discretization.html#ab6920782518e17d55fda3d2874260ac8":[1,0,0,108,23]
+"structmfem__mgis_1_1_finite_element_discretization.html#aaf30d55f463077e87d18845380358beb":[3,0,0,111,10]
 };

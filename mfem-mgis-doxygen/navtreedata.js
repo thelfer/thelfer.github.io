@@ -25,7 +25,7 @@
 var NAVTREE =
 [
   [ "mfem-mgis", "index.html", [
-    [ "An introduction to the MFEM/MGIS project", "index.html", null ],
+    [ "An introduction to the MFEM/MGIS project", "index.html", "index" ],
     [ "Namespaces", "namespaces.html", [
       [ "Namespace List", "namespaces.html", "namespaces_dup" ],
       [ "Namespace Members", "namespacemembers.html", [
@@ -66,8 +66,8 @@ var NAVTREEINDEX =
 [
 "_abstract_behaviour_integrator_8hxx.html",
 "_tridimensional_micromorphic_damage_behaviour_integrator_8hxx.html",
-"namespacemfem__mgis.html#a2ff7adfdf020de05197c6479a2dc243b",
-"namespacemfem__mgis.html#aca0434c7bacfab8f00e48c68677f9a99",
+"namespacemfem__mgis.html#a2ff234b7ed15057835ba69522d66ffe6",
+"namespacemfem__mgis.html#ac7c188323b85141440da398cf41c8fe5",
 "structmfem__mgis_1_1_abstract_coupling_item.html#a9b9e3ec65f719c0c1e04fe285019c81a",
 "structmfem__mgis_1_1_abstract_non_linear_solver.html#ab4bbe2c6cf925c43b7d55c4e6828071d",
 "structmfem__mgis_1_1_alternate_delta2_acceleration.html#a81a90b2f42a5a95e4d4a3f51c10903a4",
@@ -93,7 +93,7 @@ var NAVTREEINDEX =
 "structmfem__mgis_1_1_secant_acceleration.html#abef39f1c6e2ba035cdba9e3ac4c3e1eb",
 "structmfem__mgis_1_1_standard_non_linear_solver_generator.html",
 "structmfem__mgis_1_1_uniform_dirichlet_boundary_condition.html#ad658900bd885574cd10e4156a3c2ed3d",
-"structmfem__mgis_1_1unit__tests_1_1_uniaxial_test_results.html#ae1d967e35770b4e285407bbc5cd4c9e4"
+"structmfem__mgis_1_1unit__tests_1_1_uniaxial_test_results.html#ad9bb912fa5d6d68b13045f88e1b9666c"
 ];
 
 var SYNCONMSG = 'click to disable panel synchronization';

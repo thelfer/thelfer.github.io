@@ -1,5 +1,6 @@
 var NAVTREEINDEX24 =
 {
+"structmfem__mgis_1_1_plane_stress_standard_finite_strain_mechanics_behaviour_integrator_base.html#acf6bc25d1f44b23995c0e2770d08deff":[1,0,0,229,3],
 "structmfem__mgis_1_1_plane_stress_standard_finite_strain_mechanics_behaviour_integrator_base.html#acf6bc25d1f44b23995c0e2770d08deff":[3,0,0,232,3],
 "structmfem__mgis_1_1_point_wise_model.html":[1,0,0,230],
 "structmfem__mgis_1_1_point_wise_model.html":[3,0,0,233],
@@ -248,6 +249,5 @@ var NAVTREEINDEX24 =
 "structmfem__mgis_1_1_rigid_body_handle.html#a1c6f630d117ce94101fc20de6cfe9471":[1,0,0,71,2],
 "structmfem__mgis_1_1_rigid_body_handle.html#a1c6f630d117ce94101fc20de6cfe9471":[3,0,0,74,2],
 "structmfem__mgis_1_1_rigid_body_handle.html#a1e7d050d77f35e1c3e9d892154beb6ec":[1,0,0,71,9],
-"structmfem__mgis_1_1_rigid_body_handle.html#a1e7d050d77f35e1c3e9d892154beb6ec":[3,0,0,74,9],
-"structmfem__mgis_1_1_rigid_body_handle.html#a35a35383f40921c6d779b3169c8fa40e":[1,0,0,71,5]
+"structmfem__mgis_1_1_rigid_body_handle.html#a1e7d050d77f35e1c3e9d892154beb6ec":[3,0,0,74,9]
 };

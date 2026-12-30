@@ -1,5 +1,6 @@
 var NAVTREEINDEX12 =
 {
+"structmfem__mgis_1_1_finite_element_discretization.html#ab6920782518e17d55fda3d2874260ac8":[1,0,0,108,23],
 "structmfem__mgis_1_1_finite_element_discretization.html#ab6920782518e17d55fda3d2874260ac8":[3,0,0,111,23],
 "structmfem__mgis_1_1_finite_element_discretization.html#acf61927826670cac689e7a0446c1adae":[1,0,0,108,6],
 "structmfem__mgis_1_1_finite_element_discretization.html#acf61927826670cac689e7a0446c1adae":[3,0,0,111,6],
@@ -248,6 +249,5 @@ var NAVTREEINDEX12 =
 "structmfem__mgis_1_1_immutable_partial_quadrature_function_view.html#a37a998712ec5c9c36435bfb72f2834dc":[1,0,0,219,16],
 "structmfem__mgis_1_1_immutable_partial_quadrature_function_view.html#a37a998712ec5c9c36435bfb72f2834dc":[3,0,0,222,16],
 "structmfem__mgis_1_1_immutable_partial_quadrature_function_view.html#a45ff849bec3bcbf621160510e3227373":[1,0,0,219,19],
-"structmfem__mgis_1_1_immutable_partial_quadrature_function_view.html#a45ff849bec3bcbf621160510e3227373":[3,0,0,222,19],
-"structmfem__mgis_1_1_immutable_partial_quadrature_function_view.html#a53f18070ef00f8e5b3528a257d803301":[1,0,0,219,5]
+"structmfem__mgis_1_1_immutable_partial_quadrature_function_view.html#a45ff849bec3bcbf621160510e3227373":[3,0,0,222,19]
 };

@@ -4,7 +4,7 @@ var searchData=
   ['librariesmanager_1',['LibrariesManager',['../structmgis_1_1_libraries_manager.html',1,'mgis']]],
   ['librariesmanager_2ehxx_2',['LibrariesManager.hxx',['../_libraries_manager_8hxx.html',1,'']]],
   ['library_3',['library',['../structmgis_1_1behaviour_1_1_behaviour_description.html#a8700303df523cb096af4428f2a1d1573',1,'mgis::behaviour::BehaviourDescription::library'],['../structmgis_1_1material__property_1_1_material_property.html#ad7ce94ce90eb9717617524543c359a8b',1,'mgis::material_property::MaterialProperty::library'],['../index.html#autotoc_md0',1,'The MFrontGenericInterface C++ library']]],
-  ['license_4',['License',['../index.html#autotoc_md6',1,'']]],
+  ['licences_4',['Licences',['../index.html#autotoc_md6',1,'']]],
   ['lightweightfunctionconcept_5',['LightweightFunctionConcept',['../conceptmgis_1_1function_1_1_lightweight_function_concept.html',1,'mgis::function']]],
   ['lightweightviewconcept_6',['LightweightViewConcept',['../conceptmgis_1_1function_1_1_lightweight_view_concept.html',1,'mgis::function']]],
   ['lightweightviewtraits_7',['LightweightViewTraits',['../structmgis_1_1function_1_1_lightweight_view_traits.html',1,'mgis::function']]],

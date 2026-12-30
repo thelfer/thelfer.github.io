@@ -1,6 +1,6 @@
 var structmfem__mgis_1_1_iterative_coupling_scheme =
 [
-    [ "IterativeCouplingScheme", "structmfem__mgis_1_1_iterative_coupling_scheme.html#af43b0a64079b62e6987b88943eb8ff5e", null ],
+    [ "IterativeCouplingScheme", "structmfem__mgis_1_1_iterative_coupling_scheme.html#ab81eb4ec0b4bfab8b74b75570d121979", null ],
     [ "~IterativeCouplingScheme", "structmfem__mgis_1_1_iterative_coupling_scheme.html#a99b0073a547dfc8a26b1e20d3c025e75", null ],
     [ "addConvergenceCriterion", "structmfem__mgis_1_1_iterative_coupling_scheme.html#a30578dfa702ae1321edf635c9d166c7e", null ],
     [ "computeNextState", "structmfem__mgis_1_1_iterative_coupling_scheme.html#a3e529100b3f0ee86a736a040514e99c6", null ],

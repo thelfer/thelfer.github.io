@@ -7,6 +7,6 @@ var searchData=
   ['ellipsoidrigidbody3d_4',['EllipsoidRigidBody3D',['../structmfem__mgis_1_1_ellipsoid_rigid_body3_d.html',1,'mfem_mgis']]],
   ['energypostprocessingbase_5',['EnergyPostProcessingBase',['../structmfem__mgis_1_1_energy_post_processing_base.html',1,'mfem_mgis']]],
   ['exitstatus_6',['ExitStatus',['../structmfem__mgis_1_1_exit_status.html',1,'mfem_mgis']]],
-  ['exportedfunctionsdescription_7',['ExportedFunctionsDescription',['../structmfem__mgis_1_1_paraview_export_integration_point_results_at_nodes_base_1_1_exported_functions_description.html',1,'mfem_mgis::ParaviewExportIntegrationPointResultsAtNodesBase']]],
+  ['exportedfield_7',['ExportedField',['../structmfem__mgis_1_1_exported_field.html',1,'mfem_mgis']]],
   ['extrarow_8',['ExtraRow',['../structmfem__mgis_1_1_constraint_enforcement_1_1_extra_row.html',1,'mfem_mgis::ConstraintEnforcement']]]
 ];

@@ -1,0 +1,4 @@
+var structmfem__mgis_1_1python_1_1internal_1_1_monadic_result_type_3_01std_1_1optional_3_01_t_01_4_01_4 =
+[
+    [ "type", "structmfem__mgis_1_1python_1_1internal_1_1_monadic_result_type_3_01std_1_1optional_3_01_t_01_4_01_4.html#a3b5eac500f2f6b917e543d3adf22934a", null ]
+];

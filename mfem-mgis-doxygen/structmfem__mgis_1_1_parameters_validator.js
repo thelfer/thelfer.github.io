@@ -20,6 +20,7 @@ var structmfem__mgis_1_1_parameters_validator =
     [ "addIncompatibleParametersList", "structmfem__mgis_1_1_parameters_validator.html#a6beca2e114039fa21a49de8788b85a63", null ],
     [ "addIncompatibleParametersList", "structmfem__mgis_1_1_parameters_validator.html#a7aa03b707f6a8c2f15722d5acf058b1c", null ],
     [ "addIncompatibleParametersList", "structmfem__mgis_1_1_parameters_validator.html#a288cb488a8bacefd9cfc1584ec8c1419", null ],
+    [ "addRequirements", "structmfem__mgis_1_1_parameters_validator.html#ae7f7a297e04142186b259ea3dddfb5db", null ],
     [ "addStrictlyPositiveIntegerCheck", "structmfem__mgis_1_1_parameters_validator.html#a0e3d6956d0eb4cbcb1ed337869b22d49", null ],
     [ "addStrictlyPositiveIntegerCheck", "structmfem__mgis_1_1_parameters_validator.html#a6f1a1a54cf9d16a498e315c7ee82b102", null ],
     [ "getAllowedParameters", "structmfem__mgis_1_1_parameters_validator.html#a2b5586bcfaf5ac30c19adfb9a66b1aed", null ],

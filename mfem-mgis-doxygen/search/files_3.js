@@ -7,5 +7,8 @@ var searchData=
   ['defaulttimestepvalidator_2ehxx_4',['DefaultTimeStepValidator.hxx',['../_default_time_step_validator_8hxx.html',1,'']]],
   ['dependenciesmanager_2ehxx_5',['DependenciesManager.hxx',['../_dependencies_manager_8hxx.html',1,'']]],
   ['dependency_2ehxx_6',['Dependency.hxx',['../_dependency_8hxx.html',1,'']]],
-  ['dirichletboundaryconditionbase_2ehxx_7',['DirichletBoundaryConditionBase.hxx',['../_dirichlet_boundary_condition_base_8hxx.html',1,'']]]
+  ['dirichletboundaryconditionbase_2ehxx_7',['DirichletBoundaryConditionBase.hxx',['../_dirichlet_boundary_condition_base_8hxx.html',1,'']]],
+  ['dofcoordinates_2ehxx_8',['DofCoordinates.hxx',['../_dof_coordinates_8hxx.html',1,'']]],
+  ['doffunction_2ehxx_9',['DOFFunction.hxx',['../_d_o_f_function_8hxx.html',1,'']]],
+  ['dofspace_2ehxx_10',['DOFSpace.hxx',['../_d_o_f_space_8hxx.html',1,'']]]
 ];

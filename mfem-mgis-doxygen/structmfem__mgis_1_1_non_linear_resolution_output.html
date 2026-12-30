@@ -123,6 +123,8 @@ Public Member Functions</h2></td></tr>
 Public Attributes</h2></td></tr>
 <tr class="memitem:a057c04648a6dbf8ee440bacac05ebfd7" id="r_a057c04648a6dbf8ee440bacac05ebfd7"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a057c04648a6dbf8ee440bacac05ebfd7">status</a> = false</td></tr>
 <tr class="memdesc:a057c04648a6dbf8ee440bacac05ebfd7"><td class="mdescLeft">&#160;</td><td class="mdescRight">status of the resolution:  <br /></td></tr>
+<tr class="memitem:a017c60829bbdc715abcdd2ebfdbd593e" id="r_a017c60829bbdc715abcdd2ebfdbd593e"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a017c60829bbdc715abcdd2ebfdbd593e">convergenceFailure</a> = true</td></tr>
+<tr class="memdesc:a017c60829bbdc715abcdd2ebfdbd593e"><td class="mdescLeft">&#160;</td><td class="mdescRight">tells if a resolution failure stems from a convergence issue  <br /></td></tr>
 <tr class="memitem:a2f8880ea60cc085750fa4a135aee7320" id="r_a2f8880ea60cc085750fa4a135aee7320"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2f8880ea60cc085750fa4a135aee7320">initial_residual_norm</a> = std::numeric_limits&lt;<a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a>&gt;::quiet_NaN()</td></tr>
 <tr class="memdesc:a2f8880ea60cc085750fa4a135aee7320"><td class="mdescLeft">&#160;</td><td class="mdescRight">initial norm of the residual  <br /></td></tr>
 <tr class="memitem:a19eccbe3856f3770dba347063f015bfb" id="r_a19eccbe3856f3770dba347063f015bfb"><td class="memItemLeft" align="right" valign="top"><a id="a19eccbe3856f3770dba347063f015bfb" name="a19eccbe3856f3770dba347063f015bfb"></a>
@@ -186,6 +188,24 @@ std::vector&lt; <a class="el" href="structmfem__mgis_1_1_parameter.html">Paramet
 
 </div>
 </div>
+<a id="a017c60829bbdc715abcdd2ebfdbd593e" name="a017c60829bbdc715abcdd2ebfdbd593e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a017c60829bbdc715abcdd2ebfdbd593e">&#9670;&#160;</a></span>convergenceFailure</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool mfem_mgis::NonLinearResolutionOutput::convergenceFailure = true</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>tells if a resolution failure stems from a convergence issue </p>
+<p>When the status is false, this flag is true if the non linear resolution did not converge and false if the resolution could not be performed at all, e.g. because a required solver is not set. The latter failures cannot be recovered by reducing the time increment.</p>
+<dl class="section note"><dt>Note</dt><dd>this flag is meaningless when the status is true </dd></dl>
+
+</div>
+</div>
 <a id="a2f8880ea60cc085750fa4a135aee7320" name="a2f8880ea60cc085750fa4a135aee7320"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a2f8880ea60cc085750fa4a135aee7320">&#9670;&#160;</a></span>initial_residual_norm</h2>
 
@@ -218,7 +238,7 @@ std::vector&lt; <a class="el" href="structmfem__mgis_1_1_parameter.html">Paramet
 <p>status of the resolution: </p>
 <ul>
 <li>true if the non linear resolution converged</li>
-<li>false if the non linear resolution did not converge </li>
+<li>false if the non linear resolution did not converge or could not be performed: see <span class="tt"><a class="el" href="#a017c60829bbdc715abcdd2ebfdbd593e" title="tells if a resolution failure stems from a convergence issue">convergenceFailure</a></span> </li>
 </ul>
 
 </div>

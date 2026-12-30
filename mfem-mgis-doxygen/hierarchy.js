@@ -114,6 +114,7 @@ var hierarchy =
       ] ],
       [ "mfem_mgis::AbstractModel", "structmfem__mgis_1_1_abstract_model.html", [
         [ "mfem_mgis::ModelBase", "structmfem__mgis_1_1_model_base.html", [
+          [ "mfem_mgis::L2ProjectionModel", "structmfem__mgis_1_1_l2_projection_model.html", null ],
           [ "mfem_mgis::NonLinearModel", "structmfem__mgis_1_1_non_linear_model.html", null ],
           [ "mfem_mgis::PointWiseModel", "structmfem__mgis_1_1_point_wise_model.html", null ]
         ] ]
@@ -122,7 +123,8 @@ var hierarchy =
     [ "mfem_mgis::AbstractCouplingSchemeConvergenceCriterion", "structmfem__mgis_1_1_abstract_coupling_scheme_convergence_criterion.html", [
       [ "mfem_mgis::CouplingSchemeConvergenceCriterionBase", "structmfem__mgis_1_1_coupling_scheme_convergence_criterion_base.html", [
         [ "mfem_mgis::FirstIterationConvergenceCriterion", "structmfem__mgis_1_1_first_iteration_convergence_criterion.html", null ]
-      ] ]
+      ] ],
+      [ "mfem_mgis::StationaryResultConvergenceCriterion", "structmfem__mgis_1_1_stationary_result_convergence_criterion.html", null ]
     ] ],
     [ "mfem_mgis::AbstractCurve", "structmfem__mgis_1_1_abstract_curve.html", [
       [ "mfem_mgis::GridFunctionValuesCurve", "structmfem__mgis_1_1_grid_function_values_curve.html", null ],
@@ -135,6 +137,7 @@ var hierarchy =
       [ "mfem_mgis::ImposedDirichletBoundaryConditionAtClosestNode", "structmfem__mgis_1_1_imposed_dirichlet_boundary_condition_at_closest_node.html", null ]
     ] ],
     [ "mfem_mgis::AbstractLoadingEvolution", "structmfem__mgis_1_1_abstract_loading_evolution.html", [
+      [ "mfem_mgis::ConstantLoadingEvolution", "structmfem__mgis_1_1_constant_loading_evolution.html", null ],
       [ "mfem_mgis::DataLoadingEvolution", "structmfem__mgis_1_1_data_loading_evolution.html", null ],
       [ "mfem_mgis::FormulaLoadingEvolution", "structmfem__mgis_1_1_formula_loading_evolution.html", null ],
       [ "mfem_mgis::FunctionLoadingEvolution", "structmfem__mgis_1_1_function_loading_evolution.html", null ]
@@ -246,6 +249,7 @@ var hierarchy =
     [ "mfem_mgis::SphereRigidBody3D::Arguments", "structmfem__mgis_1_1_sphere_rigid_body3_d_1_1_arguments.html", null ],
     [ "mfem_mgis::MeshDiscretization::AttributesList", "structmfem__mgis_1_1_mesh_discretization_1_1_attributes_list.html", null ],
     [ "mfem_mgis::BehaviourIntegratorFactory", "structmfem__mgis_1_1_behaviour_integrator_factory.html", null ],
+    [ "mfem_mgis::BehaviourIntegratorIdentifier", "structmfem__mgis_1_1_behaviour_integrator_identifier.html", null ],
     [ "mfem_mgis::BehaviourIntegratorsSelection", "structmfem__mgis_1_1_behaviour_integrators_selection.html", null ],
     [ "mfem_mgis::BehaviourIntegratorTraits&lt; BehaviourIntegrator &gt;", "structmfem__mgis_1_1_behaviour_integrator_traits.html", null ],
     [ "mfem_mgis::BehaviourIntegratorTraits&lt; FBarIsotropicPlaneStrainBehaviourIntegrator &gt;", "structmfem__mgis_1_1_behaviour_integrator_traits_3_01_f_bar_isotropic_plane_strain_behaviour_integrator_01_4.html", null ],
@@ -290,11 +294,27 @@ var hierarchy =
     [ "mfem_mgis::DependencyBase", "structmfem__mgis_1_1_dependency_base.html", [
       [ "mfem_mgis::QPDependency", "structmfem__mgis_1_1_q_p_dependency.html", null ]
     ] ],
+    [ "mfem_mgis::DofCoordinates", "structmfem__mgis_1_1_dof_coordinates.html", null ],
+    [ "mfem_mgis::DOFFunction", "structmfem__mgis_1_1_d_o_f_function.html", null ],
+    [ "mfem_mgis::DOFSpace", "structmfem__mgis_1_1_d_o_f_space.html", null ],
     [ "mfem_mgis::MeshFacetTree&lt; Facet &gt;::Edge", "structmfem__mgis_1_1_mesh_facet_tree_1_1_edge.html", null ],
     [ "mfem_mgis::ElementsMapping", "structmfem__mgis_1_1_elements_mapping.html", null ],
     [ "mfem_mgis::ExitStatus", "structmfem__mgis_1_1_exit_status.html", null ],
-    [ "mfem_mgis::ParaviewExportIntegrationPointResultsAtNodesBase::ExportedFunctionsDescription", "structmfem__mgis_1_1_paraview_export_integration_point_results_at_nodes_base_1_1_exported_functions_description.html", null ],
+    [ "mfem_mgis::ExportedField", "structmfem__mgis_1_1_exported_field.html", null ],
     [ "mfem_mgis::ConstraintEnforcement::ExtraRow", "structmfem__mgis_1_1_constraint_enforcement_1_1_extra_row.html", null ],
+    [ "std::false_type", null, [
+      [ "mfem_mgis::python::internal::IsMonadicResult< bool >", "structmfem__mgis_1_1python_1_1internal_1_1_is_monadic_result_3_01bool_01_4.html", null ],
+      [ "mfem_mgis::python::internal::IsMonadicResult< mfem_mgis::ExitStatus >", "structmfem__mgis_1_1python_1_1internal_1_1_is_monadic_result_3_01mfem__mgis_1_1_exit_status_01_4.html", null ],
+      [ "mfem_mgis::python::internal::IsMonadicResult< mfem_mgis::LinearSolverHandler >", "structmfem__mgis_1_1python_1_1internal_1_1_is_monadic_result_3_01mfem__mgis_1_1_linear_solver_handler_01_4.html", null ],
+      [ "mfem_mgis::python::internal::IsMonadicResult< mfem_mgis::NonLinearResolutionOutput >", "structmfem__mgis_1_1python_1_1internal_1_1_is_monadic_result_3_01mfem__mgis_1_1_non_linear_resolution_output_01_4.html", null ],
+      [ "mfem_mgis::python::internal::IsMonadicResult< mgis::InvalidResult >", "structmfem__mgis_1_1python_1_1internal_1_1_is_monadic_result_3_01mgis_1_1_invalid_result_01_4.html", null ],
+      [ "mfem_mgis::python::internal::IsMonadicResult< mgis::OptionalReference< T > >", "structmfem__mgis_1_1python_1_1internal_1_1_is_monadic_result_3_01mgis_1_1_optional_reference_3_01_t_01_4_01_4.html", null ],
+      [ "mfem_mgis::python::internal::IsMonadicResult< std::optional< T > >", "structmfem__mgis_1_1python_1_1internal_1_1_is_monadic_result_3_01std_1_1optional_3_01_t_01_4_01_4.html", null ],
+      [ "mfem_mgis::python::internal::IsMonadicResult< std::pair< mfem_mgis::ExitStatus, T > >", "structmfem__mgis_1_1python_1_1internal_1_1_is_monadic_result_3_01std_1_1pair_3_01mfem__mgis_1_1_exit_status_00_01_t_01_4_01_4.html", null ],
+      [ "mfem_mgis::python::internal::IsMonadicResult< std::shared_ptr< T > >", "structmfem__mgis_1_1python_1_1internal_1_1_is_monadic_result_3_01std_1_1shared__ptr_3_01_t_01_4_01_4.html", null ],
+      [ "mfem_mgis::python::internal::IsMonadicResult< std::unique_ptr< T > >", "structmfem__mgis_1_1python_1_1internal_1_1_is_monadic_result_3_01std_1_1unique__ptr_3_01_t_01_4_01_4.html", null ],
+      [ "mfem_mgis::python::internal::IsMonadicResult< Result >", "structmfem__mgis_1_1python_1_1internal_1_1_is_monadic_result.html", null ]
+    ] ],
     [ "Faltus2026RegularizedIsotropicBehaviourIntegratorBase", null, [
       [ "mfem_mgis::Faltus2026RegularizedIsotropicBehaviourIntegrator< H >", "structmfem__mgis_1_1_faltus2026_regularized_isotropic_behaviour_integrator.html", null ]
     ] ],
@@ -359,6 +379,17 @@ var hierarchy =
     [ "mfem_mgis::MeshFacetTraits&lt; MeshFacet2D &gt;", "structmfem__mgis_1_1_mesh_facet_traits_3_01_mesh_facet2_d_01_4.html", null ],
     [ "mfem_mgis::MeshFacetTraits&lt; MeshFacet3D &gt;", "structmfem__mgis_1_1_mesh_facet_traits_3_01_mesh_facet3_d_01_4.html", null ],
     [ "mfem_mgis::MeshFacetTree&lt; Facet &gt;", "structmfem__mgis_1_1_mesh_facet_tree.html", null ],
+    [ "mfem_mgis::python::internal::MonadicResultType&lt; Result &gt;", "structmfem__mgis_1_1python_1_1internal_1_1_monadic_result_type.html", null ],
+    [ "mfem_mgis::python::internal::MonadicResultType&lt; bool &gt;", "structmfem__mgis_1_1python_1_1internal_1_1_monadic_result_type_3_01bool_01_4.html", null ],
+    [ "mfem_mgis::python::internal::MonadicResultType&lt; mfem_mgis::ExitStatus &gt;", "structmfem__mgis_1_1python_1_1internal_1_1_monadic_result_type_3_01mfem__mgis_1_1_exit_status_01_4.html", null ],
+    [ "mfem_mgis::python::internal::MonadicResultType&lt; mfem_mgis::LinearSolverHandler &gt;", "structmfem__mgis_1_1python_1_1internal_1_1_monadic_result_type_3_01mfem__mgis_1_1_linear_solver_handler_01_4.html", null ],
+    [ "mfem_mgis::python::internal::MonadicResultType&lt; mfem_mgis::NonLinearResolutionOutput &gt;", "structmfem__mgis_1_1python_1_1internal_1_1_monadic_result_type_3_01mfem__mgis_1_1_non_linear_resolution_output_01_4.html", null ],
+    [ "mfem_mgis::python::internal::MonadicResultType&lt; mgis::InvalidResult &gt;", "structmfem__mgis_1_1python_1_1internal_1_1_monadic_result_type_3_01mgis_1_1_invalid_result_01_4.html", null ],
+    [ "mfem_mgis::python::internal::MonadicResultType&lt; mgis::OptionalReference&lt; T &gt; &gt;", "structmfem__mgis_1_1python_1_1internal_1_1_monadic_result_type_3_01mgis_1_1_optional_reference_3_01_t_01_4_01_4.html", null ],
+    [ "mfem_mgis::python::internal::MonadicResultType&lt; std::optional&lt; T &gt; &gt;", "structmfem__mgis_1_1python_1_1internal_1_1_monadic_result_type_3_01std_1_1optional_3_01_t_01_4_01_4.html", null ],
+    [ "mfem_mgis::python::internal::MonadicResultType&lt; std::pair&lt; mfem_mgis::ExitStatus, T &gt; &gt;", "structmfem__mgis_1_1python_1_1internal_1_1_monadic_result_type_3_01std_1_1pair_3_01mfem__mgis_1_1_exit_status_00_01_t_01_4_01_4.html", null ],
+    [ "mfem_mgis::python::internal::MonadicResultType&lt; std::shared_ptr&lt; T &gt; &gt;", "structmfem__mgis_1_1python_1_1internal_1_1_monadic_result_type_3_01std_1_1shared__ptr_3_01_t_01_4_01_4.html", null ],
+    [ "mfem_mgis::python::internal::MonadicResultType&lt; std::unique_ptr&lt; T &gt; &gt;", "structmfem__mgis_1_1python_1_1internal_1_1_monadic_result_type_3_01std_1_1unique__ptr_3_01_t_01_4_01_4.html", null ],
     [ "mfem_mgis::ConstraintEnforcement::MultiplierRecord", "structmfem__mgis_1_1_constraint_enforcement_1_1_multiplier_record.html", null ],
     [ "mfem_mgis::MeshFacetTree&lt; Facet &gt;::Node", "structmfem__mgis_1_1_mesh_facet_tree_1_1_node.html", null ],
     [ "mfem_mgis::NonLinearEvolutionProblemImplementation&lt; parallel &gt;", "structmfem__mgis_1_1_non_linear_evolution_problem_implementation.html", null ],
@@ -385,6 +416,7 @@ var hierarchy =
     [ "ParameterVariant", null, [
       [ "mfem_mgis::Parameter", "structmfem__mgis_1_1_parameter.html", null ]
     ] ],
+    [ "mfem_mgis::ParaviewCollection", "structmfem__mgis_1_1_paraview_collection.html", null ],
     [ "mfem_mgis::ParaviewExportIntegrationPointResultsAtNodes", "structmfem__mgis_1_1_paraview_export_integration_point_results_at_nodes.html", null ],
     [ "mfem_mgis::ParaviewExportIntegrationPointResultsAtNodesBase", "structmfem__mgis_1_1_paraview_export_integration_point_results_at_nodes_base.html", [
       [ "mfem_mgis::ParaviewExportIntegrationPointResultsAtNodesImplementation< parallel >", "structmfem__mgis_1_1_paraview_export_integration_point_results_at_nodes_implementation.html", null ]
@@ -444,8 +476,13 @@ var hierarchy =
     [ "mfem_mgis::TransientHeatTransferBehaviourIntegrator::RotationMatrix", "structmfem__mgis_1_1_transient_heat_transfer_behaviour_integrator_1_1_rotation_matrix.html", null ],
     [ "mfem_mgis::RotationMatrixEvaluator", "structmfem__mgis_1_1_rotation_matrix_evaluator.html", null ],
     [ "mfem_mgis::RotationMatrixQPEvaluator", "structmfem__mgis_1_1_rotation_matrix_q_p_evaluator.html", null ],
+    [ "std::runtime_error", null, [
+      [ "mfem_mgis::python::RecoverableError", "structmfem__mgis_1_1python_1_1_recoverable_error.html", null ],
+      [ "mfem_mgis::python::UnrecoverableError", "structmfem__mgis_1_1python_1_1_unrecoverable_error.html", null ]
+    ] ],
     [ "mfem_mgis::Simulation", "structmfem__mgis_1_1_simulation.html", null ],
     [ "mfem_mgis::Simulation::SimulationRunState", "structmfem__mgis_1_1_simulation_1_1_simulation_run_state.html", null ],
+    [ "mgis::function::SpaceTraits&lt; mfem_mgis::DOFSpace &gt;", "structmgis_1_1function_1_1_space_traits_3_01mfem__mgis_1_1_d_o_f_space_01_4.html", null ],
     [ "mgis::function::SpaceTraits&lt; mfem_mgis::PartialQuadratureSpace &gt;", "structmgis_1_1function_1_1_space_traits_3_01mfem__mgis_1_1_partial_quadrature_space_01_4.html", null ],
     [ "mfem_mgis::StateManager", "structmfem__mgis_1_1_state_manager.html", null ],
     [ "mfem_mgis::StrategySpecifications", "structmfem__mgis_1_1_strategy_specifications.html", null ],
@@ -458,9 +495,23 @@ var hierarchy =
       [ "mfem_mgis::OrthotropicTridimensionalStandardFiniteStrainMechanicsBehaviourIntegrator", "structmfem__mgis_1_1_orthotropic_tridimensional_standard_finite_strain_mechanics_behaviour_integrator.html", null ]
     ] ],
     [ "std::true_type", null, [
+      [ "mfem_mgis::python::internal::IsMonadicResult< bool >", "structmfem__mgis_1_1python_1_1internal_1_1_is_monadic_result_3_01bool_01_4.html", null ],
+      [ "mfem_mgis::python::internal::IsMonadicResult< mfem_mgis::ExitStatus >", "structmfem__mgis_1_1python_1_1internal_1_1_is_monadic_result_3_01mfem__mgis_1_1_exit_status_01_4.html", null ],
+      [ "mfem_mgis::python::internal::IsMonadicResult< mfem_mgis::LinearSolverHandler >", "structmfem__mgis_1_1python_1_1internal_1_1_is_monadic_result_3_01mfem__mgis_1_1_linear_solver_handler_01_4.html", null ],
+      [ "mfem_mgis::python::internal::IsMonadicResult< mfem_mgis::NonLinearResolutionOutput >", "structmfem__mgis_1_1python_1_1internal_1_1_is_monadic_result_3_01mfem__mgis_1_1_non_linear_resolution_output_01_4.html", null ],
+      [ "mfem_mgis::python::internal::IsMonadicResult< mgis::InvalidResult >", "structmfem__mgis_1_1python_1_1internal_1_1_is_monadic_result_3_01mgis_1_1_invalid_result_01_4.html", null ],
+      [ "mfem_mgis::python::internal::IsMonadicResult< mgis::OptionalReference< T > >", "structmfem__mgis_1_1python_1_1internal_1_1_is_monadic_result_3_01mgis_1_1_optional_reference_3_01_t_01_4_01_4.html", null ],
+      [ "mfem_mgis::python::internal::IsMonadicResult< std::optional< T > >", "structmfem__mgis_1_1python_1_1internal_1_1_is_monadic_result_3_01std_1_1optional_3_01_t_01_4_01_4.html", null ],
+      [ "mfem_mgis::python::internal::IsMonadicResult< std::pair< mfem_mgis::ExitStatus, T > >", "structmfem__mgis_1_1python_1_1internal_1_1_is_monadic_result_3_01std_1_1pair_3_01mfem__mgis_1_1_exit_status_00_01_t_01_4_01_4.html", null ],
+      [ "mfem_mgis::python::internal::IsMonadicResult< std::shared_ptr< T > >", "structmfem__mgis_1_1python_1_1internal_1_1_is_monadic_result_3_01std_1_1shared__ptr_3_01_t_01_4_01_4.html", null ],
+      [ "mfem_mgis::python::internal::IsMonadicResult< std::unique_ptr< T > >", "structmfem__mgis_1_1python_1_1internal_1_1_is_monadic_result_3_01std_1_1unique__ptr_3_01_t_01_4_01_4.html", null ],
+      [ "mgis::function::LightweightViewTraits< mfem_mgis::DOFFunction >", "structmgis_1_1function_1_1_lightweight_view_traits_3_01mfem__mgis_1_1_d_o_f_function_01_4.html", null ],
       [ "mgis::function::LightweightViewTraits< mfem_mgis::PartialQuadratureFunctionView >", "structmgis_1_1function_1_1_lightweight_view_traits_3_01mfem__mgis_1_1_partial_quadrature_function_view_01_4.html", null ]
     ] ],
+    [ "pybind11::detail::type_caster&lt; mfem_mgis::Parameter &gt;", "structpybind11_1_1detail_1_1type__caster_3_01mfem__mgis_1_1_parameter_01_4.html", null ],
+    [ "pybind11::detail::type_caster&lt; mfem_mgis::Parameters &gt;", "structpybind11_1_1detail_1_1type__caster_3_01mfem__mgis_1_1_parameters_01_4.html", null ],
     [ "mfem_mgis::unit_tests::UniaxialTestResults", "structmfem__mgis_1_1unit__tests_1_1_uniaxial_test_results.html", null ],
+    [ "mfem_mgis::python::UnknownsFunction", "structmfem__mgis_1_1python_1_1_unknowns_function.html", null ],
     [ "std::vector", null, [
       [ "mfem_mgis::PartialQuadratureFunctionsSet", "structmfem__mgis_1_1_partial_quadrature_functions_set.html", null ],
       [ "mfem_mgis::Simulation::TimesDescription", "structmfem__mgis_1_1_simulation_1_1_times_description.html", null ]

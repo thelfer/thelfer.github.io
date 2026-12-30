@@ -1,6 +1,35 @@
 var annotated_dup =
 [
     [ "mfem_mgis", "namespacemfem__mgis.html", [
+      [ "python", null, [
+        [ "internal", null, [
+          [ "MonadicResultType", "structmfem__mgis_1_1python_1_1internal_1_1_monadic_result_type.html", "structmfem__mgis_1_1python_1_1internal_1_1_monadic_result_type" ],
+          [ "MonadicResultType&lt; bool &gt;", "structmfem__mgis_1_1python_1_1internal_1_1_monadic_result_type_3_01bool_01_4.html", "structmfem__mgis_1_1python_1_1internal_1_1_monadic_result_type_3_01bool_01_4" ],
+          [ "MonadicResultType&lt; mgis::InvalidResult &gt;", "structmfem__mgis_1_1python_1_1internal_1_1_monadic_result_type_3_01mgis_1_1_invalid_result_01_4.html", "structmfem__mgis_1_1python_1_1internal_1_1_monadic_result_type_3_01mgis_1_1_invalid_result_01_4" ],
+          [ "MonadicResultType&lt; mfem_mgis::NonLinearResolutionOutput &gt;", "structmfem__mgis_1_1python_1_1internal_1_1_monadic_result_type_3_01mfem__mgis_1_1_non_linear_resolution_output_01_4.html", "structmfem__mgis_1_1python_1_1internal_1_1_monadic_result_type_3_01mfem__mgis_1_1_non_linear_resolution_output_01_4" ],
+          [ "MonadicResultType&lt; mfem_mgis::LinearSolverHandler &gt;", "structmfem__mgis_1_1python_1_1internal_1_1_monadic_result_type_3_01mfem__mgis_1_1_linear_solver_handler_01_4.html", "structmfem__mgis_1_1python_1_1internal_1_1_monadic_result_type_3_01mfem__mgis_1_1_linear_solver_handler_01_4" ],
+          [ "MonadicResultType&lt; mfem_mgis::ExitStatus &gt;", "structmfem__mgis_1_1python_1_1internal_1_1_monadic_result_type_3_01mfem__mgis_1_1_exit_status_01_4.html", "structmfem__mgis_1_1python_1_1internal_1_1_monadic_result_type_3_01mfem__mgis_1_1_exit_status_01_4" ],
+          [ "MonadicResultType&lt; std::pair&lt; mfem_mgis::ExitStatus, T &gt; &gt;", "structmfem__mgis_1_1python_1_1internal_1_1_monadic_result_type_3_01std_1_1pair_3_01mfem__mgis_1_1_exit_status_00_01_t_01_4_01_4.html", "structmfem__mgis_1_1python_1_1internal_1_1_monadic_result_type_3_01std_1_1pair_3_01mfem__mgis_1_1_exit_status_00_01_t_01_4_01_4" ],
+          [ "MonadicResultType&lt; std::optional&lt; T &gt; &gt;", "structmfem__mgis_1_1python_1_1internal_1_1_monadic_result_type_3_01std_1_1optional_3_01_t_01_4_01_4.html", "structmfem__mgis_1_1python_1_1internal_1_1_monadic_result_type_3_01std_1_1optional_3_01_t_01_4_01_4" ],
+          [ "MonadicResultType&lt; mgis::OptionalReference&lt; T &gt; &gt;", "structmfem__mgis_1_1python_1_1internal_1_1_monadic_result_type_3_01mgis_1_1_optional_reference_3_01_t_01_4_01_4.html", "structmfem__mgis_1_1python_1_1internal_1_1_monadic_result_type_3_01mgis_1_1_optional_reference_3_01_t_01_4_01_4" ],
+          [ "MonadicResultType&lt; std::unique_ptr&lt; T &gt; &gt;", "structmfem__mgis_1_1python_1_1internal_1_1_monadic_result_type_3_01std_1_1unique__ptr_3_01_t_01_4_01_4.html", "structmfem__mgis_1_1python_1_1internal_1_1_monadic_result_type_3_01std_1_1unique__ptr_3_01_t_01_4_01_4" ],
+          [ "MonadicResultType&lt; std::shared_ptr&lt; T &gt; &gt;", "structmfem__mgis_1_1python_1_1internal_1_1_monadic_result_type_3_01std_1_1shared__ptr_3_01_t_01_4_01_4.html", "structmfem__mgis_1_1python_1_1internal_1_1_monadic_result_type_3_01std_1_1shared__ptr_3_01_t_01_4_01_4" ],
+          [ "IsMonadicResult", "structmfem__mgis_1_1python_1_1internal_1_1_is_monadic_result.html", null ],
+          [ "IsMonadicResult&lt; bool &gt;", "structmfem__mgis_1_1python_1_1internal_1_1_is_monadic_result_3_01bool_01_4.html", null ],
+          [ "IsMonadicResult&lt; mgis::InvalidResult &gt;", "structmfem__mgis_1_1python_1_1internal_1_1_is_monadic_result_3_01mgis_1_1_invalid_result_01_4.html", null ],
+          [ "IsMonadicResult&lt; mfem_mgis::NonLinearResolutionOutput &gt;", "structmfem__mgis_1_1python_1_1internal_1_1_is_monadic_result_3_01mfem__mgis_1_1_non_linear_resolution_output_01_4.html", null ],
+          [ "IsMonadicResult&lt; mfem_mgis::LinearSolverHandler &gt;", "structmfem__mgis_1_1python_1_1internal_1_1_is_monadic_result_3_01mfem__mgis_1_1_linear_solver_handler_01_4.html", null ],
+          [ "IsMonadicResult&lt; mfem_mgis::ExitStatus &gt;", "structmfem__mgis_1_1python_1_1internal_1_1_is_monadic_result_3_01mfem__mgis_1_1_exit_status_01_4.html", null ],
+          [ "IsMonadicResult&lt; std::pair&lt; mfem_mgis::ExitStatus, T &gt; &gt;", "structmfem__mgis_1_1python_1_1internal_1_1_is_monadic_result_3_01std_1_1pair_3_01mfem__mgis_1_1_exit_status_00_01_t_01_4_01_4.html", null ],
+          [ "IsMonadicResult&lt; std::optional&lt; T &gt; &gt;", "structmfem__mgis_1_1python_1_1internal_1_1_is_monadic_result_3_01std_1_1optional_3_01_t_01_4_01_4.html", null ],
+          [ "IsMonadicResult&lt; mgis::OptionalReference&lt; T &gt; &gt;", "structmfem__mgis_1_1python_1_1internal_1_1_is_monadic_result_3_01mgis_1_1_optional_reference_3_01_t_01_4_01_4.html", null ],
+          [ "IsMonadicResult&lt; std::unique_ptr&lt; T &gt; &gt;", "structmfem__mgis_1_1python_1_1internal_1_1_is_monadic_result_3_01std_1_1unique__ptr_3_01_t_01_4_01_4.html", null ],
+          [ "IsMonadicResult&lt; std::shared_ptr&lt; T &gt; &gt;", "structmfem__mgis_1_1python_1_1internal_1_1_is_monadic_result_3_01std_1_1shared__ptr_3_01_t_01_4_01_4.html", null ]
+        ] ],
+        [ "RecoverableError", "structmfem__mgis_1_1python_1_1_recoverable_error.html", "structmfem__mgis_1_1python_1_1_recoverable_error" ],
+        [ "UnrecoverableError", "structmfem__mgis_1_1python_1_1_unrecoverable_error.html", "structmfem__mgis_1_1python_1_1_unrecoverable_error" ],
+        [ "UnknownsFunction", "structmfem__mgis_1_1python_1_1_unknowns_function.html", "structmfem__mgis_1_1python_1_1_unknowns_function" ]
+      ] ],
       [ "internals", null, [
         [ "PartialQuadratureSpaceImplementation", "structmfem__mgis_1_1internals_1_1_partial_quadrature_space_implementation.html", "structmfem__mgis_1_1internals_1_1_partial_quadrature_space_implementation" ]
       ] ],
@@ -27,6 +56,7 @@ var annotated_dup =
       [ "AbstractTimeStepValidator", "structmfem__mgis_1_1_abstract_time_step_validator.html", "structmfem__mgis_1_1_abstract_time_step_validator" ],
       [ "BehaviourIntegratorBase", "structmfem__mgis_1_1_behaviour_integrator_base.html", "structmfem__mgis_1_1_behaviour_integrator_base" ],
       [ "BehaviourIntegratorFactory", "structmfem__mgis_1_1_behaviour_integrator_factory.html", "structmfem__mgis_1_1_behaviour_integrator_factory" ],
+      [ "BehaviourIntegratorIdentifier", "structmfem__mgis_1_1_behaviour_integrator_identifier.html", "structmfem__mgis_1_1_behaviour_integrator_identifier" ],
       [ "BehaviourIntegratorTraits", "structmfem__mgis_1_1_behaviour_integrator_traits.html", null ],
       [ "BidimensionalMicromorphicDamageBehaviourIntegrator", "structmfem__mgis_1_1_bidimensional_micromorphic_damage_behaviour_integrator.html", "structmfem__mgis_1_1_bidimensional_micromorphic_damage_behaviour_integrator" ],
       [ "AbstractBoundaryCondition", "structmfem__mgis_1_1_abstract_boundary_condition.html", "structmfem__mgis_1_1_abstract_boundary_condition" ],
@@ -93,10 +123,14 @@ var annotated_dup =
       [ "DependenciesManager", "structmfem__mgis_1_1_dependencies_manager.html", "structmfem__mgis_1_1_dependencies_manager" ],
       [ "DependencyBase", "structmfem__mgis_1_1_dependency_base.html", "structmfem__mgis_1_1_dependency_base" ],
       [ "QPDependency", "structmfem__mgis_1_1_q_p_dependency.html", "structmfem__mgis_1_1_q_p_dependency" ],
+      [ "DofCoordinates", "structmfem__mgis_1_1_dof_coordinates.html", "structmfem__mgis_1_1_dof_coordinates" ],
+      [ "DOFFunction", "structmfem__mgis_1_1_d_o_f_function.html", "structmfem__mgis_1_1_d_o_f_function" ],
+      [ "DOFSpace", "structmfem__mgis_1_1_d_o_f_space.html", "structmfem__mgis_1_1_d_o_f_space" ],
       [ "EnergyPostProcessingBase", "structmfem__mgis_1_1_energy_post_processing_base.html", "structmfem__mgis_1_1_energy_post_processing_base" ],
       [ "StoredEnergyPostProcessing", "structmfem__mgis_1_1_stored_energy_post_processing.html", "structmfem__mgis_1_1_stored_energy_post_processing" ],
       [ "DissipatedEnergyPostProcessing", "structmfem__mgis_1_1_dissipated_energy_post_processing.html", "structmfem__mgis_1_1_dissipated_energy_post_processing" ],
       [ "ExitStatus", "structmfem__mgis_1_1_exit_status.html", "structmfem__mgis_1_1_exit_status" ],
+      [ "ExportedField", "structmfem__mgis_1_1_exported_field.html", "structmfem__mgis_1_1_exported_field" ],
       [ "Faltus2026RegularizedIsotropicBehaviourIntegratorBaseDispatch", "structmfem__mgis_1_1_faltus2026_regularized_isotropic_behaviour_integrator_base_dispatch.html", null ],
       [ "Faltus2026RegularizedIsotropicBehaviourIntegratorBaseDispatch&lt; Hypothesis::PLANESTRAIN &gt;", "structmfem__mgis_1_1_faltus2026_regularized_isotropic_behaviour_integrator_base_dispatch_3_01_hyaa26bf8bf73500ccbab0c0881c6776f0.html", "structmfem__mgis_1_1_faltus2026_regularized_isotropic_behaviour_integrator_base_dispatch_3_01_hyaa26bf8bf73500ccbab0c0881c6776f0" ],
       [ "Faltus2026RegularizedIsotropicBehaviourIntegratorBaseDispatch&lt; Hypothesis::PLANESTRESS &gt;", "structmfem__mgis_1_1_faltus2026_regularized_isotropic_behaviour_integrator_base_dispatch_3_01_hy84eb42220287bea87d37518f2e58db7e.html", "structmfem__mgis_1_1_faltus2026_regularized_isotropic_behaviour_integrator_base_dispatch_3_01_hy84eb42220287bea87d37518f2e58db7e" ],
@@ -135,11 +169,13 @@ var annotated_dup =
       [ "IsotropicTridimensionalStationaryNonLinearHeatTransferBehaviourIntegrator", "structmfem__mgis_1_1_isotropic_tridimensional_stationary_non_linear_heat_transfer_behaviour_integrator.html", "structmfem__mgis_1_1_isotropic_tridimensional_stationary_non_linear_heat_transfer_behaviour_integrator" ],
       [ "IterativeCouplingScheme", "structmfem__mgis_1_1_iterative_coupling_scheme.html", "structmfem__mgis_1_1_iterative_coupling_scheme" ],
       [ "L2ProjectionResult", "structmfem__mgis_1_1_l2_projection_result.html", "structmfem__mgis_1_1_l2_projection_result" ],
+      [ "L2ProjectionModel", "structmfem__mgis_1_1_l2_projection_model.html", "structmfem__mgis_1_1_l2_projection_model" ],
       [ "LinearSolverFactory", "structmfem__mgis_1_1_linear_solver_factory.html", null ],
       [ "LinearSolverFactory&lt; true &gt;", "structmfem__mgis_1_1_linear_solver_factory_3_01true_01_4.html", "structmfem__mgis_1_1_linear_solver_factory_3_01true_01_4" ],
       [ "LinearSolverFactory&lt; false &gt;", "structmfem__mgis_1_1_linear_solver_factory_3_01false_01_4.html", "structmfem__mgis_1_1_linear_solver_factory_3_01false_01_4" ],
       [ "LinearSolverHandler", "structmfem__mgis_1_1_linear_solver_handler.html", "structmfem__mgis_1_1_linear_solver_handler" ],
       [ "AbstractLoadingEvolution", "structmfem__mgis_1_1_abstract_loading_evolution.html", "structmfem__mgis_1_1_abstract_loading_evolution" ],
+      [ "ConstantLoadingEvolution", "structmfem__mgis_1_1_constant_loading_evolution.html", "structmfem__mgis_1_1_constant_loading_evolution" ],
       [ "DataLoadingEvolution", "structmfem__mgis_1_1_data_loading_evolution.html", "structmfem__mgis_1_1_data_loading_evolution" ],
       [ "FormulaLoadingEvolution", "structmfem__mgis_1_1_formula_loading_evolution.html", "structmfem__mgis_1_1_formula_loading_evolution" ],
       [ "FunctionLoadingEvolution", "structmfem__mgis_1_1_function_loading_evolution.html", "structmfem__mgis_1_1_function_loading_evolution" ],
@@ -212,6 +248,7 @@ var annotated_dup =
       [ "OrthotropicTridimensionalStationaryNonLinearHeatTransferBehaviourIntegrator", "structmfem__mgis_1_1_orthotropic_tridimensional_stationary_non_linear_heat_transfer_behaviour_integrator.html", "structmfem__mgis_1_1_orthotropic_tridimensional_stationary_non_linear_heat_transfer_behaviour_integrator" ],
       [ "Parameter", "structmfem__mgis_1_1_parameter.html", "structmfem__mgis_1_1_parameter" ],
       [ "Parameters", "structmfem__mgis_1_1_parameters.html", "structmfem__mgis_1_1_parameters" ],
+      [ "ParaviewCollection", "structmfem__mgis_1_1_paraview_collection.html", "structmfem__mgis_1_1_paraview_collection" ],
       [ "ParaviewExportIntegrationPointResultsAtNodesBase", "structmfem__mgis_1_1_paraview_export_integration_point_results_at_nodes_base.html", "structmfem__mgis_1_1_paraview_export_integration_point_results_at_nodes_base" ],
       [ "ParaviewExportIntegrationPointResultsAtNodesImplementation", "structmfem__mgis_1_1_paraview_export_integration_point_results_at_nodes_implementation.html", "structmfem__mgis_1_1_paraview_export_integration_point_results_at_nodes_implementation" ],
       [ "ParaviewExportIntegrationPointResultsAtNodes", "structmfem__mgis_1_1_paraview_export_integration_point_results_at_nodes.html", "structmfem__mgis_1_1_paraview_export_integration_point_results_at_nodes" ],
@@ -267,6 +304,7 @@ var annotated_dup =
       [ "Simulation", "structmfem__mgis_1_1_simulation.html", "structmfem__mgis_1_1_simulation" ],
       [ "StandardBehaviourIntegratorCRTPBase", "structmfem__mgis_1_1_standard_behaviour_integrator_c_r_t_p_base.html", "structmfem__mgis_1_1_standard_behaviour_integrator_c_r_t_p_base" ],
       [ "StateManager", "structmfem__mgis_1_1_state_manager.html", "structmfem__mgis_1_1_state_manager" ],
+      [ "StationaryResultConvergenceCriterion", "structmfem__mgis_1_1_stationary_result_convergence_criterion.html", "structmfem__mgis_1_1_stationary_result_convergence_criterion" ],
       [ "TimeIncrementComputerBase", "structmfem__mgis_1_1_time_increment_computer_base.html", "structmfem__mgis_1_1_time_increment_computer_base" ],
       [ "TimeStep", "structmfem__mgis_1_1_time_step.html", "structmfem__mgis_1_1_time_step" ],
       [ "TimeStepValidatorBase", "structmfem__mgis_1_1_time_step_validator_base.html", "structmfem__mgis_1_1_time_step_validator_base" ],
@@ -277,15 +315,23 @@ var annotated_dup =
       [ "ParametersValidator", "structmfem__mgis_1_1_parameters_validator.html", "structmfem__mgis_1_1_parameters_validator" ]
     ] ],
     [ "mgis", null, [
+      [ "function", null, [
+        [ "LightweightViewTraits&lt; mfem_mgis::DOFFunction &gt;", "structmgis_1_1function_1_1_lightweight_view_traits_3_01mfem__mgis_1_1_d_o_f_function_01_4.html", null ],
+        [ "SpaceTraits&lt; mfem_mgis::DOFSpace &gt;", "structmgis_1_1function_1_1_space_traits_3_01mfem__mgis_1_1_d_o_f_space_01_4.html", "structmgis_1_1function_1_1_space_traits_3_01mfem__mgis_1_1_d_o_f_space_01_4" ],
+        [ "LightweightViewTraits&lt; mfem_mgis::PartialQuadratureFunctionView &gt;", "structmgis_1_1function_1_1_lightweight_view_traits_3_01mfem__mgis_1_1_partial_quadrature_function_view_01_4.html", null ],
+        [ "SpaceTraits&lt; mfem_mgis::PartialQuadratureSpace &gt;", "structmgis_1_1function_1_1_space_traits_3_01mfem__mgis_1_1_partial_quadrature_space_01_4.html", "structmgis_1_1function_1_1_space_traits_3_01mfem__mgis_1_1_partial_quadrature_space_01_4" ]
+      ] ],
       [ "internal", null, [
         [ "InvalidValueTraits&lt; mfem_mgis::ExitStatus &gt;", "structmgis_1_1internal_1_1_invalid_value_traits_3_01mfem__mgis_1_1_exit_status_01_4.html", null ],
         [ "InvalidValueTraits&lt; mfem_mgis::LinearSolverHandler &gt;", "structmgis_1_1internal_1_1_invalid_value_traits_3_01mfem__mgis_1_1_linear_solver_handler_01_4.html", null ],
         [ "InvalidValueTraits&lt;::mfem_mgis::LocationIdentifier &gt;", "structmgis_1_1internal_1_1_invalid_value_traits_3_1_1mfem__mgis_1_1_location_identifier_01_4.html", null ],
         [ "InvalidValueTraits&lt; mfem_mgis::NonLinearResolutionOutput &gt;", "structmgis_1_1internal_1_1_invalid_value_traits_3_01mfem__mgis_1_1_non_linear_resolution_output_01_4.html", null ]
-      ] ],
-      [ "function", null, [
-        [ "LightweightViewTraits&lt; mfem_mgis::PartialQuadratureFunctionView &gt;", "structmgis_1_1function_1_1_lightweight_view_traits_3_01mfem__mgis_1_1_partial_quadrature_function_view_01_4.html", null ],
-        [ "SpaceTraits&lt; mfem_mgis::PartialQuadratureSpace &gt;", "structmgis_1_1function_1_1_space_traits_3_01mfem__mgis_1_1_partial_quadrature_space_01_4.html", "structmgis_1_1function_1_1_space_traits_3_01mfem__mgis_1_1_partial_quadrature_space_01_4" ]
+      ] ]
+    ] ],
+    [ "pybind11", null, [
+      [ "detail", null, [
+        [ "type_caster&lt; mfem_mgis::Parameter &gt;", "structpybind11_1_1detail_1_1type__caster_3_01mfem__mgis_1_1_parameter_01_4.html", "structpybind11_1_1detail_1_1type__caster_3_01mfem__mgis_1_1_parameter_01_4" ],
+        [ "type_caster&lt; mfem_mgis::Parameters &gt;", "structpybind11_1_1detail_1_1type__caster_3_01mfem__mgis_1_1_parameters_01_4.html", "structpybind11_1_1detail_1_1type__caster_3_01mfem__mgis_1_1_parameters_01_4" ]
       ] ]
     ] ]
 ];

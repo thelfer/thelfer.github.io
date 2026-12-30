@@ -20,7 +20,18 @@ var searchData=
   ['meshrigidbody2d_17',['MeshRigidBody2D',['../structmfem__mgis_1_1_mesh_rigid_body2_d.html',1,'mfem_mgis']]],
   ['meshrigidbody3d_18',['MeshRigidBody3D',['../structmfem__mgis_1_1_mesh_rigid_body3_d.html',1,'mfem_mgis']]],
   ['modelbase_19',['ModelBase',['../structmfem__mgis_1_1_model_base.html',1,'mfem_mgis']]],
-  ['multimaterialnonlinearintegrator_20',['MultiMaterialNonLinearIntegrator',['../structmfem__mgis_1_1_multi_material_non_linear_integrator.html',1,'mfem_mgis']]],
-  ['multiplecurves_21',['MultipleCurves',['../structmfem__mgis_1_1_multiple_curves.html',1,'mfem_mgis']]],
-  ['multiplierrecord_22',['MultiplierRecord',['../structmfem__mgis_1_1_constraint_enforcement_1_1_multiplier_record.html',1,'mfem_mgis::ConstraintEnforcement']]]
+  ['monadicresulttype_20',['MonadicResultType',['../structmfem__mgis_1_1python_1_1internal_1_1_monadic_result_type.html',1,'mfem_mgis::python::internal']]],
+  ['monadicresulttype_3c_20bool_20_3e_21',['MonadicResultType&lt; bool &gt;',['../structmfem__mgis_1_1python_1_1internal_1_1_monadic_result_type_3_01bool_01_4.html',1,'mfem_mgis::python::internal']]],
+  ['monadicresulttype_3c_20mfem_5fmgis_3a_3aexitstatus_20_3e_22',['MonadicResultType&lt; mfem_mgis::ExitStatus &gt;',['../structmfem__mgis_1_1python_1_1internal_1_1_monadic_result_type_3_01mfem__mgis_1_1_exit_status_01_4.html',1,'mfem_mgis::python::internal']]],
+  ['monadicresulttype_3c_20mfem_5fmgis_3a_3alinearsolverhandler_20_3e_23',['MonadicResultType&lt; mfem_mgis::LinearSolverHandler &gt;',['../structmfem__mgis_1_1python_1_1internal_1_1_monadic_result_type_3_01mfem__mgis_1_1_linear_solver_handler_01_4.html',1,'mfem_mgis::python::internal']]],
+  ['monadicresulttype_3c_20mfem_5fmgis_3a_3anonlinearresolutionoutput_20_3e_24',['MonadicResultType&lt; mfem_mgis::NonLinearResolutionOutput &gt;',['../structmfem__mgis_1_1python_1_1internal_1_1_monadic_result_type_3_01mfem__mgis_1_1_non_linear_resolution_output_01_4.html',1,'mfem_mgis::python::internal']]],
+  ['monadicresulttype_3c_20mgis_3a_3ainvalidresult_20_3e_25',['MonadicResultType&lt; mgis::InvalidResult &gt;',['../structmfem__mgis_1_1python_1_1internal_1_1_monadic_result_type_3_01mgis_1_1_invalid_result_01_4.html',1,'mfem_mgis::python::internal']]],
+  ['monadicresulttype_3c_20mgis_3a_3aoptionalreference_3c_20t_20_3e_20_3e_26',['MonadicResultType&lt; mgis::OptionalReference&lt; T &gt; &gt;',['../structmfem__mgis_1_1python_1_1internal_1_1_monadic_result_type_3_01mgis_1_1_optional_reference_3_01_t_01_4_01_4.html',1,'mfem_mgis::python::internal']]],
+  ['monadicresulttype_3c_20std_3a_3aoptional_3c_20t_20_3e_20_3e_27',['MonadicResultType&lt; std::optional&lt; T &gt; &gt;',['../structmfem__mgis_1_1python_1_1internal_1_1_monadic_result_type_3_01std_1_1optional_3_01_t_01_4_01_4.html',1,'mfem_mgis::python::internal']]],
+  ['monadicresulttype_3c_20std_3a_3apair_3c_20mfem_5fmgis_3a_3aexitstatus_2c_20t_20_3e_20_3e_28',['MonadicResultType&lt; std::pair&lt; mfem_mgis::ExitStatus, T &gt; &gt;',['../structmfem__mgis_1_1python_1_1internal_1_1_monadic_result_type_3_01std_1_1pair_3_01mfem__mgis_1_1_exit_status_00_01_t_01_4_01_4.html',1,'mfem_mgis::python::internal']]],
+  ['monadicresulttype_3c_20std_3a_3ashared_5fptr_3c_20t_20_3e_20_3e_29',['MonadicResultType&lt; std::shared_ptr&lt; T &gt; &gt;',['../structmfem__mgis_1_1python_1_1internal_1_1_monadic_result_type_3_01std_1_1shared__ptr_3_01_t_01_4_01_4.html',1,'mfem_mgis::python::internal']]],
+  ['monadicresulttype_3c_20std_3a_3aunique_5fptr_3c_20t_20_3e_20_3e_30',['MonadicResultType&lt; std::unique_ptr&lt; T &gt; &gt;',['../structmfem__mgis_1_1python_1_1internal_1_1_monadic_result_type_3_01std_1_1unique__ptr_3_01_t_01_4_01_4.html',1,'mfem_mgis::python::internal']]],
+  ['multimaterialnonlinearintegrator_31',['MultiMaterialNonLinearIntegrator',['../structmfem__mgis_1_1_multi_material_non_linear_integrator.html',1,'mfem_mgis']]],
+  ['multiplecurves_32',['MultipleCurves',['../structmfem__mgis_1_1_multiple_curves.html',1,'mfem_mgis']]],
+  ['multiplierrecord_33',['MultiplierRecord',['../structmfem__mgis_1_1_constraint_enforcement_1_1_multiplier_record.html',1,'mfem_mgis::ConstraintEnforcement']]]
 ];

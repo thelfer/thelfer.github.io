@@ -116,10 +116,13 @@ $(function(){initNavTree('structmfem__mgis_1_1_physical_system.html','','structm
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
-<tr class="memitem:a94888693143e31fabc16c31d912fa8c7" id="r_a94888693143e31fabc16c31d912fa8c7"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a94888693143e31fabc16c31d912fa8c7">PhysicalSystem</a> (const <a class="el" href="structmfem__mgis_1_1_mesh_discretization.html">MeshDiscretization</a> &amp;m) noexcept</td></tr>
-<tr class="memdesc:a94888693143e31fabc16c31d912fa8c7"><td class="mdescLeft">&#160;</td><td class="mdescRight">constructor  <br /></td></tr>
+<tr class="memitem:a0a0caea9f849b6c3abbf1dcd4bea3670" id="r_a0a0caea9f849b6c3abbf1dcd4bea3670"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0a0caea9f849b6c3abbf1dcd4bea3670">PhysicalSystem</a> (Context &amp;ctx, const <a class="el" href="structmfem__mgis_1_1_parameters.html">Parameters</a> &amp;parameters)</td></tr>
+<tr class="memdesc:a0a0caea9f849b6c3abbf1dcd4bea3670"><td class="mdescLeft">&#160;</td><td class="mdescRight">constructor  <br /></td></tr>
+<tr class="memitem:ac421a3e98275226d42f1e4ad3891b0d2" id="r_ac421a3e98275226d42f1e4ad3891b0d2"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac421a3e98275226d42f1e4ad3891b0d2">PhysicalSystem</a> (const <a class="el" href="structmfem__mgis_1_1_mesh_discretization.html">MeshDiscretization</a> &amp;m, const <a class="el" href="structmfem__mgis_1_1_parameters.html">Parameters</a> &amp;parameters=<a class="el" href="structmfem__mgis_1_1_parameters.html">Parameters</a>{})</td></tr>
+<tr class="memdesc:ac421a3e98275226d42f1e4ad3891b0d2"><td class="mdescLeft">&#160;</td><td class="mdescRight">constructor  <br /></td></tr>
 <tr class="memitem:a0a49952b084cd203245092426a7b9d31" id="r_a0a49952b084cd203245092426a7b9d31"><td class="memItemLeft" align="right" valign="top">std::optional&lt; std::string &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0a49952b084cd203245092426a7b9d31">describe</a> (Context &amp;ctx, const bool b, const <a class="el" href="structmfem__mgis_1_1_parameters.html">Parameters</a> &amp;parameters) const noexcept</td></tr>
 <tr class="memitem:a011160ba51ed6ffd25eaec45e89dbb52" id="r_a011160ba51ed6ffd25eaec45e89dbb52"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structmfem__mgis_1_1_mesh_discretization.html">MeshDiscretization</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a011160ba51ed6ffd25eaec45e89dbb52">getMeshDiscretization</a> () const noexcept</td></tr>
+<tr class="memitem:a9d9fdb858e6ef58058b5ab0aaf3004e6" id="r_a9d9fdb858e6ef58058b5ab0aaf3004e6"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structmfem__mgis_1_1_finite_element_spaces_manager.html">FiniteElementSpacesManager</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9d9fdb858e6ef58058b5ab0aaf3004e6">getFiniteElementSpacesManager</a> () const noexcept</td></tr>
 <tr class="memitem:aff28ec0ed05f88059422370e3414d2b7" id="r_aff28ec0ed05f88059422370e3414d2b7"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aff28ec0ed05f88059422370e3414d2b7">isCouplingSchemeDefined</a> () const noexcept</td></tr>
 <tr class="memitem:a34f3f21d20432e3e59c9012cace0cd87" id="r_a34f3f21d20432e3e59c9012cace0cd87"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a34f3f21d20432e3e59c9012cace0cd87">setCouplingScheme</a> (Context &amp;ctx, std::shared_ptr&lt; <a class="el" href="structmfem__mgis_1_1_abstract_coupling_scheme.html">AbstractCouplingScheme</a> &gt; c) noexcept</td></tr>
 <tr class="memdesc:a34f3f21d20432e3e59c9012cace0cd87"><td class="mdescLeft">&#160;</td><td class="mdescRight">set the coupling scheme  <br /></td></tr>
@@ -152,36 +155,65 @@ Public Member Functions</h2></td></tr>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>the physical system class is meant to gather all the information required to describe the evolution of a physical system over a time step. </p>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
-<a id="a94888693143e31fabc16c31d912fa8c7" name="a94888693143e31fabc16c31d912fa8c7"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a94888693143e31fabc16c31d912fa8c7">&#9670;&#160;</a></span>PhysicalSystem()</h2>
+<a id="a0a0caea9f849b6c3abbf1dcd4bea3670" name="a0a0caea9f849b6c3abbf1dcd4bea3670"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0a0caea9f849b6c3abbf1dcd4bea3670">&#9670;&#160;</a></span>PhysicalSystem() <span class="overload">[1/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
       <table class="memname">
         <tr>
           <td class="memname">mfem_mgis::PhysicalSystem::PhysicalSystem </td>
           <td>(</td>
-          <td class="paramtype">const <a class="el" href="structmfem__mgis_1_1_mesh_discretization.html">MeshDiscretization</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>m</em></span></td><td>)</td>
+          <td class="paramtype">Context &amp;</td>          <td class="paramname"><span class="paramname"><em>ctx</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
           <td></td>
+          <td class="paramtype">const <a class="el" href="structmfem__mgis_1_1_parameters.html">Parameters</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>parameters</em></span>&#160;)</td>
         </tr>
       </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
-  </tr>
-</table>
 </div><div class="memdoc">
 
 <p>constructor </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramdir">[in]</td><td class="paramname">m</td><td>mesh </td></tr>
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">ctx</td><td>execution context </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">parameters</td><td>parameters</td></tr>
   </table>
   </dd>
 </dl>
+<p>The mesh discretization and the finite element spaces manager are built from the parameters: the latter requires the finite element collection parameters (<span class="tt">FiniteElementFamily</span> and <span class="tt">FiniteElementOrder</span>), which default to <span class="tt">H1</span> and 1. </p>
+
+</div>
+</div>
+<a id="ac421a3e98275226d42f1e4ad3891b0d2" name="ac421a3e98275226d42f1e4ad3891b0d2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac421a3e98275226d42f1e4ad3891b0d2">&#9670;&#160;</a></span>PhysicalSystem() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">mfem_mgis::PhysicalSystem::PhysicalSystem </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structmfem__mgis_1_1_mesh_discretization.html">MeshDiscretization</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>m</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structmfem__mgis_1_1_parameters.html">Parameters</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>parameters</em></span><span class="paramdefsep"> = </span><span class="paramdefval"><a class="el" href="structmfem__mgis_1_1_parameters.html">Parameters</a>{}</span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>constructor </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">m</td><td>mesh discretization the finite element spaces manager is built on </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">parameters</td><td>finite element collection parameters</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section note"><dt>Note</dt><dd>the finite element spaces manager is built on top of the given mesh discretization </dd></dl>
 
 </div>
 </div>
@@ -437,6 +469,33 @@ this method shall be called before <span class="tt"><a class="el" href="#a0bd07a
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>true on success </dd></dl>
+
+</div>
+</div>
+<a id="a9d9fdb858e6ef58058b5ab0aaf3004e6" name="a9d9fdb858e6ef58058b5ab0aaf3004e6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9d9fdb858e6ef58058b5ab0aaf3004e6">&#9670;&#160;</a></span>getFiniteElementSpacesManager()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structmfem__mgis_1_1_finite_element_spaces_manager.html">FiniteElementSpacesManager</a> mfem_mgis::PhysicalSystem::getFiniteElementSpacesManager </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<dl class="section return"><dt>Returns</dt><dd>the finite element spaces manager of the physical system </dd></dl>
+<dl class="section note"><dt>Note</dt><dd>the finite element discretizations of the problems and of the models composing the physical system shall be built on top of this manager </dd></dl>
 
 </div>
 </div>

@@ -120,13 +120,14 @@ Inheritance diagram for mfem_mgis::AbstractCouplingItem:</div>
   <img src="structmfem__mgis_1_1_abstract_coupling_item.png" usemap="#mfem_5Fmgis_3A_3AAbstractCouplingItem_map" alt=""/>
   <map id="mfem_5Fmgis_3A_3AAbstractCouplingItem_map" name="mfem_5Fmgis_3A_3AAbstractCouplingItem_map">
 <area href="structmfem__mgis_1_1_abstract_coupling_scheme.html" title="interface of all coupling schemes" alt="mfem_mgis::AbstractCouplingScheme" shape="rect" coords="115,56,336,80"/>
-<area href="structmfem__mgis_1_1_abstract_model.html" title="an abstract class for models" alt="mfem_mgis::AbstractModel" shape="rect" coords="577,56,798,80"/>
+<area href="structmfem__mgis_1_1_abstract_model.html" title="an abstract class for models" alt="mfem_mgis::AbstractModel" shape="rect" coords="693,56,914,80"/>
 <area href="structmfem__mgis_1_1_coupling_scheme_base.html" title="a base class for most coupling schemes" alt="mfem_mgis::CouplingSchemeBase" shape="rect" coords="115,112,336,136"/>
-<area href="structmfem__mgis_1_1_model_base.html" title="a base class for most model" alt="mfem_mgis::ModelBase" shape="rect" coords="577,112,798,136"/>
+<area href="structmfem__mgis_1_1_model_base.html" title="a base class for most model" alt="mfem_mgis::ModelBase" shape="rect" coords="693,112,914,136"/>
 <area href="structmfem__mgis_1_1_iterative_coupling_scheme.html" title="a coupling scheme calling all coupling items until all convergence criteria are satisfied" alt="mfem_mgis::IterativeCouplingScheme" shape="rect" coords="0,168,221,192"/>
 <area href="structmfem__mgis_1_1_loop_coupling_scheme.html" title="the simplest coupling scheme: all coupling items are called a fixed number of times" alt="mfem_mgis::LoopCouplingScheme" shape="rect" coords="231,168,452,192"/>
-<area href="structmfem__mgis_1_1_non_linear_model.html" title="a model based on a nonlinear evolution problem" alt="mfem_mgis::NonLinearModel" shape="rect" coords="462,168,683,192"/>
-<area href="structmfem__mgis_1_1_point_wise_model.html" title="a model integrating a MFront model at each integration point" alt="mfem_mgis::PointWiseModel" shape="rect" coords="693,168,914,192"/>
+<area href="structmfem__mgis_1_1_l2_projection_model.html" title="a model that computes the L2 projection of an internal state variable of a material and stores the re..." alt="mfem_mgis::L2ProjectionModel" shape="rect" coords="462,168,683,192"/>
+<area href="structmfem__mgis_1_1_non_linear_model.html" title="a model based on a nonlinear evolution problem" alt="mfem_mgis::NonLinearModel" shape="rect" coords="693,168,914,192"/>
+<area href="structmfem__mgis_1_1_point_wise_model.html" title="a model integrating a MFront model at each integration point" alt="mfem_mgis::PointWiseModel" shape="rect" coords="924,168,1145,192"/>
   </map>
 </div></div>
 <table class="memberdecls">
@@ -135,7 +136,12 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:aa3c892bf5b4d04cc47f3f4af1bdad2fb" id="r_aa3c892bf5b4d04cc47f3f4af1bdad2fb"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa3c892bf5b4d04cc47f3f4af1bdad2fb">setName</a> (std::string_view n) noexcept=0</td></tr>
 <tr class="memdesc:aa3c892bf5b4d04cc47f3f4af1bdad2fb"><td class="mdescLeft">&#160;</td><td class="mdescRight">set the name of the coupling item  <br /></td></tr>
 <tr class="memitem:a7a1238b9640a745da178d8f7e1646227" id="r_a7a1238b9640a745da178d8f7e1646227"><td class="memItemLeft" align="right" valign="top">virtual std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7a1238b9640a745da178d8f7e1646227">getName</a> () const noexcept=0</td></tr>
-<tr class="memitem:a2610fe3e7c13266f1fcb6e2ee23a7d4a" id="r_a2610fe3e7c13266f1fcb6e2ee23a7d4a"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="structmfem__mgis_1_1_mesh_discretization.html">MeshDiscretization</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2610fe3e7c13266f1fcb6e2ee23a7d4a">getMeshDiscretization</a> () const noexcept=0</td></tr>
+<tr class="memitem:aafa233defc38f94677511a5511fc24ee" id="r_aafa233defc38f94677511a5511fc24ee"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="structmfem__mgis_1_1_mesh_discretization.html">MeshDiscretization</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aafa233defc38f94677511a5511fc24ee">getMeshDiscretization</a> () const =0</td></tr>
+<tr class="memdesc:aafa233defc38f94677511a5511fc24ee"><td class="mdescLeft">&#160;</td><td class="mdescRight">return the mesh discretization  <br /></td></tr>
+<tr class="memitem:a1dd73bb26830eec180e60a0a895cce08" id="r_a1dd73bb26830eec180e60a0a895cce08"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="structmfem__mgis_1_1_finite_element_spaces_manager.html">FiniteElementSpacesManager</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1dd73bb26830eec180e60a0a895cce08">getFiniteElementSpacesManager</a> () const =0</td></tr>
+<tr class="memdesc:a1dd73bb26830eec180e60a0a895cce08"><td class="mdescLeft">&#160;</td><td class="mdescRight">return the finite element spaces manager the coupling item is built on  <br /></td></tr>
+<tr class="memitem:a9b9e3ec65f719c0c1e04fe285019c81a" id="r_a9b9e3ec65f719c0c1e04fe285019c81a"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9b9e3ec65f719c0c1e04fe285019c81a">checkCompatibility</a> (Context &amp;ctx, const <a class="el" href="structmfem__mgis_1_1_finite_element_spaces_manager.html">FiniteElementSpacesManager</a> &amp;manager) const noexcept=0</td></tr>
+<tr class="memdesc:a9b9e3ec65f719c0c1e04fe285019c81a"><td class="mdescLeft">&#160;</td><td class="mdescRight">check that the coupling item is compatible with the given finite element spaces manager  <br /></td></tr>
 <tr class="memitem:a8ec47ca08cb498ffdae1148d7a6cec52" id="r_a8ec47ca08cb498ffdae1148d7a6cec52"><td class="memItemLeft" align="right" valign="top">virtual std::vector&lt; std::string &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8ec47ca08cb498ffdae1148d7a6cec52">getLocations</a> () const noexcept=0</td></tr>
 <tr class="memitem:af308ce07de0152e362d4298398d05fb7" id="r_af308ce07de0152e362d4298398d05fb7"><td class="memItemLeft" align="right" valign="top">virtual VerbosityLevel&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af308ce07de0152e362d4298398d05fb7">getVerbosityLevel</a> () const noexcept=0</td></tr>
 <tr class="memitem:a06855fcc9d109f02a5a60172883080f6" id="r_a06855fcc9d109f02a5a60172883080f6"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a06855fcc9d109f02a5a60172883080f6">setLogStream</a> (std::shared_ptr&lt; std::ostream &gt; s) noexcept=0</td></tr>
@@ -178,6 +184,48 @@ static const std::string&#160;</td><td class="memItemRight" valign="bottom"><b>n
 <div class="textblock"><p>interface of all coupling items, i.e. objects that can be added to a coupling scheme </p>
 <dl class="section note"><dt>Note</dt><dd>the <span class="tt"><a class="el" href="#af308ce07de0152e362d4298398d05fb7">getVerbosityLevel</a></span> and <span class="tt"><a class="el" href="#aa8ec34ad6e264a24c0fdd4d9e5dd357a">getLogStreamPointer</a></span> methods are meant to be used by coupling schemes to modify the context passed to the coupling item automatically. There is probably no reason for other objects to call those methods. </dd></dl>
 </div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
+<a id="a9b9e3ec65f719c0c1e04fe285019c81a" name="a9b9e3ec65f719c0c1e04fe285019c81a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9b9e3ec65f719c0c1e04fe285019c81a">&#9670;&#160;</a></span>checkCompatibility()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool mfem_mgis::AbstractCouplingItem::checkCompatibility </td>
+          <td>(</td>
+          <td class="paramtype">Context &amp;</td>          <td class="paramname"><span class="paramname"><em>ctx</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structmfem__mgis_1_1_finite_element_spaces_manager.html">FiniteElementSpacesManager</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>manager</em></span>&#160;) const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel pure-virtual">pure virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>check that the coupling item is compatible with the given finite element spaces manager </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">ctx</td><td>execution context </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">manager</td><td>finite element spaces manager </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>true on success</dd></dl>
+<p>A model is compatible with the managers built on the same mesh: coupled models may use finite element spaces of different orders. A coupling scheme is compatible with a manager if all its coupling items are: see <span class="tt"><a class="el" href="#a9b9e3ec65f719c0c1e04fe285019c81a" title="check that the coupling item is compatible with the given finite element spaces manager">checkCompatibility</a></span>. </p>
+
+<p>Implemented in <a class="el" href="structmfem__mgis_1_1_coupling_scheme_base.html#a0ea8e43a0f9927497a9700e178ce469e">mfem_mgis::CouplingSchemeBase</a>, and <a class="el" href="structmfem__mgis_1_1_model_base.html#a3928e6fa9cdf45086fd7e07443317671">mfem_mgis::ModelBase</a>.</p>
+
+</div>
+</div>
 <a id="a2c5054c63956533e2ee48c908dffafe9" name="a2c5054c63956533e2ee48c908dffafe9"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a2c5054c63956533e2ee48c908dffafe9">&#9670;&#160;</a></span>computeNextState()</h2>
 
@@ -235,7 +283,7 @@ static const std::string&#160;</td><td class="memItemRight" valign="bottom"><b>n
 </li>
 </ul>
 
-<p>Implemented in <a class="el" href="structmfem__mgis_1_1_iterative_coupling_scheme.html#a3e529100b3f0ee86a736a040514e99c6">mfem_mgis::IterativeCouplingScheme</a>, <a class="el" href="structmfem__mgis_1_1_loop_coupling_scheme.html#ac59b9fa59847c48f2add15a440a33c26">mfem_mgis::LoopCouplingScheme</a>, <a class="el" href="structmfem__mgis_1_1_model_base.html#a23452f2e19f323fab9dc859637b8af9d">mfem_mgis::ModelBase</a>, <a class="el" href="structmfem__mgis_1_1_non_linear_model.html#a48a1baa73a1e5242d9c6b0778fffb9bf">mfem_mgis::NonLinearModel</a>, and <a class="el" href="structmfem__mgis_1_1_point_wise_model.html#a07364c8e4f815a4bc8dabac45e0d1e0a">mfem_mgis::PointWiseModel</a>.</p>
+<p>Implemented in <a class="el" href="structmfem__mgis_1_1_iterative_coupling_scheme.html#a3e529100b3f0ee86a736a040514e99c6">mfem_mgis::IterativeCouplingScheme</a>, <a class="el" href="structmfem__mgis_1_1_l2_projection_model.html#a32926df0c157cce95dd0024d7a137a19">mfem_mgis::L2ProjectionModel</a>, <a class="el" href="structmfem__mgis_1_1_loop_coupling_scheme.html#ac59b9fa59847c48f2add15a440a33c26">mfem_mgis::LoopCouplingScheme</a>, <a class="el" href="structmfem__mgis_1_1_model_base.html#a23452f2e19f323fab9dc859637b8af9d">mfem_mgis::ModelBase</a>, <a class="el" href="structmfem__mgis_1_1_non_linear_model.html#a48a1baa73a1e5242d9c6b0778fffb9bf">mfem_mgis::NonLinearModel</a>, and <a class="el" href="structmfem__mgis_1_1_point_wise_model.html#a07364c8e4f815a4bc8dabac45e0d1e0a">mfem_mgis::PointWiseModel</a>.</p>
 
 </div>
 </div>
@@ -373,6 +421,38 @@ static const std::string&#160;</td><td class="memItemRight" valign="bottom"><b>n
 
 </div>
 </div>
+<a id="a1dd73bb26830eec180e60a0a895cce08" name="a1dd73bb26830eec180e60a0a895cce08"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1dd73bb26830eec180e60a0a895cce08">&#9670;&#160;</a></span>getFiniteElementSpacesManager()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="structmfem__mgis_1_1_finite_element_spaces_manager.html">FiniteElementSpacesManager</a> mfem_mgis::AbstractCouplingItem::getFiniteElementSpacesManager </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel pure-virtual">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>return the finite element spaces manager the coupling item is built on </p>
+<dl class="section return"><dt>Returns</dt><dd>a copy of the finite element spaces manager</dd></dl>
+<p>Everything concrete coupling item is built on a finite element spaces manager: for a model, this is the manager passed to its constructor; for a coupling scheme, this is the manager on which its coupling items are built. See <span class="tt"><a class="el" href="#a9b9e3ec65f719c0c1e04fe285019c81a" title="check that the coupling item is compatible with the given finite element spaces manager">checkCompatibility</a></span>.</p>
+<dl class="section note"><dt>Note</dt><dd>this method is not noexcept: an implementation may throw, e.g. a python override raising an exception </dd></dl>
+
+<p>Implemented in <a class="el" href="structmfem__mgis_1_1_coupling_scheme_base.html#a562dd0fce7ae8c8a231c2eb9f40b6668">mfem_mgis::CouplingSchemeBase</a>, and <a class="el" href="structmfem__mgis_1_1_model_base.html#af193b9989274fd7519b391514013eb26">mfem_mgis::ModelBase</a>.</p>
+
+</div>
+</div>
 <a id="a8ec47ca08cb498ffdae1148d7a6cec52" name="a8ec47ca08cb498ffdae1148d7a6cec52"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a8ec47ca08cb498ffdae1148d7a6cec52">&#9670;&#160;</a></span>getLocations()</h2>
 
@@ -429,8 +509,8 @@ static const std::string&#160;</td><td class="memItemRight" valign="bottom"><b>n
 
 </div>
 </div>
-<a id="a2610fe3e7c13266f1fcb6e2ee23a7d4a" name="a2610fe3e7c13266f1fcb6e2ee23a7d4a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a2610fe3e7c13266f1fcb6e2ee23a7d4a">&#9670;&#160;</a></span>getMeshDiscretization()</h2>
+<a id="aafa233defc38f94677511a5511fc24ee" name="aafa233defc38f94677511a5511fc24ee"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aafa233defc38f94677511a5511fc24ee">&#9670;&#160;</a></span>getMeshDiscretization()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -447,13 +527,16 @@ static const std::string&#160;</td><td class="memItemRight" valign="bottom"><b>n
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel pure-virtual">pure virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel pure-virtual">pure virtual</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
-<dl class="section return"><dt>Returns</dt><dd>the mesh discretization </dd></dl>
 
-<p>Implemented in <a class="el" href="structmfem__mgis_1_1_coupling_scheme_base.html#a8eed98f00ee46173580cf9a7a853b135">mfem_mgis::CouplingSchemeBase</a>, and <a class="el" href="structmfem__mgis_1_1_model_base.html#a49a299f603a6553c8ff7cf3a8a56d04f">mfem_mgis::ModelBase</a>.</p>
+<p>return the mesh discretization </p>
+<dl class="section return"><dt>Returns</dt><dd>the mesh discretization </dd></dl>
+<dl class="section note"><dt>Note</dt><dd>this method is not noexcept: an implementation may throw, e.g. a python override raising an exception. The noexcept callers of this method, e.g. <span class="tt"><a class="el" href="structmfem__mgis_1_1_abstract_coupling_scheme.html#a4ef1c4eacf9bf83b5ef62de75e437902" title="add a new coupling item">AbstractCouplingScheme::addCouplingItem</a></span>, shall contain the exception and report it through the execution context </dd></dl>
+
+<p>Implemented in <a class="el" href="structmfem__mgis_1_1_coupling_scheme_base.html#a35bf4f0fcbe77978fcdc360ab2f13c0f">mfem_mgis::CouplingSchemeBase</a>, and <a class="el" href="structmfem__mgis_1_1_model_base.html#ac12f6f885915cc67a5e43849679373f5">mfem_mgis::ModelBase</a>.</p>
 
 </div>
 </div>
@@ -481,7 +564,7 @@ static const std::string&#160;</td><td class="memItemRight" valign="bottom"><b>n
 </div><div class="memdoc">
 <dl class="section return"><dt>Returns</dt><dd>a name describing the coupling item </dd></dl>
 
-<p>Implemented in <a class="el" href="structmfem__mgis_1_1_iterative_coupling_scheme.html#aca2bb4a3c17b786e08a39e88377b1d87">mfem_mgis::IterativeCouplingScheme</a>, <a class="el" href="structmfem__mgis_1_1_loop_coupling_scheme.html#aaa97e64402d2c874d963059bc8b01cd8">mfem_mgis::LoopCouplingScheme</a>, <a class="el" href="structmfem__mgis_1_1_non_linear_model.html#a72e4d3b2c229caba745627a799d0c0d8">mfem_mgis::NonLinearModel</a>, and <a class="el" href="structmfem__mgis_1_1_point_wise_model.html#aff13726d8c7f36865f155cb200595d57">mfem_mgis::PointWiseModel</a>.</p>
+<p>Implemented in <a class="el" href="structmfem__mgis_1_1_iterative_coupling_scheme.html#aca2bb4a3c17b786e08a39e88377b1d87">mfem_mgis::IterativeCouplingScheme</a>, <a class="el" href="structmfem__mgis_1_1_l2_projection_model.html#aaffe6ed0db077b8d55350160424420d0">mfem_mgis::L2ProjectionModel</a>, <a class="el" href="structmfem__mgis_1_1_loop_coupling_scheme.html#aaa97e64402d2c874d963059bc8b01cd8">mfem_mgis::LoopCouplingScheme</a>, <a class="el" href="structmfem__mgis_1_1_non_linear_model.html#a72e4d3b2c229caba745627a799d0c0d8">mfem_mgis::NonLinearModel</a>, and <a class="el" href="structmfem__mgis_1_1_point_wise_model.html#aff13726d8c7f36865f155cb200595d57">mfem_mgis::PointWiseModel</a>.</p>
 
 </div>
 </div>
@@ -597,7 +680,7 @@ static const std::string&#160;</td><td class="memItemRight" valign="bottom"><b>n
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>true on success </dd></dl>
 
-<p>Implemented in <a class="el" href="structmfem__mgis_1_1_coupling_scheme_base.html#af16dacbb3c68d0ef790dd2e4adbe513a">mfem_mgis::CouplingSchemeBase</a>, <a class="el" href="structmfem__mgis_1_1_iterative_coupling_scheme.html#a6fc3e337694b884578a9552aa207908f">mfem_mgis::IterativeCouplingScheme</a>, <a class="el" href="structmfem__mgis_1_1_model_base.html#a1788ed6f76804d85a4f6ab59e2157ae7">mfem_mgis::ModelBase</a>, and <a class="el" href="structmfem__mgis_1_1_non_linear_model.html#a4f068776cb5c7f6beef27047b89d3795">mfem_mgis::NonLinearModel</a>.</p>
+<p>Implemented in <a class="el" href="structmfem__mgis_1_1_coupling_scheme_base.html#af16dacbb3c68d0ef790dd2e4adbe513a">mfem_mgis::CouplingSchemeBase</a>, <a class="el" href="structmfem__mgis_1_1_iterative_coupling_scheme.html#a6fc3e337694b884578a9552aa207908f">mfem_mgis::IterativeCouplingScheme</a>, <a class="el" href="structmfem__mgis_1_1_l2_projection_model.html#a6416fd79e3addbfc7ade59f124311e03">mfem_mgis::L2ProjectionModel</a>, <a class="el" href="structmfem__mgis_1_1_model_base.html#a1788ed6f76804d85a4f6ab59e2157ae7">mfem_mgis::ModelBase</a>, and <a class="el" href="structmfem__mgis_1_1_non_linear_model.html#a4f068776cb5c7f6beef27047b89d3795">mfem_mgis::NonLinearModel</a>.</p>
 
 </div>
 </div>

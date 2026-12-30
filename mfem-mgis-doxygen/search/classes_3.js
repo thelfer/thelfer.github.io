@@ -8,5 +8,8 @@ var searchData=
   ['dependenciesmanager_5',['DependenciesManager',['../structmfem__mgis_1_1_dependencies_manager.html',1,'mfem_mgis']]],
   ['dependencybase_6',['DependencyBase',['../structmfem__mgis_1_1_dependency_base.html',1,'mfem_mgis']]],
   ['dirichletboundaryconditionbase_7',['DirichletBoundaryConditionBase',['../structmfem__mgis_1_1_dirichlet_boundary_condition_base.html',1,'mfem_mgis']]],
-  ['dissipatedenergypostprocessing_8',['DissipatedEnergyPostProcessing',['../structmfem__mgis_1_1_dissipated_energy_post_processing.html',1,'mfem_mgis']]]
+  ['dissipatedenergypostprocessing_8',['DissipatedEnergyPostProcessing',['../structmfem__mgis_1_1_dissipated_energy_post_processing.html',1,'mfem_mgis']]],
+  ['dofcoordinates_9',['DofCoordinates',['../structmfem__mgis_1_1_dof_coordinates.html',1,'mfem_mgis']]],
+  ['doffunction_10',['DOFFunction',['../structmfem__mgis_1_1_d_o_f_function.html',1,'mfem_mgis']]],
+  ['dofspace_11',['DOFSpace',['../structmfem__mgis_1_1_d_o_f_space.html',1,'mfem_mgis']]]
 ];

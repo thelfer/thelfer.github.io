@@ -7,5 +7,6 @@ var searchData=
   ['standardbehaviourintegratorcrtpbase_2ehxx_4',['StandardBehaviourIntegratorCRTPBase.hxx',['../_standard_behaviour_integrator_c_r_t_p_base_8hxx.html',1,'']]],
   ['standardbehaviourintegratorcrtpbase_2eixx_5',['StandardBehaviourIntegratorCRTPBase.ixx',['../_standard_behaviour_integrator_c_r_t_p_base_8ixx.html',1,'']]],
   ['statemanager_2ehxx_6',['StateManager.hxx',['../_state_manager_8hxx.html',1,'']]],
-  ['steffensenacceleration_2ehxx_7',['SteffensenAcceleration.hxx',['../_steffensen_acceleration_8hxx.html',1,'']]]
+  ['stationaryresultconvergencecriterion_2ehxx_7',['StationaryResultConvergenceCriterion.hxx',['../_stationary_result_convergence_criterion_8hxx.html',1,'']]],
+  ['steffensenacceleration_2ehxx_8',['SteffensenAcceleration.hxx',['../_steffensen_acceleration_8hxx.html',1,'']]]
 ];

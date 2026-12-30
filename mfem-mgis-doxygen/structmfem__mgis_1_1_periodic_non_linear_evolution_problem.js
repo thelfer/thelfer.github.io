@@ -9,8 +9,10 @@ var structmfem__mgis_1_1_periodic_non_linear_evolution_problem =
     [ "addBoundaryCondition", "structmfem__mgis_1_1_periodic_non_linear_evolution_problem.html#a3ec31c35daaac7e66c7e09399b5962c5", null ],
     [ "addBoundaryCondition", "structmfem__mgis_1_1_periodic_non_linear_evolution_problem.html#a7fd65fe6d42f8a495770820d4ca75daa", null ],
     [ "addBoundaryCondition", "structmfem__mgis_1_1_periodic_non_linear_evolution_problem.html#abe8a7ab636634a36bd7da6157e6fca38", null ],
-    [ "getMacroscopicGradients", "structmfem__mgis_1_1_periodic_non_linear_evolution_problem.html#a1a36988c59b3fb0bb41c255818f5afe2", null ],
+    [ "getMacroscopicGradients", "structmfem__mgis_1_1_periodic_non_linear_evolution_problem.html#a6768746f06461d168af542bad58f83db", null ],
     [ "setMacroscopicGradientsEvolution", "structmfem__mgis_1_1_periodic_non_linear_evolution_problem.html#a10faa8f6bf7f85b66f496b3869e3b190", null ],
+    [ "setMacroscopicGradientsEvolution", "structmfem__mgis_1_1_periodic_non_linear_evolution_problem.html#a2c16be5bf13d6652f4ffb554e28d0096", null ],
     [ "setup", "structmfem__mgis_1_1_periodic_non_linear_evolution_problem.html#a1649b09e041583cd481b252b6a54c8db", null ],
-    [ "macroscopic_gradients_evolution", "structmfem__mgis_1_1_periodic_non_linear_evolution_problem.html#a29bb5d791c9fb3826907632f311a86b1", null ]
+    [ "macroscopic_gradients_evolution", "structmfem__mgis_1_1_periodic_non_linear_evolution_problem.html#a29bb5d791c9fb3826907632f311a86b1", null ],
+    [ "macroscopic_gradients_evolutions", "structmfem__mgis_1_1_periodic_non_linear_evolution_problem.html#adf81bccbc576bcbf6b101926ff00b828", null ]
 ];

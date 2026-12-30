@@ -186,6 +186,8 @@ requires ((sizeof...(Types) &gt; 0) &amp;&amp; (... &amp;&amp; (ParameterValueCo
 <tr class="memdesc:a7aa03b707f6a8c2f15722d5acf058b1c"><td class="mdescLeft">&#160;</td><td class="mdescRight">declare a list of keys to be incompatible  <br /></td></tr>
 <tr class="memitem:ac42ec15a74afcde17f5ef1677b0a6e93" id="r_ac42ec15a74afcde17f5ef1677b0a6e93"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#a8d4640326d9f8d885b8bc4cab0ea4da9">ParametersValidator</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac42ec15a74afcde17f5ef1677b0a6e93">addIncompatibleParametersList</a> (const std::map&lt; std::string, std::string &gt; &amp;m, const <a class="el" href="structmfem__mgis_1_1_parameters_validator_1_1_add_arguments.html">AddArguments</a> &amp;opts=<a class="el" href="#aee0fc5866e0f711c0c98afc0aefa6663">not_required</a>) noexcept</td></tr>
 <tr class="memdesc:ac42ec15a74afcde17f5ef1677b0a6e93"><td class="mdescLeft">&#160;</td><td class="mdescRight">declare a list of keys to be incompatible  <br /></td></tr>
+<tr class="memitem:ae7f7a297e04142186b259ea3dddfb5db" id="r_ae7f7a297e04142186b259ea3dddfb5db"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#a8d4640326d9f8d885b8bc4cab0ea4da9">ParametersValidator</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae7f7a297e04142186b259ea3dddfb5db">addRequirements</a> (const std::string &amp;k, const std::vector&lt; std::string &gt; &amp;keys) noexcept</td></tr>
+<tr class="memdesc:ae7f7a297e04142186b259ea3dddfb5db"><td class="mdescLeft">&#160;</td><td class="mdescRight">declare that the presence of the given key requires the presence of all the given keys  <br /></td></tr>
 <tr class="memitem:a090eb445f5febefcb30be581f43a7faa" id="r_a090eb445f5febefcb30be581f43a7faa"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a090eb445f5febefcb30be581f43a7faa">validate</a> (<a class="el" href="_config_8hxx.html#a57f77d62f7b87964541762498c85e547">attributes::Throwing</a> <a class="el" href="namespacemfem__mgis.html#a369cfb3d002b0a63c4a639a75cacb646">throwing</a>, const <a class="el" href="structmfem__mgis_1_1_parameters.html">Parameters</a> &amp;parameters) const</td></tr>
 <tr class="memdesc:a090eb445f5febefcb30be581f43a7faa"><td class="mdescLeft">&#160;</td><td class="mdescRight">validate a dictionary of parameters  <br /></td></tr>
 <tr class="memitem:a40c5eeb1e27f4db7c1f52c9ee0d447ad" id="r_a40c5eeb1e27f4db7c1f52c9ee0d447ad"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a40c5eeb1e27f4db7c1f52c9ee0d447ad">validate</a> (Context &amp;ctx, const <a class="el" href="structmfem__mgis_1_1_parameters.html">Parameters</a> &amp;m) const noexcept</td></tr>
@@ -862,6 +864,46 @@ none of those keys have to be declared required </dd></dl>
 
 </div>
 </div>
+<a id="ae7f7a297e04142186b259ea3dddfb5db" name="ae7f7a297e04142186b259ea3dddfb5db"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae7f7a297e04142186b259ea3dddfb5db">&#9670;&#160;</a></span>addRequirements()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#a8d4640326d9f8d885b8bc4cab0ea4da9">ParametersValidator</a> &amp; mfem_mgis::ParametersValidator::addRequirements </td>
+          <td>(</td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>k</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::vector&lt; std::string &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>keys</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>declare that the presence of the given key requires the presence of all the given keys </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">k</td><td>key </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">keys</td><td>keys which must be present when the given key is present </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>the modified validator </dd></dl>
+<dl class="section note"><dt>Note</dt><dd>the given keys are automatically added to the allowed keys if they are not already declared </dd></dl>
+
+</div>
+</div>
 <a id="a0e3d6956d0eb4cbcb1ed337869b22d49" name="a0e3d6956d0eb4cbcb1ed337869b22d49"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a0e3d6956d0eb4cbcb1ed337869b22d49">&#9670;&#160;</a></span>addStrictlyPositiveIntegerCheck() <span class="overload">[1/2]</span></h2>
 
@@ -1185,7 +1227,7 @@ none of those keys have to be declared required </dd></dl>
 </div><div class="memdoc">
 <b>Initial value:</b><div class="fragment"><div class="line">=</div>
 <div class="line">        <a class="code hl_struct" href="structmfem__mgis_1_1_parameters_validator_1_1_add_arguments.html">AddArguments</a>{.required = <span class="keyword">false</span>}</div>
-<div class="ttc" id="astructmfem__mgis_1_1_parameters_validator_1_1_add_arguments_html"><div class="ttname"><a href="structmfem__mgis_1_1_parameters_validator_1_1_add_arguments.html">mfem_mgis::ParametersValidator::AddArguments</a></div><div class="ttdoc">arguments of the add methods</div><div class="ttdef"><b>Definition</b> ParametersValidator.hxx:30</div></div>
+<div class="ttc" id="astructmfem__mgis_1_1_parameters_validator_1_1_add_arguments_html"><div class="ttname"><a href="structmfem__mgis_1_1_parameters_validator_1_1_add_arguments.html">mfem_mgis::ParametersValidator::AddArguments</a></div><div class="ttdoc">arguments of the add methods</div><div class="ttdef"><b>Definition</b> ParametersValidator.hxx:31</div></div>
 </div><!-- fragment -->
 <p>arguments for keys which are not required </p>
 

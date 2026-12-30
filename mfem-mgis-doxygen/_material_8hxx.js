@@ -7,8 +7,10 @@ var _material_8hxx =
     [ "mfem_mgis::computeStoredEnergy", "namespacemfem__mgis.html#a1e53388ccf9da615ed8c63e3e0da59af", null ],
     [ "mfem_mgis::getDissipatedEnergy", "namespacemfem__mgis.html#a9746a259bcbd568847bac2271a1270ef", null ],
     [ "mfem_mgis::getDissipatedEnergy", "namespacemfem__mgis.html#ad87919ecf271256b3597058c3dcf9056", null ],
+    [ "mfem_mgis::getGradient", "namespacemfem__mgis.html#a89edbac50f24e044a0172b306b6c3ae9", null ],
     [ "mfem_mgis::getGradient", "namespacemfem__mgis.html#ad3c582eb3617af6588c00cba4ee442ec", null ],
     [ "mfem_mgis::getGradient", "namespacemfem__mgis.html#a61d36ca7828257c03a23bcc01cdc6d6e", null ],
+    [ "mfem_mgis::getInternalStateVariable", "namespacemfem__mgis.html#ac77be14badc193a4df92f84aeea96e80", null ],
     [ "mfem_mgis::getInternalStateVariable", "namespacemfem__mgis.html#a385edb872cb2f1fbc34eabc2af41887e", null ],
     [ "mfem_mgis::getInternalStateVariable", "namespacemfem__mgis.html#af24e39df64875c025d905a0c36532dee", null ],
     [ "mfem_mgis::getNumberOfComponents", "namespacemfem__mgis.html#ab7bc49bd6458255a47fe22b045b615bc", null ],
@@ -17,6 +19,7 @@ var _material_8hxx =
     [ "mfem_mgis::getStateManager", "namespacemfem__mgis.html#a72d4bf73a8108ffbe82b39ff833350e4", null ],
     [ "mfem_mgis::getStoredEnergy", "namespacemfem__mgis.html#a3ea61e0a46bbe9c617fe66d5dcace1f3", null ],
     [ "mfem_mgis::getStoredEnergy", "namespacemfem__mgis.html#ab6940a6fcc96fd0f29e478be9d4bfaed", null ],
+    [ "mfem_mgis::getThermodynamicForce", "namespacemfem__mgis.html#a16e60a6e3076e85f360afe82e6853cc1", null ],
     [ "mfem_mgis::getThermodynamicForce", "namespacemfem__mgis.html#a69b141c2638557491ecf491c1dc46f28", null ],
     [ "mfem_mgis::getThermodynamicForce", "namespacemfem__mgis.html#a1938d1de439257ee58fc8309da6f6482", null ]
 ];

@@ -8,6 +8,6 @@ var index =
     [ "Versions, branches", "index.html#autotoc_md4", [
       [ "Release notes", "index.html#autotoc_md5", null ]
     ] ],
-    [ "Licences", "index.html#autotoc_md6", null ],
+    [ "License", "index.html#autotoc_md6", null ],
     [ "Acknowledgement", "index.html#autotoc_md7", null ]
 ];

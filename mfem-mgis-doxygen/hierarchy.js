@@ -118,7 +118,8 @@ var hierarchy =
         ] ],
         [ "mfem_mgis::FractureSurfaceConstraint", "structmfem__mgis_1_1_fracture_surface_constraint.html", null ],
         [ "mfem_mgis::ImposedNormalDisplacementConstraint", "structmfem__mgis_1_1_imposed_normal_displacement_constraint.html", null ],
-        [ "mfem_mgis::UniformNormalDisplacementConstraint", "structmfem__mgis_1_1_uniform_normal_displacement_constraint.html", null ]
+        [ "mfem_mgis::UniformNormalDisplacementConstraint", "structmfem__mgis_1_1_uniform_normal_displacement_constraint.html", null ],
+        [ "mfem_mgis::unit_tests::GlobalRowTieConstraint", "structmfem__mgis_1_1unit__tests_1_1_global_row_tie_constraint.html", null ]
       ] ]
     ] ],
     [ "mfem_mgis::AbstractConstraintGenerator", "structmfem__mgis_1_1_abstract_constraint_generator.html", [
@@ -364,10 +365,23 @@ var hierarchy =
     [ "mfem_mgis::FiniteElementSpacesManager", "structmfem__mgis_1_1_finite_element_spaces_manager.html", null ],
     [ "mfem_mgis::FiniteElementSpacesManager::GetFiniteElementSpaceOnSubMeshArguments", "structmfem__mgis_1_1_finite_element_spaces_manager_1_1_get_finite_element_space_on_sub_mesh_arguments.html", null ],
     [ "mfem_mgis::GridFunctionInterpolator", "structmfem__mgis_1_1_grid_function_interpolator.html", null ],
+    [ "mfem_mgis::InteriorPointContact", "structmfem__mgis_1_1_interior_point_contact.html", null ],
+    [ "mfem_mgis::InteriorPointContactCondensation", "structmfem__mgis_1_1_interior_point_contact_condensation.html", null ],
+    [ "mfem_mgis::InteriorPointContactModel", "structmfem__mgis_1_1_interior_point_contact_model.html", [
+      [ "mfem_mgis::InteriorPointContactExtendedModel", "structmfem__mgis_1_1_interior_point_contact_extended_model.html", [
+        [ "mfem_mgis::InteriorPointContactCondensedModel", "structmfem__mgis_1_1_interior_point_contact_condensed_model.html", null ]
+      ] ],
+      [ "mfem_mgis::InteriorPointContactParallelModel", "structmfem__mgis_1_1_interior_point_contact_parallel_model.html", null ],
+      [ "mfem_mgis::InteriorPointContactReducedModel", "structmfem__mgis_1_1_interior_point_contact_reduced_model.html", null ]
+    ] ],
+    [ "mfem_mgis::InteriorPointContactResolution", "structmfem__mgis_1_1_interior_point_contact_resolution.html", null ],
+    [ "mfem_mgis::InteriorPointContactScaling", "structmfem__mgis_1_1_interior_point_contact_scaling.html", null ],
+    [ "mfem_mgis::InteriorPointFriction", "structmfem__mgis_1_1_interior_point_friction.html", null ],
     [ "mgis::internal::InvalidValueTraits&lt; mfem_mgis::ExitStatus &gt;", "structmgis_1_1internal_1_1_invalid_value_traits_3_01mfem__mgis_1_1_exit_status_01_4.html", null ],
     [ "mgis::internal::InvalidValueTraits&lt; mfem_mgis::LinearSolverHandler &gt;", "structmgis_1_1internal_1_1_invalid_value_traits_3_01mfem__mgis_1_1_linear_solver_handler_01_4.html", null ],
     [ "mgis::internal::InvalidValueTraits&lt; mfem_mgis::NonLinearResolutionOutput &gt;", "structmgis_1_1internal_1_1_invalid_value_traits_3_01mfem__mgis_1_1_non_linear_resolution_output_01_4.html", null ],
     [ "mgis::internal::InvalidValueTraits&lt;::mfem_mgis::LocationIdentifier &gt;", "structmgis_1_1internal_1_1_invalid_value_traits_3_1_1mfem__mgis_1_1_location_identifier_01_4.html", null ],
+    [ "mfem_mgis::InteriorPointContact::IterationInfo", "structmfem__mgis_1_1_interior_point_contact_1_1_iteration_info.html", null ],
     [ "mfem::IterativeSolver", null, [
       [ "mfem_mgis::AbstractNonLinearSolver", "structmfem__mgis_1_1_abstract_non_linear_solver.html", [
         [ "mfem_mgis::NewtonSolver", "structmfem__mgis_1_1_newton_solver.html", null ],
@@ -451,6 +465,9 @@ var hierarchy =
     [ "mfem_mgis::NonLinearResolutionOutput", "structmfem__mgis_1_1_non_linear_resolution_output.html", null ],
     [ "mfem_mgis::NonLinearSolverConvergenceCriterionFactory", "structmfem__mgis_1_1_non_linear_solver_convergence_criterion_factory.html", null ],
     [ "mfem_mgis::NonLinearSolverFactory", "structmfem__mgis_1_1_non_linear_solver_factory.html", null ],
+    [ "mfem_mgis::InteriorPointContactExtendedModel::ParallelPartition", "structmfem__mgis_1_1_interior_point_contact_extended_model_1_1_parallel_partition.html", null ],
+    [ "mfem_mgis::InteriorPointContact::Parameters", "structmfem__mgis_1_1_interior_point_contact_1_1_parameters.html", null ],
+    [ "mfem_mgis::InteriorPointFriction::Parameters", "structmfem__mgis_1_1_interior_point_friction_1_1_parameters.html", null ],
     [ "mfem_mgis::ParametersValidator", "structmfem__mgis_1_1_parameters_validator.html", null ],
     [ "ParameterVariant", null, [
       [ "mfem_mgis::Parameter", "structmfem__mgis_1_1_parameter.html", null ]
@@ -494,6 +511,8 @@ var hierarchy =
     [ "mfem_mgis::QPEvaluatorsFactory", "structmfem__mgis_1_1_q_p_evaluators_factory.html", null ],
     [ "mfem_mgis::MeshDiscretization::RawLocationIdentifier&lt; Location &gt;", "structmfem__mgis_1_1_mesh_discretization_1_1_raw_location_identifier.html", null ],
     [ "mfem_mgis::AbstractTimeStepValidator::Result", "structmfem__mgis_1_1_abstract_time_step_validator_1_1_result.html", null ],
+    [ "mfem_mgis::InteriorPointContact::Result", "structmfem__mgis_1_1_interior_point_contact_1_1_result.html", null ],
+    [ "mfem_mgis::InteriorPointContactResolution::Result", "structmfem__mgis_1_1_interior_point_contact_resolution_1_1_result.html", null ],
     [ "mfem_mgis::MeshFacetTree&lt; Facet &gt;::Result", "structmfem__mgis_1_1_mesh_facet_tree_1_1_result.html", null ],
     [ "mfem_mgis::RigidBodyFactory", "structmfem__mgis_1_1_rigid_body_factory.html", null ],
     [ "mfem_mgis::RigidBodyHandle", "structmfem__mgis_1_1_rigid_body_handle.html", null ],
@@ -519,6 +538,7 @@ var hierarchy =
     [ "mfem_mgis::TransientHeatTransferBehaviourIntegrator::RotationMatrix", "structmfem__mgis_1_1_transient_heat_transfer_behaviour_integrator_1_1_rotation_matrix.html", null ],
     [ "mfem_mgis::RotationMatrixEvaluator", "structmfem__mgis_1_1_rotation_matrix_evaluator.html", null ],
     [ "mfem_mgis::RotationMatrixQPEvaluator", "structmfem__mgis_1_1_rotation_matrix_q_p_evaluator.html", null ],
+    [ "mfem_mgis::unit_tests::GlobalRowTieConstraint::Row", "structmfem__mgis_1_1unit__tests_1_1_global_row_tie_constraint_1_1_row.html", null ],
     [ "std::runtime_error", null, [
       [ "mfem_mgis::python::RecoverableError", "structmfem__mgis_1_1python_1_1_recoverable_error.html", null ],
       [ "mfem_mgis::python::UnrecoverableError", "structmfem__mgis_1_1python_1_1_unrecoverable_error.html", null ]
@@ -530,6 +550,7 @@ var hierarchy =
     [ "mfem_mgis::StateManager", "structmfem__mgis_1_1_state_manager.html", null ],
     [ "mfem_mgis::StrategySpecifications", "structmfem__mgis_1_1_strategy_specifications.html", null ],
     [ "mfem_mgis::unit_tests::TestParameters", "structmfem__mgis_1_1unit__tests_1_1_test_parameters.html", null ],
+    [ "mfem_mgis::unit_tests::GlobalRowTieConstraint::TiedNode", "structmfem__mgis_1_1unit__tests_1_1_global_row_tie_constraint_1_1_tied_node.html", null ],
     [ "mfem_mgis::TimeStep", "structmfem__mgis_1_1_time_step.html", null ],
     [ "mfem_mgis::TridimensionalStandardFiniteStrainMechanicsBehaviourIntegratorBase", "structmfem__mgis_1_1_tridimensional_standard_finite_strain_mechanics_behaviour_integrator_base.html", [
       [ "mfem_mgis::FBarIsotropicTridimensionalBehaviourIntegrator", "structmfem__mgis_1_1_f_bar_isotropic_tridimensional_behaviour_integrator.html", null ],

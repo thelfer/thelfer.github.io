@@ -137,9 +137,11 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a57a3384878d148209965ef6620edee5c" id="r_a57a3384878d148209965ef6620edee5c"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a57a3384878d148209965ef6620edee5c">synthesiseExtraRows</a> (Context &amp;ctx, const std::vector&lt; std::unique_ptr&lt; <a class="el" href="structmfem__mgis_1_1_abstract_constraint.html">AbstractConstraint</a> &gt; &gt; &amp;constraints) noexcept</td></tr>
 <tr class="memdesc:a57a3384878d148209965ef6620edee5c"><td class="mdescLeft">&#160;</td><td class="mdescRight">assign the extra rows of the constraints enforced by Lagrange multipliers: the tie rows, synthesised from the coarse couplings in parallel computations, and the global rows supplied by the constraints, split into their local and remote parts  <br /></td></tr>
 <tr class="memitem:ad72e04c06f7257ad73470046749cd53f" id="r_ad72e04c06f7257ad73470046749cd53f"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad72e04c06f7257ad73470046749cd53f">buildTieMatrices</a> (MPI_Comm comm) const noexcept</td></tr>
-<tr class="memdesc:ad72e04c06f7257ad73470046749cd53f"><td class="mdescLeft">&#160;</td><td class="mdescRight">build the cached parallel matrices of the extra rows path, see <span class="tt"><a class="el" href="#a819906f397476f57fde6eb2503792185" title="assemble the coupled KKT system of parallel computations">assembleCoupledSystemParallel</a></span>  <br /></td></tr>
+<tr class="memdesc:ad72e04c06f7257ad73470046749cd53f"><td class="mdescLeft">&#160;</td><td class="mdescRight">build the cached parallel matrices of the extra rows path, see <span class="tt"><a class="el" href="#a34a39835f7e98d8e7594b9ae5e10c244" title="assemble the coupled KKT system of parallel computations">assembleCoupledSystemParallel</a></span>  <br /></td></tr>
+<tr class="memitem:a5bab1ae54a022828128fc0800052aa9a" id="r_a5bab1ae54a022828128fc0800052aa9a"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5bab1ae54a022828128fc0800052aa9a">assembleParallelFrictionRecord</a> (Context &amp;ctx, const <a class="el" href="structmfem__mgis_1_1_constraint_enforcement_1_1_multiplier_record.html">MultiplierRecord</a> &amp;record, const mfem::Vector &amp;u, const mfem::SparseMatrix &amp;projection, int off, mfem::SparseMatrix &amp;D, mfem::Vector &amp;b) const noexcept</td></tr>
+<tr class="memdesc:a5bab1ae54a022828128fc0800052aa9a"><td class="mdescLeft">&#160;</td><td class="mdescRight">add the interior point friction blocks of a record to the local diagonal block and the right-hand side of the parallel coupled system (issue #599, scope 1): the slip rows and the loads are lifted to the primary space by the local projection operator of the elimination and the barrier Hessian is block diagonal per row, hence all the entries are processor-local and no off-diagonal entry is added  <br /></td></tr>
 <tr class="memitem:a703d8fc654108292c1ef9cd94f49cff0" id="r_a703d8fc654108292c1ef9cd94f49cff0"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a703d8fc654108292c1ef9cd94f49cff0">buildWeightedCoupledMatrices</a> (MPI_Comm comm) const noexcept</td></tr>
-<tr class="memdesc:a703d8fc654108292c1ef9cd94f49cff0"><td class="mdescLeft">&#160;</td><td class="mdescRight">(re)build the scaled and weighted lifted matrices of the extra rows path: the coupling rows <span class="tt">S B</span> and their transpose, feeding the off-diagonal blocks of the coupled KKT system, and the weighted square <span class="tt">B^T W B</span>, feeding its (1, 1) block, see <span class="tt"><a class="el" href="#a819906f397476f57fde6eb2503792185" title="assemble the coupled KKT system of parallel computations">assembleCoupledSystemParallel</a></span> and issue #577  <br /></td></tr>
+<tr class="memdesc:a703d8fc654108292c1ef9cd94f49cff0"><td class="mdescLeft">&#160;</td><td class="mdescRight">(re)build the scaled and weighted lifted matrices of the extra rows path: the coupling rows <span class="tt">S B</span> and their transpose, feeding the off-diagonal blocks of the coupled KKT system, and the weighted square <span class="tt">B^T W B</span>, feeding its (1, 1) block, see <span class="tt"><a class="el" href="#a34a39835f7e98d8e7594b9ae5e10c244" title="assemble the coupled KKT system of parallel computations">assembleCoupledSystemParallel</a></span> and issue #577  <br /></td></tr>
 <tr class="memitem:a052d8fa06636b6dbf58c8148bdf547bd" id="r_a052d8fa06636b6dbf58c8148bdf547bd"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a052d8fa06636b6dbf58c8148bdf547bd">multiplierAction</a> (const mfem::Vector &amp;u, mfem::Vector &amp;out) const noexcept</td></tr>
 <tr class="memdesc:a052d8fa06636b6dbf58c8148bdf547bd"><td class="mdescLeft">&#160;</td><td class="mdescRight">compute the multiplier action of the rows owned by this process  <br /></td></tr>
 <tr class="memitem:ada92dd97d649040b921c008c5643fedc" id="r_ada92dd97d649040b921c008c5643fedc"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ada92dd97d649040b921c008c5643fedc">multiplierTransposeAction</a> (const mfem::Vector &amp;v, mfem::Vector &amp;r) const noexcept</td></tr>
@@ -168,8 +170,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:aa05c5b32ed0a06a6f0bc90a83b04764f" id="r_aa05c5b32ed0a06a6f0bc90a83b04764f"><td class="memItemLeft" align="right" valign="top">const mfem::SparseMatrix &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa05c5b32ed0a06a6f0bc90a83b04764f">multiplierMatrix</a> () const noexcept</td></tr>
 <tr class="memitem:a9a3a0c1eda255a2e429a05487c2f3277" id="r_a9a3a0c1eda255a2e429a05487c2f3277"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9a3a0c1eda255a2e429a05487c2f3277">computeMultiplierRowStiffnesses</a> (const mfem::Vector &amp;diagonal) const noexcept</td></tr>
 <tr class="memdesc:a9a3a0c1eda255a2e429a05487c2f3277"><td class="mdescLeft">&#160;</td><td class="mdescRight">compute the characteristic stiffness of each row of <span class="tt"><a class="el" href="#a0f62f29d2476fd716ba96977e5eee680" title="rows of the constraints enforced by Lagrange multipliers">multiplier_matrix</a></span>  <br /></td></tr>
-<tr class="memitem:ab3e9401285dff8ac11c30693cd40458a" id="r_ab3e9401285dff8ac11c30693cd40458a"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab3e9401285dff8ac11c30693cd40458a">computeMultiplierRowStiffnesses</a> (MPI_Comm comm, const mfem::HypreParMatrix &amp;J) const noexcept</td></tr>
-<tr class="memdesc:ab3e9401285dff8ac11c30693cd40458a"><td class="mdescLeft">&#160;</td><td class="mdescRight">compute the characteristic stiffness of each row of <span class="tt"><a class="el" href="#a0f62f29d2476fd716ba96977e5eee680" title="rows of the constraints enforced by Lagrange multipliers">multiplier_matrix</a></span> in parallel computations  <br /></td></tr>
+<tr class="memitem:a4189a754e8f75843c40aecab2acdc09a" id="r_a4189a754e8f75843c40aecab2acdc09a"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4189a754e8f75843c40aecab2acdc09a">computeMultiplierRowStiffnesses</a> (Context &amp;ctx, MPI_Comm comm, const mfem::HypreParMatrix &amp;J) const noexcept</td></tr>
+<tr class="memdesc:a4189a754e8f75843c40aecab2acdc09a"><td class="mdescLeft">&#160;</td><td class="mdescRight">compute the characteristic stiffness of each row of <span class="tt"><a class="el" href="#a0f62f29d2476fd716ba96977e5eee680" title="rows of the constraints enforced by Lagrange multipliers">multiplier_matrix</a></span> in parallel computations  <br /></td></tr>
 <tr class="memitem:aadd04daec88df3dc1f5cfddb77bdd276" id="r_aadd04daec88df3dc1f5cfddb77bdd276"><td class="memItemLeft" align="right" valign="top"><a id="aadd04daec88df3dc1f5cfddb77bdd276" name="aadd04daec88df3dc1f5cfddb77bdd276"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>saveMultipliers</b> ()</td></tr>
 <tr class="memdesc:aadd04daec88df3dc1f5cfddb77bdd276"><td class="mdescLeft">&#160;</td><td class="mdescRight">save the Lagrange multipliers. This method must be called at the end of each converged resolution <br /></td></tr>
@@ -183,8 +185,14 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>restoreMultipliers</b
 <tr class="memdesc:a64467e6ee519b5ec017d806eddc7cf52"><td class="mdescLeft">&#160;</td><td class="mdescRight">sync the multiplier matrix and the right-hand sides derived from it with the rows of the constraints enforced by Lagrange multipliers, after their geometry has been refreshed at the current estimate of the unknowns, see <span class="tt"><a class="el" href="structmfem__mgis_1_1_abstract_constraint.html#a8fddaebb9338b084e97969c1efc6d0ad" title="refresh the rows of the constraint at the current estimate of the unknowns, without changing the acti...">AbstractConstraint::refreshConstraintRows</a></span>  <br /></td></tr>
 <tr class="memitem:aaedac0b1dc5cb2b713e9eeffc97204a0" id="r_aaedac0b1dc5cb2b713e9eeffc97204a0"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aaedac0b1dc5cb2b713e9eeffc97204a0">assembleCoupledSystem</a> (const mfem::SparseMatrix &amp;reduced, const mfem::Vector &amp;r_p, const mfem::Vector &amp;u, mfem::SparseMatrix &amp;A, mfem::Vector &amp;b, const mfem::Vector *coupling_estimate=nullptr) const noexcept</td></tr>
 <tr class="memdesc:aaedac0b1dc5cb2b713e9eeffc97204a0"><td class="mdescLeft">&#160;</td><td class="mdescRight">assemble the coupled KKT system  <br /></td></tr>
-<tr class="memitem:a819906f397476f57fde6eb2503792185" id="r_a819906f397476f57fde6eb2503792185"><td class="memItemLeft" align="right" valign="top">OptionalReference&lt; mfem::HypreParMatrix &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a819906f397476f57fde6eb2503792185">assembleCoupledSystemParallel</a> (const mfem::HypreParMatrix &amp;reduced, const mfem::Vector &amp;r_p, const mfem::Vector &amp;u, mfem::Vector &amp;b, const mfem::Vector *coupling_estimate=nullptr) const noexcept</td></tr>
-<tr class="memdesc:a819906f397476f57fde6eb2503792185"><td class="mdescLeft">&#160;</td><td class="mdescRight">assemble the coupled KKT system of parallel computations  <br /></td></tr>
+<tr class="memitem:ab2152e9a0042ebebc1ac6c84341b55a0" id="r_ab2152e9a0042ebebc1ac6c84341b55a0"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab2152e9a0042ebebc1ac6c84341b55a0">assembleCoupledSystemWithFriction</a> (Context &amp;ctx, const mfem::SparseMatrix &amp;reduced, const mfem::Vector &amp;r_p, const mfem::Vector &amp;u, mfem::SparseMatrix &amp;A, mfem::Vector &amp;b, const mfem::Vector *coupling_estimate=nullptr) const noexcept</td></tr>
+<tr class="memdesc:ab2152e9a0042ebebc1ac6c84341b55a0"><td class="mdescLeft">&#160;</td><td class="mdescRight">assemble the coupled system with the interior point friction unknowns  <br /></td></tr>
+<tr class="memitem:abcb92ef26176f92124e35fd9dcc2d8d3" id="r_abcb92ef26176f92124e35fd9dcc2d8d3"><td class="memItemLeft" align="right" valign="top">std::size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abcb92ef26176f92124e35fd9dcc2d8d3">interiorPointFrictionUnknownCount</a> () const noexcept</td></tr>
+<tr class="memdesc:abcb92ef26176f92124e35fd9dcc2d8d3"><td class="mdescLeft">&#160;</td><td class="mdescRight">the total number of interior point friction unknowns of the constraints enforced by Lagrange multipliers  <br /></td></tr>
+<tr class="memitem:a283b075cc7ed04747a9a3762e76d5ca2" id="r_a283b075cc7ed04747a9a3762e76d5ca2"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a283b075cc7ed04747a9a3762e76d5ca2">scatterInteriorPointFrictionCorrections</a> (Context &amp;ctx, const mfem::Vector &amp;coupled_solution) const noexcept</td></tr>
+<tr class="memdesc:a283b075cc7ed04747a9a3762e76d5ca2"><td class="mdescLeft">&#160;</td><td class="mdescRight">scatter the friction force corrections of the coupled solution  <br /></td></tr>
+<tr class="memitem:a34a39835f7e98d8e7594b9ae5e10c244" id="r_a34a39835f7e98d8e7594b9ae5e10c244"><td class="memItemLeft" align="right" valign="top">OptionalReference&lt; mfem::HypreParMatrix &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a34a39835f7e98d8e7594b9ae5e10c244">assembleCoupledSystemParallel</a> (Context &amp;ctx, const mfem::HypreParMatrix &amp;reduced, const mfem::Vector &amp;r_p, const mfem::Vector &amp;u, mfem::Vector &amp;b, const mfem::Vector *coupling_estimate=nullptr, const bool with_friction=false) const noexcept</td></tr>
+<tr class="memdesc:a34a39835f7e98d8e7594b9ae5e10c244"><td class="mdescLeft">&#160;</td><td class="mdescRight">assemble the coupled KKT system of parallel computations  <br /></td></tr>
 <tr class="memitem:a4779290862f875840120f29d74cbcf42" id="r_a4779290862f875840120f29d74cbcf42"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespacemfem__mgis.html#a6dc64528af56390e8622cf46eee4cffc">LinearSolver</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4779290862f875840120f29d74cbcf42">getLinearSolver</a> (<a class="el" href="namespacemfem__mgis.html#a6dc64528af56390e8622cf46eee4cffc">LinearSolver</a> &amp;ls) const noexcept</td></tr>
 <tr class="memdesc:a4779290862f875840120f29d74cbcf42"><td class="mdescLeft">&#160;</td><td class="mdescRight">get the linear solver of the constrained resolution  <br /></td></tr>
 <tr class="memitem:adff815f53f2c4c403a2849af0b026957" id="r_adff815f53f2c4c403a2849af0b026957"><td class="memItemLeft" align="right" valign="top"><a id="adff815f53f2c4c403a2849af0b026957" name="adff815f53f2c4c403a2849af0b026957"></a>
@@ -264,7 +272,7 @@ std::vector&lt; const <a class="el" href="structmfem__mgis_1_1_abstract_constrai
 <tr class="memdesc:ab47fd0b1da0aa6ea53649797f04d1d99"><td class="mdescLeft">&#160;</td><td class="mdescRight">constraints, in the order in which they were added <br /></td></tr>
 <tr class="memitem:aaa6c504beb6c5fddc1f85e5c02f36bc8" id="r_aaa6c504beb6c5fddc1f85e5c02f36bc8"><td class="memItemLeft" align="right" valign="top"><a id="aaa6c504beb6c5fddc1f85e5c02f36bc8" name="aaa6c504beb6c5fddc1f85e5c02f36bc8"></a>
 mfem::Vector&#160;</td><td class="memItemRight" valign="bottom"><b>multipliers</b></td></tr>
-<tr class="memdesc:aaa6c504beb6c5fddc1f85e5c02f36bc8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Lagrange multipliers associated with the rows of <span class="tt"><a class="el" href="#a0f62f29d2476fd716ba96977e5eee680" title="rows of the constraints enforced by Lagrange multipliers">multiplier_matrix</a></span>, which can be warm started. The multipliers are conjugate to the equilibrated rows, see <span class="tt"><a class="el" href="#a39a6995292145fc33494d30f3504b021" title="norms of the rows of multiplier_matrix before equilibration: each row of multiplier_matrix is divided...">multiplier_row_scales</a></span>. <br /></td></tr>
+<tr class="memdesc:aaa6c504beb6c5fddc1f85e5c02f36bc8"><td class="mdescLeft">&#160;</td><td class="mdescRight">lagrange multipliers associated with the rows of <span class="tt"><a class="el" href="#a0f62f29d2476fd716ba96977e5eee680" title="rows of the constraints enforced by Lagrange multipliers">multiplier_matrix</a></span>, which can be warm started. The multipliers are conjugate to the equilibrated rows, see <span class="tt"><a class="el" href="#a39a6995292145fc33494d30f3504b021" title="norms of the rows of multiplier_matrix before equilibration: each row of multiplier_matrix is divided...">multiplier_row_scales</a></span> <br /></td></tr>
 <tr class="memitem:a39a6995292145fc33494d30f3504b021" id="r_a39a6995292145fc33494d30f3504b021"><td class="memItemLeft" align="right" valign="top"><a id="a39a6995292145fc33494d30f3504b021" name="a39a6995292145fc33494d30f3504b021"></a>
 mfem::Vector&#160;</td><td class="memItemRight" valign="bottom"><b>multiplier_row_scales</b></td></tr>
 <tr class="memdesc:a39a6995292145fc33494d30f3504b021"><td class="mdescLeft">&#160;</td><td class="mdescRight">norms of the rows of <span class="tt"><a class="el" href="#a0f62f29d2476fd716ba96977e5eee680" title="rows of the constraints enforced by Lagrange multipliers">multiplier_matrix</a></span> before equilibration: each row of <span class="tt"><a class="el" href="#a0f62f29d2476fd716ba96977e5eee680" title="rows of the constraints enforced by Lagrange multipliers">multiplier_matrix</a></span> is divided by its norm in <span class="tt"><a class="el" href="#aa7ff3dbad7b67f6945c8e902f77de839" title="build the enforcement data from the constraints registered in the problem">build</a></span> so that the coupled KKT system is better conditioned when the norms of the rows vary over the mesh; the multipliers returned by <span class="tt"><a class="el" href="structmfem__mgis_1_1_constrained_newton_solver.html#a7ef92eb8062d58b7247e7523cd9937e8" title="get the Lagrange multipliers associated with the multi-point constraints">ConstrainedNewtonSolver::getLagrangeMultipliers</a></span> are divided by these norms so that they keep their physical units <br /></td></tr>
@@ -274,11 +282,11 @@ mfem::Vector&#160;</td><td class="memItemRight" valign="bottom"><b>multiplier_ro
 <p>This class encapsulates the machinery used to enforce the multi-point constraints registered in a nonlinear evolution problem, so that it can be shared by the nonlinear solvers, by the prediction and, in the future, by the solvers which do not require the jacobian of the problem, like the Broyden-type ones. The constraints are split by strategy:</p>
 <ul>
 <li>the constraints whose strategy is <span class="tt"><a class="el" href="namespacemfem__mgis.html#ad1f75ddda887a0649dfb4423867dc559a37ce2a99728857da54756961009fe633" title="the constraint is enforced by elimination">Strategy::Elimination</a></span> are eliminated: the degrees of freedom are split into primary (free) degrees of freedom and secondary (slaved) degrees of freedom, one per constraint row, block per block, with <span class="tt">mfem::Eliminator</span>; in sequential computations the elimination is parameterized by the lifting map <span class="tt">T</span> such that <span class="tt">u = g + T u_p</span> implies <span class="tt">C u = d</span>, and in parallel computations by the elimination operator <span class="tt">P</span> such that <span class="tt">u = g + P u_p</span> implies <span class="tt">C u = d</span>, including the coarse couplings which tie degrees of freedom of several processes, see <span class="tt"><a class="el" href="#aa136a89a8b515f5b930fcee2a19a32fc" title="build the matrix P used in parallel computations, such that u = g + P u_p satisfies the constraints,...">buildProlongation</a></span>;</li>
-<li>the constraints whose strategy is <span class="tt"><a class="el" href="namespacemfem__mgis.html#ad1f75ddda887a0649dfb4423867dc559acb5626cb15690f625c2181d7b8ad03e7" title="the constraint is enforced by Lagrange multipliers">Strategy::LagrangeMultipliers</a></span> are enforced by Lagrange multipliers: their rows form the constraint matrix <span class="tt">M</span> of the coupled KKT system. The multipliers are first-class unknowns, which can be warm started. In parallel computations, the multiplier rows are processor-local: the rows of the constraint matrices are distributed over the processes, each process owning the rows associated with the degrees of freedom it owns, and the columns of a row are numbered in the true degrees of freedom of the process owning the row. The exceptions are the extra rows, the tie rows and the global rows supplied by <span class="tt"><a class="el" href="structmfem__mgis_1_1_abstract_constraint.html#a9aae2771197946425a9fa952a76ebc8d" title="get the global rows of the constraint, see issue #572">AbstractConstraint::getGlobalRows</a></span>, whose columns span several processes: their local part is appended to the multiplier matrix and their remote part is carried by the parallel multiplier matrix, see <span class="tt"><a class="el" href="structmfem__mgis_1_1_constraint_enforcement_1_1_extra_row.html" title="an extra row of the multiplier matrix, see issue #572">ExtraRow</a></span>. The coupled system is assembled in an interleaved ordering, where the degrees of freedom of a process and its multiplier rows form a contiguous global range owned by the process, see <span class="tt"><a class="el" href="#a819906f397476f57fde6eb2503792185" title="assemble the coupled KKT system of parallel computations">assembleCoupledSystemParallel</a></span>.</li>
+<li>the constraints whose strategy is <span class="tt"><a class="el" href="namespacemfem__mgis.html#ad1f75ddda887a0649dfb4423867dc559acb5626cb15690f625c2181d7b8ad03e7" title="the constraint is enforced by Lagrange multipliers">Strategy::LagrangeMultipliers</a></span> are enforced by Lagrange multipliers: their rows form the constraint matrix <span class="tt">M</span> of the coupled KKT system. The multipliers are first-class unknowns, which can be warm started. In parallel computations, the multiplier rows are processor-local: the rows of the constraint matrices are distributed over the processes, each process owning the rows associated with the degrees of freedom it owns, and the columns of a row are numbered in the true degrees of freedom of the process owning the row. The exceptions are the extra rows, the tie rows and the global rows supplied by <span class="tt"><a class="el" href="structmfem__mgis_1_1_abstract_constraint.html#a9aae2771197946425a9fa952a76ebc8d" title="get the global rows of the constraint, see issue #572">AbstractConstraint::getGlobalRows</a></span>, whose columns span several processes: their local part is appended to the multiplier matrix and their remote part is carried by the parallel multiplier matrix, see <span class="tt"><a class="el" href="structmfem__mgis_1_1_constraint_enforcement_1_1_extra_row.html" title="an extra row of the multiplier matrix, see issue #572">ExtraRow</a></span>. The coupled system is assembled in an interleaved ordering, where the degrees of freedom of a process and its multiplier rows form a contiguous global range owned by the process, see <span class="tt"><a class="el" href="#a34a39835f7e98d8e7594b9ae5e10c244" title="assemble the coupled KKT system of parallel computations">assembleCoupledSystemParallel</a></span>.</li>
 </ul>
 <p>The class provides the particular solution of the constraints, the projection of the unknowns onto the feasible set and of the residual onto its null space, the lifting of a correction, the reduced jacobian and the assembly of the coupled KKT system</p>
-<div class="fragment"><div class="line">[ T^T ( J + H ) T + B^T W B   B^T S ] [ du_p         ]   [ -r_p             ]</div>
-<div class="line">[ S B                         0     ] [ S^-1 dlambda ] = [ S ( d~ - B u_p ) ]</div>
+<div class="fragment"><div class="line">[ T^T ( J + H ) T + B^T W B   B^T S ] [ du_p         ]   [ -r_p ] [ S B 0</div>
+<div class="line">] [ S^-1 dlambda ] = [ S ( d~ - B u_p ) ]</div>
 </div><!-- fragment --><p>where <span class="tt">B = M T</span>, <span class="tt">r_p = T^T ( r + M^T ( lambda + W ( M u - d_M ) ) )</span>, <span class="tt">r</span> is the residual of the problem, <span class="tt">d~</span> the lifted right-hand side of the multiplier constraints, <span class="tt">W</span> the weights of the rows, see <span class="tt"><a class="el" href="#a364b8028e6304704cd6893cd4ddf79a7">getMultiplierRowWeight</a></span>, and <span class="tt">S</span> their scale factors, see <span class="tt"><a class="el" href="#af193d349cb1312c8183d5b2f7df1760d" title="return the scale factor of a row of the coupled KKT system: the rows B of the coupled system and the ...">getMultiplierRowScale</a></span>. <span class="tt">H</span> is the curvature term of the consistent linearization of the constraints enforced by Lagrange multipliers, <span class="tt">H = sum_i lambda_i grad^2 c_i</span>, see <span class="tt">assembleCurvatureHessian</span>: it makes the Newton iteration on the coupled system consistent with the dependence of the constraint rows on the unknowns. It is optional: the constraints which do not provide the curvature of their rows contribute nothing, which is the quasi-Newton fallback. The rows of the multiplier matrix are equilibrated in <span class="tt"><a class="el" href="#aa7ff3dbad7b67f6945c8e902f77de839" title="build the enforcement data from the constraints registered in the problem">build</a></span>: each row is divided by its norm, the multipliers of the equilibrated rows are conjugate to the coupled system and divided by the stored norms when the multipliers are returned, see <span class="tt"><a class="el" href="#a39a6995292145fc33494d30f3504b021" title="norms of the rows of multiplier_matrix before equilibration: each row of multiplier_matrix is divided...">multiplier_row_scales</a></span>.</p>
 <dl class="section warning"><dt>Warning</dt><dd>the constrained degrees of freedom must not be handled by Dirichlet boundary conditions, as checked by the guards of <span class="tt">addBoundaryCondition</span> </dd></dl>
 <dl class="section see"><dt>See also</dt><dd><a class="el" href="structmfem__mgis_1_1_constrained_newton_solver.html" title="implementation of the Newton solver accounting for multi-point constraints">ConstrainedNewtonSolver</a>, <a class="el" href="structmfem__mgis_1_1_unconstrained_newton_solver.html" title="custom implementation of the Newton Solver for the problems without multi-point constraints">UnconstrainedNewtonSolver</a> </dd></dl>
@@ -380,8 +388,8 @@ mfem::Vector&#160;</td><td class="memItemRight" valign="bottom"><b>multiplier_ro
 
 </div>
 </div>
-<a id="a819906f397476f57fde6eb2503792185" name="a819906f397476f57fde6eb2503792185"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a819906f397476f57fde6eb2503792185">&#9670;&#160;</a></span>assembleCoupledSystemParallel()</h2>
+<a id="a34a39835f7e98d8e7594b9ae5e10c244" name="a34a39835f7e98d8e7594b9ae5e10c244"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a34a39835f7e98d8e7594b9ae5e10c244">&#9670;&#160;</a></span>assembleCoupledSystemParallel()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -392,6 +400,11 @@ mfem::Vector&#160;</td><td class="memItemRight" valign="bottom"><b>multiplier_ro
         <tr>
           <td class="memname">OptionalReference&lt; mfem::HypreParMatrix &gt; mfem_mgis::ConstraintEnforcement::assembleCoupledSystemParallel </td>
           <td>(</td>
+          <td class="paramtype">Context &amp;</td>          <td class="paramname"><span class="paramname"><em>ctx</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
           <td class="paramtype">const mfem::HypreParMatrix &amp;</td>          <td class="paramname"><span class="paramname"><em>reduced</em></span>, </td>
         </tr>
         <tr>
@@ -412,7 +425,12 @@ mfem::Vector&#160;</td><td class="memItemRight" valign="bottom"><b>multiplier_ro
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const mfem::Vector *</td>          <td class="paramname"><span class="paramname"><em>coupling_estimate</em></span><span class="paramdefsep"> = </span><span class="paramdefval">nullptr</span>&#160;) const</td>
+          <td class="paramtype">const mfem::Vector *</td>          <td class="paramname"><span class="paramname"><em>coupling_estimate</em></span><span class="paramdefsep"> = </span><span class="paramdefval">nullptr</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const bool</td>          <td class="paramname"><span class="paramname"><em>with_friction</em></span><span class="paramdefsep"> = </span><span class="paramdefval">false</span>&#160;) const</td>
         </tr>
       </table>
   </td>
@@ -429,16 +447,96 @@ mfem::Vector&#160;</td><td class="memItemRight" valign="bottom"><b>multiplier_ro
 <div class="line">[ S B                  0     ] [ dlambda] = [ S (d_M - M u) ]</div>
 </div><!-- fragment --><p>where <span class="tt">P</span> is the projection operator of the elimination, <span class="tt">B = M P</span>, <span class="tt">r_p</span> the projected residual and <span class="tt">d_M - M u</span> the violation of the multiplier constraints, all processor-local. <span class="tt">W</span> and <span class="tt">S</span> are the diagonal matrices of the characteristic stiffnesses of the multiplier rows divided by the squared and by the single row norms, so that the rows of the coupled system are weighted and scaled exactly as in the sequential assembly, see issue #577 </p><dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">ctx</td><td>execution context (the interior point friction systems of the records register their failures in it) </td></tr>
     <tr><td class="paramdir">[in]</td><td class="paramname">reduced</td><td>reduced jacobian <span class="tt">P^T J P</span>, hypre parallel matrix in the true degrees of freedom </td></tr>
     <tr><td class="paramdir">[in]</td><td class="paramname">r_p</td><td>projected residual, local vector </td></tr>
     <tr><td class="paramdir">[in]</td><td class="paramname">u</td><td>current estimate of the unknowns, local vector; the multiplier right-hand side is <span class="tt">d_M - M u</span>, hence the prediction passes the particular solution, so that the right-hand side reduces to the lifted right-hand side <span class="tt">d~</span> </td></tr>
-    <tr><td class="paramdir">[out]</td><td class="paramname">b</td><td>right-hand side of the coupled system, local vector sized as the local degrees of freedom plus the local multiplier rows </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">b</td><td>right-hand side of the coupled system, local vector sized as the local degrees of freedom plus the local multiplier rows plus the local interior point friction unknowns </td></tr>
     <tr><td class="paramdir">[in]</td><td class="paramname">coupling_estimate</td><td>estimate of the unknowns at which the slip direction of the friction coupling <span class="tt">J_uc^f</span> is evaluated, or a null pointer, in which case <span class="tt">u</span> is used. The prediction passes the beginning-of-step state, see <span class="tt"><a class="el" href="#aaedac0b1dc5cb2b713e9eeffc97204a0" title="assemble the coupled KKT system">assembleCoupledSystem</a></span> </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">with_friction</td><td>extend the coupled system by the interior point friction unknowns of the records (issue #599, scope 1): the Newton resolution passes true, the prediction passes false, as the sequential prediction uses the base coupled system </td></tr>
   </table>
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>the coupled operator, owned by the enforcement, or an empty optional reference if it could not be assembled </dd></dl>
-<dl class="section note"><dt>Note</dt><dd>the coupled operator depends on the current estimate of the unknowns and is assembled again at each call. The scaled and weighted matrices of the extra rows path are rebuilt when the characteristic stiffnesses of the multiplier rows change, see <span class="tt"><a class="el" href="#a703d8fc654108292c1ef9cd94f49cff0" title="(re)build the scaled and weighted lifted matrices of the extra rows path: the coupling rows S B and t...">buildWeightedCoupledMatrices</a></span> </dd></dl>
+<dl class="section note"><dt>Note</dt><dd>the coupled operator depends on the current estimate of the unknowns and is assembled again at each call. The scaled and weighted matrices of the extra rows path are rebuilt when the characteristic stiffnesses of the multiplier rows change, see <span class="tt"><a class="el" href="#a703d8fc654108292c1ef9cd94f49cff0" title="(re)build the scaled and weighted lifted matrices of the extra rows path: the coupling rows S B and t...">buildWeightedCoupledMatrices</a></span> </dd>
+<dd>
+the interior point friction unknowns of the records (issue #599, scope 1) follow the multiplier rows of each process in the interleaved ordering: the friction blocks are processor-local (the candidate rows of a node act on the degrees of freedom of the process owning the node, and the barrier Hessian is block diagonal per row), hence they add no off-diagonal entry, on the fast path and on the extra rows path alike: the cached parallel matrices of the extra rows path number the multiplier rows without the friction unknowns, and their remote rows are remapped to the interleaved numbering </dd></dl>
+
+</div>
+</div>
+<a id="ab2152e9a0042ebebc1ac6c84341b55a0" name="ab2152e9a0042ebebc1ac6c84341b55a0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab2152e9a0042ebebc1ac6c84341b55a0">&#9670;&#160;</a></span>assembleCoupledSystemWithFriction()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void mfem_mgis::ConstraintEnforcement::assembleCoupledSystemWithFriction </td>
+          <td>(</td>
+          <td class="paramtype">Context &amp;</td>          <td class="paramname"><span class="paramname"><em>ctx</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const mfem::SparseMatrix &amp;</td>          <td class="paramname"><span class="paramname"><em>reduced</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const mfem::Vector &amp;</td>          <td class="paramname"><span class="paramname"><em>r_p</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const mfem::Vector &amp;</td>          <td class="paramname"><span class="paramname"><em>u</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">mfem::SparseMatrix &amp;</td>          <td class="paramname"><span class="paramname"><em>A</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">mfem::Vector &amp;</td>          <td class="paramname"><span class="paramname"><em>b</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const mfem::Vector *</td>          <td class="paramname"><span class="paramname"><em>coupling_estimate</em></span><span class="paramdefsep"> = </span><span class="paramdefval">nullptr</span>&#160;) const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>assemble the coupled system with the interior point friction unknowns </p>
+<p>The friction unknowns of the constraints involving the interior point resolution of the Coulomb friction law (issue #599) follow the multiplier rows of the coupled system: the system extends from <span class="tt">(Np + R)^2</span> to <span class="tt">(Np + R + n)^2</span>, <span class="tt">n</span> the total number of friction unknowns:</p>
+<ul>
+<li>the (3, 1) block: the slip rows <span class="tt">d sigma / d u</span> of the friction unknowns, lifted to the primary space;</li>
+<li>the (1, 3) block: the loads <span class="tt">d(residual) / d T</span>, lifted to the primary space: the friction forces enter the residual as the loads of the structure, exactly as the saturated loads of the augmented Lagrangian route, but as unknowns of the coupled system;</li>
+<li>the (3, 3) block: the barrier Hessian <span class="tt">mu_b H(T)</span>, symmetric positive definite at the interior of the balls;</li>
+<li>the friction rows of the right-hand side: <span class="tt">-E2</span>, <span class="tt">E2</span> the barrier equations <span class="tt">sigma(u) + mu_b g(T)</span>, in the convention of the multiplier rows (the rows are enforced at the updated iterate).</li>
+</ul>
+<p>The system is indefinite and requires a direct solver, as the coupled KKT system of the Lagrange multipliers route. Only the sequential computations are supported; the friction unknowns are rejected in the parallel computations and under the Elimination strategy, see ConstrainedNewtonSolver::buildConstraintData </p><dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">ctx</td><td>execution context </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">reduced</td><td>the reduced jacobian, as in <span class="tt"><a class="el" href="#aaedac0b1dc5cb2b713e9eeffc97204a0" title="assemble the coupled KKT system">assembleCoupledSystem</a></span> </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">r_p</td><td>the primary residual, as in <span class="tt"><a class="el" href="#aaedac0b1dc5cb2b713e9eeffc97204a0" title="assemble the coupled KKT system">assembleCoupledSystem</a></span> </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">u</td><td>current estimate of the solution </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">A</td><td>the extended coupled system, <span class="tt">(Np + R + n)^2</span> </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">b</td><td>the extended right-hand side </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">coupling_estimate</td><td>as in <span class="tt"><a class="el" href="#aaedac0b1dc5cb2b713e9eeffc97204a0" title="assemble the coupled KKT system">assembleCoupledSystem</a></span>: the interior point resolution carries no <span class="tt">J_uc^f</span> coupling, the parameter is unused </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section see"><dt>See also</dt><dd><a class="el" href="#aaedac0b1dc5cb2b713e9eeffc97204a0" title="assemble the coupled KKT system">assembleCoupledSystem</a> </dd></dl>
 
 </div>
 </div>
@@ -468,6 +566,75 @@ mfem::Vector&#160;</td><td class="memItemRight" valign="bottom"><b>multiplier_ro
 <p>the projection matrix of the elimination, assembled and cached: it depends on the eliminators built by <span class="tt"><a class="el" href="#aa7ff3dbad7b67f6945c8e902f77de839" title="build the enforcement data from the constraints registered in the problem">build</a></span> and on the operator given to <span class="tt"><a class="el" href="#ab3d84ccaad7e378c0129ce7fa2aa93b2" title="build the processor-local projection operator associated with the elimination">prepareProjector</a></span> only, not on the current estimate of the unknowns, so the coupled assemblies reuse it instead of assembling it at each Newton iteration </p>
 <dl class="section return"><dt>Returns</dt><dd>the projection matrix </dd></dl>
 <dl class="section note"><dt>Note</dt><dd>the matrix is assembled on the first call and is reset by <span class="tt"><a class="el" href="#aa7ff3dbad7b67f6945c8e902f77de839" title="build the enforcement data from the constraints registered in the problem">build</a></span>, together with the projector </dd></dl>
+
+</div>
+</div>
+<a id="a5bab1ae54a022828128fc0800052aa9a" name="a5bab1ae54a022828128fc0800052aa9a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5bab1ae54a022828128fc0800052aa9a">&#9670;&#160;</a></span>assembleParallelFrictionRecord()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool mfem_mgis::ConstraintEnforcement::assembleParallelFrictionRecord </td>
+          <td>(</td>
+          <td class="paramtype">Context &amp;</td>          <td class="paramname"><span class="paramname"><em>ctx</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structmfem__mgis_1_1_constraint_enforcement_1_1_multiplier_record.html">MultiplierRecord</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>record</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const mfem::Vector &amp;</td>          <td class="paramname"><span class="paramname"><em>u</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const mfem::SparseMatrix &amp;</td>          <td class="paramname"><span class="paramname"><em>projection</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>off</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">mfem::SparseMatrix &amp;</td>          <td class="paramname"><span class="paramname"><em>D</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">mfem::Vector &amp;</td>          <td class="paramname"><span class="paramname"><em>b</em></span>&#160;) const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>add the interior point friction blocks of a record to the local diagonal block and the right-hand side of the parallel coupled system (issue #599, scope 1): the slip rows and the loads are lifted to the primary space by the local projection operator of the elimination and the barrier Hessian is block diagonal per row, hence all the entries are processor-local and no off-diagonal entry is added </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">ctx</td><td>execution context </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">record</td><td>the multiplier record of the constraint carrying the interior point friction unknowns </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">u</td><td>current estimate of the unknowns, local vector </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">projection</td><td>the local projection operator of the elimination </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">off</td><td>local position of the first friction unknown of the record in the coupled system </td></tr>
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">D</td><td>local diagonal block of the coupled system </td></tr>
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">b</td><td>right-hand side of the coupled system </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>false when the constraint could not build its friction system (the failure is registered by the constraint): the friction blocks are left empty and the resolution fails on the residual, as in the sequential assembly </dd></dl>
 
 </div>
 </div>
@@ -598,7 +765,7 @@ mfem::Vector&#160;</td><td class="memItemRight" valign="bottom"><b>multiplier_ro
 </table>
 </div><div class="memdoc">
 
-<p>build the cached parallel matrices of the extra rows path, see <span class="tt"><a class="el" href="#a819906f397476f57fde6eb2503792185" title="assemble the coupled KKT system of parallel computations">assembleCoupledSystemParallel</a></span> </p>
+<p>build the cached parallel matrices of the extra rows path, see <span class="tt"><a class="el" href="#a34a39835f7e98d8e7594b9ae5e10c244" title="assemble the coupled KKT system of parallel computations">assembleCoupledSystemParallel</a></span> </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[in]</td><td class="paramname">comm</td><td>communicator </td></tr>
@@ -633,7 +800,7 @@ mfem::Vector&#160;</td><td class="memItemRight" valign="bottom"><b>multiplier_ro
 </table>
 </div><div class="memdoc">
 
-<p>(re)build the scaled and weighted lifted matrices of the extra rows path: the coupling rows <span class="tt">S B</span> and their transpose, feeding the off-diagonal blocks of the coupled KKT system, and the weighted square <span class="tt">B^T W B</span>, feeding its (1, 1) block, see <span class="tt"><a class="el" href="#a819906f397476f57fde6eb2503792185" title="assemble the coupled KKT system of parallel computations">assembleCoupledSystemParallel</a></span> and issue #577 </p>
+<p>(re)build the scaled and weighted lifted matrices of the extra rows path: the coupling rows <span class="tt">S B</span> and their transpose, feeding the off-diagonal blocks of the coupled KKT system, and the weighted square <span class="tt">B^T W B</span>, feeding its (1, 1) block, see <span class="tt"><a class="el" href="#a34a39835f7e98d8e7594b9ae5e10c244" title="assemble the coupled KKT system of parallel computations">assembleCoupledSystemParallel</a></span> and issue #577 </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[in]</td><td class="paramname">comm</td><td>communicator </td></tr>
@@ -678,8 +845,8 @@ mfem::Vector&#160;</td><td class="memItemRight" valign="bottom"><b>multiplier_ro
 
 </div>
 </div>
-<a id="ab3e9401285dff8ac11c30693cd40458a" name="ab3e9401285dff8ac11c30693cd40458a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ab3e9401285dff8ac11c30693cd40458a">&#9670;&#160;</a></span>computeMultiplierRowStiffnesses() <span class="overload">[2/2]</span></h2>
+<a id="a4189a754e8f75843c40aecab2acdc09a" name="a4189a754e8f75843c40aecab2acdc09a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4189a754e8f75843c40aecab2acdc09a">&#9670;&#160;</a></span>computeMultiplierRowStiffnesses() <span class="overload">[2/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -690,6 +857,11 @@ mfem::Vector&#160;</td><td class="memItemRight" valign="bottom"><b>multiplier_ro
         <tr>
           <td class="memname">void mfem_mgis::ConstraintEnforcement::computeMultiplierRowStiffnesses </td>
           <td>(</td>
+          <td class="paramtype">Context &amp;</td>          <td class="paramname"><span class="paramname"><em>ctx</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
           <td class="paramtype">MPI_Comm</td>          <td class="paramname"><span class="paramname"><em>comm</em></span>, </td>
         </tr>
         <tr>
@@ -710,6 +882,7 @@ mfem::Vector&#160;</td><td class="memItemRight" valign="bottom"><b>multiplier_ro
   <table class="params">
     <tr><td class="paramdir">[in]</td><td class="paramname">comm</td><td>communicator </td></tr>
     <tr><td class="paramdir">[in]</td><td class="paramname">J</td><td>jacobian of the problem, a hypre parallel matrix </td></tr>
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">ctx</td><td>execution context: a size mismatch is registered in it and the stiffnesses are left unset, rather than aborting out of this noexcept method </td></tr>
   </table>
   </dd>
 </dl>
@@ -850,6 +1023,34 @@ the characteristic stiffness of a row is the largest diagonal term of the jacobi
 
 </div>
 </div>
+<a id="abcb92ef26176f92124e35fd9dcc2d8d3" name="abcb92ef26176f92124e35fd9dcc2d8d3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abcb92ef26176f92124e35fd9dcc2d8d3">&#9670;&#160;</a></span>interiorPointFrictionUnknownCount()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::size_t mfem_mgis::ConstraintEnforcement::interiorPointFrictionUnknownCount </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>the total number of interior point friction unknowns of the constraints enforced by Lagrange multipliers </p>
+<dl class="section return"><dt>Returns</dt><dd>the sum of <span class="tt"><a class="el" href="structmfem__mgis_1_1_constraint_enforcement_1_1_multiplier_record.html#aca0e097308b07109e211dd069ee06519" title="number of interior point friction unknowns of the constraint: n_active n_t, zero when the constraint ...">MultiplierRecord::ipm_number_of_unknowns</a></span> over the records, zero when no constraint involves the interior point resolution </dd></dl>
+
+</div>
+</div>
 <a id="ad5fbb21195f8644582e37b36c8b82e6a" name="ad5fbb21195f8644582e37b36c8b82e6a"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ad5fbb21195f8644582e37b36c8b82e6a">&#9670;&#160;</a></span>isBuilt()</h2>
 
@@ -975,7 +1176,7 @@ the characteristic stiffness of a row is the largest diagonal term of the jacobi
   </table>
   </dd>
 </dl>
-<dl class="section note"><dt>Note</dt><dd>When at least one process owns a row with remote columns, the product is carried by the parallel multiplier matrix <span class="tt"><a class="el" href="#a311a5c84705cdfe22e0a54307bc9e4a8" title="multiplier matrix as a parallel matrix, extra rows path: its rows are the multiplier rows of the glob...">multiplier_matrix_parallel</a></span>, whose columns are the global true degrees of freedom: hypre gathers the remote columns, so the rows acting on degrees of freedom owned by other processes are accounted for, whatever the distribution of those columns. Otherwise the product is the local product with <span class="tt"><a class="el" href="#a0f62f29d2476fd716ba96977e5eee680" title="rows of the constraints enforced by Lagrange multipliers">multiplier_matrix</a></span>. This is a collective method in the first case, see issue #572. </dd></dl>
+<dl class="section note"><dt>Note</dt><dd>when at least one process owns a row with remote columns, the product is carried by the parallel multiplier matrix <span class="tt"><a class="el" href="#a311a5c84705cdfe22e0a54307bc9e4a8" title="multiplier matrix as a parallel matrix, extra rows path: its rows are the multiplier rows of the glob...">multiplier_matrix_parallel</a></span>, whose columns are the global true degrees of freedom: hypre gathers the remote columns, so the rows acting on degrees of freedom owned by other processes are accounted for, whatever the distribution of those columns. Otherwise the product is the local product with <span class="tt"><a class="el" href="#a0f62f29d2476fd716ba96977e5eee680" title="rows of the constraints enforced by Lagrange multipliers">multiplier_matrix</a></span>. This is a collective method in the first case, see issue #572. </dd></dl>
 
 </div>
 </div>
@@ -1040,7 +1241,7 @@ the characteristic stiffness of a row is the largest diagonal term of the jacobi
   </table>
   </dd>
 </dl>
-<dl class="section note"><dt>Note</dt><dd>When at least one process owns a row with remote columns, the product is carried by the parallel multiplier matrix <span class="tt"><a class="el" href="#a311a5c84705cdfe22e0a54307bc9e4a8" title="multiplier matrix as a parallel matrix, extra rows path: its rows are the multiplier rows of the glob...">multiplier_matrix_parallel</a></span>: hypre routes the contributions of the rows owned by the other processes to the degrees of freedom they act on, so a row acting on degrees of freedom owned by other processes is accounted for, whatever the distribution of its columns. Otherwise the product is the local transpose product with <span class="tt"><a class="el" href="#a0f62f29d2476fd716ba96977e5eee680" title="rows of the constraints enforced by Lagrange multipliers">multiplier_matrix</a></span>. This is a collective method in the first case, see issue #572. </dd></dl>
+<dl class="section note"><dt>Note</dt><dd>when at least one process owns a row with remote columns, the product is carried by the parallel multiplier matrix <span class="tt"><a class="el" href="#a311a5c84705cdfe22e0a54307bc9e4a8" title="multiplier matrix as a parallel matrix, extra rows path: its rows are the multiplier rows of the glob...">multiplier_matrix_parallel</a></span>: hypre routes the contributions of the rows owned by the other processes to the degrees of freedom they act on, so a row acting on degrees of freedom owned by other processes is accounted for, whatever the distribution of its columns. Otherwise the product is the local transpose product with <span class="tt"><a class="el" href="#a0f62f29d2476fd716ba96977e5eee680" title="rows of the constraints enforced by Lagrange multipliers">multiplier_matrix</a></span>. This is a collective method in the first case, see issue #572. </dd></dl>
 
 </div>
 </div>
@@ -1325,7 +1526,7 @@ the characteristic stiffness of a row is the largest diagonal term of the jacobi
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>true on success </dd></dl>
-<dl class="section note"><dt>Note</dt><dd>the rows of the constraint matrices are re-copied into the multiplier matrix, divided by the stored equilibration scales: the norm of a refreshed row is the row scale times the norm of the unit normal of the row, hence invariant under a geometry refresh, up to the dropped components of the normal: the equilibration of <span class="tt"><a class="el" href="#aa7ff3dbad7b67f6945c8e902f77de839" title="build the enforcement data from the constraints registered in the problem">build</a></span> is kept and the multipliers stay conjugate to the equilibrated rows. The lifted right-hand side <span class="tt">d~ = d_M − M g</span> of the refreshed rows is recomputed, the particular solution <span class="tt">g</span> being left unchanged by the refresh of the constraints enforced by Lagrange multipliers, and the lifted rows <span class="tt">B = M T</span> are recomputed in sequential computations. In parallel computations, the cached parallel matrix of the extra rows path is rebuilt collectively, since the multiplier actions use it until the next assembly; the scaled and weighted matrices are rebuilt by the next collective assembly, see <span class="tt"><a class="el" href="#a819906f397476f57fde6eb2503792185" title="assemble the coupled KKT system of parallel computations">assembleCoupledSystemParallel</a></span>. The method shall be called identically on all the processes: it is called at each Newton iteration by <span class="tt"><a class="el" href="structmfem__mgis_1_1_constrained_newton_solver.html" title="implementation of the Newton solver accounting for multi-point constraints">ConstrainedNewtonSolver</a></span>, from <span class="tt">computeResidual</span> </dd></dl>
+<dl class="section note"><dt>Note</dt><dd>the rows of the constraint matrices are re-copied into the multiplier matrix, divided by the stored equilibration scales: the norm of a refreshed row is the row scale times the norm of the unit normal of the row, hence invariant under a geometry refresh, up to the dropped components of the normal: the equilibration of <span class="tt"><a class="el" href="#aa7ff3dbad7b67f6945c8e902f77de839" title="build the enforcement data from the constraints registered in the problem">build</a></span> is kept and the multipliers stay conjugate to the equilibrated rows. The lifted right-hand side <span class="tt">d~ = d_M − M g</span> of the refreshed rows is recomputed, the particular solution <span class="tt">g</span> being left unchanged by the refresh of the constraints enforced by Lagrange multipliers, and the lifted rows <span class="tt">B = M T</span> are recomputed in sequential computations. In parallel computations, the cached parallel matrix of the extra rows path is rebuilt collectively, since the multiplier actions use it until the next assembly; the scaled and weighted matrices are rebuilt by the next collective assembly, see <span class="tt"><a class="el" href="#a34a39835f7e98d8e7594b9ae5e10c244" title="assemble the coupled KKT system of parallel computations">assembleCoupledSystemParallel</a></span>. The method shall be called identically on all the processes: it is called at each Newton iteration by <span class="tt"><a class="el" href="structmfem__mgis_1_1_constrained_newton_solver.html" title="implementation of the Newton solver accounting for multi-point constraints">ConstrainedNewtonSolver</a></span>, from <span class="tt">computeResidual</span> </dd></dl>
 <dl class="section see"><dt>See also</dt><dd><a class="el" href="structmfem__mgis_1_1_abstract_constraint.html#a8fddaebb9338b084e97969c1efc6d0ad" title="refresh the rows of the constraint at the current estimate of the unknowns, without changing the acti...">AbstractConstraint::refreshConstraintRows</a> </dd></dl>
 
 </div>
@@ -1355,6 +1556,46 @@ the characteristic stiffness of a row is the largest diagonal term of the jacobi
 
 <p>mark the enforcement data as not built, so that they are rebuilt from scratch during the next resolution </p>
 <dl class="section note"><dt>Note</dt><dd>this method is called by <span class="tt"><a class="el" href="structmfem__mgis_1_1_non_linear_evolution_problem_implementation_base.html#a421eedd0d5105f4d11cafef137839f19" title="revert the state to the beginning of the time step.">NonLinearEvolutionProblemImplementationBase::revert</a></span> when a time step is discarded, e.g. by substepping. It invalidates the data built from the active sets of the discarded resolution, which <span class="tt"><a class="el" href="#aa7ff3dbad7b67f6945c8e902f77de839" title="build the enforcement data from the constraints registered in the problem">build</a></span> would otherwise reuse because <span class="tt">ConstrainedNewtonSolver::isConstraintDataUpToDate</span> only compares constraint pointers, strategies and row counts. <span class="tt"><a class="el" href="#aa7ff3dbad7b67f6945c8e902f77de839" title="build the enforcement data from the constraints registered in the problem">build</a></span> clears and rebuilds all the built data, hence marking them as not built is sufficient; the multiplier records are cleared explicitly so that a stale record cannot be used by <span class="tt"><a class="el" href="#a9229601abea30844ebfc02482868e648" title="set the Lagrange multipliers to the values given by the last call to saveMultipliers....">restoreMultipliers</a></span> before the rebuild. </dd></dl>
+
+</div>
+</div>
+<a id="a283b075cc7ed04747a9a3762e76d5ca2" name="a283b075cc7ed04747a9a3762e76d5ca2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a283b075cc7ed04747a9a3762e76d5ca2">&#9670;&#160;</a></span>scatterInteriorPointFrictionCorrections()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void mfem_mgis::ConstraintEnforcement::scatterInteriorPointFrictionCorrections </td>
+          <td>(</td>
+          <td class="paramtype">Context &amp;</td>          <td class="paramname"><span class="paramname"><em>ctx</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const mfem::Vector &amp;</td>          <td class="paramname"><span class="paramname"><em>coupled_solution</em></span>&#160;) const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>scatter the friction force corrections of the coupled solution </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">ctx</td><td>execution context </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">coupled_solution</td><td>the solution of the extended coupled system: <span class="tt">[primary; multiplier rows; friction unknowns]</span>, the friction block following the records order </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section note"><dt>Note</dt><dd>the corrections are applied to the friction state of each constraint, as the multiplier increments are applied to <span class="tt"><a class="el" href="#aaa6c504beb6c5fddc1f85e5c02f36bc8" title="lagrange multipliers associated with the rows of multiplier_matrix, which can be warm started....">multipliers</a></span>: the caller updates the solution with <span class="tt">+correction</span> </dd></dl>
+<dl class="section see"><dt>See also</dt><dd><a class="el" href="#ab2152e9a0042ebebc1ac6c84341b55a0" title="assemble the coupled system with the interior point friction unknowns">assembleCoupledSystemWithFriction</a>, <a class="el" href="structmfem__mgis_1_1_contact_constraint_base.html#afa2a35a226800c2bf64fd4dc7318cdcd" title="apply the friction force corrections of the coupled system">ContactConstraintBase::addInteriorPointFrictionCorrections</a> </dd></dl>
 
 </div>
 </div>

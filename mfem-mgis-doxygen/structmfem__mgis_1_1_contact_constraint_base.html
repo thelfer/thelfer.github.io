@@ -143,6 +143,24 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:aa9b4d4e94c193693f972f35b124b2160"><td class="mdescLeft">&#160;</td><td class="mdescRight">accumulate the coupling of the friction loads to the normal contact multipliers into a sparse matrix  <br /></td></tr>
 <tr class="memitem:ad2ac6e3f76896ae93a7bfe0567857466" id="r_ad2ac6e3f76896ae93a7bfe0567857466"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad2ac6e3f76896ae93a7bfe0567857466">notifyEssentialContactDofs</a> (const std::vector&lt; <a class="el" href="namespacemfem__mgis.html#affd82860eb5258cfcec20de1083b1495">size_type</a> &gt; &amp;dofs) noexcept</td></tr>
 <tr class="memdesc:ad2ac6e3f76896ae93a7bfe0567857466"><td class="mdescLeft">&#160;</td><td class="mdescRight">notify the contact constraint of the degrees of freedom handled by the Dirichlet boundary conditions  <br /></td></tr>
+<tr class="memitem:a2eac2a6b8b2f66b4181b48c714cfe021" id="r_a2eac2a6b8b2f66b4181b48c714cfe021"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2eac2a6b8b2f66b4181b48c714cfe021">hasInteriorPointFriction</a> () const noexcept</td></tr>
+<tr class="memdesc:a2eac2a6b8b2f66b4181b48c714cfe021"><td class="mdescLeft">&#160;</td><td class="mdescRight">returns true when the contact involves the interior point resolution of the Coulomb friction law  <br /></td></tr>
+<tr class="memitem:a5d88be9a3d1ce45bfaa65b225bd0d1de" id="r_a5d88be9a3d1ce45bfaa65b225bd0d1de"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5d88be9a3d1ce45bfaa65b225bd0d1de">hasInteriorPointContactResolution</a> () const noexcept</td></tr>
+<tr class="memdesc:a5d88be9a3d1ce45bfaa65b225bd0d1de"><td class="mdescLeft">&#160;</td><td class="mdescRight">the contact-friction problem of the constraint is resolved by the reduced second-order cone complementarity problem (scope 2 of the interior point resolution)  <br /></td></tr>
+<tr class="memitem:aee2f3e58d36e862054ec787d0a8ae750" id="r_aee2f3e58d36e862054ec787d0a8ae750"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aee2f3e58d36e862054ec787d0a8ae750">resolveInteriorPointContact</a> (Context &amp;ctx, const mfem::Vector &amp;u, mfem::Solver &amp;ls, const mfem::Operator &amp;A, const mfem::Vector &amp;res_primary, const std::vector&lt; int &gt; &amp;primary_dofs, const <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a> tol, <a class="el" href="structmfem__mgis_1_1_interior_point_contact_resolution_1_1_result.html">InteriorPointContactResolution::Result</a> &amp;result) noexcept</td></tr>
+<tr class="memdesc:aee2f3e58d36e862054ec787d0a8ae750"><td class="mdescLeft">&#160;</td><td class="mdescRight">resolve the contact-friction problem at a Newton iterate by the reduced second-order cone complementarity problem (scope 2)  <br /></td></tr>
+<tr class="memitem:afe39aa5a13fe04830078143457c93c05" id="r_afe39aa5a13fe04830078143457c93c05"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afe39aa5a13fe04830078143457c93c05">areInteriorPointContactLawsSatisfied</a> (const mfem::Vector &amp;u, const <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a> largest_displacement) const noexcept</td></tr>
+<tr class="memdesc:afe39aa5a13fe04830078143457c93c05"><td class="mdescLeft">&#160;</td><td class="mdescRight">check that the contact laws are satisfied at the given estimate of the solution by the forces resolved by <span class="tt"><a class="el" href="#aee2f3e58d36e862054ec787d0a8ae750" title="resolve the contact-friction problem at a Newton iterate by the reduced second-order cone complementa...">resolveInteriorPointContact</a></span>  <br /></td></tr>
+<tr class="memitem:ae1a18a209043bcb224ae6bf573fe10ae" id="r_ae1a18a209043bcb224ae6bf573fe10ae"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae1a18a209043bcb224ae6bf573fe10ae">actOnContactCandidates</a> (const mfem::SparseMatrix &amp;rows) const noexcept</td></tr>
+<tr class="memdesc:ae1a18a209043bcb224ae6bf573fe10ae"><td class="mdescLeft">&#160;</td><td class="mdescRight">check if a constraint enforced by elimination acts on a node which may come into contact  <br /></td></tr>
+<tr class="memitem:ab747e9c348687a3543ecace536e8841d" id="r_ab747e9c348687a3543ecace536e8841d"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab747e9c348687a3543ecace536e8841d">collectInteriorPointFrictionState</a> (std::vector&lt; int &gt; &amp;active_rows, std::size_t &amp;n_t) const noexcept</td></tr>
+<tr class="memdesc:ab747e9c348687a3543ecace536e8841d"><td class="mdescLeft">&#160;</td><td class="mdescRight">collect the interior point friction unknowns of the constraint  <br /></td></tr>
+<tr class="memitem:a8f66818a12fa28d5de3e3ab40120cd28" id="r_a8f66818a12fa28d5de3e3ab40120cd28"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8f66818a12fa28d5de3e3ab40120cd28">buildInteriorPointFrictionSystem</a> (Context &amp;ctx, const mfem::Vector &amp;u, mfem::SparseMatrix &amp;rows, mfem::SparseMatrix &amp;loads, mfem::SparseMatrix &amp;hessian, mfem::Vector &amp;rhs) const noexcept</td></tr>
+<tr class="memdesc:a8f66818a12fa28d5de3e3ab40120cd28"><td class="mdescLeft">&#160;</td><td class="mdescRight">build the interior point friction system of the constraint  <br /></td></tr>
+<tr class="memitem:afa2a35a226800c2bf64fd4dc7318cdcd" id="r_afa2a35a226800c2bf64fd4dc7318cdcd"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afa2a35a226800c2bf64fd4dc7318cdcd">addInteriorPointFrictionCorrections</a> (const std::vector&lt; int &gt; &amp;active_rows, const std::size_t n_t, const <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a> *corrections) const noexcept</td></tr>
+<tr class="memdesc:afa2a35a226800c2bf64fd4dc7318cdcd"><td class="mdescLeft">&#160;</td><td class="mdescRight">apply the friction force corrections of the coupled system  <br /></td></tr>
+<tr class="memitem:aafa4d4d16e3d2203bbb695f11775bd07" id="r_aafa4d4d16e3d2203bbb695f11775bd07"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="structmfem__mgis_1_1_interior_point_friction.html">InteriorPointFriction</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aafa4d4d16e3d2203bbb695f11775bd07">interiorPointFriction</a> () const noexcept</td></tr>
+<tr class="memdesc:aafa4d4d16e3d2203bbb695f11775bd07"><td class="mdescLeft">&#160;</td><td class="mdescRight">the interior point resolution component of the constraint  <br /></td></tr>
 <tr class="memitem:a063c13c863d5e5196d7aa7a491d8e5e1" id="r_a063c13c863d5e5196d7aa7a491d8e5e1"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a063c13c863d5e5196d7aa7a491d8e5e1">setTimeIncrement</a> (const <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a> dt) noexcept</td></tr>
 <tr class="memdesc:a063c13c863d5e5196d7aa7a491d8e5e1"><td class="mdescLeft">&#160;</td><td class="mdescRight">set the time increment of the current time step  <br /></td></tr>
 <tr class="memitem:ae61268af94210cc912ae9a4bf1093a01" id="r_ae61268af94210cc912ae9a4bf1093a01"><td class="memItemLeft" align="right" valign="top"><a id="ae61268af94210cc912ae9a4bf1093a01" name="ae61268af94210cc912ae9a4bf1093a01"></a>
@@ -265,6 +283,42 @@ std::string&#160;</td><td class="memItemRight" valign="bottom"><b>strategy_metho
 
 </div>
 </div>
+<a id="ae1a18a209043bcb224ae6bf573fe10ae" name="ae1a18a209043bcb224ae6bf573fe10ae"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae1a18a209043bcb224ae6bf573fe10ae">&#9670;&#160;</a></span>actOnContactCandidates()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool mfem_mgis::ContactConstraintBase::actOnContactCandidates </td>
+          <td>(</td>
+          <td class="paramtype">const mfem::SparseMatrix &amp;</td>          <td class="paramname"><span class="paramname"><em>rows</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel virtual">virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>check if a constraint enforced by elimination acts on a node which may come into contact </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">rows</td><td>rows of the other constraint </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>true if one of the columns of the rows is a degree of freedom of a candidate node of this process </dd></dl>
+
+<p>Reimplemented in <a class="el" href="structmfem__mgis_1_1_rigid_body_unilateral_contact.html#af754168a9bd0c3ba7dbca4db1010b43a">mfem_mgis::RigidBodyUnilateralContact</a>.</p>
+
+</div>
+</div>
 <a id="a4cbf0f50f09c4552420e1e755f79f830" name="a4cbf0f50f09c4552420e1e755f79f830"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a4cbf0f50f09c4552420e1e755f79f830">&#9670;&#160;</a></span>addFrictionContribution()</h2>
 
@@ -325,6 +379,203 @@ std::string&#160;</td><td class="memItemRight" valign="bottom"><b>strategy_metho
 
 </div>
 </div>
+<a id="afa2a35a226800c2bf64fd4dc7318cdcd" name="afa2a35a226800c2bf64fd4dc7318cdcd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afa2a35a226800c2bf64fd4dc7318cdcd">&#9670;&#160;</a></span>addInteriorPointFrictionCorrections()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void mfem_mgis::ContactConstraintBase::addInteriorPointFrictionCorrections </td>
+          <td>(</td>
+          <td class="paramtype">const std::vector&lt; int &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>active_rows</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::size_t</td>          <td class="paramname"><span class="paramname"><em>n_t</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a> *</td>          <td class="paramname"><span class="paramname"><em>corrections</em></span>&#160;) const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel virtual">virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>apply the friction force corrections of the coupled system </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">active_rows</td><td>the candidate row of each friction unknown block, as collected by <span class="tt"><a class="el" href="#ab747e9c348687a3543ecace536e8841d" title="collect the interior point friction unknowns of the constraint">collectInteriorPointFrictionState</a></span> </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">n_t</td><td>the tangential dimension </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">corrections</td><td>the corrections of the coupled solution, <span class="tt">n_t</span> entries per active candidate row, in the same order </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section note"><dt>Note</dt><dd>the default does nothing; only the contact constraints involving the interior point resolution override it: the friction forces are the state of the resolution, corrected along with the multipliers </dd></dl>
+
+<p>Reimplemented in <a class="el" href="structmfem__mgis_1_1_rigid_body_unilateral_contact.html#ac4462cf778ecec8aa688cb053d2fcf7e">mfem_mgis::RigidBodyUnilateralContact</a>.</p>
+
+</div>
+</div>
+<a id="afe39aa5a13fe04830078143457c93c05" name="afe39aa5a13fe04830078143457c93c05"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afe39aa5a13fe04830078143457c93c05">&#9670;&#160;</a></span>areInteriorPointContactLawsSatisfied()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool mfem_mgis::ContactConstraintBase::areInteriorPointContactLawsSatisfied </td>
+          <td>(</td>
+          <td class="paramtype">const mfem::Vector &amp;</td>          <td class="paramname"><span class="paramname"><em>u</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a></td>          <td class="paramname"><span class="paramname"><em>largest_displacement</em></span>&#160;) const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel virtual">virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>check that the contact laws are satisfied at the given estimate of the solution by the forces resolved by <span class="tt"><a class="el" href="#aee2f3e58d36e862054ec787d0a8ae750" title="resolve the contact-friction problem at a Newton iterate by the reduced second-order cone complementa...">resolveInteriorPointContact</a></span> </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">u</td><td>estimate of the solution, at which the residual has been evaluated </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">largest_displacement</td><td>largest displacement of the structure on all the processes </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>true if the contact laws are satisfied on this process </dd></dl>
+<dl class="section note"><dt>Note</dt><dd>the convergence criteria of the solver only monitor the balance of the forces, which holds whatever the contact laws when no contact force has been resolved yet, or when the gap depends on the displacement in a non linear way </dd></dl>
+
+<p>Reimplemented in <a class="el" href="structmfem__mgis_1_1_rigid_body_unilateral_contact.html#a35c8d7962a5cec989699b3d53b2d0f25">mfem_mgis::RigidBodyUnilateralContact</a>.</p>
+
+</div>
+</div>
+<a id="a8f66818a12fa28d5de3e3ab40120cd28" name="a8f66818a12fa28d5de3e3ab40120cd28"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8f66818a12fa28d5de3e3ab40120cd28">&#9670;&#160;</a></span>buildInteriorPointFrictionSystem()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool mfem_mgis::ContactConstraintBase::buildInteriorPointFrictionSystem </td>
+          <td>(</td>
+          <td class="paramtype">Context &amp;</td>          <td class="paramname"><span class="paramname"><em>ctx</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const mfem::Vector &amp;</td>          <td class="paramname"><span class="paramname"><em>u</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">mfem::SparseMatrix &amp;</td>          <td class="paramname"><span class="paramname"><em>rows</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">mfem::SparseMatrix &amp;</td>          <td class="paramname"><span class="paramname"><em>loads</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">mfem::SparseMatrix &amp;</td>          <td class="paramname"><span class="paramname"><em>hessian</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">mfem::Vector &amp;</td>          <td class="paramname"><span class="paramname"><em>rhs</em></span>&#160;) const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel virtual">virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>build the interior point friction system of the constraint </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">ctx</td><td>execution context </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">u</td><td>current estimate of the solution </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">rows</td><td>the slip rows <span class="tt">d sigma / d u</span> of the friction unknowns: <span class="tt">n_t</span> rows per active candidate row, in the full space, lifted to the primary space by the caller </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">loads</td><td>the dependence of the structural residual on the friction forces: <span class="tt">n_t</span> columns per active candidate row, in the full space, lifted to the primary space by the caller </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">hessian</td><td>the barrier Hessian <span class="tt">mu_b H(T)</span> of the friction unknowns, block diagonal, <span class="tt">n_t x n_t</span> blocks </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">rhs</td><td>the barrier equations <span class="tt">sigma(u) + mu_b g(T)</span> of the interior point resolution, flat, one block of <span class="tt">n_t</span> entries per candidate row: the blocks of the nodes which carry no friction vanish </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>true on success </dd></dl>
+<dl class="section note"><dt>Note</dt><dd>the default does nothing; only the contact constraints involving the interior point resolution override it, see <a class="el" href="structmfem__mgis_1_1_rigid_body_unilateral_contact.html" title="a unilateral multi-point constraint describing the contact of a boundary on a rigid body">RigidBodyUnilateralContact</a> and <a class="el" href="structmfem__mgis_1_1_interior_point_friction.html" title="interior point resolution of the Coulomb friction law">InteriorPointFriction</a> </dd></dl>
+
+<p>Reimplemented in <a class="el" href="structmfem__mgis_1_1_rigid_body_unilateral_contact.html#ae1b621b560310089f149c519c3b7fa16">mfem_mgis::RigidBodyUnilateralContact</a>.</p>
+
+</div>
+</div>
+<a id="ab747e9c348687a3543ecace536e8841d" name="ab747e9c348687a3543ecace536e8841d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab747e9c348687a3543ecace536e8841d">&#9670;&#160;</a></span>collectInteriorPointFrictionState()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool mfem_mgis::ContactConstraintBase::collectInteriorPointFrictionState </td>
+          <td>(</td>
+          <td class="paramtype">std::vector&lt; int &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>active_rows</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::size_t &amp;</td>          <td class="paramname"><span class="paramname"><em>n_t</em></span>&#160;) const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel virtual">virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>collect the interior point friction unknowns of the constraint </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[out]</td><td class="paramname">active_rows</td><td>the candidate row of each friction unknown block, in the extension order: the blocks are laid out as <span class="tt">n_t</span> entries per candidate row </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">n_t</td><td>the tangential dimension, <span class="tt">mesh_dimension - 1</span> </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>true on success </dd></dl>
+<dl class="section note"><dt>Note</dt><dd>the default does nothing; only the contact constraints involving the interior point resolution override it. The enforcement calls this method when it builds the constraint data: the friction unknowns follow the multiplier rows of the coupled system, and their number and layout are fixed by the call </dd></dl>
+
+<p>Reimplemented in <a class="el" href="structmfem__mgis_1_1_rigid_body_unilateral_contact.html#a88013d58092edf4a754194a6bb9e8b9f">mfem_mgis::RigidBodyUnilateralContact</a>.</p>
+
+</div>
+</div>
 <a id="a913963cd2836973f35286eb4b8dcb243" name="a913963cd2836973f35286eb4b8dcb243"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a913963cd2836973f35286eb4b8dcb243">&#9670;&#160;</a></span>getFrictionMethod()</h2>
 
@@ -382,6 +633,69 @@ std::string&#160;</td><td class="memItemRight" valign="bottom"><b>strategy_metho
 <dl class="section return"><dt>Returns</dt><dd>false by default; the contact constraints involving friction override it, see <a class="el" href="structmfem__mgis_1_1_rigid_body_unilateral_contact.html#ac73057708ac1dc9740d41196003c2e70" title="returns true if the contact involves friction">RigidBodyUnilateralContact::hasFriction</a> </dd></dl>
 
 <p>Reimplemented in <a class="el" href="structmfem__mgis_1_1_rigid_body_unilateral_contact.html#ac73057708ac1dc9740d41196003c2e70">mfem_mgis::RigidBodyUnilateralContact</a>.</p>
+
+</div>
+</div>
+<a id="a5d88be9a3d1ce45bfaa65b225bd0d1de" name="a5d88be9a3d1ce45bfaa65b225bd0d1de"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5d88be9a3d1ce45bfaa65b225bd0d1de">&#9670;&#160;</a></span>hasInteriorPointContactResolution()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool mfem_mgis::ContactConstraintBase::hasInteriorPointContactResolution </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel virtual">virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>the contact-friction problem of the constraint is resolved by the reduced second-order cone complementarity problem (scope 2 of the interior point resolution) </p>
+<dl class="section return"><dt>Returns</dt><dd>false by default; the contact constraints involving the full interior point resolution override it, see <a class="el" href="structmfem__mgis_1_1_rigid_body_unilateral_contact.html" title="a unilateral multi-point constraint describing the contact of a boundary on a rigid body">RigidBodyUnilateralContact</a> </dd></dl>
+<dl class="section note"><dt>Note</dt><dd>the contact membership and the friction state are then resolved by the path following of the reduced SOCCP: no row of the constraint is exposed to the enforcement, and the contact action enters the residual as the resolved loads </dd></dl>
+<dl class="section see"><dt>See also</dt><dd><a class="el" href="structmfem__mgis_1_1_interior_point_contact_resolution.html" title="the resolution of the contact-friction SOCCP at a Newton iterate: rows, Mehrotra path following and m...">InteriorPointContactResolution</a>, <a class="el" href="#a2eac2a6b8b2f66b4181b48c714cfe021" title="returns true when the contact involves the interior point resolution of the Coulomb friction law">hasInteriorPointFriction</a> </dd></dl>
+
+<p>Reimplemented in <a class="el" href="structmfem__mgis_1_1_rigid_body_unilateral_contact.html#a6e847f9c2a3fcaf00d9f134c0e5227ce">mfem_mgis::RigidBodyUnilateralContact</a>.</p>
+
+</div>
+</div>
+<a id="a2eac2a6b8b2f66b4181b48c714cfe021" name="a2eac2a6b8b2f66b4181b48c714cfe021"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2eac2a6b8b2f66b4181b48c714cfe021">&#9670;&#160;</a></span>hasInteriorPointFriction()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool mfem_mgis::ContactConstraintBase::hasInteriorPointFriction </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel virtual">virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>returns true when the contact involves the interior point resolution of the Coulomb friction law </p>
+<dl class="section return"><dt>Returns</dt><dd>false by default; the contact constraints involving the interior point resolution override it, see <a class="el" href="structmfem__mgis_1_1_rigid_body_unilateral_contact.html" title="a unilateral multi-point constraint describing the contact of a boundary on a rigid body">RigidBodyUnilateralContact</a> </dd></dl>
+<dl class="section see"><dt>See also</dt><dd><a class="el" href="structmfem__mgis_1_1_interior_point_friction.html" title="interior point resolution of the Coulomb friction law">InteriorPointFriction</a> </dd></dl>
+
+<p>Reimplemented in <a class="el" href="structmfem__mgis_1_1_rigid_body_unilateral_contact.html#add09b99708ddf216ae7d6006fd1b6c62">mfem_mgis::RigidBodyUnilateralContact</a>.</p>
 
 </div>
 </div>
@@ -469,6 +783,36 @@ std::string&#160;</td><td class="memItemRight" valign="bottom"><b>strategy_metho
 
 </div>
 </div>
+<a id="aafa4d4d16e3d2203bbb695f11775bd07" name="aafa4d4d16e3d2203bbb695f11775bd07"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aafa4d4d16e3d2203bbb695f11775bd07">&#9670;&#160;</a></span>interiorPointFriction()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="structmfem__mgis_1_1_interior_point_friction.html">InteriorPointFriction</a> * mfem_mgis::ContactConstraintBase::interiorPointFriction </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel virtual">virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>the interior point resolution component of the constraint </p>
+<dl class="section return"><dt>Returns</dt><dd>nullptr by default; the component of the contact constraints involving the interior point resolution, which carries the barrier parameter, the schedule state and the cone radii, see <a class="el" href="structmfem__mgis_1_1_interior_point_friction.html" title="interior point resolution of the Coulomb friction law">InteriorPointFriction</a> </dd></dl>
+
+<p>Reimplemented in <a class="el" href="structmfem__mgis_1_1_rigid_body_unilateral_contact.html#ae0117227b535492150c5aa65cfe11008">mfem_mgis::RigidBodyUnilateralContact</a>.</p>
+
+</div>
+</div>
 <a id="ad2ac6e3f76896ae93a7bfe0567857466" name="ad2ac6e3f76896ae93a7bfe0567857466"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ad2ac6e3f76896ae93a7bfe0567857466">&#9670;&#160;</a></span>notifyEssentialContactDofs()</h2>
 
@@ -502,6 +846,84 @@ std::string&#160;</td><td class="memItemRight" valign="bottom"><b>strategy_metho
 <dl class="section note"><dt>Note</dt><dd>the default does nothing; the contact constraints involving friction override it: the multiplier rows of the coupled system shall not act on the essential degrees of freedom, which the enforcement rejects, so that the constraint withholds the rows wholly determined by the boundary conditions, see <a class="el" href="structmfem__mgis_1_1_rigid_body_unilateral_contact.html" title="a unilateral multi-point constraint describing the contact of a boundary on a rigid body">RigidBodyUnilateralContact</a>. The enforcement notifies the contact constraints at the beginning of its build, which is the single entry point of all the build paths </dd></dl>
 
 <p>Reimplemented in <a class="el" href="structmfem__mgis_1_1_rigid_body_unilateral_contact.html#af61077d5aad0b9530008da12fe76d50d">mfem_mgis::RigidBodyUnilateralContact</a>.</p>
+
+</div>
+</div>
+<a id="aee2f3e58d36e862054ec787d0a8ae750" name="aee2f3e58d36e862054ec787d0a8ae750"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aee2f3e58d36e862054ec787d0a8ae750">&#9670;&#160;</a></span>resolveInteriorPointContact()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool mfem_mgis::ContactConstraintBase::resolveInteriorPointContact </td>
+          <td>(</td>
+          <td class="paramtype">Context &amp;</td>          <td class="paramname"><span class="paramname"><em>ctx</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const mfem::Vector &amp;</td>          <td class="paramname"><span class="paramname"><em>u</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">mfem::Solver &amp;</td>          <td class="paramname"><span class="paramname"><em>ls</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const mfem::Operator &amp;</td>          <td class="paramname"><span class="paramname"><em>A</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const mfem::Vector &amp;</td>          <td class="paramname"><span class="paramname"><em>res_primary</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::vector&lt; int &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>primary_dofs</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="namespacemfem__mgis.html#a0f38918ed2f75ba0a625b2c8cc869888">real</a></td>          <td class="paramname"><span class="paramname"><em>tol</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="structmfem__mgis_1_1_interior_point_contact_resolution_1_1_result.html">InteriorPointContactResolution::Result</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>result</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel virtual">virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>resolve the contact-friction problem at a Newton iterate by the reduced second-order cone complementarity problem (scope 2) </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">ctx</td><td>execution context </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">u</td><td>current estimate of the solution </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">ls</td><td>linear solver for the free structural tangent, only used without candidate node, or in parallel computations without <span class="tt">MUMPS</span> </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">A</td><td>the free structural tangent, primary space </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">res_primary</td><td>the structural residual without the contact loads, primary space </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">primary_dofs</td><td>primary degrees of freedom of the problem </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">tol</td><td>tolerance of the stopping test of the driver </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">result</td><td>the resolution result, carrying the displacement correction (primary space) and the resolved reactions </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>true on success </dd></dl>
+<dl class="section see"><dt>See also</dt><dd><a class="el" href="structmfem__mgis_1_1_rigid_body_unilateral_contact.html#a64006a3d838742dc339fcd7b86d32c86" title="resolve the contact-friction problem at a Newton iterate by an interior point method: gather the cand...">RigidBodyUnilateralContact::resolveInteriorPointContact</a> </dd></dl>
+
+<p>Reimplemented in <a class="el" href="structmfem__mgis_1_1_rigid_body_unilateral_contact.html#a64006a3d838742dc339fcd7b86d32c86">mfem_mgis::RigidBodyUnilateralContact</a>.</p>
 
 </div>
 </div>

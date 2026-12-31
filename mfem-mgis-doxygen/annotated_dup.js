@@ -34,6 +34,7 @@ var annotated_dup =
         [ "PartialQuadratureSpaceImplementation", "structmfem__mgis_1_1internals_1_1_partial_quadrature_space_implementation.html", "structmfem__mgis_1_1internals_1_1_partial_quadrature_space_implementation" ]
       ] ],
       [ "unit_tests", null, [
+        [ "GlobalRowTieConstraint", "structmfem__mgis_1_1unit__tests_1_1_global_row_tie_constraint.html", "structmfem__mgis_1_1unit__tests_1_1_global_row_tie_constraint" ],
         [ "TestParameters", "structmfem__mgis_1_1unit__tests_1_1_test_parameters.html", "structmfem__mgis_1_1unit__tests_1_1_test_parameters" ],
         [ "UniaxialTestResults", "structmfem__mgis_1_1unit__tests_1_1_uniaxial_test_results.html", "structmfem__mgis_1_1unit__tests_1_1_uniaxial_test_results" ]
       ] ],
@@ -86,6 +87,16 @@ var annotated_dup =
       [ "ContactConstraintBase", "structmfem__mgis_1_1_contact_constraint_base.html", "structmfem__mgis_1_1_contact_constraint_base" ],
       [ "FractureSurfaceConstraint", "structmfem__mgis_1_1_fracture_surface_constraint.html", "structmfem__mgis_1_1_fracture_surface_constraint" ],
       [ "ImposedNormalDisplacementConstraint", "structmfem__mgis_1_1_imposed_normal_displacement_constraint.html", "structmfem__mgis_1_1_imposed_normal_displacement_constraint" ],
+      [ "InteriorPointContact", "structmfem__mgis_1_1_interior_point_contact.html", "structmfem__mgis_1_1_interior_point_contact" ],
+      [ "InteriorPointContactCondensation", "structmfem__mgis_1_1_interior_point_contact_condensation.html", "structmfem__mgis_1_1_interior_point_contact_condensation" ],
+      [ "InteriorPointContactCondensedModel", "structmfem__mgis_1_1_interior_point_contact_condensed_model.html", "structmfem__mgis_1_1_interior_point_contact_condensed_model" ],
+      [ "InteriorPointContactModel", "structmfem__mgis_1_1_interior_point_contact_model.html", "structmfem__mgis_1_1_interior_point_contact_model" ],
+      [ "InteriorPointContactReducedModel", "structmfem__mgis_1_1_interior_point_contact_reduced_model.html", "structmfem__mgis_1_1_interior_point_contact_reduced_model" ],
+      [ "InteriorPointContactExtendedModel", "structmfem__mgis_1_1_interior_point_contact_extended_model.html", "structmfem__mgis_1_1_interior_point_contact_extended_model" ],
+      [ "InteriorPointContactParallelModel", "structmfem__mgis_1_1_interior_point_contact_parallel_model.html", "structmfem__mgis_1_1_interior_point_contact_parallel_model" ],
+      [ "InteriorPointContactScaling", "structmfem__mgis_1_1_interior_point_contact_scaling.html", "structmfem__mgis_1_1_interior_point_contact_scaling" ],
+      [ "InteriorPointContactResolution", "structmfem__mgis_1_1_interior_point_contact_resolution.html", "structmfem__mgis_1_1_interior_point_contact_resolution" ],
+      [ "InteriorPointFriction", "structmfem__mgis_1_1_interior_point_friction.html", "structmfem__mgis_1_1_interior_point_friction" ],
       [ "AbstractRigidBody2D", "structmfem__mgis_1_1_abstract_rigid_body2_d.html", "structmfem__mgis_1_1_abstract_rigid_body2_d" ],
       [ "AbstractRigidBody3D", "structmfem__mgis_1_1_abstract_rigid_body3_d.html", "structmfem__mgis_1_1_abstract_rigid_body3_d" ],
       [ "CircleRigidBody2D", "structmfem__mgis_1_1_circle_rigid_body2_d.html", "structmfem__mgis_1_1_circle_rigid_body2_d" ],

@@ -1,0 +1,4 @@
+var structmfem__mgis_1_1_faltus2026_regularized_isotropic_behaviour_integrator_base_dispatch_3_01_hyab5aad721b2d74329a19adb1f16ea548 =
+[
+    [ "type", "structmfem__mgis_1_1_faltus2026_regularized_isotropic_behaviour_integrator_base_dispatch_3_01_hyab5aad721b2d74329a19adb1f16ea548.html#a749a714da9dd36118ba167f5ebb8ce02", null ]
+];

@@ -1,0 +1,5 @@
+var _orthotropic_axisymmetrical_stationary_non_linear_heat_transfer_behaviour_integrator_8hxx =
+[
+    [ "mfem_mgis::BehaviourIntegratorTraits&lt; OrthotropicAxisymmetricalStationaryNonLinearHeatTransferBehaviourIntegrator &gt;", "structmfem__mgis_1_1_behaviour_integrator_traits_3_01_orthotropic_axisymmetrical_stationary_non_69a23dbbe9ed646668f36f730cb8fed0.html", null ],
+    [ "mfem_mgis::OrthotropicAxisymmetricalStationaryNonLinearHeatTransferBehaviourIntegrator", "structmfem__mgis_1_1_orthotropic_axisymmetrical_stationary_non_linear_heat_transfer_behaviour_integrator.html", "structmfem__mgis_1_1_orthotropic_axisymmetrical_stationary_non_linear_heat_transfer_behaviour_integrator" ]
+];

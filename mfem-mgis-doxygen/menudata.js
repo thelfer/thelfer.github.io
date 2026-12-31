@@ -179,7 +179,12 @@ var menudata={children:[
 {text:"u",url:"functions_type.html#index_u"}]},
 {text:"Enumerations",url:"functions_enum.html"},
 {text:"Enumerator",url:"functions_eval.html"},
-{text:"Related Symbols",url:"functions_rela.html"}]}]},
+{text:"Related Symbols",url:"functions_rela.html",children:[
+{text:"b",url:"functions_rela.html#index_b"},
+{text:"f",url:"functions_rela.html#index_f"},
+{text:"g",url:"functions_rela.html#index_g"},
+{text:"o",url:"functions_rela.html#index_o"},
+{text:"s",url:"functions_rela.html#index_s"}]}]}]},
 {text:"Files",url:"files.html",children:[
 {text:"File List",url:"files.html"},
 {text:"File Members",url:"globals.html",children:[

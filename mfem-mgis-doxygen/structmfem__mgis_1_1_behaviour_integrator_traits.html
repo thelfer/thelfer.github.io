@@ -127,11 +127,69 @@ static constexpr bool&#160;</td><td class="memItemRight" valign="bottom"><b>grad
 <tr class="memdesc:a59b32104f49234c092b2a765010fad42"><td class="mdescLeft">&#160;</td><td class="mdescRight">if the computation of the gradients requires the derivatives of the shape functions <br /></td></tr>
 <tr class="memitem:ad3d93845e90a551d75442b56dd462d0e" id="r_ad3d93845e90a551d75442b56dd462d0e"><td class="memItemLeft" align="right" valign="top">static constexpr bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad3d93845e90a551d75442b56dd462d0e">updateExternalStateVariablesFromUnknownsValues</a></td></tr>
 <tr class="memdesc:ad3d93845e90a551d75442b56dd462d0e"><td class="mdescLeft">&#160;</td><td class="mdescRight">if the external state variables are updated from the unknowns  <br /></td></tr>
+<tr class="memitem:a14e41baed18c5d9c1e42c625083a7cab" id="r_a14e41baed18c5d9c1e42c625083a7cab"><td class="memItemLeft" align="right" valign="top">static constexpr bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a14e41baed18c5d9c1e42c625083a7cab">requiresRadius</a> = false</td></tr>
+<tr class="memdesc:a14e41baed18c5d9c1e42c625083a7cab"><td class="mdescLeft">&#160;</td><td class="mdescRight">if the radius of the integration points is required  <br /></td></tr>
+<tr class="memitem:a52e06f1569284ab8644e27c3bfc24816" id="r_a52e06f1569284ab8644e27c3bfc24816"><td class="memItemLeft" align="right" valign="top">static constexpr bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a52e06f1569284ab8644e27c3bfc24816">innerForcesComputationRequiresShapeFunctions</a> = false</td></tr>
+<tr class="memdesc:a52e06f1569284ab8644e27c3bfc24816"><td class="mdescLeft">&#160;</td><td class="mdescRight">if the computation of the inner forces requires the shape functions  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><div class="compoundTemplParams">template&lt;typename BehaviourIntegrator&gt;<br />
 struct mfem_mgis::BehaviourIntegratorTraits&lt; BehaviourIntegrator &gt;</div><p>a traits class aimed at specializing the <span class="tt"><a class="el" href="structmfem__mgis_1_1_standard_behaviour_integrator_c_r_t_p_base.html" title="a base class for standard behaviour integrators, factorizing code by static polymorphism using the CR...">StandardBehaviourIntegratorCRTPBase</a></span> and <span class="tt"><a class="el" href="structmfem__mgis_1_1_f_bar_behaviour_integrator_c_r_t_p_base.html" title="a base class for FBar behaviour integrators, factorizing code by static polymorphism using the CRTP i...">FBarBehaviourIntegratorCRTPBase</a></span> classes. </p>
 </div><a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Member Data Documentation</h2>
+<a id="a52e06f1569284ab8644e27c3bfc24816" name="a52e06f1569284ab8644e27c3bfc24816"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a52e06f1569284ab8644e27c3bfc24816">&#9670;&#160;</a></span>innerForcesComputationRequiresShapeFunctions</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename BehaviourIntegrator&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool <a class="el" href="structmfem__mgis_1_1_behaviour_integrator_traits.html">mfem_mgis::BehaviourIntegratorTraits</a>&lt; BehaviourIntegrator &gt;::innerForcesComputationRequiresShapeFunctions = false</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>if the computation of the inner forces requires the shape functions </p>
+<p>The inner forces of the behaviours defined with a deformation gradient depend on the circumferential strain \( u_r / r \): the shape functions are required to compute the radial displacement of the integration point. The CRTP bases then give the shape functions to the inner forces. </p>
+
+</div>
+</div>
+<a id="a14e41baed18c5d9c1e42c625083a7cab" name="a14e41baed18c5d9c1e42c625083a7cab"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a14e41baed18c5d9c1e42c625083a7cab">&#9670;&#160;</a></span>requiresRadius</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename BehaviourIntegrator&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool <a class="el" href="structmfem__mgis_1_1_behaviour_integrator_traits.html">mfem_mgis::BehaviourIntegratorTraits</a>&lt; BehaviourIntegrator &gt;::requiresRadius = false</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>if the radius of the integration points is required </p>
+<p>The behaviour laws defined under the axisymmetrical modelling hypotheses depend on the circumferential strain \( u_r / r \), where \( u_r \) is the radial displacement of the integration point and \( r \) its radius, i.e. the first coordinate of its physical position. The CRTP bases then give the radius of each integration point to the methods of the generated classes. </p>
+
+</div>
+</div>
 <a id="ad3d93845e90a551d75442b56dd462d0e" name="ad3d93845e90a551d75442b56dd462d0e"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ad3d93845e90a551d75442b56dd462d0e">&#9670;&#160;</a></span>updateExternalStateVariablesFromUnknownsValues</h2>
 

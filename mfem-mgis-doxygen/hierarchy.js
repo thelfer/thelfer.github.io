@@ -2,17 +2,32 @@ var hierarchy =
 [
     [ "mfem_mgis::AbstractBehaviourIntegrator", "structmfem__mgis_1_1_abstract_behaviour_integrator.html", [
       [ "mfem_mgis::BehaviourIntegratorBase", "structmfem__mgis_1_1_behaviour_integrator_base.html", [
+        [ "mfem_mgis::FBarBehaviourIntegratorCRTPBase< FBarIsotropicAxisymmetricalBehaviourIntegrator, Hypothesis::AXISYMMETRICAL >", "structmfem__mgis_1_1_f_bar_behaviour_integrator_c_r_t_p_base.html", [
+          [ "mfem_mgis::FBarIsotropicAxisymmetricalBehaviourIntegrator", "structmfem__mgis_1_1_f_bar_isotropic_axisymmetrical_behaviour_integrator.html", null ]
+        ] ],
         [ "mfem_mgis::FBarBehaviourIntegratorCRTPBase< FBarIsotropicPlaneStrainBehaviourIntegrator, Hypothesis::PLANESTRAIN >", "structmfem__mgis_1_1_f_bar_behaviour_integrator_c_r_t_p_base.html", [
           [ "mfem_mgis::FBarIsotropicPlaneStrainBehaviourIntegrator", "structmfem__mgis_1_1_f_bar_isotropic_plane_strain_behaviour_integrator.html", null ]
         ] ],
         [ "mfem_mgis::FBarBehaviourIntegratorCRTPBase< FBarIsotropicTridimensionalBehaviourIntegrator, Hypothesis::TRIDIMENSIONAL >", "structmfem__mgis_1_1_f_bar_behaviour_integrator_c_r_t_p_base.html", [
           [ "mfem_mgis::FBarIsotropicTridimensionalBehaviourIntegrator", "structmfem__mgis_1_1_f_bar_isotropic_tridimensional_behaviour_integrator.html", null ]
         ] ],
+        [ "mfem_mgis::FBarBehaviourIntegratorCRTPBase< FBarOrthotropicAxisymmetricalBehaviourIntegrator, Hypothesis::AXISYMMETRICAL >", "structmfem__mgis_1_1_f_bar_behaviour_integrator_c_r_t_p_base.html", [
+          [ "mfem_mgis::FBarOrthotropicAxisymmetricalBehaviourIntegrator", "structmfem__mgis_1_1_f_bar_orthotropic_axisymmetrical_behaviour_integrator.html", null ]
+        ] ],
         [ "mfem_mgis::FBarBehaviourIntegratorCRTPBase< FBarOrthotropicPlaneStrainBehaviourIntegrator, Hypothesis::PLANESTRAIN >", "structmfem__mgis_1_1_f_bar_behaviour_integrator_c_r_t_p_base.html", [
           [ "mfem_mgis::FBarOrthotropicPlaneStrainBehaviourIntegrator", "structmfem__mgis_1_1_f_bar_orthotropic_plane_strain_behaviour_integrator.html", null ]
         ] ],
         [ "mfem_mgis::FBarBehaviourIntegratorCRTPBase< FBarOrthotropicTridimensionalBehaviourIntegrator, Hypothesis::TRIDIMENSIONAL >", "structmfem__mgis_1_1_f_bar_behaviour_integrator_c_r_t_p_base.html", [
           [ "mfem_mgis::FBarOrthotropicTridimensionalBehaviourIntegrator", "structmfem__mgis_1_1_f_bar_orthotropic_tridimensional_behaviour_integrator.html", null ]
+        ] ],
+        [ "mfem_mgis::StandardBehaviourIntegratorCRTPBase< IsotropicAxisymmetricalStandardFiniteStrainMechanicsBehaviourIntegrator >", "structmfem__mgis_1_1_standard_behaviour_integrator_c_r_t_p_base.html", [
+          [ "mfem_mgis::IsotropicAxisymmetricalStandardFiniteStrainMechanicsBehaviourIntegrator", "structmfem__mgis_1_1_isotropic_axisymmetrical_standard_finite_strain_mechanics_behaviour_integrator.html", null ]
+        ] ],
+        [ "mfem_mgis::StandardBehaviourIntegratorCRTPBase< IsotropicAxisymmetricalStandardSmallStrainMechanicsBehaviourIntegrator >", "structmfem__mgis_1_1_standard_behaviour_integrator_c_r_t_p_base.html", [
+          [ "mfem_mgis::IsotropicAxisymmetricalStandardSmallStrainMechanicsBehaviourIntegrator", "structmfem__mgis_1_1_isotropic_axisymmetrical_standard_small_strain_mechanics_behaviour_integrator.html", null ]
+        ] ],
+        [ "mfem_mgis::StandardBehaviourIntegratorCRTPBase< IsotropicAxisymmetricalStationaryNonLinearHeatTransferBehaviourIntegrator >", "structmfem__mgis_1_1_standard_behaviour_integrator_c_r_t_p_base.html", [
+          [ "mfem_mgis::IsotropicAxisymmetricalStationaryNonLinearHeatTransferBehaviourIntegrator", "structmfem__mgis_1_1_isotropic_axisymmetrical_stationary_non_linear_heat_transfer_behaviour_integrator.html", null ]
         ] ],
         [ "mfem_mgis::StandardBehaviourIntegratorCRTPBase< IsotropicPlaneStrainStandardFiniteStrainMechanicsBehaviourIntegrator >", "structmfem__mgis_1_1_standard_behaviour_integrator_c_r_t_p_base.html", [
           [ "mfem_mgis::IsotropicPlaneStrainStandardFiniteStrainMechanicsBehaviourIntegrator", "structmfem__mgis_1_1_isotropic_plane_strain_standard_finite_strain_mechanics_behaviour_integrator.html", null ]
@@ -40,6 +55,15 @@ var hierarchy =
         ] ],
         [ "mfem_mgis::StandardBehaviourIntegratorCRTPBase< IsotropicTridimensionalStationaryNonLinearHeatTransferBehaviourIntegrator >", "structmfem__mgis_1_1_standard_behaviour_integrator_c_r_t_p_base.html", [
           [ "mfem_mgis::IsotropicTridimensionalStationaryNonLinearHeatTransferBehaviourIntegrator", "structmfem__mgis_1_1_isotropic_tridimensional_stationary_non_linear_heat_transfer_behaviour_integrator.html", null ]
+        ] ],
+        [ "mfem_mgis::StandardBehaviourIntegratorCRTPBase< OrthotropicAxisymmetricalStandardFiniteStrainMechanicsBehaviourIntegrator >", "structmfem__mgis_1_1_standard_behaviour_integrator_c_r_t_p_base.html", [
+          [ "mfem_mgis::OrthotropicAxisymmetricalStandardFiniteStrainMechanicsBehaviourIntegrator", "structmfem__mgis_1_1_orthotropic_axisymmetrical_standard_finite_strain_mechanics_behaviour_integrator.html", null ]
+        ] ],
+        [ "mfem_mgis::StandardBehaviourIntegratorCRTPBase< OrthotropicAxisymmetricalStandardSmallStrainMechanicsBehaviourIntegrator >", "structmfem__mgis_1_1_standard_behaviour_integrator_c_r_t_p_base.html", [
+          [ "mfem_mgis::OrthotropicAxisymmetricalStandardSmallStrainMechanicsBehaviourIntegrator", "structmfem__mgis_1_1_orthotropic_axisymmetrical_standard_small_strain_mechanics_behaviour_integrator.html", null ]
+        ] ],
+        [ "mfem_mgis::StandardBehaviourIntegratorCRTPBase< OrthotropicAxisymmetricalStationaryNonLinearHeatTransferBehaviourIntegrator >", "structmfem__mgis_1_1_standard_behaviour_integrator_c_r_t_p_base.html", [
+          [ "mfem_mgis::OrthotropicAxisymmetricalStationaryNonLinearHeatTransferBehaviourIntegrator", "structmfem__mgis_1_1_orthotropic_axisymmetrical_stationary_non_linear_heat_transfer_behaviour_integrator.html", null ]
         ] ],
         [ "mfem_mgis::StandardBehaviourIntegratorCRTPBase< OrthotropicPlaneStrainStandardFiniteStrainMechanicsBehaviourIntegrator >", "structmfem__mgis_1_1_standard_behaviour_integrator_c_r_t_p_base.html", [
           [ "mfem_mgis::OrthotropicPlaneStrainStandardFiniteStrainMechanicsBehaviourIntegrator", "structmfem__mgis_1_1_orthotropic_plane_strain_standard_finite_strain_mechanics_behaviour_integrator.html", null ]
@@ -248,14 +272,25 @@ var hierarchy =
     [ "mfem_mgis::RigidBodyMotion3D::Arguments", "structmfem__mgis_1_1_rigid_body_motion3_d_1_1_arguments.html", null ],
     [ "mfem_mgis::SphereRigidBody3D::Arguments", "structmfem__mgis_1_1_sphere_rigid_body3_d_1_1_arguments.html", null ],
     [ "mfem_mgis::MeshDiscretization::AttributesList", "structmfem__mgis_1_1_mesh_discretization_1_1_attributes_list.html", null ],
+    [ "mfem_mgis::AxisymmetricalStandardFiniteStrainMechanicsBehaviourIntegratorBase", "structmfem__mgis_1_1_axisymmetrical_standard_finite_strain_mechanics_behaviour_integrator_base.html", [
+      [ "mfem_mgis::FBarIsotropicAxisymmetricalBehaviourIntegrator", "structmfem__mgis_1_1_f_bar_isotropic_axisymmetrical_behaviour_integrator.html", null ],
+      [ "mfem_mgis::FBarOrthotropicAxisymmetricalBehaviourIntegrator", "structmfem__mgis_1_1_f_bar_orthotropic_axisymmetrical_behaviour_integrator.html", null ],
+      [ "mfem_mgis::IsotropicAxisymmetricalStandardFiniteStrainMechanicsBehaviourIntegrator", "structmfem__mgis_1_1_isotropic_axisymmetrical_standard_finite_strain_mechanics_behaviour_integrator.html", null ],
+      [ "mfem_mgis::OrthotropicAxisymmetricalStandardFiniteStrainMechanicsBehaviourIntegrator", "structmfem__mgis_1_1_orthotropic_axisymmetrical_standard_finite_strain_mechanics_behaviour_integrator.html", null ]
+    ] ],
     [ "mfem_mgis::BehaviourIntegratorFactory", "structmfem__mgis_1_1_behaviour_integrator_factory.html", null ],
     [ "mfem_mgis::BehaviourIntegratorIdentifier", "structmfem__mgis_1_1_behaviour_integrator_identifier.html", null ],
     [ "mfem_mgis::BehaviourIntegratorsSelection", "structmfem__mgis_1_1_behaviour_integrators_selection.html", null ],
     [ "mfem_mgis::BehaviourIntegratorTraits&lt; BehaviourIntegrator &gt;", "structmfem__mgis_1_1_behaviour_integrator_traits.html", null ],
+    [ "mfem_mgis::BehaviourIntegratorTraits&lt; FBarIsotropicAxisymmetricalBehaviourIntegrator &gt;", "structmfem__mgis_1_1_behaviour_integrator_traits_3_01_f_bar_isotropic_axisymmetrical_behaviour_integrator_01_4.html", null ],
     [ "mfem_mgis::BehaviourIntegratorTraits&lt; FBarIsotropicPlaneStrainBehaviourIntegrator &gt;", "structmfem__mgis_1_1_behaviour_integrator_traits_3_01_f_bar_isotropic_plane_strain_behaviour_integrator_01_4.html", null ],
     [ "mfem_mgis::BehaviourIntegratorTraits&lt; FBarIsotropicTridimensionalBehaviourIntegrator &gt;", "structmfem__mgis_1_1_behaviour_integrator_traits_3_01_f_bar_isotropic_tridimensional_behaviour_integrator_01_4.html", null ],
+    [ "mfem_mgis::BehaviourIntegratorTraits&lt; FBarOrthotropicAxisymmetricalBehaviourIntegrator &gt;", "structmfem__mgis_1_1_behaviour_integrator_traits_3_01_f_bar_orthotropic_axisymmetrical_behaviour_integrator_01_4.html", null ],
     [ "mfem_mgis::BehaviourIntegratorTraits&lt; FBarOrthotropicPlaneStrainBehaviourIntegrator &gt;", "structmfem__mgis_1_1_behaviour_integrator_traits_3_01_f_bar_orthotropic_plane_strain_behaviour_integrator_01_4.html", null ],
     [ "mfem_mgis::BehaviourIntegratorTraits&lt; FBarOrthotropicTridimensionalBehaviourIntegrator &gt;", "structmfem__mgis_1_1_behaviour_integrator_traits_3_01_f_bar_orthotropic_tridimensional_behaviour_integrator_01_4.html", null ],
+    [ "mfem_mgis::BehaviourIntegratorTraits&lt; IsotropicAxisymmetricalStandardFiniteStrainMechanicsBehaviourIntegrator &gt;", "structmfem__mgis_1_1_behaviour_integrator_traits_3_01_isotropic_axisymmetrical_standard_finite_s933cf0459e6e23fefef0d5e82ff03b3b.html", null ],
+    [ "mfem_mgis::BehaviourIntegratorTraits&lt; IsotropicAxisymmetricalStandardSmallStrainMechanicsBehaviourIntegrator &gt;", "structmfem__mgis_1_1_behaviour_integrator_traits_3_01_isotropic_axisymmetrical_standard_small_sta439b68e4ccc4324cffe4fa03d4678e7.html", null ],
+    [ "mfem_mgis::BehaviourIntegratorTraits&lt; IsotropicAxisymmetricalStationaryNonLinearHeatTransferBehaviourIntegrator &gt;", "structmfem__mgis_1_1_behaviour_integrator_traits_3_01_isotropic_axisymmetrical_stationary_non_li1b69f53f9c9a70813a77cec55632c5aa.html", null ],
     [ "mfem_mgis::BehaviourIntegratorTraits&lt; IsotropicPlaneStrainStandardFiniteStrainMechanicsBehaviourIntegrator &gt;", "structmfem__mgis_1_1_behaviour_integrator_traits_3_01_isotropic_plane_strain_standard_finite_str058555a310f31d3525091c27fe446de1.html", null ],
     [ "mfem_mgis::BehaviourIntegratorTraits&lt; IsotropicPlaneStrainStandardSmallStrainMechanicsBehaviourIntegrator &gt;", "structmfem__mgis_1_1_behaviour_integrator_traits_3_01_isotropic_plane_strain_standard_small_strab03ca29ba6e154ecb055438675cf8841.html", null ],
     [ "mfem_mgis::BehaviourIntegratorTraits&lt; IsotropicPlaneStrainStationaryNonLinearHeatTransferBehaviourIntegrator &gt;", "structmfem__mgis_1_1_behaviour_integrator_traits_3_01_isotropic_plane_strain_stationary_non_line763eaaeb4027aae18449d8f97a056eb1.html", null ],
@@ -265,6 +300,9 @@ var hierarchy =
     [ "mfem_mgis::BehaviourIntegratorTraits&lt; IsotropicTridimensionalStandardFiniteStrainMechanicsBehaviourIntegrator &gt;", "structmfem__mgis_1_1_behaviour_integrator_traits_3_01_isotropic_tridimensional_standard_finite_s1234bc842a2a389342bd14f07fe4ec78.html", null ],
     [ "mfem_mgis::BehaviourIntegratorTraits&lt; IsotropicTridimensionalStandardSmallStrainMechanicsBehaviourIntegrator &gt;", "structmfem__mgis_1_1_behaviour_integrator_traits_3_01_isotropic_tridimensional_standard_small_stb525bfbc70970b6cc9f76ee6026e5cb2.html", null ],
     [ "mfem_mgis::BehaviourIntegratorTraits&lt; IsotropicTridimensionalStationaryNonLinearHeatTransferBehaviourIntegrator &gt;", "structmfem__mgis_1_1_behaviour_integrator_traits_3_01_isotropic_tridimensional_stationary_non_lie14e5cb5dd488b8c265cfe42f20567ec.html", null ],
+    [ "mfem_mgis::BehaviourIntegratorTraits&lt; OrthotropicAxisymmetricalStandardFiniteStrainMechanicsBehaviourIntegrator &gt;", "structmfem__mgis_1_1_behaviour_integrator_traits_3_01_orthotropic_axisymmetrical_standard_finitea9371236beaa4562dbf8aee5af77bb7e.html", null ],
+    [ "mfem_mgis::BehaviourIntegratorTraits&lt; OrthotropicAxisymmetricalStandardSmallStrainMechanicsBehaviourIntegrator &gt;", "structmfem__mgis_1_1_behaviour_integrator_traits_3_01_orthotropic_axisymmetrical_standard_small_67b07e22f8708cabadbb6d2779472083.html", null ],
+    [ "mfem_mgis::BehaviourIntegratorTraits&lt; OrthotropicAxisymmetricalStationaryNonLinearHeatTransferBehaviourIntegrator &gt;", "structmfem__mgis_1_1_behaviour_integrator_traits_3_01_orthotropic_axisymmetrical_stationary_non_69a23dbbe9ed646668f36f730cb8fed0.html", null ],
     [ "mfem_mgis::BehaviourIntegratorTraits&lt; OrthotropicPlaneStrainStandardFiniteStrainMechanicsBehaviourIntegrator &gt;", "structmfem__mgis_1_1_behaviour_integrator_traits_3_01_orthotropic_plane_strain_standard_finite_sd7dacb62a0757798a293664924599d11.html", null ],
     [ "mfem_mgis::BehaviourIntegratorTraits&lt; OrthotropicPlaneStrainStandardSmallStrainMechanicsBehaviourIntegrator &gt;", "structmfem__mgis_1_1_behaviour_integrator_traits_3_01_orthotropic_plane_strain_standard_small_st0f4aa67dc89ad340d5cde8c05f2ac658.html", null ],
     [ "mfem_mgis::BehaviourIntegratorTraits&lt; OrthotropicPlaneStrainStationaryNonLinearHeatTransferBehaviourIntegrator &gt;", "structmfem__mgis_1_1_behaviour_integrator_traits_3_01_orthotropic_plane_strain_stationary_non_li21e9368022b199aa1db822f7372565a8.html", null ],
@@ -319,6 +357,7 @@ var hierarchy =
       [ "mfem_mgis::Faltus2026RegularizedIsotropicBehaviourIntegrator< H >", "structmfem__mgis_1_1_faltus2026_regularized_isotropic_behaviour_integrator.html", null ]
     ] ],
     [ "mfem_mgis::Faltus2026RegularizedIsotropicBehaviourIntegratorBaseDispatch&lt; H &gt;", "structmfem__mgis_1_1_faltus2026_regularized_isotropic_behaviour_integrator_base_dispatch.html", null ],
+    [ "mfem_mgis::Faltus2026RegularizedIsotropicBehaviourIntegratorBaseDispatch&lt; Hypothesis::AXISYMMETRICAL &gt;", "structmfem__mgis_1_1_faltus2026_regularized_isotropic_behaviour_integrator_base_dispatch_3_01_hyab5aad721b2d74329a19adb1f16ea548.html", null ],
     [ "mfem_mgis::Faltus2026RegularizedIsotropicBehaviourIntegratorBaseDispatch&lt; Hypothesis::PLANESTRAIN &gt;", "structmfem__mgis_1_1_faltus2026_regularized_isotropic_behaviour_integrator_base_dispatch_3_01_hyaa26bf8bf73500ccbab0c0881c6776f0.html", null ],
     [ "mfem_mgis::Faltus2026RegularizedIsotropicBehaviourIntegratorBaseDispatch&lt; Hypothesis::PLANESTRESS &gt;", "structmfem__mgis_1_1_faltus2026_regularized_isotropic_behaviour_integrator_base_dispatch_3_01_hy84eb42220287bea87d37518f2e58db7e.html", null ],
     [ "mfem_mgis::Faltus2026RegularizedIsotropicBehaviourIntegratorBaseDispatch&lt; Hypothesis::TRIDIMENSIONAL &gt;", "structmfem__mgis_1_1_faltus2026_regularized_isotropic_behaviour_integrator_base_dispatch_3_01_hy585a1f6e00216ee05121fca4c0a3aaad.html", null ],
@@ -462,8 +501,12 @@ var hierarchy =
     [ "mfem_mgis::RigidBodyMotion3D", "structmfem__mgis_1_1_rigid_body_motion3_d.html", null ],
     [ "mfem_mgis::RotatedGradientsMatrixQPEvaluator&lt; GradientsSize &gt;", "structmfem__mgis_1_1_rotated_gradients_matrix_q_p_evaluator.html", null ],
     [ "mfem_mgis::RotatedThermodynamicForcesMatrixQPEvaluator&lt; ThermodynamicForcesSize &gt;", "structmfem__mgis_1_1_rotated_thermodynamic_forces_matrix_q_p_evaluator.html", null ],
+    [ "mfem_mgis::FBarIsotropicAxisymmetricalBehaviourIntegrator::RotationMatrix", "structmfem__mgis_1_1_f_bar_isotropic_axisymmetrical_behaviour_integrator_1_1_rotation_matrix.html", null ],
     [ "mfem_mgis::FBarIsotropicPlaneStrainBehaviourIntegrator::RotationMatrix", "structmfem__mgis_1_1_f_bar_isotropic_plane_strain_behaviour_integrator_1_1_rotation_matrix.html", null ],
     [ "mfem_mgis::FBarIsotropicTridimensionalBehaviourIntegrator::RotationMatrix", "structmfem__mgis_1_1_f_bar_isotropic_tridimensional_behaviour_integrator_1_1_rotation_matrix.html", null ],
+    [ "mfem_mgis::IsotropicAxisymmetricalStandardFiniteStrainMechanicsBehaviourIntegrator::RotationMatrix", "structmfem__mgis_1_1_isotropic_axisymmetrical_standard_finite_strain_mechanics_behaviour_integrator_1_1_rotation_matrix.html", null ],
+    [ "mfem_mgis::IsotropicAxisymmetricalStandardSmallStrainMechanicsBehaviourIntegrator::RotationMatrix", "structmfem__mgis_1_1_isotropic_axisymmetrical_standard_small_strain_mechanics_behaviour_integrator_1_1_rotation_matrix.html", null ],
+    [ "mfem_mgis::IsotropicAxisymmetricalStationaryNonLinearHeatTransferBehaviourIntegrator::RotationMatrix", "structmfem__mgis_1_1_isotropic_axisymmetrical_stationary_non_linear_heat_transfer_behaviour_integrator_1_1_rotation_matrix.html", null ],
     [ "mfem_mgis::IsotropicPlaneStrainStandardFiniteStrainMechanicsBehaviourIntegrator::RotationMatrix", "structmfem__mgis_1_1_isotropic_plane_strain_standard_finite_strain_mechanics_behaviour_integrator_1_1_rotation_matrix.html", null ],
     [ "mfem_mgis::IsotropicPlaneStrainStandardSmallStrainMechanicsBehaviourIntegrator::RotationMatrix", "structmfem__mgis_1_1_isotropic_plane_strain_standard_small_strain_mechanics_behaviour_integrator_1_1_rotation_matrix.html", null ],
     [ "mfem_mgis::IsotropicPlaneStrainStationaryNonLinearHeatTransferBehaviourIntegrator::RotationMatrix", "structmfem__mgis_1_1_isotropic_plane_strain_stationary_non_linear_heat_transfer_behaviour_integrator_1_1_rotation_matrix.html", null ],

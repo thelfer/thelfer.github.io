@@ -1,0 +1,5 @@
+var _orthotropic_axisymmetrical_standard_small_strain_mechanics_behaviour_integrator_8hxx =
+[
+    [ "mfem_mgis::BehaviourIntegratorTraits&lt; OrthotropicAxisymmetricalStandardSmallStrainMechanicsBehaviourIntegrator &gt;", "structmfem__mgis_1_1_behaviour_integrator_traits_3_01_orthotropic_axisymmetrical_standard_small_67b07e22f8708cabadbb6d2779472083.html", null ],
+    [ "mfem_mgis::OrthotropicAxisymmetricalStandardSmallStrainMechanicsBehaviourIntegrator", "structmfem__mgis_1_1_orthotropic_axisymmetrical_standard_small_strain_mechanics_behaviour_integrator.html", "structmfem__mgis_1_1_orthotropic_axisymmetrical_standard_small_strain_mechanics_behaviour_integrator" ]
+];

@@ -149,6 +149,13 @@ Protected Types</h2></td></tr>
 <tr class="memitem:a8a3b0f23414267fda83ae043deef3299" id="r_a8a3b0f23414267fda83ae043deef3299"><td class="memItemLeft" align="right" valign="top"><a id="a8a3b0f23414267fda83ae043deef3299" name="a8a3b0f23414267fda83ae043deef3299"></a>enum struct &#160;</td><td class="memItemRight" valign="bottom"><b>SchedulePolicy</b> { <b>LEFT_LOOKING</b>
 , <b>RIGHT_LOOKING</b>
  }</td></tr>
+<tr class="memitem:acf2406b08a79d09335f182c6a591a6fa" id="r_acf2406b08a79d09335f182c6a591a6fa"><td class="memItemLeft" align="right" valign="top"><a id="acf2406b08a79d09335f182c6a591a6fa" name="acf2406b08a79d09335f182c6a591a6fa"></a>enum struct &#160;</td><td class="memItemRight" valign="bottom"><b>RowInterchangePolicy</b> { <b>LOGICAL</b>
+, <b>PHYSICAL</b>
+ }</td></tr>
+<tr class="memitem:a1677d75ae7c5cca6e8e994a7da5fa848" id="r_a1677d75ae7c5cca6e8e994a7da5fa848"><td class="memItemLeft" align="right" valign="top"><a id="a1677d75ae7c5cca6e8e994a7da5fa848" name="a1677d75ae7c5cca6e8e994a7da5fa848"></a>enum struct &#160;</td><td class="memItemRight" valign="bottom"><b>PivotSearchPolicy</b> { <b>IN_TILE</b>
+, <b>IN_COLUMN_DEFERRED</b>
+, <b>IN_COLUMN_IMMEDIATE</b>
+ }</td></tr>
 <tr class="memitem:a21335c75999716125672dee68cd23d40" id="r_a21335c75999716125672dee68cd23d40"><td class="memItemLeft" align="right" valign="top"><a id="a21335c75999716125672dee68cd23d40" name="a21335c75999716125672dee68cd23d40"></a>enum struct &#160;</td><td class="memItemRight" valign="bottom"><b>OutOfTileSearchStrategy</b> { <b>FIRST_ACCEPTABLE</b>
 , <b>FULL_SCAN</b>
  }</td></tr>
@@ -157,6 +164,9 @@ Protected Types</h2></td></tr>
 , <b>FORBIDDEN</b>
  }</td></tr>
 <tr class="memdesc:aa991d548df9e0e6acec5a16242acc1ed"><td class="mdescLeft">&#160;</td><td class="mdescRight">values of the code generation options of the <span class="tt">TDLS</span> library <br /></td></tr>
+<tr class="memitem:a50408c926c73bd3d72135c04e0ffd3ee" id="r_a50408c926c73bd3d72135c04e0ffd3ee"><td class="memItemLeft" align="right" valign="top"><a id="a50408c926c73bd3d72135c04e0ffd3ee" name="a50408c926c73bd3d72135c04e0ffd3ee"></a>enum struct &#160;</td><td class="memItemRight" valign="bottom"><b>RuntimeIndicesPolicy</b> { <b>INDEXED</b>
+, <b>TESTED</b>
+ }</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pro-attribs" class="groupheader"><a id="pro-attribs" name="pro-attribs"></a>
 Protected Attributes</h2></td></tr>
@@ -164,8 +174,16 @@ Protected Attributes</h2></td></tr>
 std::optional&lt; std::variant&lt; int, std::string &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>tile_size</b></td></tr>
 <tr class="memitem:ab408f954bb055e547e69dd9a249fd633" id="r_ab408f954bb055e547e69dd9a249fd633"><td class="memItemLeft" align="right" valign="top"><a id="ab408f954bb055e547e69dd9a249fd633" name="ab408f954bb055e547e69dd9a249fd633"></a>
 std::optional&lt; <a class="el" href="#aa991d548df9e0e6acec5a16242acc1ed">CodegenPolicy</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>unroll_inner</b></td></tr>
+<tr class="memitem:a7750423c8252743447ea8f7e306d6e4c" id="r_a7750423c8252743447ea8f7e306d6e4c"><td class="memItemLeft" align="right" valign="top"><a id="a7750423c8252743447ea8f7e306d6e4c" name="a7750423c8252743447ea8f7e306d6e4c"></a>
+std::optional&lt; <a class="el" href="#aa991d548df9e0e6acec5a16242acc1ed">CodegenPolicy</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>inline_functions</b></td></tr>
+<tr class="memitem:a382d8683b361bf5d496be9f8f74c1797" id="r_a382d8683b361bf5d496be9f8f74c1797"><td class="memItemLeft" align="right" valign="top"><a id="a382d8683b361bf5d496be9f8f74c1797" name="a382d8683b361bf5d496be9f8f74c1797"></a>
+std::optional&lt; RuntimeIndicesPolicy &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>runtime_indices</b></td></tr>
 <tr class="memitem:a8de92a42034dee9253551653b133536b" id="r_a8de92a42034dee9253551653b133536b"><td class="memItemLeft" align="right" valign="top"><a id="a8de92a42034dee9253551653b133536b" name="a8de92a42034dee9253551653b133536b"></a>
 std::optional&lt; SchedulePolicy &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>schedule</b></td></tr>
+<tr class="memitem:a741b181269d7a7e84ac6508b5b4bd6c9" id="r_a741b181269d7a7e84ac6508b5b4bd6c9"><td class="memItemLeft" align="right" valign="top"><a id="a741b181269d7a7e84ac6508b5b4bd6c9" name="a741b181269d7a7e84ac6508b5b4bd6c9"></a>
+std::optional&lt; RowInterchangePolicy &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>row_interchange</b></td></tr>
+<tr class="memitem:a469279636fc37de0afe16cc9dc3b1d41" id="r_a469279636fc37de0afe16cc9dc3b1d41"><td class="memItemLeft" align="right" valign="top"><a id="a469279636fc37de0afe16cc9dc3b1d41" name="a469279636fc37de0afe16cc9dc3b1d41"></a>
+std::optional&lt; PivotSearchPolicy &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>pivot_search</b></td></tr>
 <tr class="memitem:a0a2666a68634bdfcec8b480a78eafdaa" id="r_a0a2666a68634bdfcec8b480a78eafdaa"><td class="memItemLeft" align="right" valign="top"><a id="a0a2666a68634bdfcec8b480a78eafdaa" name="a0a2666a68634bdfcec8b480a78eafdaa"></a>
 std::optional&lt; OutOfTileSearchStrategy &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>out_of_tile_search_strategy</b></td></tr>
 <tr class="memitem:adb0b5f5b13d399049ba242d889e31976" id="r_adb0b5f5b13d399049ba242d889e31976"><td class="memItemLeft" align="right" valign="top"><a id="adb0b5f5b13d399049ba242d889e31976" name="adb0b5f5b13d399049ba242d889e31976"></a>
@@ -174,6 +192,8 @@ std::optional&lt; double &gt;&#160;</td><td class="memItemRight" valign="bottom"
 std::optional&lt; double &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>relative_pivot_threshold</b></td></tr>
 <tr class="memitem:a326e9393a70b141ee71e7d823b088ada" id="r_a326e9393a70b141ee71e7d823b088ada"><td class="memItemLeft" align="right" valign="top"><a id="a326e9393a70b141ee71e7d823b088ada" name="a326e9393a70b141ee71e7d823b088ada"></a>
 std::optional&lt; double &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>singular_pivot_threshold</b></td></tr>
+<tr class="memitem:ac8888bad3cda5afb4ee0696953d4e35c" id="r_ac8888bad3cda5afb4ee0696953d4e35c"><td class="memItemLeft" align="right" valign="top"><a id="ac8888bad3cda5afb4ee0696953d4e35c" name="ac8888bad3cda5afb4ee0696953d4e35c"></a>
+std::optional&lt; int &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>pass_width</b></td></tr>
 <tr class="memitem:a458b470ed556baa6a0c2d48f63705026" id="r_a458b470ed556baa6a0c2d48f63705026"><td class="memItemLeft" align="right" valign="top"><a id="a458b470ed556baa6a0c2d48f63705026" name="a458b470ed556baa6a0c2d48f63705026"></a>
 bool&#160;</td><td class="memItemRight" valign="bottom"><b>out_of_tile_search_diagnostics</b> = false</td></tr>
 <tr class="inherit_header pro_attribs_structmfront_1_1_linear_system_solver_base"><td colspan="2" onclick="javascript:dynsection.toggleInherit('pro_attribs_structmfront_1_1_linear_system_solver_base')"><span class="dynarrow"><span class="arrowhead closed"></span></span>Protected Attributes inherited from <a class="el" href="structmfront_1_1_linear_system_solver_base.html">mfront::LinearSystemSolverBase</a></td></tr>

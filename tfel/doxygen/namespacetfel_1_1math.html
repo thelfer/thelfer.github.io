@@ -1984,6 +1984,8 @@ template&lt;unsigned short N, unsigned short M, typename T&gt; </td></tr>
 <tr class="memdesc:a0767fbd76667bf048409cd19a5a93840"><td class="mdescLeft">&#160;</td><td class="mdescRight">solve the non linear problem. This methods wraps the resolution algorithm and tries to handles failures of the latter.  <br /></td></tr>
 <tr class="memitem:af0d26bdc68c9011316a0ed680dc0a26d" id="r_af0d26bdc68c9011316a0ed680dc0a26d"><td class="memItemLeft" align="right" valign="top">TFEL_HOST_DEVICE bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af0d26bdc68c9011316a0ed680dc0a26d">solveNonLinearSystem2</a> ()</td></tr>
 <tr class="memdesc:af0d26bdc68c9011316a0ed680dc0a26d"><td class="mdescLeft">&#160;</td><td class="mdescRight">solve the non linear problem. This method is called by the <span class="tt"><a class="el" href="#a0767fbd76667bf048409cd19a5a93840" title="solve the non linear problem. This methods wraps the resolution algorithm and tries to handles failur...">solveNonLinearSystem</a></span> and must contain the core of the resolution algorithm.  <br /></td></tr>
+<tr class="memitem:a409a28461afa13c85c26f953f9d69adf" id="r_a409a28461afa13c85c26f953f9d69adf"><td class="memItemLeft" align="right" valign="top">TFEL_HOST_DEVICE <a class="el" href="include_2_cyrano_2_behaviour_8hxx.html#a1f775cf4fa3cbc5f015abdd0796e276c">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a409a28461afa13c85c26f953f9d69adf">applyCurrentCorrection</a> ()</td></tr>
+<tr class="memdesc:a409a28461afa13c85c26f953f9d69adf"><td class="mdescLeft">&#160;</td><td class="mdescRight">add the current correction to the current estimate of the unknowns  <br /></td></tr>
 <tr class="memitem:abf4c2aba6cd37fbeaf3022d70b20dc8a" id="r_abf4c2aba6cd37fbeaf3022d70b20dc8a"><td class="memItemLeft" align="right" valign="top">TFEL_HOST_DEVICE constexpr <a class="el" href="include_2_cyrano_2_behaviour_8hxx.html#a1f775cf4fa3cbc5f015abdd0796e276c">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abf4c2aba6cd37fbeaf3022d70b20dc8a">executeInitialisationTaskBeforeResolution</a> () noexcept</td></tr>
 <tr class="memdesc:abf4c2aba6cd37fbeaf3022d70b20dc8a"><td class="mdescLeft">&#160;</td><td class="mdescRight">this method is called at the beginning of the <span class="tt"><a class="el" href="#a0767fbd76667bf048409cd19a5a93840" title="solve the non linear problem. This methods wraps the resolution algorithm and tries to handles failur...">solveNonLinearSystem</a></span> method.  <br /></td></tr>
 <tr class="memitem:aa8ca457da0ef6aaef0a489365e670d05" id="r_aa8ca457da0ef6aaef0a489365e670d05"><td class="memItemLeft" align="right" valign="top">TFEL_HOST_DEVICE constexpr <a class="el" href="include_2_cyrano_2_behaviour_8hxx.html#a1f775cf4fa3cbc5f015abdd0796e276c">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa8ca457da0ef6aaef0a489365e670d05">executeInitialisationTaskBeforeBeginningOfCoreAlgorithm</a> () noexcept</td></tr>
@@ -1999,11 +2001,12 @@ template&lt;unsigned short N, unsigned short M, typename T&gt; </td></tr>
 <tr class="memdesc:af8e35f72975c0df1aec7c3f1a88d5539"><td class="mdescLeft">&#160;</td><td class="mdescRight">update the jacobian matrix if required.  <br /></td></tr>
 <tr class="memitem:a3c68d4204f25ca7bde67f7590bc0b6d2" id="r_a3c68d4204f25ca7bde67f7590bc0b6d2"><td class="memItemLeft" align="right" valign="top">TFEL_HOST_DEVICE bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3c68d4204f25ca7bde67f7590bc0b6d2">callUpdateOrCheckJacobian</a> ()</td></tr>
 <tr class="memdesc:a3c68d4204f25ca7bde67f7590bc0b6d2"><td class="mdescLeft">&#160;</td><td class="mdescRight">call the <span class="tt"><a class="el" href="#af8e35f72975c0df1aec7c3f1a88d5539" title="update the jacobian matrix if required.">updateOrCheckJacobian</a></span> method of the derived class.  <br /></td></tr>
-<tr class="memitem:a2c979bb5b30ade73c7f113bf5aa8c4ba" id="r_a2c979bb5b30ade73c7f113bf5aa8c4ba"><td class="memItemLeft" align="right" valign="top"><a id="a2c979bb5b30ade73c7f113bf5aa8c4ba" name="a2c979bb5b30ade73c7f113bf5aa8c4ba"></a>
-TFEL_HOST_DEVICE constexpr <a class="el" href="include_2_cyrano_2_behaviour_8hxx.html#a1f775cf4fa3cbc5f015abdd0796e276c">void</a>&#160;</td><td class="memItemRight" valign="bottom"><b>processNewCorrection</b> () noexcept</td></tr>
-<tr class="memdesc:a2c979bb5b30ade73c7f113bf5aa8c4ba"><td class="mdescLeft">&#160;</td><td class="mdescRight">method meant to set bounds on some components of the current correction or to implement a line search or to implement static decondensation. <br /></td></tr>
+<tr class="memitem:a2c979bb5b30ade73c7f113bf5aa8c4ba" id="r_a2c979bb5b30ade73c7f113bf5aa8c4ba"><td class="memItemLeft" align="right" valign="top">TFEL_HOST_DEVICE constexpr <a class="el" href="include_2_cyrano_2_behaviour_8hxx.html#a1f775cf4fa3cbc5f015abdd0796e276c">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2c979bb5b30ade73c7f113bf5aa8c4ba">processNewCorrection</a> () noexcept</td></tr>
+<tr class="memdesc:a2c979bb5b30ade73c7f113bf5aa8c4ba"><td class="mdescLeft">&#160;</td><td class="mdescRight">method meant to set bounds on some components of the current correction or to implement a line search or to implement static decondensation.  <br /></td></tr>
 <tr class="memitem:a20c8540c969c114e10c7148f781c1bcd" id="r_a20c8540c969c114e10c7148f781c1bcd"><td class="memItemLeft" align="right" valign="top">TFEL_HOST_DEVICE constexpr <a class="el" href="include_2_cyrano_2_behaviour_8hxx.html#a1f775cf4fa3cbc5f015abdd0796e276c">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a20c8540c969c114e10c7148f781c1bcd">rejectCurrentCorrection</a> () noexcept</td></tr>
 <tr class="memdesc:a20c8540c969c114e10c7148f781c1bcd"><td class="mdescLeft">&#160;</td><td class="mdescRight">method called when the current correction is rejected.  <br /></td></tr>
+<tr class="memitem:a1e61fbf283b88e3375cd03636f1ab345" id="r_a1e61fbf283b88e3375cd03636f1ab345"><td class="memItemLeft" align="right" valign="top">TFEL_HOST_DEVICE constexpr <a class="el" href="include_2_cyrano_2_behaviour_8hxx.html#a1f775cf4fa3cbc5f015abdd0796e276c">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1e61fbf283b88e3375cd03636f1ab345">processPreviousEstimate</a> () noexcept</td></tr>
+<tr class="memdesc:a1e61fbf283b88e3375cd03636f1ab345"><td class="mdescLeft">&#160;</td><td class="mdescRight">method called when the unknowns are reset to their previous values after the rejection of a correction, before halving the latter.  <br /></td></tr>
 <tr class="memitem:aae9d98c980b603b482c711a552c726f9" id="r_aae9d98c980b603b482c711a552c726f9"><td class="memItemLeft" align="right" valign="top">TFEL_HOST_DEVICE constexpr <a class="el" href="include_2_cyrano_2_behaviour_8hxx.html#a1f775cf4fa3cbc5f015abdd0796e276c">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aae9d98c980b603b482c711a552c726f9">processNewEstimate</a> () noexcept</td></tr>
 <tr class="memdesc:aae9d98c980b603b482c711a552c726f9"><td class="mdescLeft">&#160;</td><td class="mdescRight">method meant to process the new estimate.  <br /></td></tr>
 <tr class="memitem:a0b73e0ac77065b0f80e260519fe698c4" id="r_a0b73e0ac77065b0f80e260519fe698c4"><td class="memItemLeft" align="right" valign="top"><a id="a0b73e0ac77065b0f80e260519fe698c4" name="a0b73e0ac77065b0f80e260519fe698c4"></a>
@@ -2774,7 +2777,7 @@ template&lt;typename Model&gt; </td></tr>
 *brief maximum number of iterations iteration_number_type&#160;</td><td class="memItemRight" valign="bottom"><b>iterMax</b></td></tr>
 <tr class="memitem:a92a70c5868c1e14980dd976dd63518c1" id="r_a92a70c5868c1e14980dd976dd63518c1"><td class="memItemLeft" align="right" valign="top"><a id="a92a70c5868c1e14980dd976dd63518c1" name="a92a70c5868c1e14980dd976dd63518c1"></a>
 bool&#160;</td><td class="memItemRight" valign="bottom"><b>is_delta_zeros_defined</b></td></tr>
-<tr class="memdesc:a92a70c5868c1e14980dd976dd63518c1"><td class="mdescLeft">&#160;</td><td class="mdescRight">boolean stating if an increment of the unknowns has been computed. <br /></td></tr>
+<tr class="memdesc:a92a70c5868c1e14980dd976dd63518c1"><td class="mdescLeft">&#160;</td><td class="mdescRight">boolean stating if an increment of the unknowns has been computed and can be halved if the resolution algorithm fails. <br /></td></tr>
 <tr class="memitem:a01491806c80b084cf41d69ef38bf3f00" id="r_a01491806c80b084cf41d69ef38bf3f00"><td class="memItemLeft" align="right" valign="top"><a id="a01491806c80b084cf41d69ef38bf3f00" name="a01491806c80b084cf41d69ef38bf3f00"></a>
 constexpr auto&#160;</td><td class="memItemRight" valign="bottom"><b>gauss_kronrod_integrate</b> = <a class="el" href="structtfel_1_1math_1_1_gauss_kronrod_quadrature.html">GaussKronrodQuadrature</a>{}</td></tr>
 <tr class="memdesc:a01491806c80b084cf41d69ef38bf3f00"><td class="mdescLeft">&#160;</td><td class="mdescRight">inline object implementing the numerical integration using the Gauss-Kronrod's quadrature adaptative scheme <br /></td></tr>
@@ -4512,6 +4515,34 @@ requires ( <a class="el" href="structtfel_1_1typetraits_1_1_is_fundamental_numer
 
 </div>
 </div>
+<a id="a409a28461afa13c85c26f953f9d69adf" name="a409a28461afa13c85c26f953f9d69adf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a409a28461afa13c85c26f953f9d69adf">&#9670;&#160;</a></span>applyCurrentCorrection()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">TFEL_HOST_DEVICE <a class="el" href="include_2_cyrano_2_behaviour_8hxx.html#a1f775cf4fa3cbc5f015abdd0796e276c">void</a> tfel::math::applyCurrentCorrection </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>add the current correction to the current estimate of the unknowns </p>
+<p>This method calls <span class="tt"><a class="el" href="#a2c979bb5b30ade73c7f113bf5aa8c4ba" title="method meant to set bounds on some components of the current correction or to implement a line search...">processNewCorrection</a></span> before the update of the estimate and <span class="tt"><a class="el" href="#aae9d98c980b603b482c711a552c726f9" title="method meant to process the new estimate.">processNewEstimate</a></span> after it. </p>
+
+</div>
+</div>
 <a id="aa2100e33dc552c595dd1976a865ec65b" name="aa2100e33dc552c595dd1976a865ec65b"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aa2100e33dc552c595dd1976a865ec65b">&#9670;&#160;</a></span>applyPowellDogLegAlgorithm()</h2>
 
@@ -5136,10 +5167,11 @@ template&lt;unsigned short N, typename T&gt; </div>
 <p>check the convergence of the method </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramdir">[in]</td><td class="paramname">e</td><td>current error </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">e</td><td>current error</td></tr>
   </table>
   </dd>
 </dl>
+<p>If this method changes the system to be solved once convergence is reached, the next correction is negligible and halving it is useless. The derived class shall then set <span class="tt"><a class="el" href="#a92a70c5868c1e14980dd976dd63518c1" title="boolean stating if an increment of the unknowns has been computed and can be halved if the resolution...">is_delta_zeros_defined</a></span> to <span class="tt">false</span>: if the next evaluation of the residual fails, the whole estimate is halved. </p>
 
 </div>
 </div>
@@ -12926,6 +12958,34 @@ template&lt;int N&gt; </div>
 
 </div>
 </div>
+<a id="a2c979bb5b30ade73c7f113bf5aa8c4ba" name="a2c979bb5b30ade73c7f113bf5aa8c4ba"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2c979bb5b30ade73c7f113bf5aa8c4ba">&#9670;&#160;</a></span>processNewCorrection()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">TFEL_HOST_DEVICE constexpr <a class="el" href="include_2_cyrano_2_behaviour_8hxx.html#a1f775cf4fa3cbc5f015abdd0796e276c">void</a> tfel::math::processNewCorrection </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel constexpr">constexpr</span><span class="mlabel protected">protected</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>method meant to set bounds on some components of the current correction or to implement a line search or to implement static decondensation. </p>
+<p>This method is called each time a correction is about to be added to the estimate, including when the last correction is halved. It is not called when the whole estimate is halved. </p>
+
+</div>
+</div>
 <a id="aae9d98c980b603b482c711a552c726f9" name="aae9d98c980b603b482c711a552c726f9"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aae9d98c980b603b482c711a552c726f9">&#9670;&#160;</a></span>processNewEstimate()</h2>
 
@@ -12951,6 +13011,34 @@ template&lt;int N&gt; </div>
 
 <p>method meant to process the new estimate. </p>
 <p>This method may be called to apply bounds on the estimate. When this method is called after the update of the estimate by a new correction, any modification of the estimate is added to this correction (<span class="tt">delta_zeros</span>), which thus remains the step actually taken: this method shall not modify the correction itself. </p>
+
+</div>
+</div>
+<a id="a1e61fbf283b88e3375cd03636f1ab345" name="a1e61fbf283b88e3375cd03636f1ab345"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1e61fbf283b88e3375cd03636f1ab345">&#9670;&#160;</a></span>processPreviousEstimate()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">TFEL_HOST_DEVICE constexpr <a class="el" href="include_2_cyrano_2_behaviour_8hxx.html#a1f775cf4fa3cbc5f015abdd0796e276c">void</a> tfel::math::processPreviousEstimate </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel constexpr">constexpr</span><span class="mlabel protected">protected</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>method called when the unknowns are reset to their previous values after the rejection of a correction, before halving the latter. </p>
+<p>This method may be used to restore the variables required by <span class="tt"><a class="el" href="#a2c979bb5b30ade73c7f113bf5aa8c4ba" title="method meant to set bounds on some components of the current correction or to implement a line search...">processNewCorrection</a></span>, which the failed evaluation may have modified. </p>
 
 </div>
 </div>
@@ -13408,7 +13496,7 @@ template&lt;typename real&gt; </div>
 </div><div class="memdoc">
 
 <p>method called when the current correction is rejected. </p>
-<p>This can be used to cancel static decondensation. </p>
+<p>This can be used to cancel static decondensation. This method is called at most once for each call to <span class="tt"><a class="el" href="#a2c979bb5b30ade73c7f113bf5aa8c4ba" title="method meant to set bounds on some components of the current correction or to implement a line search...">processNewCorrection</a></span>. </p>
 
 </div>
 </div>
@@ -14026,8 +14114,9 @@ template&lt;MatrixConcept FixedSizeMatrixType, VectorConcept FixedSizeVectorType
 </div><div class="memdoc">
 
 <p>solve the non linear problem. This methods wraps the resolution algorithm and tries to handles failures of the latter. </p>
-<p>Failure is handled by dividing the last correction by two and restarting the resolution algorithm implemented in <span class="tt"><a class="el" href="#af0d26bdc68c9011316a0ed680dc0a26d" title="solve the non linear problem. This method is called by the solveNonLinearSystem and must contain the ...">solveNonLinearSystem2</a></span>. This can be done several times, up to the moment when the correction allows the resolution algorithm to restart correctly.</p>
+<p>Failure is handled by dividing the last correction by two and restarting the resolution algorithm implemented in <span class="tt"><a class="el" href="#af0d26bdc68c9011316a0ed680dc0a26d" title="solve the non linear problem. This method is called by the solveNonLinearSystem and must contain the ...">solveNonLinearSystem2</a></span>. This can be done several times, up to the moment when the correction allows the resolution algorithm to restart correctly. The last correction is first rejected (see <span class="tt"><a class="el" href="#a20c8540c969c114e10c7148f781c1bcd" title="method called when the current correction is rejected.">rejectCurrentCorrection</a></span>).</p>
 <p>If the resolution algorithm fails before being able to compute a correction, it probably means that the initial estimate given by the user is pretty bad. Since the main usage of the non linear solver is to find the increment of the internal state variables of some physical behaviours, the null vector is a pretty natural choice for an intial estimate, so we simply choose here to divide the initial estimate by two and restart the resolution algorithm implemented in <span class="tt"><a class="el" href="#af0d26bdc68c9011316a0ed680dc0a26d" title="solve the non linear problem. This method is called by the solveNonLinearSystem and must contain the ...">solveNonLinearSystem2</a></span>. Of course, this strategy is questionable in the general case.</p>
+<p>In both cases, the update of the estimate is treated as any other correction (see <span class="tt"><a class="el" href="#a409a28461afa13c85c26f953f9d69adf" title="add the current correction to the current estimate of the unknowns">applyCurrentCorrection</a></span>).</p>
 <dl class="section return"><dt>Returns</dt><dd>true on success </dd></dl>
 
 </div>
@@ -14543,11 +14632,15 @@ template&lt;typename... ExternalWorkSpaceArguments&gt; </div>
 <p>This class has numerous customisation points:</p>
 <ul>
 <li><span class="tt"><a class="el" href="#a1d100c4b5a34c32480ca9e2f2ee0c3d3" title="check the convergence of the method">checkConvergence</a></span>: checks if convergence is achieved.</li>
+<li><span class="tt"><a class="el" href="#a2c979bb5b30ade73c7f113bf5aa8c4ba" title="method meant to set bounds on some components of the current correction or to implement a line search...">processNewCorrection</a></span>: this method is called each time a correction is about to be added to the estimate of the solution. The default implementation does nothing.</li>
 <li><span class="tt"><a class="el" href="#aae9d98c980b603b482c711a552c726f9" title="method meant to process the new estimate.">processNewEstimate</a></span>: this method is called at the beginning of the <span class="tt">resolution and each time the estimate of the solution is updated. The
    default implementation does nothing.</span></li>
 <li><span class="tt"></span>rejectCurrentCorrection<span class="tt">: this method is meant to
    be overloaded by the </span>Child<span class="tt"> class to handle the rejection of the current
    correction. The default implementation does nothing.</span></li>
+<li><span class="tt"></span>processPreviousEstimate<span class="tt">: this method is called when the unknowns are
+   reset to their previous values after the rejection of a correction. The
+   default implementation does nothing.</span></li>
 <li><span class="tt"></span>reportBeginningOfResolution<span class="tt">: this method is meant to be overloaded by
    the </span>Child<span class="tt"> class to <a class="el" href="#a415e76c588543ccb03860d3cdc8a673d" title="This function computes the trace of a st2tost2 as.">trace</a> the beginning of the resolution. The default
    implementation does nothing.</span></li>

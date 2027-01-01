@@ -3,10 +3,12 @@ var structmfront_1_1_implicit_d_s_l_base =
     [ "ImplicitDSLBase", "structmfront_1_1_implicit_d_s_l_base.html#ade295992ec4e2968610eef7e39fdccc8", null ],
     [ "~ImplicitDSLBase", "structmfront_1_1_implicit_d_s_l_base.html#aa1f0dc4cc5c613c6f6db82f73d355a55", null ],
     [ "checkComputeThermodynamicForcesBlock", "structmfront_1_1_implicit_d_s_l_base.html#a49a228a85eece76ae6da6789e029e5f9", null ],
+    [ "checkNormalisationFactors", "structmfront_1_1_implicit_d_s_l_base.html#a51daea31164aa41f22ba68f01cb09f71", null ],
     [ "completeVariableDeclaration", "structmfront_1_1_implicit_d_s_l_base.html#a567089826de548a1cdd899829bad9637", null ],
     [ "endsInputFileProcessing", "structmfront_1_1_implicit_d_s_l_base.html#ab2726947e18d2834bb321377d2dbe765", null ],
     [ "getCodeBlockTemplate", "structmfront_1_1_implicit_d_s_l_base.html#acf09133e464bf5f174b320d2e49d6aba", null ],
     [ "getCodeGenerator", "structmfront_1_1_implicit_d_s_l_base.html#acf8e2a4afcdf5a7c3ac9665b320cf388", null ],
+    [ "getNormalisationFactor", "structmfront_1_1_implicit_d_s_l_base.html#a139eef2fb8b87612d79dc8312a3cfcab", null ],
     [ "getSolver", "structmfront_1_1_implicit_d_s_l_base.html#a5362ba2e617bbcea3359957598d238dc", null ],
     [ "getSymbols", "structmfront_1_1_implicit_d_s_l_base.html#ad01321ae422778a0ddff9c14dd3f2e15", null ],
     [ "isCallableVariable", "structmfront_1_1_implicit_d_s_l_base.html#a46dc5e5f5d3c8550263eff7a5628c3d2", null ],
@@ -40,6 +42,7 @@ var structmfront_1_1_implicit_d_s_l_base =
     [ "treatTheta", "structmfront_1_1_implicit_d_s_l_base.html#a0776627fbb36587a88c36b71fe776999", null ],
     [ "treatUnknownKeyword", "structmfront_1_1_implicit_d_s_l_base.html#a5a45acdae70d8ec24a8659cbaa20574e", null ],
     [ "treatUnknownVariableMethod", "structmfront_1_1_implicit_d_s_l_base.html#a38a33e238c9f72265778d0f60fd3f921", null ],
+    [ "has_elastic_normalisation_factor", "structmfront_1_1_implicit_d_s_l_base.html#ac670933382ecb4361dbedc893ac027b6", null ],
     [ "linear_solver", "structmfront_1_1_implicit_d_s_l_base.html#a07eb0865762db7f7308bc9730272a869", null ],
     [ "solver", "structmfront_1_1_implicit_d_s_l_base.html#a9d74ba345b1ca4db5d82b4815398995f", null ]
 ];

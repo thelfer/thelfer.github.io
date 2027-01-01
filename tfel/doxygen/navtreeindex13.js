@@ -1,7 +1,9 @@
 var NAVTREEINDEX13 =
 {
+"namespacetfel_1_1math.html#af944b60fb53c166c7f8f18f25fc2f702":[5,0,9,1,1011],
+"namespacetfel_1_1math.html#af9ab570bca98a231439850399ddd1ab7":[5,0,9,1,913],
 "namespacetfel_1_1math.html#afbb49f92b808e14ffba5226e99c82e7e":[5,0,9,1,765],
-"namespacetfel_1_1math.html#afe180717d80c6d7e9af64539b3cf591f":[5,0,9,1,918],
+"namespacetfel_1_1math.html#afe180717d80c6d7e9af64539b3cf591f":[5,0,9,1,919],
 "namespacetfel_1_1math_1_1ieee754.html":[5,0,9,1,1],
 "namespacetfel_1_1math_1_1ieee754.html#a0226d7f8106bc6889f0500ab747fb766":[5,0,9,1,1,4],
 "namespacetfel_1_1math_1_1ieee754.html#a32e8329a1f3c8276f6dfad5507e8032e":[5,0,9,1,1,3],
@@ -16,17 +18,19 @@ var NAVTREEINDEX13 =
 "namespacetfel_1_1math_1_1ieee754.html#abf50962f503ef6aaec8db07ea8bae98a":[5,0,9,1,1,8],
 "namespacetfel_1_1math_1_1ieee754.html#add4cffb31c0fb5e82030fe9a3efc4063":[5,0,9,1,1,1],
 "namespacetfel_1_1math_1_1internals.html":[5,0,9,1,0],
-"namespacetfel_1_1math_1_1internals.html#a0ceb9426201673253f0337d6f2e03eb4":[5,0,9,1,0,134],
+"namespacetfel_1_1math_1_1internals.html#a0ceb9426201673253f0337d6f2e03eb4":[5,0,9,1,0,136],
 "namespacetfel_1_1math_1_1internals.html#a2172ebb93873918511fffd0c6e43013d":[5,0,9,1,0,130],
 "namespacetfel_1_1math_1_1internals.html#a3dd7a997d54431940f88502e0d543d9b":[5,0,9,1,0,118],
 "namespacetfel_1_1math_1_1internals.html#a426a2eea3a02275be277669461f3e767":[5,0,9,1,0,121],
 "namespacetfel_1_1math_1_1internals.html#a48b0bf26a1d1d99d98a2d83c62282d3d":[5,0,9,1,0,125],
+"namespacetfel_1_1math_1_1internals.html#a54dfa9deda968cb3db242997441d0de4":[5,0,9,1,0,134],
 "namespacetfel_1_1math_1_1internals.html#a6b17ee5c3e55bb26e3582f68510aa3e1":[5,0,9,1,0,119],
 "namespacetfel_1_1math_1_1internals.html#a6ef7f5192413463dc20225586989f271":[5,0,9,1,0,126],
 "namespacetfel_1_1math_1_1internals.html#a7371092167c6e3faebf84e26b26bdfaf":[5,0,9,1,0,132],
 "namespacetfel_1_1math_1_1internals.html#a79ba194e607fff93c0ff57431c0c75eb":[5,0,9,1,0,120],
 "namespacetfel_1_1math_1_1internals.html#a854a0b511816c39dd18bcfdc0c6bb0e0":[5,0,9,1,0,131],
-"namespacetfel_1_1math_1_1internals.html#a8aaa9173b903435043857030b84b59e6":[5,0,9,1,0,133],
+"namespacetfel_1_1math_1_1internals.html#a897aa67ee35072349e629e69cb9fcc87":[5,0,9,1,0,133],
+"namespacetfel_1_1math_1_1internals.html#a8aaa9173b903435043857030b84b59e6":[5,0,9,1,0,135],
 "namespacetfel_1_1math_1_1internals.html#aa528ade1303282fec9a78f138a55558a":[5,0,9,1,0,127],
 "namespacetfel_1_1math_1_1internals.html#ab2091a33853a4509c6572a9801387fd7":[5,0,9,1,0,123],
 "namespacetfel_1_1math_1_1internals.html#ad358764be6483052d5659ecbdfde42a9":[5,0,9,1,0,124],
@@ -245,9 +249,5 @@ var NAVTREEINDEX13 =
 "structabaqus_1_1_abaqus_un_supported_case_handler.html":[5,0,0,44],
 "structabaqus_1_1_abaqus_un_supported_case_handler.html":[7,0,0,44],
 "structabaqus_1_1_extract_and_convert_tangent_operator.html":[5,0,0,53],
-"structabaqus_1_1_extract_and_convert_tangent_operator.html":[7,0,0,53],
-"structabaqus_1_1_extract_and_convert_tangent_operator_3_01tfel_1_1material_1_1_modelling_hypothedf45655b1ca7360ac05719e53ec5b8d2.html":[5,0,0,54],
-"structabaqus_1_1_extract_and_convert_tangent_operator_3_01tfel_1_1material_1_1_modelling_hypothedf45655b1ca7360ac05719e53ec5b8d2.html":[7,0,0,54],
-"structabaqus_1_1_stress_free_expansion_handler_type.html":[5,0,0,0],
-"structabaqus_1_1_stress_free_expansion_handler_type.html":[7,0,0,0]
+"structabaqus_1_1_extract_and_convert_tangent_operator.html":[7,0,0,53]
 };

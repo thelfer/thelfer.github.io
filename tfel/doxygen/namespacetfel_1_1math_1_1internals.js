@@ -133,6 +133,8 @@ var namespacetfel_1_1math_1_1internals =
     [ "getTensorComponentColumnIndex", "namespacetfel_1_1math_1_1internals.html#a2172ebb93873918511fffd0c6e43013d", null ],
     [ "getTensorComponentRowIndex", "namespacetfel_1_1math_1_1internals.html#a854a0b511816c39dd18bcfdc0c6bb0e0", null ],
     [ "getVectorComponent", "namespacetfel_1_1math_1_1internals.html#a7371092167c6e3faebf84e26b26bdfaf", null ],
+    [ "isInvertible", "namespacetfel_1_1math_1_1internals.html#a897aa67ee35072349e629e69cb9fcc87", null ],
+    [ "isValidSolution", "namespacetfel_1_1math_1_1internals.html#a54dfa9deda968cb3db242997441d0de4", null ],
     [ "previous", "namespacetfel_1_1math_1_1internals.html#a8aaa9173b903435043857030b84b59e6", null ],
     [ "sparse_product_terms", "namespacetfel_1_1math_1_1internals.html#a0ceb9426201673253f0337d6f2e03eb4", null ]
 ];

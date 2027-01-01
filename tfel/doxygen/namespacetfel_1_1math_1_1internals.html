@@ -297,6 +297,10 @@ template&lt;typename AbscissaType, typename ValueType&gt; </td></tr>
 <tr class="memitem:add6b1de5b47f07ec85bfeee80fe5c94c template"><td class="memItemLeft" align="right" valign="top">TFEL_HOST_DEVICE constexpr unsigned short&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#add6b1de5b47f07ec85bfeee80fe5c94c">getSize</a> (const unsigned short d) noexcept</td></tr>
 <tr class="memitem:a48b0bf26a1d1d99d98a2d83c62282d3d" id="r_a48b0bf26a1d1d99d98a2d83c62282d3d"><td class="memTemplParams" colspan="2">template&lt;typename ValueType, std::size_t c, typename A, typename B, std::size_t... t&gt; </td></tr>
 <tr class="memitem:a48b0bf26a1d1d99d98a2d83c62282d3d template"><td class="memItemLeft" align="right" valign="top">TFEL_HOST_DEVICE constexpr ValueType&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a48b0bf26a1d1d99d98a2d83c62282d3d">computeSparseProductComponent</a> (const A &amp;a, const B &amp;b, const std::index_sequence&lt; t... &gt; &amp;) noexcept</td></tr>
+<tr class="memitem:a897aa67ee35072349e629e69cb9fcc87" id="r_a897aa67ee35072349e629e69cb9fcc87"><td class="memTemplParams" colspan="2">template&lt;bool use_exceptions, typename T&gt; </td></tr>
+<tr class="memitem:a897aa67ee35072349e629e69cb9fcc87 template"><td class="memItemLeft" align="right" valign="top">TFEL_HOST_DEVICE constexpr bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a897aa67ee35072349e629e69cb9fcc87">isInvertible</a> (const T v, const T eps) noexcept</td></tr>
+<tr class="memitem:a54dfa9deda968cb3db242997441d0de4" id="r_a54dfa9deda968cb3db242997441d0de4"><td class="memTemplParams" colspan="2">template&lt;bool use_exceptions, typename... T&gt; </td></tr>
+<tr class="memitem:a54dfa9deda968cb3db242997441d0de4 template"><td class="memItemLeft" align="right" valign="top">TFEL_HOST_DEVICE constexpr bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a54dfa9deda968cb3db242997441d0de4">isValidSolution</a> (const T... x) noexcept</td></tr>
 <tr class="memitem:aa528ade1303282fec9a78f138a55558a" id="r_aa528ade1303282fec9a78f138a55558a"><td class="memTemplParams" colspan="2">template&lt;typename MathObjectType&gt; </td></tr>
 <tr class="memitem:aa528ade1303282fec9a78f138a55558a template"><td class="memItemLeft" align="right" valign="top">constexpr unsigned short&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa528ade1303282fec9a78f138a55558a">getDerivativeSubBlockExtent</a> ()</td></tr>
 <tr class="memdesc:aa528ade1303282fec9a78f138a55558a"><td class="mdescLeft">&#160;</td><td class="mdescRight">return the number of components of a scalar (1) or of a tensorial object (the size of its array policy), i.e. the number of rows or columns of a derivative sub-block in its base matrix.  <br /></td></tr>
@@ -900,6 +904,92 @@ template&lt;unsigned short N, typename ValueType&gt; </div>
   </table>
   </dd>
 </dl>
+
+</div>
+</div>
+<a id="a897aa67ee35072349e629e69cb9fcc87" name="a897aa67ee35072349e629e69cb9fcc87"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a897aa67ee35072349e629e69cb9fcc87">&#9670;&#160;</a></span>isInvertible()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;bool use_exceptions, typename T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">TFEL_HOST_DEVICE constexpr bool tfel::math::internals::isInvertible </td>
+          <td>(</td>
+          <td class="paramtype">const T</td>          <td class="paramname"><span class="paramname"><em>v</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const T</td>          <td class="paramname"><span class="paramname"><em>eps</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel constexpr">constexpr</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<dl class="section return"><dt>Returns</dt><dd>if a pivot, or a determinant, allows the resolution of a linear system </dd></dl>
+<dl class="tparams"><dt>Template Parameters</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">use_exceptions</td><td>if true, only a null value is rejected. If false, a value which is not finite is rejected as well </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">v</td><td>value tested </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">eps</td><td>value below which a pivot is considered null </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a54dfa9deda968cb3db242997441d0de4" name="a54dfa9deda968cb3db242997441d0de4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a54dfa9deda968cb3db242997441d0de4">&#9670;&#160;</a></span>isValidSolution()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;bool use_exceptions, typename... T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">TFEL_HOST_DEVICE constexpr bool tfel::math::internals::isValidSolution </td>
+          <td>(</td>
+          <td class="paramtype">const T...</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel constexpr">constexpr</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<dl class="section return"><dt>Returns</dt><dd>if the solution of a linear system is valid </dd></dl>
+<dl class="tparams"><dt>Template Parameters</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">use_exceptions</td><td>if true, the solution is not tested. If false, a solution which is not finite is rejected </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">x</td><td>values tested </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section note"><dt>Note</dt><dd>after a backward substitution, only the first unknown has to be tested, as it is computed from all the others </dd></dl>
 
 </div>
 </div>

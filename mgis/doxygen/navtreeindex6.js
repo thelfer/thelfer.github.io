@@ -1,5 +1,9 @@
 var NAVTREEINDEX6 =
 {
+"structmgis_1_1function_1_1internals_1_1_element_index_type_selector.html":[3,0,1,5,0,61],
+"structmgis_1_1function_1_1internals_1_1_element_index_type_selector_3_01true_00_01_space_01_4.html":[3,0,1,5,0,62],
+"structmgis_1_1function_1_1internals_1_1_element_index_type_selector_3_01true_00_01_space_01_4.html#a7453409a22f46839b2e7aa1a80831da7":[3,0,1,5,0,62,0],
+"structmgis_1_1function_1_1internals_1_1_element_workspace_selector.html":[3,0,1,5,0,63],
 "structmgis_1_1function_1_1internals_1_1_element_workspace_selector_3_01true_00_01_space_01_4.html":[3,0,1,5,0,64],
 "structmgis_1_1function_1_1internals_1_1_element_workspace_selector_3_01true_00_01_space_01_4.html#a01e1ec10e51c9e55ff86dbb7e39688b3":[3,0,1,5,0,64,0],
 "structmgis_1_1function_1_1internals_1_1_evaluator_result_query.html":[3,0,1,5,0,27],
@@ -245,9 +249,5 @@ var NAVTREEINDEX6 =
 "structmgis_1_1python_1_1_behaviour_data_view.html#ab005899c270382e91a4089f1e8209076":[3,0,1,2,0,0],
 "structmgis__bv___behaviour_data_view.html":[3,0,3],
 "structmgis__bv___behaviour_data_view.html#a1c1140ff7202398b3b731af2ccc59e36":[3,0,3,0],
-"structmgis__bv___behaviour_data_view.html#a47c447948abe8ec22254d2f82fe91135":[3,0,3,6],
-"structmgis__bv___behaviour_data_view.html#a61233257a12e24e444e4c04826c43cc4":[3,0,3,4],
-"structmgis__bv___behaviour_data_view.html#a643b21e5542ba9e95a94d4856b58d42e":[3,0,3,2],
-"structmgis__bv___behaviour_data_view.html#a6f272a3569708c8d07d8c3f07d99fdac":[3,0,3,5],
-"structmgis__bv___behaviour_data_view.html#a81716d68975765ed3160668f5b98dc5b":[3,0,3,3]
+"structmgis__bv___behaviour_data_view.html#a47c447948abe8ec22254d2f82fe91135":[3,0,3,6]
 };

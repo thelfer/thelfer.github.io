@@ -162,11 +162,17 @@ Functions</h2></td></tr>
   </dd>
 </dl>
 <dl class="section note"><dt>Note</dt><dd>: the type of integration to be performed, must be explicitely set in d.K[0], as follows (see the <span class="tt">IntegrationType</span> enum).</dd></dl>
-<p>If d.K[0] is greater than 50, the speed of sound must be computed.</p>
+<p>If d.K[0] is greater than 500, the state variables at the end of the time step contain an estimate of their values from which the resolution of the implicit system can start. This value must only be used if the <span class="tt">usesFinalStateAsInitialEstimate</span> member of the behaviour is true.</p>
+<p>Let K0 be equal to:</p>
+<ul>
+<li>d.K[0] - 1000 if d.K[0] is greater than 500</li>
+<li>d.K[0] otherwise.</li>
+</ul>
+<p>If K0 is greater than 50, the speed of sound must be computed.</p>
 <p>Let Ke be equal to:</p>
 <ul>
-<li>d.K[0] - 100 if d.K[0] is greater than 50</li>
-<li>d.K[0] otherwise.</li>
+<li>K0 - 100 if K0 is greater than 50</li>
+<li>K0 otherwise.</li>
 </ul>
 <p>If Ke is negative, only the prediction operator is computed and no behaviour integration is performed.</p>
 <p>Ke has the following meaning:</p>

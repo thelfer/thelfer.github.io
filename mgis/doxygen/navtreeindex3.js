@@ -1,5 +1,7 @@
 var NAVTREEINDEX3 =
 {
+"structmgis_1_1_threaded_task_result.html#a1de6a25f3f1fb90a92bc30db4c25eec0":[1,0,0,13,7],
+"structmgis_1_1_threaded_task_result.html#a1de6a25f3f1fb90a92bc30db4c25eec0":[1,0,0,14,5],
 "structmgis_1_1_threaded_task_result.html#a1de6a25f3f1fb90a92bc30db4c25eec0":[3,0,1,21,7],
 "structmgis_1_1_threaded_task_result.html#a1de6a25f3f1fb90a92bc30db4c25eec0":[3,0,1,22,5],
 "structmgis_1_1_threaded_task_result.html#a2552244902475146de9b2cec697f2240":[1,0,0,13,14],
@@ -89,7 +91,7 @@ var NAVTREEINDEX3 =
 "structmgis_1_1behaviour_1_1_behaviour_description.html":[3,0,1,3,6],
 "structmgis_1_1behaviour_1_1_behaviour_description.html#a0be9d420e49914371aae67cd4c0e0ec9":[3,0,1,3,6,8],
 "structmgis_1_1behaviour_1_1_behaviour_description.html#a0ca7abea03410af40be79721a88f2e00":[3,0,1,3,6,7],
-"structmgis_1_1behaviour_1_1_behaviour_description.html#a17982810349c98d03cbc31f7e6ee6f14":[3,0,1,3,6,31],
+"structmgis_1_1behaviour_1_1_behaviour_description.html#a17982810349c98d03cbc31f7e6ee6f14":[3,0,1,3,6,32],
 "structmgis_1_1behaviour_1_1_behaviour_description.html#a28d6cd96c4e411cb7e34c196bc815626":[3,0,1,3,6,20],
 "structmgis_1_1behaviour_1_1_behaviour_description.html#a34fde0995b3e72d73689e8d471c8c84f":[3,0,1,3,6,16],
 "structmgis_1_1behaviour_1_1_behaviour_description.html#a443379838de05873285dc8074e29c866":[3,0,1,3,6,0],
@@ -110,8 +112,9 @@ var NAVTREEINDEX3 =
 "structmgis_1_1behaviour_1_1_behaviour_description.html#ac9bb9a643a4d0ecc729377dc0b14d774":[3,0,1,3,6,27],
 "structmgis_1_1behaviour_1_1_behaviour_description.html#ad2fc9829363e8bd2ed0dc1dae21900ff":[3,0,1,3,6,28],
 "structmgis_1_1behaviour_1_1_behaviour_description.html#ad6337b3da2a5f0ff4cfc45fc76e45576":[3,0,1,3,6,29],
-"structmgis_1_1behaviour_1_1_behaviour_description.html#ad6dc7751532bf909ed4ce1912c4b4466":[3,0,1,3,6,30],
+"structmgis_1_1behaviour_1_1_behaviour_description.html#ad6dc7751532bf909ed4ce1912c4b4466":[3,0,1,3,6,31],
 "structmgis_1_1behaviour_1_1_behaviour_description.html#ad7a4d20484dee4cee17bd1bcad8abda3":[3,0,1,3,6,5],
+"structmgis_1_1behaviour_1_1_behaviour_description.html#adb77870641a38060cc257559353eb01d":[3,0,1,3,6,30],
 "structmgis_1_1behaviour_1_1_behaviour_description.html#ae1d4d4e2c8d6c5379647882e461ffbe7":[3,0,1,3,6,12],
 "structmgis_1_1behaviour_1_1_behaviour_description.html#aeb80b344b15b2f0f9c6ff95b1d97e28e":[3,0,1,3,6,25],
 "structmgis_1_1behaviour_1_1_behaviour_description.html#aef115ac582da22780aa29d848b19171e":[3,0,1,3,6,24],
@@ -130,6 +133,7 @@ var NAVTREEINDEX3 =
 "structmgis_1_1behaviour_1_1_behaviour_initialize_function.html#ad7b4bea2e575c2009671b06e7a18e792":[3,0,1,3,1,5],
 "structmgis_1_1behaviour_1_1_behaviour_integration_options.html":[3,0,1,3,8],
 "structmgis_1_1behaviour_1_1_behaviour_integration_options.html#a26e87b09de38794c921073e1e53329b6":[3,0,1,3,8,1],
+"structmgis_1_1behaviour_1_1_behaviour_integration_options.html#a569ed24196bcea39792b063c04f93c95":[3,0,1,3,8,2],
 "structmgis_1_1behaviour_1_1_behaviour_integration_options.html#a86868da4124e4cddaa1f120d0e4e1a89":[3,0,1,3,8,0],
 "structmgis_1_1behaviour_1_1_behaviour_integration_result.html":[3,0,1,3,9],
 "structmgis_1_1behaviour_1_1_behaviour_integration_result.html#a037c5b8290006a97ce1fb85b24dc14a4":[3,0,1,3,9,7],
@@ -245,9 +249,5 @@ var NAVTREEINDEX3 =
 "structmgis_1_1behaviour_1_1_material_state_manager_1_1_mutable_field_holder.html":[3,0,1,3,17,0],
 "structmgis_1_1behaviour_1_1_material_state_manager_1_1_mutable_field_holder.html#a0acfb23be44f841a18f7647393b9c9ae":[3,0,1,3,17,0,1],
 "structmgis_1_1behaviour_1_1_material_state_manager_1_1_mutable_field_holder.html#a5607552c6608e592fecc998c41e3baa6":[3,0,1,3,17,0,0],
-"structmgis_1_1behaviour_1_1_material_state_manager_1_1_mutable_field_holder.html#ad0366b34a562eec7ba37f5d026167c23":[3,0,1,3,17,0,2],
-"structmgis_1_1behaviour_1_1_material_state_manager_initializer.html":[3,0,1,3,16],
-"structmgis_1_1behaviour_1_1_material_state_manager_initializer.html#a30c6dea85dd343bb89111f25dfd8609f":[3,0,1,3,16,5],
-"structmgis_1_1behaviour_1_1_material_state_manager_initializer.html#a47a626ba8f980b04dfc697520855b8ba":[3,0,1,3,16,4],
-"structmgis_1_1behaviour_1_1_material_state_manager_initializer.html#a6f32622bc584137988b82c709002266f":[3,0,1,3,16,6]
+"structmgis_1_1behaviour_1_1_material_state_manager_1_1_mutable_field_holder.html#ad0366b34a562eec7ba37f5d026167c23":[3,0,1,3,17,0,2]
 };

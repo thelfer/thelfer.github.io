@@ -160,11 +160,17 @@ Public Attributes</h2></td></tr>
 
 <p>the stiffness matrix. </p>
 <p>On input, the first element of K (K[0]) must contain the type of type of computation to be performed.</p>
-<p>If K[0] is greater than 50, the speed of sound is computed.</p>
+<p>If K[0] is greater than 500, the state variables at the end of the time step contain an estimate of their values (see the <span class="tt">integrate</span> function).</p>
+<p>Let K0 be equal to:</p>
+<ul>
+<li>K[0] - 1000 if K[0] is greater than 500</li>
+<li>K[0] otherwise.</li>
+</ul>
+<p>If K0 is greater than 50, the speed of sound is computed.</p>
 <p>Let Ke be equal to:</p>
 <ul>
-<li>K[0] - 100 if K[0] is greater than 50</li>
-<li>K[0] otherwise.</li>
+<li>K0 - 100 if K0 is greater than 50</li>
+<li>K0 otherwise.</li>
 </ul>
 <p>If Ke is negative, only the prediction operator is computed and no behaviour integration is performed.</p>
 <p>Ke has the following meaning:</p>

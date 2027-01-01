@@ -204,6 +204,8 @@ var NAVTREEINDEX2 =
 "structmgis_1_1_libraries_manager.html#af6f6b65f55cb6ab217a892a68609df45":[3,0,1,17,78],
 "structmgis_1_1_libraries_manager.html#af733bfb377ff7e9df739e70ecf135f2e":[1,0,0,9,16],
 "structmgis_1_1_libraries_manager.html#af733bfb377ff7e9df739e70ecf135f2e":[3,0,1,17,16],
+"structmgis_1_1_libraries_manager.html#af8360a38858bfcf9618654519a7a5ac6":[1,0,0,9,79],
+"structmgis_1_1_libraries_manager.html#af8360a38858bfcf9618654519a7a5ac6":[3,0,1,17,79],
 "structmgis_1_1_libraries_manager.html#af9c1e6d1d2d89acdf9568577152c829d":[1,0,0,9,69],
 "structmgis_1_1_libraries_manager.html#af9c1e6d1d2d89acdf9568577152c829d":[3,0,1,17,69],
 "structmgis_1_1_libraries_manager.html#afa00b3120f9092f9b0840c92e11919a1":[1,0,0,9,27],
@@ -247,7 +249,5 @@ var NAVTREEINDEX2 =
 "structmgis_1_1_threaded_task_result.html#a1dceb69de715049cb7f0ffee5ee1ac60":[1,0,0,13,9],
 "structmgis_1_1_threaded_task_result.html#a1dceb69de715049cb7f0ffee5ee1ac60":[1,0,0,14,6],
 "structmgis_1_1_threaded_task_result.html#a1dceb69de715049cb7f0ffee5ee1ac60":[3,0,1,21,9],
-"structmgis_1_1_threaded_task_result.html#a1dceb69de715049cb7f0ffee5ee1ac60":[3,0,1,22,6],
-"structmgis_1_1_threaded_task_result.html#a1de6a25f3f1fb90a92bc30db4c25eec0":[1,0,0,13,7],
-"structmgis_1_1_threaded_task_result.html#a1de6a25f3f1fb90a92bc30db4c25eec0":[1,0,0,14,5]
+"structmgis_1_1_threaded_task_result.html#a1dceb69de715049cb7f0ffee5ee1ac60":[3,0,1,22,6]
 };

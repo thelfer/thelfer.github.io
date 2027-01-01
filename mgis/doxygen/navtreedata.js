@@ -70,10 +70,10 @@ var NAVTREEINDEX =
 "dir_418e45bd109328e4982cec3cc32131fc.html",
 "structmgis_1_1_context_initializer.html",
 "structmgis_1_1_threaded_task_result.html#a1de6a25f3f1fb90a92bc30db4c25eec0",
-"structmgis_1_1behaviour_1_1_material_state_manager_initializer.html#a7514099015c9a099275450b22454cf6d",
-"structmgis_1_1function_1_1_quantity_modifier.html#a553e0f157abaf2330eb9a7dfa23e7a56",
-"structmgis_1_1function_1_1internals_1_1_element_workspace_selector_3_01true_00_01_space_01_4.html",
-"structmgis__bv___behaviour_data_view.html#ae315babd9ec8453daa7c8f7db405ea3f"
+"structmgis_1_1behaviour_1_1_material_state_manager_initializer.html",
+"structmgis_1_1function_1_1_quantity_modifier.html#a1f6e64b5413e745563054a009db44e3e",
+"structmgis_1_1function_1_1internals_1_1_element_index_type_selector.html",
+"structmgis__bv___behaviour_data_view.html#a61233257a12e24e444e4c04826c43cc4"
 ];
 
 var SYNCONMSG = 'click to disable panel synchronization';

@@ -112,6 +112,8 @@ Public Attributes</h2></td></tr>
 <tr class="memitem:a86868da4124e4cddaa1f120d0e4e1a89" id="r_a86868da4124e4cddaa1f120d0e4e1a89"><td class="memItemLeft" align="right" valign="top"><a id="a86868da4124e4cddaa1f120d0e4e1a89" name="a86868da4124e4cddaa1f120d0e4e1a89"></a>
 bool&#160;</td><td class="memItemRight" valign="bottom"><b>compute_speed_of_sound</b> = false</td></tr>
 <tr class="memdesc:a86868da4124e4cddaa1f120d0e4e1a89"><td class="mdescLeft">&#160;</td><td class="mdescRight">if true, the speed of sound shall be computed <br /></td></tr>
+<tr class="memitem:a569ed24196bcea39792b063c04f93c95" id="r_a569ed24196bcea39792b063c04f93c95"><td class="memItemLeft" align="right" valign="top">std::optional&lt; bool &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a569ed24196bcea39792b063c04f93c95">use_final_state_as_initial_estimate</a></td></tr>
+<tr class="memdesc:a569ed24196bcea39792b063c04f93c95"><td class="mdescLeft">&#160;</td><td class="mdescRight">if true, the state variables at the end of the time step contain an estimate of their values, such as the ones computed at the previous iteration of the calling solver, from which the behaviour can start the resolution of its implicit system.  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>structure defining various option </p>
@@ -131,6 +133,24 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>compute_speed_of_soun
 <div class="line">        IntegrationType::INTEGRATION_CONSISTENT_TANGENT_OPERATOR</div>
 </div><!-- fragment -->
 <p>type of integration to be performed </p>
+
+</div>
+</div>
+<a id="a569ed24196bcea39792b063c04f93c95" name="a569ed24196bcea39792b063c04f93c95"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a569ed24196bcea39792b063c04f93c95">&#9670;&#160;</a></span>use_final_state_as_initial_estimate</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::optional&lt;bool&gt; mgis::behaviour::BehaviourIntegrationOptions::use_final_state_as_initial_estimate</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>if true, the state variables at the end of the time step contain an estimate of their values, such as the ones computed at the previous iteration of the calling solver, from which the behaviour can start the resolution of its implicit system. </p>
+<p>If this option is not defined, this estimate is used if the states are handled by a <span class="tt"><a class="el" href="structmgis_1_1behaviour_1_1_material_data_manager.html" title="structure in charge of handling the data associated with a material in an optimized way....">MaterialDataManager</a></span>, and is not used otherwise.</p>
+<p>This option has no effect if the behaviour does not support it (see <span class="tt"><a class="el" href="structmgis_1_1behaviour_1_1_behaviour_description.html#adb77870641a38060cc257559353eb01d" title="this boolean is true if the resolution of the implicit system by the behaviour can start from the sta...">BehaviourDescription::usesFinalStateAsInitialEstimate</a></span>). </p>
 
 </div>
 </div>

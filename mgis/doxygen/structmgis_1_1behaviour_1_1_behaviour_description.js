@@ -30,6 +30,7 @@ var structmgis_1_1behaviour_1_1_behaviour_description =
     [ "thermodynamic_forces", "structmgis_1_1behaviour_1_1_behaviour_description.html#ac9bb9a643a4d0ecc729377dc0b14d774", null ],
     [ "to_blocks", "structmgis_1_1behaviour_1_1_behaviour_description.html#ad2fc9829363e8bd2ed0dc1dae21900ff", null ],
     [ "unit_system", "structmgis_1_1behaviour_1_1_behaviour_description.html#ad6337b3da2a5f0ff4cfc45fc76e45576", null ],
+    [ "usesFinalStateAsInitialEstimate", "structmgis_1_1behaviour_1_1_behaviour_description.html#adb77870641a38060cc257559353eb01d", null ],
     [ "usparams", "structmgis_1_1behaviour_1_1_behaviour_description.html#ad6dc7751532bf909ed4ce1912c4b4466", null ],
     [ "validator", "structmgis_1_1behaviour_1_1_behaviour_description.html#a17982810349c98d03cbc31f7e6ee6f14", null ]
 ];

@@ -78,5 +78,6 @@ var structmgis_1_1_libraries_manager =
     [ "requiresThermalExpansionCoefficientTensor", "structmgis_1_1_libraries_manager.html#ac43a74bf9773a82961ca50f8b1be1011", null ],
     [ "setParameter", "structmgis_1_1_libraries_manager.html#af639843e49904ad4e57facdc49e8fcb6", null ],
     [ "setParameter", "structmgis_1_1_libraries_manager.html#afd06b7ae7a8429381f3732631ee6b6f0", null ],
-    [ "setParameter", "structmgis_1_1_libraries_manager.html#af6f6b65f55cb6ab217a892a68609df45", null ]
+    [ "setParameter", "structmgis_1_1_libraries_manager.html#af6f6b65f55cb6ab217a892a68609df45", null ],
+    [ "usesFinalStateAsInitialEstimate", "structmgis_1_1_libraries_manager.html#af8360a38858bfcf9618654519a7a5ac6", null ]
 ];

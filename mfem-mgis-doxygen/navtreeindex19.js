@@ -1,5 +1,8 @@
 var NAVTREEINDEX19 =
 {
+"structmfem__mgis_1_1_mesh_facet_shape_functions.html#a1327388f0f8ba048f75c26fa7310dba8":[3,0,0,74,2],
+"structmfem__mgis_1_1_mesh_facet_shape_functions.html#af2f44ae8dc82ae4d864de560897859ab":[1,0,0,71,0],
+"structmfem__mgis_1_1_mesh_facet_shape_functions.html#af2f44ae8dc82ae4d864de560897859ab":[3,0,0,74,0],
 "structmfem__mgis_1_1_mesh_facet_traits.html":[1,0,0,72],
 "structmfem__mgis_1_1_mesh_facet_traits.html":[3,0,0,75],
 "structmfem__mgis_1_1_mesh_facet_traits_3_01_mesh_facet2_d_01_4.html":[1,0,0,73],
@@ -246,8 +249,5 @@ var NAVTREEINDEX19 =
 "structmfem__mgis_1_1_multi_material_non_linear_integrator.html#ae75d6e16890a98e613f6640f07fde86c":[3,0,0,180,7],
 "structmfem__mgis_1_1_multi_material_non_linear_integrator.html#aece4a253eeb1a43b8ec60b264833af04":[1,0,0,177,21],
 "structmfem__mgis_1_1_multi_material_non_linear_integrator.html#aece4a253eeb1a43b8ec60b264833af04":[3,0,0,180,21],
-"structmfem__mgis_1_1_multi_material_non_linear_integrator.html#aef3bfa89a2b7374dc1e25e0be1243349":[1,0,0,177,6],
-"structmfem__mgis_1_1_multi_material_non_linear_integrator.html#aef3bfa89a2b7374dc1e25e0be1243349":[3,0,0,180,6],
-"structmfem__mgis_1_1_multiple_curves.html":[1,0,0,264],
-"structmfem__mgis_1_1_multiple_curves.html":[3,0,0,267]
+"structmfem__mgis_1_1_multi_material_non_linear_integrator.html#aef3bfa89a2b7374dc1e25e0be1243349":[1,0,0,177,6]
 };

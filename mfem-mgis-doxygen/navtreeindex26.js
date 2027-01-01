@@ -1,5 +1,8 @@
 var NAVTREEINDEX26 =
 {
+"structmfem__mgis_1_1_partial_quadrature_space.html#a3018ef2639ee119f8e1c6c680eef847f":[3,0,0,255,5],
+"structmfem__mgis_1_1_partial_quadrature_space.html#a392151713eaa160ac3e531068d3ff662":[1,0,0,252,21],
+"structmfem__mgis_1_1_partial_quadrature_space.html#a392151713eaa160ac3e531068d3ff662":[3,0,0,255,21],
 "structmfem__mgis_1_1_partial_quadrature_space.html#a4ee6735786b0ab1f2c1e87783698fa2f":[1,0,0,252,2],
 "structmfem__mgis_1_1_partial_quadrature_space.html#a4ee6735786b0ab1f2c1e87783698fa2f":[3,0,0,255,2],
 "structmfem__mgis_1_1_partial_quadrature_space.html#a4f08e6709463ec82360800ee702f41e9":[1,0,0,252,12],
@@ -246,8 +249,5 @@ var NAVTREEINDEX26 =
 "structmfem__mgis_1_1_points_set_curves_writer.html#a74d5e3c34578f9a0f184184b48cbd7ac":[3,0,0,273,4],
 "structmfem__mgis_1_1_points_set_curves_writer.html#a9531ef7b652fde6e3cc4dd9580b90d43":[1,0,0,270,2],
 "structmfem__mgis_1_1_points_set_curves_writer.html#a9531ef7b652fde6e3cc4dd9580b90d43":[3,0,0,273,2],
-"structmfem__mgis_1_1_points_set_curves_writer.html#a966809c1413be4897ff7db55d0d60b78":[1,0,0,270,5],
-"structmfem__mgis_1_1_points_set_curves_writer.html#a966809c1413be4897ff7db55d0d60b78":[3,0,0,273,5],
-"structmfem__mgis_1_1_points_set_curves_writer.html#ac3cdadbc53fab30988096d53455e5749":[1,0,0,270,3],
-"structmfem__mgis_1_1_points_set_curves_writer.html#ac3cdadbc53fab30988096d53455e5749":[3,0,0,273,3]
+"structmfem__mgis_1_1_points_set_curves_writer.html#a966809c1413be4897ff7db55d0d60b78":[1,0,0,270,5]
 };

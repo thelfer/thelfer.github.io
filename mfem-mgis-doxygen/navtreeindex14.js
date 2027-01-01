@@ -1,5 +1,8 @@
 var NAVTREEINDEX14 =
 {
+"structmfem__mgis_1_1_interior_point_contact_1_1_parameters.html#a102b4ab024a7a9f666b2fd7957629413":[3,0,0,52,0,10],
+"structmfem__mgis_1_1_interior_point_contact_1_1_parameters.html#a192cabead8db03209d817cb3b906cd5b":[1,0,0,49,0,11],
+"structmfem__mgis_1_1_interior_point_contact_1_1_parameters.html#a192cabead8db03209d817cb3b906cd5b":[3,0,0,52,0,11],
 "structmfem__mgis_1_1_interior_point_contact_1_1_parameters.html#a505a9d584627dfd7e120b59fad892dd5":[1,0,0,49,0,1],
 "structmfem__mgis_1_1_interior_point_contact_1_1_parameters.html#a505a9d584627dfd7e120b59fad892dd5":[3,0,0,52,0,1],
 "structmfem__mgis_1_1_interior_point_contact_1_1_parameters.html#a6ce264ca4f257388d1ca803fa741547e":[1,0,0,49,0,4],
@@ -246,8 +249,5 @@ var NAVTREEINDEX14 =
 "structmfem__mgis_1_1_interior_point_contact_scaling.html#a864f9ae1e1c1983a8270c23541ce9354":[3,0,0,59,2],
 "structmfem__mgis_1_1_interior_point_contact_scaling.html#a9ab73511cc68a7a80e26116acdfb9180":[1,0,0,56,4],
 "structmfem__mgis_1_1_interior_point_contact_scaling.html#a9ab73511cc68a7a80e26116acdfb9180":[3,0,0,59,4],
-"structmfem__mgis_1_1_interior_point_contact_scaling.html#ae621ce6ec0b452d4d8facb4240d13440":[1,0,0,56,0],
-"structmfem__mgis_1_1_interior_point_contact_scaling.html#ae621ce6ec0b452d4d8facb4240d13440":[3,0,0,59,0],
-"structmfem__mgis_1_1_interior_point_friction.html":[1,0,0,58],
-"structmfem__mgis_1_1_interior_point_friction.html":[3,0,0,61]
+"structmfem__mgis_1_1_interior_point_contact_scaling.html#ae621ce6ec0b452d4d8facb4240d13440":[1,0,0,56,0]
 };

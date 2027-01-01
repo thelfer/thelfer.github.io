@@ -1,5 +1,8 @@
 var NAVTREEINDEX8 =
 {
+"structmfem__mgis_1_1_constrained_newton_solver.html#a4a8e9f908a29f0a19b8099e7ad4b5618":[3,0,0,201,8],
+"structmfem__mgis_1_1_constrained_newton_solver.html#a5405d0871926a7d54c23c461676c5f9e":[1,0,0,198,11],
+"structmfem__mgis_1_1_constrained_newton_solver.html#a5405d0871926a7d54c23c461676c5f9e":[3,0,0,201,11],
 "structmfem__mgis_1_1_constrained_newton_solver.html#a5d761c44661de85d565d2269ade65bb4":[1,0,0,198,0],
 "structmfem__mgis_1_1_constrained_newton_solver.html#a5d761c44661de85d565d2269ade65bb4":[3,0,0,201,0],
 "structmfem__mgis_1_1_constrained_newton_solver.html#a7ef92eb8062d58b7247e7523cd9937e8":[1,0,0,198,9],
@@ -246,8 +249,5 @@ var NAVTREEINDEX8 =
 "structmfem__mgis_1_1_constraint_factory.html":[3,0,0,48],
 "structmfem__mgis_1_1_constraint_factory.html#a270409886027251f1dc3b8b6e86341a9":[1,0,0,45,0],
 "structmfem__mgis_1_1_constraint_factory.html#a270409886027251f1dc3b8b6e86341a9":[3,0,0,48,0],
-"structmfem__mgis_1_1_constraint_factory.html#a33861c3e911c678093c6ea25023c768f":[1,0,0,45,5],
-"structmfem__mgis_1_1_constraint_factory.html#a33861c3e911c678093c6ea25023c768f":[3,0,0,48,5],
-"structmfem__mgis_1_1_constraint_factory.html#a4799a5227089ec41533472c78a582e4e":[1,0,0,45,4],
-"structmfem__mgis_1_1_constraint_factory.html#a4799a5227089ec41533472c78a582e4e":[3,0,0,48,4]
+"structmfem__mgis_1_1_constraint_factory.html#a33861c3e911c678093c6ea25023c768f":[1,0,0,45,5]
 };

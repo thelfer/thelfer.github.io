@@ -1,5 +1,8 @@
 var NAVTREEINDEX10 =
 {
+"structmfem__mgis_1_1_curves_post_processing.html":[3,0,0,264],
+"structmfem__mgis_1_1_curves_post_processing.html#a4f9bbd38ac7039db81de0b491cb211e8":[1,0,0,261,1],
+"structmfem__mgis_1_1_curves_post_processing.html#a4f9bbd38ac7039db81de0b491cb211e8":[3,0,0,264,1],
 "structmfem__mgis_1_1_curves_post_processing.html#a9a1b5fa426e847dedcbc6be403fcccf3":[1,0,0,261,0],
 "structmfem__mgis_1_1_curves_post_processing.html#a9a1b5fa426e847dedcbc6be403fcccf3":[3,0,0,264,0],
 "structmfem__mgis_1_1_curves_post_processing.html#ab17dba2b65849aceffd8dc485e6076f0":[1,0,0,261,2],
@@ -246,8 +249,5 @@ var NAVTREEINDEX10 =
 "structmfem__mgis_1_1_elementary_residual_convergence_criterion.html#aa1cb126944758eb045132a8cafc28511":[3,0,0,202,2],
 "structmfem__mgis_1_1_elementary_residual_convergence_criterion.html#ab1ee8fc4062506da28d17d0e94e13fff":[1,0,0,199,8],
 "structmfem__mgis_1_1_elementary_residual_convergence_criterion.html#ab1ee8fc4062506da28d17d0e94e13fff":[3,0,0,202,8],
-"structmfem__mgis_1_1_elements_mapping.html":[1,0,0,174],
-"structmfem__mgis_1_1_elements_mapping.html":[3,0,0,177],
-"structmfem__mgis_1_1_elements_mapping.html#a6d7828fd9501f88349370f17739a641a":[1,0,0,174,1],
-"structmfem__mgis_1_1_elements_mapping.html#a6d7828fd9501f88349370f17739a641a":[3,0,0,177,1]
+"structmfem__mgis_1_1_elements_mapping.html":[1,0,0,174]
 };
